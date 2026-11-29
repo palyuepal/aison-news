@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-29-ubtech-walker-s3-live",
+    "title": "優必選推出 Walker S3 工業人形機械人：主打零代碼部署與 30 秒熱換電",
+    "summary": "港交所上市的優必選（09880.HK）11 月 29 日正式推出新一代工業人形機械人 Walker S3。公司稱新機高 1.74 米、重 59.3 公斤、具 51 個自由度與 2,070 TOPS 端側算力，採用 VLA 模型、Thinker-RSI 自進化機制及 Co-Agent 群腦網絡 3.0，可零代碼適配新任務，單次作業最長 8 小時，雙電池可在 30 秒內熱插拔補能。以上性能、效率與精度提升均屬廠商披露，尚未有獨立測試；公司亦未公布售價、首批客戶、訂單或交付日期。對香港製造、物流與投資者而言，下一步應看實際產線持續運行時間、故障率、維護成本及具名交付，而非只以示範或峰值算力判斷商用成熟度。",
+    "category": "AI 機械人與智能製造",
+    "publishedAt": "2026-11-29T10:09:00Z",
+    "sourceLabel": "澎湃新聞／優必選",
+    "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34587961",
+    "references": [
+      {
+        "label": "IT之家｜Walker S3 規格與供應鏈資料",
+        "url": "https://www.ithome.com/1/034/100.htm"
+      },
+      {
+        "label": "UBTECH｜Walker S 工業人形機械人產品線",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-29-samsung-humanoid-ces-2027-live",
     "title": "Samsung 擬於 CES 2027 展示首款自研人形機械人：公司未正式公布規格",
     "summary": "Reuters 11 月 29 日引述知情人士稱，Samsung Electronics 上周向董事會展示自研人形機械人原型，計劃明年 1 月在拉斯維加斯 CES 2027 公開亮相；韓聯社亦引述業界人士報道相同安排。展示重點包括全身控制，以及利用手臂和手部拾取、操控物件。Samsung 拒絕向 Reuters 置評，現時未有公司正式公布的產品名稱、完整規格、售價或落地時間，因此只能視為有多個可靠消息來源支持的預定展示計劃，不能寫成產品已發布。若最終以工廠作首個商用場景，香港製造、物流及自動化服務商應重點觀察手部操作成功率、安全認證、維護成本與系統整合要求，而非只看舞台示範。",
@@ -777,18 +799,6 @@
     "publishedAt": "2026-11-15T09:04:00Z",
     "sourceLabel": "The Straits Times／Kyodo／JPCERT/CC",
     "sourceUrl": "https://www.straitstimes.com/asia/east-asia/japan-led-probe-finds-1000-servers-likely-used-for-ai-driven-cyberattacks",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-korea-tax-exam-ai-cheating-confession",
-    "title": "南韓稅務師國家試第一名承認用微型相機、手機與生成式 AI 作弊",
-    "summary": "南韓今年稅務師國家資格試第一名考生承認，在兩輪考試中以微型相機拍攝題目、交由生成式 AI 作答，再用手機查看答案，並已向警方自首。南韓總統府表示嚴肅看待事件，政府正考慮暫停其合格證明，案件亦令本周全國大學入學試的高科技作弊防範受到關注。這宗個案證明 AI 作弊已由家課延伸至高風險專業資格試；香港院校及專業考試機構需要檢視裝置偵測、試場設計、身份核實與事後稽核。",
-    "category": "AI 治理與教育",
-    "publishedAt": "2026-11-15T04:29:39Z",
-    "sourceLabel": "Reuters／Yonhap",
-    "sourceUrl": "https://www.reuters.com/world/asia-pacific/top-scorer-south-korean-tax-exam-confesses-cheating-with-ai-2026-11-15/",
     "level": "breaking",
     "verified": true,
     "active": false
