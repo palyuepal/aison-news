@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "dailyOneLiner": "AI 今日由『模型有幾勁』轉向三個更實際問題：安全證據能否公開、算力能否可靠交付，以及 Agent／創作工具能否按成本與責任落地。",
+  "top3Ids": [
+    "2026-11-29-uk-committee-anthropic-metr-report",
+    "2026-11-29-google-spacex-compute-interest",
+    "2026-11-29-liquid-ai-d13-ultra"
+  ],
+  "threeThemes": [
+    {
+      "title": "AI 安全由評估走向證據透明",
+      "summary": "英國國會要求 Anthropic 提供 METR 未刪節材料，DeepSeek 第三方評估亦顯示部署 guardrail 會大幅改變風險。",
+      "watch": "模型公司是否容許獨立評估者及監管機構取得足夠原始證據。"
+    },
+    {
+      "title": "算力與 Agent 基建按可用性計價",
+      "summary": "Google 據稱有意增租 SpaceX 算力，AWS 則讓每個 Agent 圖譜按使用啟停，成本焦點由硬件數量轉向可交付容量。",
+      "watch": "正式算力合約、區域供應、冷啟動延遲及持續負載的總成本。"
+    },
+    {
+      "title": "專門模型與創作生態加速分工",
+      "summary": "Liquid 決策模型、騰訊 3D、NVIDIA 新視角研究與 MiniMax 影片生態，顯示市場由單一通用模型走向可量度的垂直工作流。",
+      "watch": "香港可用性、獨立測試、商用授權及每個可交付成果的真實成本。"
+    }
+  ],
+  "biggestChange": "英國國會把前沿 AI 評估的焦點推向未刪節證據與刪節依據，意味『有第三方報告』本身已不足夠，透明度及可驗證性開始成為監管要求。",
+  "watchTomorrow": "Anthropic 對國會要求的回應、Google／SpaceX 是否確認新算力安排、Liquid d1.3‑ultra 的正式文件與香港可用性，以及 AWS Graph Sessions 與生成式 3D／影片工具的實際成本。",
+  "source": "scheduled-daily"
+}
