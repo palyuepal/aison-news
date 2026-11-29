@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-29-samsung-humanoid-ces-2027-live",
+    "title": "Samsung 擬於 CES 2027 展示首款自研人形機械人：公司未正式公布規格",
+    "summary": "Reuters 11 月 29 日引述知情人士稱，Samsung Electronics 上周向董事會展示自研人形機械人原型，計劃明年 1 月在拉斯維加斯 CES 2027 公開亮相；韓聯社亦引述業界人士報道相同安排。展示重點包括全身控制，以及利用手臂和手部拾取、操控物件。Samsung 拒絕向 Reuters 置評，現時未有公司正式公布的產品名稱、完整規格、售價或落地時間，因此只能視為有多個可靠消息來源支持的預定展示計劃，不能寫成產品已發布。若最終以工廠作首個商用場景，香港製造、物流及自動化服務商應重點觀察手部操作成功率、安全認證、維護成本與系統整合要求，而非只看舞台示範。",
+    "category": "AI 機械人與智能製造",
+    "publishedAt": "2026-11-29T03:31:52Z",
+    "sourceLabel": "Reuters／韓聯社",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+    "references": [
+      {
+        "label": "Yonhap｜Samsung to debut its 1st humanoid robot at CES 2027",
+        "url": "https://en.yna.co.kr/view/AEN20261129001300320"
+      },
+      {
+        "label": "Samsung Newsroom｜AI-Driven Factories by 2030",
+        "url": "https://news.samsung.com/sg/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-29-google-spacex-compute-interest-live",
     "title": "Musk 稱 Google 有意向 SpaceX 增租算力：未有合約細節或 Google 確認",
     "summary": "Elon Musk 11 月 28 日在 X 表示，Google 有興趣向 SpaceX 租用更多運算容量，但沒有交代新需求的規模、用途、價格或時間表。Reuters 向 Musk、SpaceX 及 Google 查詢時，三方未即時回應，因此目前只可確認 Musk 的公開說法，不能寫成 Google 已簽署新合約。消息反映大型平台仍積極鎖定 GPU、電力與數據中心容量；對香港企業而言，應保留跨區域與跨模型備援，並以正式合約及實際交付而非管理層貼文評估供應。",
@@ -767,18 +789,6 @@
     "publishedAt": "2026-11-15T04:29:39Z",
     "sourceLabel": "Reuters／Yonhap",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/top-scorer-south-korean-tax-exam-confesses-cheating-with-ai-2026-11-15/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-15-italy-meta-android-gallery-fine",
-    "title": "意大利罰 Meta 8.05 億歐元：指 Facebook 未充分告知便存取 Android 相片與影片",
-    "summary": "意大利資料保障機構表示，Meta 透過 Facebook 的發帖建議功能存取約 2,000 萬名 Android 用戶的相片與影片，未有取得獨立同意或充分告知，因此罰款 8.05 億歐元（約 8.87 億美元），並要求公司在 60 日內把功能預設關閉及另行取得用戶同意。\n\nMeta 表示會上訴，稱功能只有在用戶授予裝置權限後運作，而且權限可以隨時更改。監管機構亦說，今次調查不涵蓋內容有否用於訓練 AI；Meta 否認有此做法。對香港用戶與開發者而言，重點是裝置層相簿權限不等於平台可持續分析私人媒體的清晰同意，雲端處理與 AI 用途亦應分開說明。",
-    "category": "資料私隱與平台治理",
-    "publishedAt": "2026-11-14T13:07:51Z",
-    "sourceLabel": "Reuters／意大利資料保障機構",
-    "sourceUrl": "https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/",
     "level": "breaking",
     "verified": true,
     "active": false
