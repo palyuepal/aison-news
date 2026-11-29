@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-11-29-google-spacex-compute-interest-live",
+    "title": "Musk 稱 Google 有意向 SpaceX 增租算力：未有合約細節或 Google 確認",
+    "summary": "Elon Musk 11 月 28 日在 X 表示，Google 有興趣向 SpaceX 租用更多運算容量，但沒有交代新需求的規模、用途、價格或時間表。Reuters 向 Musk、SpaceX 及 Google 查詢時，三方未即時回應，因此目前只可確認 Musk 的公開說法，不能寫成 Google 已簽署新合約。消息反映大型平台仍積極鎖定 GPU、電力與數據中心容量；對香港企業而言，應保留跨區域與跨模型備援，並以正式合約及實際交付而非管理層貼文評估供應。",
+    "category": "AI 算力與基建",
+    "publishedAt": "2026-11-28T09:18:15Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-28-openai-apple-trade-secrets-counterclaim-live",
     "title": "OpenAI 反告 Apple 竊取商業機密兼阻撓硬件供應：雙方爭奪未來 AI 裝置控制權",
     "summary": "OpenAI 11 月 27 日向加州聯邦法院提出反申索，指控 Apple 透過重新聘用一名前 OpenAI 員工取得新裝置及產品路線圖的機密資料，並向硬件供應商施壓，阻止其與 OpenAI 合作。Apple 否認利用該員工取得 OpenAI 機密，也否認壓制 AI 裝置競爭，並稱反申索是轉移其原先控告 OpenAI 挖角及盜用 Apple 商業機密的焦點。現階段兩邊說法均屬訴訟主張，法院尚未裁定任何一方違法；事件顯示 OpenAI 的消費硬件計劃正與 Apple 形成直接競爭，但未有新產品日期或香港上市安排。",
@@ -768,18 +780,6 @@
     "sourceLabel": "Reuters／意大利資料保障機構",
     "sourceUrl": "https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-14-microsoft-365-services-fully-restored",
-    "title": "Microsoft 365 全球服務全面恢復，逾 20 小時故障進入事後檢討",
-    "summary": "Microsoft 表示已完成處理事故根本問題，並恢復最後一批受影響客戶及地區的服務；早前受影響範圍包括 Outlook、Teams、Copilot、Exchange Online、SharePoint 等。公司重申事故源於較早前網絡容量升級的問題在近期網絡變更後浮現，沒有跡象顯示涉及網攻或 AI agents；完整事故報告仍待公布。\n\n故障期間，超過 70 個國家及地區出現報告，政府、法院、醫療、航空、銀行及企業工作流均受影響，香港部分銀行與公司亦受牽連。服務恢復不代表延誤郵件、失敗自動化或積壓工作已由每間機構完成核對；香港企業應檢查郵件佇列、重跑失敗流程及核對關鍵交易，下一步留意 Microsoft 的事後報告、根因細節與防止重演措施。",
-    "category": "雲端服務與 AI 工具",
-    "publishedAt": "2026-11-14T09:11:59Z",
-    "sourceLabel": "Microsoft／AP",
-    "sourceUrl": "https://apnews.com/article/ca395c0f1e51af784b6d70afb6554f6a",
-    "level": "followup",
     "verified": true,
     "active": false
   }
