@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-11-30-nvidia-fleet-intelligence-export-compliance-live",
+    "title": "NVIDIA 要求海外 Neocloud 啟用 GPU 位置核驗：Fleet Intelligence 納入出口合規",
+    "summary": "NVIDIA 11 月 30 日宣布擴大國家安全與出口管制合規計劃，要求美國以外、出租 NVIDIA GPU 的 Neocloud 供應商使用 Fleet Intelligence，核驗產品身份及所在地，供美國商務部工業與安全局（BIS）審計；公司稱系統目前已覆蓋超過 10 萬張數據中心 GPU，並會繼續進行客戶現場的出貨後核查。NVIDIA 同時表示正全球落實美國最新遙距雲端存取規則，並增設直接向 CEO 及董事會匯報的 Chief Compliance Officer、Chief Security Officer，以及全球情報／國家安全副總裁職位；合規總監仍在物色外部人選。以上是 NVIDIA 的公司政策及執行安排，不等於所有 GPU 都會被遠端停用，亦未公布 Fleet Intelligence 收集資料範圍、香港服務商名單或對現有合約的具體切換期限。對香港及亞洲雲端、GPU 租用與數據中心營運商而言，採購及轉售合約將更重視最終位置、遠端使用者、BIS 審計證據與持續合規，跨境算力部署成本及可用性亦可能受影響。",
+    "category": "AI 晶片與出口合規",
+    "publishedAt": "2026-11-30T14:06:00Z",
+    "sourceLabel": "NVIDIA／Reuters",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "references": [
+      {
+        "label": "Reuters｜Nvidia adds AI chip tracking and security chiefs",
+        "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-11-30-anthropic-frontier-model-waiting-period-live",
+    "title": "Anthropic 為前沿模型加 14 日「能力研發冷靜期」：下一代訓練延至最早 1 月",
+    "summary": "Anthropic CEO Dario Amodei 11 月 30 日公布，公司會試行一項前沿模型「速度限制」：每次完成一個推進能力前沿的新模型後，首 14 日不得用該模型研究如何提升下一代模型能力；安全、對齊及保安工作則不受這項限制。Amodei 同時確認，Anthropic 已把下一代模型的預訓練由 11 月延後至少六星期至 1 月，以改善模型權重保安及對齊；如果屆時安全進度不足，延期會繼續。公司強調延期並非源於已發生或可信的安全事故，並稱期間調動逾百名技術人員支援安全工作、修復超過 18,000 項內部安全問題；這些數字屬公司披露。對香港使用者而言，現有 Claude 服務未宣布即時功能或價格改動，但新模型推出節奏可能延後；企業採購不應把 1 月視為確定發布日，應預留多模型備援並留意 Anthropic 會否把措施正式寫入 Responsible Scaling Policy。",
+    "category": "AI 模型安全與發布節奏",
+    "publishedAt": "2026-11-30T13:57:40Z",
+    "sourceLabel": "Dario Amodei／Reuters",
+    "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "references": [
+      {
+        "label": "Reuters｜Anthropic adopts 14-day frontier-model waiting period",
+        "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-11-30-openai-india-overseas-training-copyright-live",
+    "title": "OpenAI 要求印度法院限制域外版權管轄：海外訓練是否受印度法規管成關鍵",
+    "summary": "OpenAI 在 11 月 21 日向德里高等法院提交文件，要求推翻 7 月裁決的一部分：該裁決雖認為使用 ANI 內容訓練 ChatGPT 可受研究用途的公平處理豁免保護，但同時認定因內容從印度存取，印度版權法仍然適用。OpenAI 主張模型訓練完全在海外伺服器進行，單純存取內容不構成侵權，印度法律不應延伸至境外訓練；ANI 則回應，資料收集由其印度網站開始，因此印度法適用。上訴定於 12 月 5 日聆訊，目前只是雙方訴訟主張，法院未有新裁決，亦不代表印度或香港版權法已改變。對香港出版商、內容創作者及使用海外模型的企業而言，案件會影響訓練地點、內容來源地與使用地之間的管轄界線；現階段應保留授權、資料來源及地區使用紀錄，而非把海外訓練視為自動免責。",
+    "category": "AI 版權與跨境監管",
+    "publishedAt": "2026-11-30T08:41:00Z",
+    "sourceLabel": "Reuters／德里高等法院文件",
+    "sourceUrl": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-30-aws-quick-ai-native-office-live",
     "title": "AWS Quick 加入 AI 原生 Docs／Sheets／Slides：Agent 可直接協作改文件",
     "summary": "AWS 11 月 30 日正式公布 Quick Docs、Quick Sheets 及 Quick Slides，把文件、試算表與簡報設計成由員工和 AI Agent 一同工作的原生工具；Agent 可更新連接的即時資料、留下或回應留言、作追蹤修改，並與 Kiro 交接軟件開發任務。AWS 同日開放七個行業的專用 Agent、連接器、技能及插件目錄 preview；Quick Docs 預計 12 月開始 preview，Quick Sheets 與 Quick Slides 則預計 2027 年 1 月開始，部分主動助理、Kiro 整合及語音功能已進入 preview。AWS 另與 HP 合作，計劃 2027 年在指定 AI PC 提供雲端規劃、裝置端執行的混合模式，但未公布香港定價、完整地區名單或正式 GA 日期。對香港企業而言，呢次更新直接挑戰 Microsoft 365 與 Google Workspace；試用前應先核對香港帳戶可用性、資料駐留、連接器權限、審批及修改紀錄，而唔應把 preview 當成已全面商用。",
@@ -18,13 +66,23 @@
     "active": true
   },
   {
-    "id": "2026-11-30-openai-india-overseas-training-copyright-live",
-    "title": "OpenAI 要求印度法院限制域外版權管轄：海外訓練是否受印度法規管成關鍵",
-    "summary": "OpenAI 在 11 月 21 日向德里高等法院提交文件，要求推翻 7 月裁決的一部分：該裁決雖認為使用 ANI 內容訓練 ChatGPT 可受研究用途的公平處理豁免保護，但同時認定因內容從印度存取，印度版權法仍然適用。OpenAI 主張模型訓練完全在海外伺服器進行，單純存取內容不構成侵權，印度法律不應延伸至境外訓練；ANI 則回應，資料收集由其印度網站開始，因此印度法適用。上訴定於 12 月 5 日聆訊，目前只是雙方訴訟主張，法院未有新裁決，亦不代表印度或香港版權法已改變。對香港出版商、內容創作者及使用海外模型的企業而言，案件會影響訓練地點、內容來源地與使用地之間的管轄界線；現階段應保留授權、資料來源及地區使用紀錄，而非把海外訓練視為自動免責。",
-    "category": "AI 版權與跨境監管",
-    "publishedAt": "2026-11-30T08:41:00Z",
-    "sourceLabel": "Reuters／德里高等法院文件",
-    "sourceUrl": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+    "id": "2026-11-30-rba-ai-operational-financial-risk-live",
+    "title": "澳洲央行警告 AI 網攻可放大至金融壓力：共同雲端與 Agent 越權成系統風險",
+    "summary": "澳洲儲備銀行副金融穩定主管 Clare Noone 11 月 30 日在悉尼發表正式演說，指出 AI 正令惡意人士更快發現漏洞，並以更大規模、速度及複雜度發動網攻；同時，金融機構使用 AI 模型與 Agent 亦可能出現越權及不可預期行為。她強調，銀行、支付系統及金融市場基建日益依賴少數共同雲端與服務供應商，一宗營運事故可能跨機構傳播，削弱市場信心並放大既有金融壓力。這是央行的風險評估，並非新法規、即時事故或已量化的損失預測；對香港金融機構及企業而言，重點是盤點第三、第四方供應鏈、限制 Agent 權限、縮短修補時間，並測試雲端或支付服務中斷時能否取用資本、流動性及關鍵資料。",
+    "category": "AI 金融安全與系統風險",
+    "publishedAt": "2026-11-30T02:20:00Z",
+    "sourceLabel": "澳洲儲備銀行／Reuters",
+    "sourceUrl": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+    "references": [
+      {
+        "label": "Reuters｜Australia's financial system faces rising risks from AI",
+        "url": "https://www.reuters.com/business/finance/australias-financial-system-faces-rising-risks-ai-central-banker-says-2026-11-30/"
+      },
+      {
+        "label": "APRA｜System Risk Outlook – November 2026",
+        "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
+      }
+    ],
     "level": "update",
     "verified": true,
     "active": true
@@ -45,28 +103,6 @@
       {
         "label": "MoneyDJ｜技嘉澄清 GB300 疑雲並啟動調查",
         "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=917ba3c0-f890-4815-819e-a4aec20aa4f1&c=MB06"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": true
-  },
-  {
-    "id": "2026-11-30-rba-ai-operational-financial-risk-live",
-    "title": "澳洲央行警告 AI 網攻可放大至金融壓力：共同雲端與 Agent 越權成系統風險",
-    "summary": "澳洲儲備銀行副金融穩定主管 Clare Noone 11 月 30 日在悉尼發表正式演說，指出 AI 正令惡意人士更快發現漏洞，並以更大規模、速度及複雜度發動網攻；同時，金融機構使用 AI 模型與 Agent 亦可能出現越權及不可預期行為。她強調，銀行、支付系統及金融市場基建日益依賴少數共同雲端與服務供應商，一宗營運事故可能跨機構傳播，削弱市場信心並放大既有金融壓力。這是央行的風險評估，並非新法規、即時事故或已量化的損失預測；對香港金融機構及企業而言，重點是盤點第三、第四方供應鏈、限制 Agent 權限、縮短修補時間，並測試雲端或支付服務中斷時能否取用資本、流動性及關鍵資料。",
-    "category": "AI 金融安全與系統風險",
-    "publishedAt": "2026-11-30T02:20:00Z",
-    "sourceLabel": "澳洲儲備銀行／Reuters",
-    "sourceUrl": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
-    "references": [
-      {
-        "label": "Reuters｜Australia's financial system faces rising risks from AI",
-        "url": "https://www.reuters.com/business/finance/australias-financial-system-faces-rising-risks-ai-central-banker-says-2026-11-30/"
-      },
-      {
-        "label": "APRA｜System Risk Outlook – November 2026",
-        "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
       }
     ],
     "level": "update",
@@ -802,30 +838,6 @@
     "sourceLabel": "Reuters／南韓教育部",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-inspect-glasses-worn-by-exam-candidates-after-ai-cheating-scandal-2026-11-16/",
     "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-sk-hynix-1-billion-supplier-support",
-    "title": "SK Hynix 五年投資逾 10 億美元扶植晶片供應商，Yongin 共用測試廠擬 2027 年啟用",
-    "summary": "SK Hynix 表示未來五年將投放 1.4 萬億韓圜（約 10.5 億美元），支援南韓半導體材料、零件及設備供應商，由研發、測試延伸至量產與銷售。公司同時公布與中央及地方政府共同出資 8,746 億韓圜興建 Trinity Fab，讓較小型供應商以 12 吋晶圓及接近商業生產線的環境測試產品，目標於 2027 年 5 月啟用。這是 SK Hynix 公布的投資計劃，不代表所有資金已支出；對香港電子及伺服器供應鏈而言，AI 記憶體競爭正推動韓國把支援範圍由大型晶片廠擴展至上游設備與材料企業。",
-    "category": "AI 晶片與供應鏈",
-    "publishedAt": "2026-11-16T00:10:25Z",
-    "sourceLabel": "Reuters／SK Hynix",
-    "sourceUrl": "https://www.reuters.com/world/asia-pacific/sk-hynix-spend-1-billion-over-five-years-support-chip-suppliers-2026-11-16/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-un-autonomous-weapons-binding-rules-talks",
-    "title": "聯合國會議擬啟動自主武器約束談判，美俄反對具法律約束力規則",
-    "summary": "聯合國在日內瓦舉行的《特定常規武器公約》會議將決定是否啟動致命自主武器系統的正式談判；Reuters 指大部分 128 個締約方支持推進規則，但美國、俄羅斯及以色列反對具法律約束力安排，認為現有國際人道法已足夠。美國傾向以五年時間制定非約束指引，會議主席則提出兩年內談判具約束力議定書。會議尚未作出決定；對香港大學、AI 研究及無人系統企業而言，重點是人類控制、風險測試與出口合規可能由倫理原則轉成跨境法律要求。",
-    "category": "AI 政策與自主武器",
-    "publishedAt": "2026-11-16T00:03:45Z",
-    "sourceLabel": "Reuters／聯合國 CCW",
-    "sourceUrl": "https://www.reuters.com/world/us-russia-oppose-talks-limiting-autonomous-weapons-2026-11-16/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
