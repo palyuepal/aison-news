@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-11-30-openai-india-overseas-training-copyright-live",
+    "title": "OpenAI 要求印度法院限制域外版權管轄：海外訓練是否受印度法規管成關鍵",
+    "summary": "OpenAI 在 11 月 21 日向德里高等法院提交文件，要求推翻 7 月裁決的一部分：該裁決雖認為使用 ANI 內容訓練 ChatGPT 可受研究用途的公平處理豁免保護，但同時認定因內容從印度存取，印度版權法仍然適用。OpenAI 主張模型訓練完全在海外伺服器進行，單純存取內容不構成侵權，印度法律不應延伸至境外訓練；ANI 則回應，資料收集由其印度網站開始，因此印度法適用。上訴定於 12 月 5 日聆訊，目前只是雙方訴訟主張，法院未有新裁決，亦不代表印度或香港版權法已改變。對香港出版商、內容創作者及使用海外模型的企業而言，案件會影響訓練地點、內容來源地與使用地之間的管轄界線；現階段應保留授權、資料來源及地區使用紀錄，而非把海外訓練視為自動免責。",
+    "category": "AI 版權與跨境監管",
+    "publishedAt": "2026-11-30T08:41:00Z",
+    "sourceLabel": "Reuters／德里高等法院文件",
+    "sourceUrl": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-30-gigabyte-gb300-malaysia-followup-live",
     "title": "技嘉追查上海 GB300：序號源自合法出口馬來西亞樣品機，實際流向仍未證實",
     "summary": "技嘉 11 月 30 日就受限制 NVIDIA GB300 NVL72 機架被指現身上海作出新澄清：公司把相關序號追溯至 2025 年底一部出口到馬來西亞客戶的樣品機，並稱出貨前已取得所需出口許可。技嘉表示仍未能確認該設備是否確實位於上海，亦不知道其後轉運路徑；公司已要求客戶交代，若證實違反合約，會停止出貨及追究責任。Reuters 報道技嘉相信其後亦曾向該客戶小量出貨，但公司拒絕確認客戶是否為已被美國列入黑名單的 Megaspeed，現時亦未接獲美國或台灣主管機關聯絡。今次更新證實的是原始合法出貨及調查啟動，不等於已證明客戶違規、技嘉知情轉運，或涉事機架最終位置；對香港及區內 AI 伺服器採購商而言，重點是加強最終用戶、轉售限制、序號追蹤及跨境算力租用審查。",
@@ -807,18 +819,6 @@
     "publishedAt": "2026-11-15T20:43:00Z",
     "sourceLabel": "Reuters／Financial Times",
     "sourceUrl": "https://www.reuters.com/world/china/jensen-huang-discusses-comeback-nvidia-ceo-with-allies-ft-reports-2026-11-15/",
-    "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-us-bessent-nvidia-external-ceo-compliance",
-    "title": "美國財長要求 NVIDIA 從外部物色新 CEO，10 日內交代出口管制合規文化",
-    "summary": "美國財長 Scott Bessent 周日表示，NVIDIA 在黃仁勳突然離任後需要「徹底重整」，董事會物色新行政總裁時應考慮公司以外人選。他亦要求 NVIDIA 董事會及外部法律顧問在 10 日內回答公司出口限制合規文化的問題；這是財長公開施壓，並非董事會已確定接班人或公布新合規措施。Reuters 指《金融時報》早前報道董事會曾接觸 Arm 行政總裁 Rene Haas，但 NVIDIA 的正式接班安排仍未落實。對香港晶片客戶、雲端及供應鏈企業而言，管理層更替已與出口管制審查直接交疊，短期應留意合規政策、供貨承諾及 10 日內是否有正式回應。",
-    "category": "AI 晶片與企業治理",
-    "publishedAt": "2026-11-15T15:50:31Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/world/bessent-says-nvidia-must-go-outside-company-find-new-ceo-2026-11-15/",
     "level": "followup",
     "verified": true,
     "active": false
