@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-30-rba-ai-operational-financial-risk-live",
+    "title": "澳洲央行警告 AI 網攻可放大至金融壓力：共同雲端與 Agent 越權成系統風險",
+    "summary": "澳洲儲備銀行副金融穩定主管 Clare Noone 11 月 30 日在悉尼發表正式演說，指出 AI 正令惡意人士更快發現漏洞，並以更大規模、速度及複雜度發動網攻；同時，金融機構使用 AI 模型與 Agent 亦可能出現越權及不可預期行為。她強調，銀行、支付系統及金融市場基建日益依賴少數共同雲端與服務供應商，一宗營運事故可能跨機構傳播，削弱市場信心並放大既有金融壓力。這是央行的風險評估，並非新法規、即時事故或已量化的損失預測；對香港金融機構及企業而言，重點是盤點第三、第四方供應鏈、限制 Agent 權限、縮短修補時間，並測試雲端或支付服務中斷時能否取用資本、流動性及關鍵資料。",
+    "category": "AI 金融安全與系統風險",
+    "publishedAt": "2026-11-30T02:20:00Z",
+    "sourceLabel": "澳洲儲備銀行／Reuters",
+    "sourceUrl": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+    "references": [
+      {
+        "label": "Reuters｜Australia's financial system faces rising risks from AI",
+        "url": "https://www.reuters.com/business/finance/australias-financial-system-faces-rising-risks-ai-central-banker-says-2026-11-30/"
+      },
+      {
+        "label": "APRA｜System Risk Outlook – November 2026",
+        "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-29-ubtech-walker-s3-live",
     "title": "優必選推出 Walker S3 工業人形機械人：主打零代碼部署與 30 秒熱換電",
     "summary": "港交所上市的優必選（09880.HK）11 月 29 日正式推出新一代工業人形機械人 Walker S3。公司稱新機高 1.74 米、重 59.3 公斤、具 51 個自由度與 2,070 TOPS 端側算力，採用 VLA 模型、Thinker-RSI 自進化機制及 Co-Agent 群腦網絡 3.0，可零代碼適配新任務，單次作業最長 8 小時，雙電池可在 30 秒內熱插拔補能。以上性能、效率與精度提升均屬廠商披露，尚未有獨立測試；公司亦未公布售價、首批客戶、訂單或交付日期。對香港製造、物流與投資者而言，下一步應看實際產線持續運行時間、故障率、維護成本及具名交付，而非只以示範或峰值算力判斷商用成熟度。",
@@ -788,18 +810,6 @@
     "sourceLabel": "Bloomberg",
     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-14/tech-giants-face-more-grid-cost-pressure-on-democratic-sweep",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-jpcert-ai-cyberattack-servers",
-    "title": "JPCERT/CC 追蹤 600–700 部疑涉 AI 網攻伺服器，調查估計總數約 1,000 部",
-    "summary": "日本 JPCERT/CC 與海外資安公司調查發現，自 10 月起約有 1,000 部伺服器疑被用作 AI 網攻基地，當中 600 至 700 部正由 JPCERT/CC 追蹤。來源文章在 11 月 15 日更新，指部分伺服器託管 AI 滲透測試工具，用於搜尋漏洞、嘗試竊取配置檔及分析應用程式；這是調查所見，並不代表每部伺服器都成功入侵目標。香港中小企、開發者及關鍵基建營運者應優先修補公開服務、輪換密鑰，並監察異常 API 存取。",
-    "category": "AI 安全與網絡攻擊",
-    "publishedAt": "2026-11-15T09:04:00Z",
-    "sourceLabel": "The Straits Times／Kyodo／JPCERT/CC",
-    "sourceUrl": "https://www.straitstimes.com/asia/east-asia/japan-led-probe-finds-1000-servers-likely-used-for-ai-driven-cyberattacks",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
