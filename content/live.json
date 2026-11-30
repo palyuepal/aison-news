@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-30-gigabyte-gb300-malaysia-followup-live",
+    "title": "技嘉追查上海 GB300：序號源自合法出口馬來西亞樣品機，實際流向仍未證實",
+    "summary": "技嘉 11 月 30 日就受限制 NVIDIA GB300 NVL72 機架被指現身上海作出新澄清：公司把相關序號追溯至 2025 年底一部出口到馬來西亞客戶的樣品機，並稱出貨前已取得所需出口許可。技嘉表示仍未能確認該設備是否確實位於上海，亦不知道其後轉運路徑；公司已要求客戶交代，若證實違反合約，會停止出貨及追究責任。Reuters 報道技嘉相信其後亦曾向該客戶小量出貨，但公司拒絕確認客戶是否為已被美國列入黑名單的 Megaspeed，現時亦未接獲美國或台灣主管機關聯絡。今次更新證實的是原始合法出貨及調查啟動，不等於已證明客戶違規、技嘉知情轉運，或涉事機架最終位置；對香港及區內 AI 伺服器採購商而言，重點是加強最終用戶、轉售限制、序號追蹤及跨境算力租用審查。",
+    "category": "AI 晶片與出口管制",
+    "publishedAt": "2026-11-30T00:32:22Z",
+    "sourceLabel": "Reuters／技嘉記者會",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+    "references": [
+      {
+        "label": "中央社｜技嘉：GB300 樣品機合法出口馬來西亞",
+        "url": "https://www.cna.com.tw/news/afe/202611290171.aspx"
+      },
+      {
+        "label": "MoneyDJ｜技嘉澄清 GB300 疑雲並啟動調查",
+        "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=917ba3c0-f890-4815-819e-a4aec20aa4f1&c=MB06"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-30-rba-ai-operational-financial-risk-live",
     "title": "澳洲央行警告 AI 網攻可放大至金融壓力：共同雲端與 Agent 越權成系統風險",
     "summary": "澳洲儲備銀行副金融穩定主管 Clare Noone 11 月 30 日在悉尼發表正式演說，指出 AI 正令惡意人士更快發現漏洞，並以更大規模、速度及複雜度發動網攻；同時，金融機構使用 AI 模型與 Agent 亦可能出現越權及不可預期行為。她強調，銀行、支付系統及金融市場基建日益依賴少數共同雲端與服務供應商，一宗營運事故可能跨機構傳播，削弱市場信心並放大既有金融壓力。這是央行的風險評估，並非新法規、即時事故或已量化的損失預測；對香港金融機構及企業而言，重點是盤點第三、第四方供應鏈、限制 Agent 權限、縮短修補時間，並測試雲端或支付服務中斷時能否取用資本、流動性及關鍵資料。",
@@ -798,18 +820,6 @@
     "sourceLabel": "Reuters",
     "sourceUrl": "https://www.reuters.com/world/bessent-says-nvidia-must-go-outside-company-find-new-ceo-2026-11-15/",
     "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-applied-digital-power-guarantees",
-    "title": "AI 數據中心電力風險轉嫁：Applied Digital 據報要求 Oracle、Meta 提供數十億美元擔保",
-    "summary": "The Next Web 引述 Bloomberg 報道，AI 數據中心開發商 Applied Digital 在簽署新租約前，要求包括 Oracle、Meta 在內的大型租戶提供數十億美元級母公司擔保，用作鎖定電力及承擔電網接駁成本；公司亦會按個別項目向 NVIDIA、AMD 尋求擔保。Applied Digital 行政總裁 Wes Cummins 表示，公司偏好 70% 投資級、30% 非投資級租戶組合，並限制向較低評級 neocloud 租出容量。報道未披露每宗擔保的確實金額、條款或哪些公司已正式同意；Meta 沒有評論，Oracle 拒絕評論。對香港企業而言，重點是 AI 基建成本已不只包括伺服器與租金，電力接駁和信用擔保正成為擴容門檻。",
-    "category": "AI 基建與能源",
-    "publishedAt": "2026-11-15T15:29:00Z",
-    "sourceLabel": "Bloomberg",
-    "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-14/tech-giants-face-more-grid-cost-pressure-on-democratic-sweep",
-    "level": "update",
     "verified": true,
     "active": false
   }
