@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-11-30-aws-quick-ai-native-office-live",
+    "title": "AWS Quick 加入 AI 原生 Docs／Sheets／Slides：Agent 可直接協作改文件",
+    "summary": "AWS 11 月 30 日正式公布 Quick Docs、Quick Sheets 及 Quick Slides，把文件、試算表與簡報設計成由員工和 AI Agent 一同工作的原生工具；Agent 可更新連接的即時資料、留下或回應留言、作追蹤修改，並與 Kiro 交接軟件開發任務。AWS 同日開放七個行業的專用 Agent、連接器、技能及插件目錄 preview；Quick Docs 預計 12 月開始 preview，Quick Sheets 與 Quick Slides 則預計 2027 年 1 月開始，部分主動助理、Kiro 整合及語音功能已進入 preview。AWS 另與 HP 合作，計劃 2027 年在指定 AI PC 提供雲端規劃、裝置端執行的混合模式，但未公布香港定價、完整地區名單或正式 GA 日期。對香港企業而言，呢次更新直接挑戰 Microsoft 365 與 Google Workspace；試用前應先核對香港帳戶可用性、資料駐留、連接器權限、審批及修改紀錄，而唔應把 preview 當成已全面商用。",
+    "category": "AI 工作平台與企業軟件",
+    "publishedAt": "2026-11-30T08:01:16Z",
+    "sourceLabel": "AWS／Reuters",
+    "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "references": [
+      {
+        "label": "Reuters｜AWS adds tools to Quick productivity software",
+        "url": "https://www.investing.com/news/stock-market-news/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-5055098"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-11-30-openai-india-overseas-training-copyright-live",
     "title": "OpenAI 要求印度法院限制域外版權管轄：海外訓練是否受印度法規管成關鍵",
     "summary": "OpenAI 在 11 月 21 日向德里高等法院提交文件，要求推翻 7 月裁決的一部分：該裁決雖認為使用 ANI 內容訓練 ChatGPT 可受研究用途的公平處理豁免保護，但同時認定因內容從印度存取，印度版權法仍然適用。OpenAI 主張模型訓練完全在海外伺服器進行，單純存取內容不構成侵權，印度法律不應延伸至境外訓練；ANI 則回應，資料收集由其印度網站開始，因此印度法適用。上訴定於 12 月 5 日聆訊，目前只是雙方訴訟主張，法院未有新裁決，亦不代表印度或香港版權法已改變。對香港出版商、內容創作者及使用海外模型的企業而言，案件會影響訓練地點、內容來源地與使用地之間的管轄界線；現階段應保留授權、資料來源及地區使用紀錄，而非把海外訓練視為自動免責。",
@@ -808,18 +826,6 @@
     "sourceLabel": "Reuters／聯合國 CCW",
     "sourceUrl": "https://www.reuters.com/world/us-russia-oppose-talks-limiting-autonomous-weapons-2026-11-16/",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-jensen-huang-nvidia-ceo-comeback-talks",
-    "title": "黃仁勳據報考慮重返 NVIDIA CEO，盟友游說董事會及白宮支持",
-    "summary": "《金融時報》引述知情人士指，黃仁勳正與親信討論重返 NVIDIA 行政總裁的可能，支持者並組織矽谷高層游說董事會及爭取白宮支持。Reuters 轉述報道時指 NVIDIA 未有即時回應；公司正式安排仍是由財務總監 Colette Kress 暫任 CEO，董事會物色長期接班人。這是未獲董事會確認的回歸討論，不代表黃仁勳已復職；消息與美國財長要求公司外聘 CEO 的公開壓力形成直接衝突，香港投資者及供應鏈應等待董事會文件與 11 月 17 日業績會，而非把游說行動當成決定。",
-    "category": "AI 晶片與企業治理",
-    "publishedAt": "2026-11-15T20:43:00Z",
-    "sourceLabel": "Reuters／Financial Times",
-    "sourceUrl": "https://www.reuters.com/world/china/jensen-huang-discusses-comeback-nvidia-ceo-with-allies-ft-reports-2026-11-15/",
-    "level": "followup",
     "verified": true,
     "active": false
   }
