@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "dailyOneLiner": "今日 AI 焦點由模型跑分轉向可持續營運：舊平台退場要遷移、Agent 生態要防供應鏈攻擊，而算力與硬件競爭已延伸到電力、法庭及資料可攜。",
+  "top3Ids": [
+    "2026-11-30-openai-agent-builder-shutdown",
+    "2026-11-30-openai-apple-hardware-counterclaims",
+    "2026-11-30-trojanpony-agent-skills-malware"
+  ],
+  "threeThemes": [
+    {
+      "title": "Agent 平台進入遷移與安全期",
+      "summary": "OpenAI Agent Builder 今日退場，TrojanPony 又證明第三方 skills 可直接變成憑證與供應鏈入口。",
+      "watch": "生產 workflow 是否完成端到端遷移，以及 skill marketplace 能否提供可靠來源與行為檢查。"
+    },
+    {
+      "title": "AI 基建競爭由晶片延伸到電力與裝置",
+      "summary": "JERA 把數據中心靠近電廠，中國電信展示昇騰訓練大型 MoE，OpenAI 與 Apple 則在消費硬件供應鏈上對簿公堂。",
+      "watch": "已簽算力容量、可重現的非 NVIDIA 訓練成果，以及 OpenAI 裝置的正式規格與供應商。"
+    },
+    {
+      "title": "創作與開發工具要證明可攜、披露與責任",
+      "summary": "Rocket 關閉迫使用戶限期匯出，Atari 社群因 AI 作品難以公平評審而停辦獎項，Claude 爭議亦凸顯服務端規則透明度。",
+      "watch": "平台退出機制、AI 使用披露標準，以及供應商會否公開可重現的行為變更紀錄。"
+    }
+  ],
+  "biggestChange": "OpenAI Agent Builder、Prompt Objects 與舊 Evals 在今日踏入退場節點，令『平台仍可開啟』同『生產工作流仍能完成』正式變成兩件事；企業要以端到端任務而非介面狀態驗收遷移。",
+  "watchTomorrow": "OpenAI 退場服務的實際狀態與用戶遷移結果、Gemini 4 Carbon／Argon 價格調整、JERA 洽談有否正式租戶、TrojanPony 倉庫下架進度，以及 Rocket 用戶的資料匯出安排。",
+  "source": "scheduled-daily"
+}
