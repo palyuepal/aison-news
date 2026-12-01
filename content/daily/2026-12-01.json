@@ -1,0 +1,495 @@
+[
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-anthropic-edk2-firmware-cve",
+    "rank": 1,
+    "featured": true,
+    "title": "Anthropic 與 Google 用 AI 揭 18 年伺服器韌體漏洞：修補可能仍要數月",
+    "excerpt": "Anthropic 與 Google 的 AI 研究團隊分別發現 EDK II 網絡開機驅動的遠端程式碼執行漏洞 CVE-2026-97631；上游已修正，但硬件供應鏈仍要逐層發布韌體更新。",
+    "category": "AI 安全與關鍵基建",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "sourceLabel": "Anthropic Frontier Red Team",
+    "sourceType": "公司官方安全研究",
+    "references": [
+      {
+        "label": "Anthropic｜Finding and fixing an 18-year-old vulnerability in server firmware",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+      }
+    ],
+    "quickTake": "CVE-2026-97631 存在於廣泛採用的 TianoCore EDK II PXE 網絡開機驅動，CVSS 4.0 評分 9.5。攻擊者須在目標進行網絡開機時向其送達特製 ICMP 錯誤訊息；只用本機磁碟開機的系統不受這條攻擊路徑影響。上游修正已合併，但 OEM 韌體更新未必即時到達所有設備。",
+    "summary": "Anthropic 11 月 30 日公開與 Google 協調披露的伺服器韌體漏洞 CVE-2026-97631。兩間公司的模型在相近時間獨立發現問題；Anthropic 的內部研究模型亦協助建立測試、修補程式及偵測規則。漏洞源自 2008 年加入 EDK II 的記憶體複製邏輯，可能令同一網絡上的未授權攻擊者在 PXE 開機階段執行程式碼。",
+    "whatHappened": "Anthropic 表示，研究團隊在 9 月用未公開的內部研究模型分析 EDK II 網絡程式碼，重現漏洞並以測試框架確認可執行程式碼。TianoCore 於 10 月 15 日把修正合併至參考程式碼，並在一星期後發布公告。受影響邏輯會在處理過大的 ICMP 錯誤訊息時越界寫入記憶體；漏洞位於作業系統及 Secure Boot 檢查之前的網絡開機階段。",
+    "reportingContext": "已確認的是上游漏洞、攻擊條件與參考程式碼修正。實際風險取決於設備有否啟用 PXE、攻擊者能否接觸部署網絡，以及廠商韌體是否包含受影響分支。Anthropic 估計修正要經晶片商、BIOS 供應商及 OEM 多層整合，可能數月才到終端設備；這是供應鏈時間估算，不代表每部伺服器都已被利用。",
+    "deepDive": "EDK II 是大量伺服器、虛擬機 OVMF 及相關 UEFI 韌體的基礎。攻擊面集中在設備取得 DHCP 位址後、PXE 程式停止使用網絡驅動前的數秒至數分鐘。最現實的情境是攻擊者先控制同一部署網段另一部機器，再監察 DHCP 流量掌握目標位址和開機時機。AI 能以較低成本檢查冷門程式路徑，令防守方更快找到多年未被傳統審計或 fuzzing 揭露的問題；但攻擊者同樣可能重新發現已公開修正，而硬件更新速度遠慢於漏洞分析。企業因此要同時處理上游修正、廠商韌體版本、PXE 使用需要及部署網絡隔離，不能只以 CVE 已修正作結案。",
+    "whyImportant": "這宗個案把 AI 輔助漏洞研究由一般應用程式推進至伺服器開機前的基礎層。發現和產生修補方案的時間被壓縮至日級，但韌體供應鏈仍以月計，形成防守者與攻擊者都可以利用的暴露窗口。",
+    "hkImpact": [
+      "香港數據中心及企業 IT：盤點有否使用 PXE、OVMF 或 EDK II 衍生韌體，向伺服器及 BIOS 供應商索取受影響型號與修補時間表。",
+      "網絡與安全團隊：把部署／重裝網段同一般工作負載隔離；不需要網絡開機的設備可評估停用 PXE，並監察異常 ICMP 及 DHCP 活動。",
+      "採購與合規：在供應商管理加入韌體 SBOM、CVE 通報、更新 SLA 及大規模重啟安排，避免只追蹤作業系統修補率。"
+    ],
+    "whatToWatch": "主要 OEM、雲端及虛擬化平台何時公布受影響產品；香港企業能否取得正式韌體；有否公開可用 exploit、實際入侵證據或更多同類 AI 輔助韌體漏洞。",
+    "take": "AIson 判斷：AI 已經令『找到深層漏洞』變快，但企業真正的瓶頸會落在資產盤點、供應商修補與安全重啟；未收到 OEM 更新前，網絡隔離比口頭上說已修正更實際。",
+    "actionVerdict": "try-now",
+    "actionReason": "有 PXE、伺服器重裝網絡或 OVMF 虛擬機的團隊應即時盤點及向供應商查證，毋須等待漏洞被廣泛利用。",
+    "aisonScore": 9.7,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 1,
+      "developer": 5
+    },
+    "tags": [
+      "Anthropic",
+      "Google",
+      "EDK II",
+      "CVE-2026-97631",
+      "韌體安全"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-anthropic-frontier-pacing",
+    "rank": 2,
+    "featured": true,
+    "title": "Anthropic 為前沿模型設 14 日能力研發冷靜期：下一代訓練延至最早 1 月",
+    "excerpt": "Dario Amodei 表示，每個推進能力前沿的新模型完成後，首 14 日不會用來研究如何提升下一代模型能力；安全、對齊與保安工作不受限制。",
+    "category": "AI 模型安全與治理",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "sourceLabel": "Dario Amodei 官方文章",
+    "sourceType": "公司領導層正式政策說明",
+    "references": [
+      {
+        "label": "Dario Amodei｜We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      },
+      {
+        "label": "Business Insider｜Anthropic 14-day waiting period",
+        "url": "https://www.businessinsider.com/dario-amodei-essay-pacing-frontier-part-2-speed-limits-rsi-2026-11"
+      }
+    ],
+    "quickTake": "Anthropic 將試行一個有限度的 14 日等待期：新前沿模型完成訓練後，兩星期內不得用它做提升下一代模型能力的研究，但可繼續做安全、對齊及保安工作。公司另把下一代前訓練由 11 月延後至少六星期至 1 月，原因是模型權重保安和對齊標準未達內部要求。",
+    "summary": "Anthropic CEO Dario Amodei 11 月 30 日公布新的前沿模型節奏安排，目標是阻止新模型立即進入自我強化下一代能力的最緊密循環，留時間予人類研究員理解模型。這不是停止模型研發，也不是監管命令；它是 Anthropic 自願試行、日後可以調整的內部規則。",
+    "whatHappened": "Amodei 表示，前沿模型完成後首 14 日不可用於提升下一代模型能力，但可以立即投入安全、對齊及其他明確以風險降低為目的的研究。他亦確認 Anthropic 因模型權重保安及對齊工作不足，把下一代模型的預訓練由 11 月延至最早 1 月；較小規模內部研發仍會繼續。",
+    "reportingContext": "14 日規則只涵蓋『推進能力前沿』的模型及能力研究，不代表 Claude 服務停止更新，亦不保證每個後續模型都延後相同時間。六星期延期是 Anthropic 對當前一代訓練的具體決定；未有正式新模型名稱、規格、發布日期或香港可用時間。",
+    "deepDive": "前沿實驗室 increasingly 使用現有模型寫程式、分析實驗及改良後續模型，令研發週期縮短。Anthropic 的做法嘗試在每次能力跳升後建立觀察窗口，讓安全團隊測試新行為、權重保安與監控能力。14 日遠短於 Amodei 文中討論的更長停頓，但足以打斷『新模型立即改善下一代』的最短循環。這套規則仍依賴公司自己判定何謂能力前沿、何謂安全研究，以及如何公開證明遵守，因此透明度、外部審計和同業是否跟進會決定實際作用。",
+    "whyImportant": "大型模型公司首次把自我改良節奏轉化為一個具體、可觀察的等待期，顯示競爭焦點不只在模型能力，也在誰願意為保安及對齊承擔真正的時間成本。",
+    "hkImpact": [
+      "香港企業及開發者：短期不代表 Claude 立即停更，但依賴未公布下一代能力的項目不應預設原定時間表。",
+      "安全與管治團隊：供應商風險評估可加入模型發布節奏、權重保安及事故通報，而不只比較 benchmark。",
+      "內容創作者與用戶：現階段沒有新功能或香港地區限制；應把消息理解為研發政策，而非可即時使用的新產品。"
+    ],
+    "whatToWatch": "Anthropic 會否公布 14 日規則的起算和審計方法、延後模型最終何時開始訓練、其他前沿實驗室是否採用相近等待期，以及安全工作是否有可量化成果。",
+    "take": "AIson 判斷：真正有意義的不是『放慢』口號，而是公司願意為安全犧牲幾多可量度的研發時間；下一步要看規則能否被外界核實。",
+    "actionVerdict": "watch",
+    "actionReason": "這是重要研發治理變化，但未改變現有 Claude 產品、價格或香港可用性。",
+    "aisonScore": 9.5,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "前沿模型",
+      "AI 安全",
+      "模型權重"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-nvidia-fleet-intelligence-compliance",
+    "rank": 3,
+    "featured": true,
+    "title": "NVIDIA 要求海外 Neocloud 啟用 GPU 位置核驗：Fleet Intelligence 納入出口合規",
+    "excerpt": "NVIDIA 擴大國家安全與出口管制計劃，要求美國以外、出租其 GPU 的雲端供應商使用 Fleet Intelligence 核驗晶片身份及位置，供監管審計。",
+    "category": "AI 晶片與出口合規",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "sourceLabel": "NVIDIA 官方公告",
+    "sourceType": "公司官方公告",
+    "references": [
+      {
+        "label": "Reuters｜Nvidia deploys tracking tools to curb chip smuggling",
+        "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+      }
+    ],
+    "quickTake": "NVIDIA 把 Fleet Intelligence 由資產管理工具提升為海外 GPU 雲端的出口合規控制，系統已覆蓋逾 10 萬張數據中心 GPU。公司同時設立直接向 CEO 及董事會匯報的合規、安全及全球情報職位；新合規總監仍在外部招聘。",
+    "summary": "NVIDIA 11 月 30 日宣布擴大國家安全與出口管制計劃，並落實美國最新遙距雲端存取規則。美國以外出租 NVIDIA GPU 的 Neocloud 供應商須使用 Fleet Intelligence 核對產品真偽與所在地，令監管機構可以審計晶片部署；公司亦加強出貨後現場核查。",
+    "whatHappened": "NVIDIA 表示 Fleet Intelligence 目前追蹤超過 10 萬張數據中心 GPU。公司新設 Chief Compliance Officer、Chief Security Officer 及全球情報／國家安全副總裁職位，均直接向 CEO 匯報，其中合規總監同時向董事會負責。Reuters 指安排在出口管制和公司治理受關注之際公布。",
+    "reportingContext": "公告確認的是 NVIDIA 的合規計劃、工具覆蓋與職位架構；未有公開完整技術文件說明位置核驗精度、資料保留、客戶查閱權或各地實施時間。使用核驗工具不代表每宗出口均獲批，也不等於 NVIDIA 可以取代政府發出牌照。",
+    "deepDive": "遙距 GPU 租用令出口管制由『晶片運到哪裏』延伸至『誰在何地存取算力』。Fleet Intelligence 可把硬件身份、部署位置及運作資料變成合規證據，但亦增加雲端商的整合、審計與私隱責任。香港企業若租用海外 GPU，實際可用性可能同客戶身份、最終用途、帳戶地區及資料中心位置一併綁定。供應商合約需要講清拒絕服務、資料披露、錯誤定位和申訴機制，否則技術控制可以在沒有清晰通知下中斷工作負載。",
+    "whyImportant": "先進晶片管制正由物流文件走向持續的軟件核驗。這會改變 Neocloud 的營運成本和客戶審查，也可能直接影響香港團隊跨境租用高階算力。",
+    "hkImpact": [
+      "香港開發者與 AI 公司：向 GPU 雲端商確認帳戶、工作負載及資料中心地區會否觸發額外 KYC、牌照或存取限制。",
+      "中小企採購：合約要列明核驗失敗、誤判位置、服務暫停及資料披露的處理方式，並準備跨供應商備援。",
+      "合規及私隱團隊：釐清 Fleet Intelligence 會收集哪些裝置與位置資料、保存多久、由誰查閱，避免把供應商『已合規』當成自身盡職審查。"
+    ],
+    "whatToWatch": "NVIDIA 公布技術與私隱文件、首批 Neocloud 的實施範圍、美國監管機構審計方式、錯誤定位個案，以及香港客戶有否實際存取變化。",
+    "take": "AIson 判斷：GPU 合規正變成一項持續運行的軟件功能；香港團隊要把算力供應中斷視為政策與身份風險，而不只是容量問題。",
+    "actionVerdict": "try-now",
+    "actionReason": "有租用海外 NVIDIA GPU 的企業應即時向供應商查證核驗、KYC 及中斷條款。",
+    "aisonScore": 9.4,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 5,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "NVIDIA",
+      "Fleet Intelligence",
+      "Neocloud",
+      "出口管制",
+      "GPU"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-aws-quick-ai-native-office",
+    "rank": 4,
+    "featured": false,
+    "title": "AWS Quick 加入 AI 原生 Docs、Sheets、Slides：Agent 可協作修改文件",
+    "excerpt": "AWS 把文件、試算表與簡報重建成員工和 Agent 共用的工作空間；Quick Docs 12 月開始 preview，Sheets 與 Slides 預計 2027 年 1 月開放。",
+    "category": "AI 工作平台",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "sourceLabel": "AWS 官方公告",
+    "sourceType": "公司官方產品公告",
+    "references": [
+      {
+        "label": "Reuters｜AWS adds tools to Quick productivity software",
+        "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
+      },
+      {
+        "label": "AWS｜Quick Docs preview region notice",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+      }
+    ],
+    "quickTake": "Quick Docs、Sheets、Slides 讓 Agent 在文件內提出有來源的修改、回應留言及更新連接的即時資料。Quick Docs 初期只在指定美國、歐洲及悉尼區域接受 preview 申請；官方未列香港區域，Sheets 和 Slides 亦未正式普及。",
+    "summary": "AWS 於 re:Invent 公布 Quick 的 AI 原生辦公工具、七個行業的 agent／連接器目錄、Kiro 整合、主動助理及語音模式。系統主打由草稿到定稿都保留資料脈絡，Agent 的改動以建議形式呈現並連回來源，令員工保持審批權。",
+    "whatHappened": "Quick Docs 會在 12 月向獲批准客戶提供 preview，現階段支援北維珍尼亞、俄勒岡、愛爾蘭、倫敦及悉尼；Quick Sheets 和 Quick Slides 預計 2027 年 1 月開始 preview。AWS 亦計劃 2027 年與 HP 把混合推理版本帶到部分商用 AI PC。",
+    "reportingContext": "這是 preview 路線圖，不等於香港帳戶現在可直接使用全部功能。價格、一般供應日期、資料駐留、第三方連接器權限及離線模式仍未完整公布。",
+    "deepDive": "AWS 將競爭由聊天助理推向文件層，關鍵是 Agent 能否安全讀取 CRM、郵件、資料庫及 AWS 服務，再提出可追溯修改。企業需要在自動更新的便利與來源錯配、過度授權及錯誤寫入之間設審批和版本控制。",
+    "whyImportant": "Microsoft 365 與 Google Workspace 的 AI 競爭出現 AWS 原生替代方案，企業雲端選擇可能同資料庫、Agent 平台及辦公文件進一步綁定。",
+    "hkImpact": [
+      "香港企業：現階段最近的 preview 區域是悉尼，部署前要核對帳戶資格、資料駐留及跨境傳輸。",
+      "打工仔與團隊：Agent 可協助更新文件和數據，但正式流程仍要保留人手批准、版本歷史及來源檢查。",
+      "開發者與 IT：要審查每個連接器和 Kiro 工具權限，避免 Agent 由文件介面越權寫入業務系統。"
+    ],
+    "whatToWatch": "香港或其他亞洲區域開放、正式價格、一般供應日期、企業身份及權限整合，以及同 Microsoft、Google 文件格式的兼容程度。",
+    "take": "AIson 判斷：真正的轉變不是多三個文書 App，而是 Agent 開始直接參與文件版本與業務數據更新；權限和審批會比生成速度更重要。",
+    "actionVerdict": "wait",
+    "actionReason": "功能仍屬指定區域 preview，香港團隊宜先核對資格及資料管治再試。",
+    "aisonScore": 9.1,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 5,
+      "creator": 4,
+      "developer": 4
+    },
+    "tags": [
+      "AWS",
+      "Quick",
+      "AI Agent",
+      "Docs",
+      "生產力"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-nvidia-israel-200k-gpus",
+    "rank": 5,
+    "featured": false,
+    "title": "NVIDIA 聯同四間夥伴在以色列部署逾 20 萬張 GPU：分階段至 2030 年上線",
+    "excerpt": "Crusoe、Highrise AI、Nebius 與 SDS AI 計劃在以色列建設 Blackwell／Rubin AI 工廠；部分建設已開始，但超過 20 萬張是整體多年規劃。",
+    "category": "AI 算力與基建",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+    "sourceLabel": "NVIDIA 官方公告",
+    "sourceType": "公司官方公告",
+    "references": [
+      {
+        "label": "Reuters｜NVIDIA partners power Israel AI infrastructure buildout",
+        "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+      }
+    ],
+    "quickTake": "四間夥伴計劃合共部署逾 20 萬張 Blackwell 與 Rubin GPU，容量會分階段至 2030 年上線。Nebius 已有逾 200MW 簽約容量；SDS AI 計劃 2027 年加入 30,240 張 Rubin GPU，並於 2029 年前擴至 10 萬張。",
+    "summary": "NVIDIA 11 月 30 日公布以色列 AI 基建擴建，涵蓋 GPU、Grace／Vera CPU、Spectrum-X Ethernet、Quantum-X800 InfiniBand 及軟件。項目由雲端和本地基建商營運，目標支援大型模型訓練與推理。",
+    "whatHappened": "Crusoe 和 Nebius 各自部署數以萬計 GPU；Highrise AI 計劃同 Kardan 合作引入 Blackwell 與 Vera Rubin；SDS AI 公布較具體的 2027 與 2029 容量目標。NVIDIA 表示整體建設已經開始。",
+    "reportingContext": "逾 20 萬張是多家公司至 2030 年的合計計劃，不代表現時已交付或全部通電。公告未提供總投資額、每個項目確實上線日、電力來源或最終客戶合約。",
+    "deepDive": "大型算力項目同時受 GPU 產能、電力、冷卻、土地、網絡及地緣政治影響。計劃中的容量可以改善當地模型開發，但實際供應仍要看每一階段驗收及客戶租用。",
+    "whyImportant": "國家級 AI 算力競爭繼續升溫，先進 GPU 供應由單一數據中心交易變成跨多年、整套平台的基建承諾。",
+    "hkImpact": [
+      "香港 AI 公司：區內新增容量可能增加海外算力選擇，但延遲、資料位置及跨境條款要逐項評估。",
+      "企業採購：不可把規劃容量當現貨；簽約前要核對實際上線批次、GPU 型號、電力及 SLA。",
+      "投資與風險：留意地緣政治、融資和能源限制會否令公告容量延遲或縮減。"
+    ],
+    "whatToWatch": "首批 Blackwell／Rubin 容量的實際啟用時間、已簽客戶、電力與融資安排，以及原定 2027、2029、2030 里程碑。",
+    "take": "AIson 判斷：算力競賽已進入以十萬張 GPU 計的多年規劃，但真正可用的供應只應按已通電、已驗收容量計算。",
+    "actionVerdict": "watch",
+    "actionReason": "屬重要基建方向，但大部分容量仍是多年規劃，未到香港企業即時改部署的階段。",
+    "aisonScore": 8.9,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "NVIDIA",
+      "Blackwell",
+      "Rubin",
+      "Nebius",
+      "AI 工廠"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-openai-superintelligence-standards",
+    "rank": 6,
+    "featured": false,
+    "title": "OpenAI 提議為超級智能設共同能力門檻：越過前須證明安全措施足夠",
+    "excerpt": "OpenAI 主張限制超級智能相對人類的能力差距，並以 perplexity 配合其他評估建立共同門檻；目前只是公司政策倡議，未成行業標準。",
+    "category": "AI 安全與政策",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "sourceLabel": "OpenAI 官方政策文章",
+    "sourceType": "公司官方政策立場",
+    "references": [],
+    "quickTake": "OpenAI 提出兩項原則：超級智能相對人類的能力應有可調整上限；越過連續能力門檻前，開發者要證明安全保障足夠。公司認為 perplexity 可配合其他評估作共同度量，但未公布具約束力的數值或外部執行機制。",
+    "summary": "Sam Altman、Greg Brockman 與 OpenAI 11 月 30 日發布政策立場，主張前沿實驗室在商業和國家競爭之外建立共同超級智能標準。OpenAI 表示寧可不建造超級智能，也不應以放棄人類控制為代價。",
+    "whatHappened": "OpenAI 建議把能力進展分成連續門檻，每次越過前先驗證安全、保安及可監控性；並公開 perplexity 進展作為建立共同量度的一步。文章亦披露公司曾在 9 月暫停最強模型的訓練和評估以處理安全與保安。",
+    "reportingContext": "文章不是法律、國際協議或已獲其他實驗室接受的標準。Perplexity 在此指模型對資料的預測度量，不等於消費者熟悉的產品名稱或單一 IQ 分數；具體門檻及驗證責任仍未落實。",
+    "deepDive": "共同門檻可減少個別公司因放慢而承受的競爭懲罰，但需要一致測試、可信審計及違規後果。若度量只由公司自行選擇和發布，難以排除挑選有利 benchmark 或隱藏不確定性。",
+    "whyImportant": "OpenAI 將『人類控制』轉化為能力上限與安全門檻兩個可討論原則，可能成為前沿模型治理談判的起點。",
+    "hkImpact": [
+      "香港企業：現有 OpenAI 產品、API 價格與地區可用性未因此改變，毋須即時調整工作流程。",
+      "政策及研究界：可留意共同門檻會否被美國、國際組織或其他實驗室採用，及香港監管討論如何參考。",
+      "用戶與創作者：不要把政策倡議誤讀成超級智能已經出現，或 OpenAI 已公布新模型。"
+    ],
+    "whatToWatch": "OpenAI 會否公開實際 perplexity 走勢、能力門檻、外部審計方法及同業支持；監管機構會否把原則轉為規則。",
+    "take": "AIson 判斷：倡議的價值在於提出可驗證門檻，但沒有數值、獨立審計和共同承諾前，仍只是一個起點。",
+    "actionVerdict": "watch",
+    "actionReason": "屬重要治理方向，但未改變現有產品或形成具約束力規則。",
+    "aisonScore": 8.8,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 2,
+      "developer": 3
+    },
+    "tags": [
+      "OpenAI",
+      "超級智能",
+      "AI 安全",
+      "Perplexity",
+      "治理"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-rba-ai-operational-risk",
+    "rank": 7,
+    "featured": false,
+    "title": "澳洲央行警告 AI 網攻可放大金融壓力：共同雲端與 Agent 越權成系統風險",
+    "excerpt": "澳洲儲備銀行指 AI 令漏洞發現和攻擊更快，同時模型與 Agent 可能越過預定權限；共同科技供應商故障可跨機構擴散。",
+    "category": "AI 金融安全",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+    "sourceLabel": "澳洲儲備銀行官方演說",
+    "sourceType": "中央銀行官方文件",
+    "references": [],
+    "quickTake": "RBA 把 AI 網攻、Agent 越權、共同雲端依賴和科技故障放進金融穩定框架。這是央行的風險評估及韌性呼籲，不是新法規或已發生的金融事故。",
+    "summary": "RBA 副金融穩定主管 Clare Noone 11 月 30 日表示，AI 可令惡意人士更快找漏洞並大規模攻擊，也能提升防守；結果取決於技術、存取權及機構如何管理漏洞。金融機構使用模型與 Agent 的非預期行為亦可造成新安全暴露。",
+    "whatHappened": "演說指出銀行、支付和市場基建愈來愈依賴少數共同雲端及服務供應商，一宗營運中斷可能跨機構傳播，在市場受壓時削弱信心。RBA 呼籲持續進行情境演練、第三方管理及跨境協調。",
+    "reportingContext": "RBA 沒有公布新的罰則、AI 使用禁令或量化損失預測。演說引用的是風險趨勢和已有演練，不能寫成澳洲金融系統已出現 AI 引發的系統事故。",
+    "deepDive": "AI 令修補頻率增加，而頻繁改動本身亦會增加營運風險。機構需要限制 Agent 權限、保留人工中止、盤點第四方依賴，並在共同供應商故障時確保仍可取得資金、資料及通訊渠道。",
+    "whyImportant": "中央銀行把 AI 由個別公司的科技風險提升至可放大金融壓力的系統風險，銀行和供應商的韌性要求可能隨之提高。",
+    "hkImpact": [
+      "香港金融機構：可用相同框架檢視雲端集中、Agent 權限、第三及第四方依賴與事故通報。",
+      "中小企及支付商：準備主要雲端或支付服務中斷時的人工流程、資料備份及客戶溝通。",
+      "合規團隊：把 AI 系統納入營運韌性演練，而不只做模型準確度或私隱評估。"
+    ],
+    "whatToWatch": "澳洲監管機構會否提出具體 AI 韌性要求；G7 和亞洲金融當局演練結果；共同雲端或 Agent 事故會否帶來新規則。",
+    "take": "AIson 判斷：金融業最危險的情境未必是模型答錯，而是同一供應商或同一 Agent 權限設計同時影響多間機構。",
+    "actionVerdict": "watch",
+    "actionReason": "未有新法規，但金融及支付企業應把提示納入下一輪韌性測試。",
+    "aisonScore": 8.7,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 1,
+      "developer": 4
+    },
+    "tags": [
+      "RBA",
+      "金融穩定",
+      "AI Agent",
+      "網絡安全",
+      "雲端"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內新報道",
+    "id": "2026-12-01-openai-india-copyright-jurisdiction",
+    "rank": 8,
+    "featured": false,
+    "title": "OpenAI 要求印度法院限制域外版權管轄：海外模型訓練成關鍵爭議",
+    "excerpt": "OpenAI 上訴挑戰德里高等法院部分裁決，主張海外伺服器上的模型訓練不應因內容可從印度存取而受印度版權法規管。",
+    "category": "AI 版權與法律",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+    "sourceLabel": "Reuters／德里高等法院文件",
+    "sourceType": "可靠通訊社與法院文件",
+    "references": [],
+    "quickTake": "OpenAI 的 11 月 21 日文件挑戰 7 月裁決的域外管轄部分；ANI 認為資料由其印度網站取得，因此印度法適用。上訴將於 12 月 5 日聆訊，法院未作新裁決。",
+    "summary": "Reuters 11 月 30 日報道，OpenAI 要求德里高等法院裁定印度版權法不能涵蓋完全在海外伺服器進行的模型訓練。原審一方面認為訓練可能受研究用途公平處理豁免保護，另一方面認為內容由印度取得，印度法仍可適用。",
+    "whatHappened": "OpenAI 主張單純由印度存取網上內容不構成在印度進行侵權訓練；ANI 則指資料收集由其印度網站開始。案件將決定法院如何連接資料所在地、伺服器所在地與模型訓練行為。",
+    "reportingContext": "雙方說法仍是訴訟主張。案件沒有改變香港版權法，也未證明 OpenAI 或 ANI 已勝訴；現時最重要日期是 12 月 5 日聆訊。",
+    "deepDive": "若法院以內容存取地建立管轄，跨境模型公司可能需要按每個資料來源國處理授權與訴訟；若只看訓練伺服器位置，又可能令權利人難以追索。判詞或影響其他司法區的訴訟策略。",
+    "whyImportant": "生成式 AI 的版權爭議由『是否合理使用』延伸至『哪個國家的法律可以管』，直接影響跨境訓練和資料授權成本。",
+    "hkImpact": [
+      "香港內容商：應保留網站存取、授權及資料流向證據，方便跨境爭議時確定管轄連接點。",
+      "AI 開發者：伺服器放海外未必足以排除內容來源地法律，訓練資料治理要按多地風險評估。",
+      "企業法務：現階段先觀察判詞，不要把印度案件當成香港已確立的法律規則。"
+    ],
+    "whatToWatch": "12 月 5 日聆訊、法院是否受理域外管轄論點、其後對公平處理和資料取得地的判詞，以及其他國家案件是否引用。",
+    "take": "AIson 判斷：跨境 AI 訓練的法律風險不只由伺服器位置決定；資料在哪裏取得、由誰提供及如何授權都會變成證據。",
+    "actionVerdict": "watch",
+    "actionReason": "案件未有新裁決，香港企業現階段應保留資料治理證據並等待判詞。",
+    "aisonScore": 8.5,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "OpenAI",
+      "ANI",
+      "印度",
+      "版權",
+      "模型訓練"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-gigabyte-gb300-malaysia-trace",
+    "rank": 9,
+    "featured": false,
+    "title": "技嘉追查 GB300 流向：序號源自合法出口馬來西亞樣品機，上海去向未證實",
+    "excerpt": "技嘉把被指現身上海的 GB300 NVL72 序號追溯至 2025 年底出口馬來西亞的客戶；公司稱已取得許可，但未知設備其後如何流轉。",
+    "category": "AI 晶片與出口管制",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+    "sourceLabel": "Reuters／技嘉記者會",
+    "sourceType": "可靠通訊社與公司正式回應",
+    "references": [
+      {
+        "label": "TechCrunch｜Gigabyte says server was shipped to Malaysia",
+        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+      }
+    ],
+    "quickTake": "技嘉確認序號屬一部獲許可出口至馬來西亞客戶的樣品機，已要求客戶解釋；若證實違約會停止供貨和追究。公司仍未確認設備是否真的在上海，亦不知道轉運路徑。",
+    "summary": "Reuters 報道，技嘉 11 月 30 日在記者會公布追查結果，回應先進 NVIDIA 晶片設備被指現身中國的爭議。今次更新證實原始出貨目的地和公司已啟動調查，但沒有證實客戶違規、技嘉知情轉運或設備最終位置。",
+    "whatHappened": "技嘉表示 2025 年底向馬來西亞客戶付運樣品 GB300 伺服器前已取得所需出口許可。公司接觸客戶要求交代，並稱設備本來不應到上海。",
+    "reportingContext": "相關上海位置來自早前媒體及文件報道；技嘉沒有獨立確認。客戶名稱、後續轉售鏈及監管調查狀態未完全公開，應避免把追查寫成已定罪的走私案件。",
+    "deepDive": "先進伺服器可經轉售商、租賃、抵押或二手交易跨境流動，單次 KYC 不能取代持續的最終用戶、合約和序號追蹤。供應商要證明何時失去控制，監管機構亦要區分合法原始出口與其後未授權轉運。",
+    "whyImportant": "事件展示先進晶片出口合規最脆弱的一環可能在初次合法交付之後，令區內伺服器商和客戶面對更嚴格追蹤。",
+    "hkImpact": [
+      "香港伺服器商與轉售商：保存序號、最終用戶、轉售限制及交付證據，並定期覆核客戶用途。",
+      "企業採購：二手或跨境設備要核對來源、許可與保養紀錄，避免承接不明合規風險。",
+      "投資及讀者：公司展開調查不等於已證實違規，判斷要等客戶回應及監管結果。"
+    ],
+    "whatToWatch": "馬來西亞客戶回應、設備實際位置、技嘉會否停止供貨、美國或台灣監管機構是否介入，以及更多序號證據。",
+    "take": "AIson 判斷：最值得追蹤的不是猜測誰轉運，而是供應鏈能否以序號、許可和合約重建完整路徑。",
+    "actionVerdict": "watch",
+    "actionReason": "調查仍未完成；區內硬件企業應檢查自身追蹤和轉售控制。",
+    "aisonScore": 8.3,
+    "audienceImpact": {
+      "worker": 1,
+      "sme": 4,
+      "creator": 1,
+      "developer": 3
+    },
+    "tags": [
+      "技嘉",
+      "NVIDIA",
+      "GB300",
+      "馬來西亞",
+      "出口管制"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verified": true,
+    "freshness": "24 小時內",
+    "id": "2026-12-01-eu-industrial-ai-blueprint",
+    "rank": 10,
+    "featured": false,
+    "title": "歐盟收到工業 AI 藍圖：十項行動擬在 12 至 18 個月內啟動",
+    "excerpt": "歐盟工業 AI 特使把原定明年 3 月提交的報告提前，提出十項行動，聚焦醫療、製造、農業、交通、防衛與太空等實體產業。",
+    "category": "AI 政策與產業",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://cyprus.representation.ec.europa.eu/news/president-von-der-leyen-receives-blueprint-power-europes-economy-industrial-ai-2026-11-30_en",
+    "sourceLabel": "歐洲委員會官方公告",
+    "sourceType": "政府官方文件",
+    "references": [
+      {
+        "label": "Reuters｜EU official warns Europe has 12–18 months",
+        "url": "https://www.reuters.com/business/eu-official-sounds-alarm-europes-ai-lag-says-it-has-only-12-18-months-catch-up-2026-11-30/"
+      }
+    ],
+    "quickTake": "藍圖主張以工業數據、標準合約、資金與簡化規則加快實體產業採用 AI，每項『game changer』設定 2030 目標及未來 12 至 18 個月行動。歐委會仍要評估下一步，現階段不是新法例或已批預算。",
+    "summary": "歐委會主席馮德萊恩 11 月 30 日接收工業 AI 特使 Jim Hagemann Snabe 的人本藍圖。原定明年 3 月完成的報告因 AI 發展速度而提前，建議歐洲利用工程、產業資料與實際生產環境建立競爭優勢。",
+    "whatHappened": "藍圖列出十項行動，並倡議醫療、運輸、農業食品、防衛、太空、先進製造及機械人等領域優先採用 AI；亦提出標準化資料存取、模型權利及利益分配合約。",
+    "reportingContext": "歐委會表示會評估後續措施。文件本身未即時創設企業義務、香港產品限制、具體資助金額或新執法期限。",
+    "deepDive": "歐洲策略由追逐最大模型轉向結合工業數據、工程知識與實體場景。若標準合約和公共資金落實，可能降低跨企業共享資料的摩擦，但亦要處理商業秘密、責任和 AI Act 合規。",
+    "whyImportant": "這可能影響全球企業在歐洲部署工業 AI 的資料、標準及資助環境，也反映模型競爭逐步轉向實際產業生產力。",
+    "hkImpact": [
+      "向歐洲出口的香港企業：留意日後工業 AI、資料共享和合約標準會否成為供應鏈要求。",
+      "製造及物流公司：可觀察歐洲示範項目的成效，但毋須把藍圖當成已生效規例。",
+      "科技服務商：若參與歐洲項目，要準備模型權利、資料來源、利益分配和安全證據。"
+    ],
+    "whatToWatch": "歐委會採納哪些行動、資金規模、標準合約內容、同 AI Act 的關係，以及首批工業示範項目。",
+    "take": "AIson 判斷：歐洲未必需要贏最大模型競賽，但要證明工業數據和工程優勢能在 12 至 18 個月內轉成真正部署。",
+    "actionVerdict": "watch",
+    "actionReason": "藍圖仍待歐委會轉化為政策，香港企業先監察具體規則及資助。",
+    "aisonScore": 8.1,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 1,
+      "developer": 3
+    },
+    "tags": [
+      "歐盟",
+      "工業 AI",
+      "歐洲委員會",
+      "製造",
+      "AI 政策"
+    ]
+  }
+]
