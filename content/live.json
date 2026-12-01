@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-01-megaspeed-13b-nvidia-deals-live",
+    "title": "Reuters：Megaspeed 內部紀錄揭 US$133 億 NVIDIA AI 算力交易安排，未證實晶片流入中國",
+    "summary": "Reuters 12 月 1 日取得並分析新加坡雲端公司 Megaspeed 在 2024 至 2025 年的 110 份內部合約審批及交易紀錄，當中涉及受美國對華出口管制影響的 NVIDIA AI 硬件、客戶按金、數據中心協議及貸款，紀錄金額合計約 133 億美元。部分安排涉及阿里巴巴新加坡子公司 Apex Enterprise Solutions，以及與被美國列入黑名單的浪潮信息有股權關係的美國伺服器商 Aivres。必須注意，133 億美元包括可退還按金、合約修訂、貸款及可能重疊的交易，並非已完成銷售或 Megaspeed 收入；文件亦沒有列明最終算力用戶、未證實中國企業是否遙距使用相關算力，亦沒有顯示硬件實際進入中國。Megaspeed、阿里巴巴及美國商務部未回應 Reuters；Megaspeed過往否認違規，NVIDIA 表示正配合國會調查並遵守制裁及出口管制名單。對香港及區內 GPU 雲端、伺服器採購與融資機構而言，重點是把最終用戶、遙距存取地、轉售、按金與貸款安排納入持續盡職審查，不能只核對首次付運目的地。",
+    "category": "AI 晶片、算力與出口合規",
+    "publishedAt": "2026-12-01T08:11:46Z",
+    "sourceLabel": "Reuters 調查",
+    "sourceUrl": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+    "references": [
+      {
+        "label": "Reuters｜Megaspeed's $13 billion in AI computing deals: What internal records reveal",
+        "url": "https://www.reuters.com/business/retail-consumer/megaspeeds-13-billion-ai-computing-deals-what-internal-records-reveal-2026-12-01/"
+      },
+      {
+        "label": "美國司法部｜Megaspeed 調查與出口管制案件文件",
+        "url": "https://www.justice.gov/opa/media/1472536/dl?inline="
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-01-canada-ai-enabled-cyber-intrusion-live",
     "title": "加拿大政府披露 AI 輔助網攻：部分公共網站或暫時下線修補",
     "summary": "加拿大政府首席資訊官辦公室 11 月 30 日確認，過去數星期在政府網絡偵測到未授權活動，初步看來涉及使用 AI 輔助工具的惡意網絡威脅者；當局仍在調查，尚未公布攻擊者身份、受影響部門、漏洞或資料外洩規模。政府表示會在套用安全修補期間，預防性暫停部分面向公眾的網頁及服務；如最終確認個人或機構資料受影響，相關部門會盡快通知。加拿大網絡安全中心同時指出，AI 正被用來串連、自動化及重複多個攻擊階段，令已知漏洞可更快在多個目標上被利用。對香港政府機構、金融及企業 IT 團隊而言，重點不是假設 AI 發明了新攻擊，而是重新檢視互聯網服務修補時限、身份權限、網絡分段，以及服務要緊急下線時的通訊和備援安排。",
@@ -864,18 +886,6 @@
     "sourceLabel": "Reuters／百度",
     "sourceUrl": "https://www.reuters.com/world/china/chinas-baidu-reports-quarterly-revenue-in-line-with-estimates-2026-11-16/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-us-allies-ai-supply-chain-declaration",
-    "title": "美國與九個盟友簽 AI 供應鏈安全宣言，將設政策、供應鏈與韌性工作組",
-    "summary": "美國國務院表示，美國、澳洲、印度、以色列、日本、南韓、卡塔爾、新加坡、阿聯酋及英國已簽署《三藩市宣言》，協調保護 AI 供應鏈依賴的敏感技術與關鍵基建。參與方將就 AI 政策與採用、完整供應鏈合作、安全樞紐及系統韌性設立工作組；這是美國主導 Pax Silica 計劃的具體一步，涵蓋模型、半導體及關鍵礦物。宣言尚未公布個別項目的時間表、資金或共同出口管制細節；香港及區內企業現階段應把它視為供應鏈與合規方向，而非已生效的新禁令。",
-    "category": "AI 政策與供應鏈",
-    "publishedAt": "2026-11-16T09:00:58Z",
-    "sourceLabel": "Reuters／美國國務院",
-    "sourceUrl": "https://www.reuters.com/world/china/us-allies-team-up-protect-ai-tech-infrastructure-amid-china-rivalry-2026-11-16/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
