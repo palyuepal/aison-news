@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-01-nvidia-cerebras-disaggregated-inference-live",
+    "title": "NVIDIA 與 Cerebras 合作分拆 AI 推理：GB300 處理 Prompt、CS-3 負責高速生成",
+    "summary": "NVIDIA 與 Cerebras 12 月 1 日宣布多年策略合作，把 NVIDIA GB300 NVL72、Dynamo 推理軟件與 Cerebras CS-3 Wafer Scale Engine 組成分離式推理架構：NVIDIA GPU 負責 prompt processing／prefill，Cerebras 系統負責 token generation／decode，Dynamo 則協調快取路由、分層及排程。Cerebras Cloud 正在部署首個參考設計，官方稱今年內提供服務，客戶數據中心部署亦已開始；2027 年路線圖計劃延伸至 Vera Rubin NVL72、Cerebras CS-4／CS-5，並研究 NVLink Fusion、MGX 及 attention–FFN 分拆。兩家公司未公布價格、香港區域、獨立效能測試或具名客戶，因此「更低延遲、每瓦更高吞吐」現階段主要屬廠商主張。對香港開發者及企業而言，呢種混合加速器架構可能令長 context、編程及研究 Agent 的推理更快，但實際採用要先核對資料地域、API 可用性、跨系統故障處理、成本及出口合規。",
+    "category": "AI 推理基建與 Agent",
+    "publishedAt": "2026-12-01T10:00:00Z",
+    "sourceLabel": "NVIDIA／Cerebras",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+    "references": [
+      {
+        "label": "GlobeNewswire｜Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
+      },
+      {
+        "label": "Reuters｜Wall Street futures gain as AI stocks extend recovery",
+        "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-01-nvidia-nemotron-4-open-models-live",
+    "title": "NVIDIA 公布 Nemotron 4 開放模型路線圖：Super 預計 2027 年初推出，多款專用模型率先上線",
+    "summary": "NVIDIA 12 月 1 日在 GTC Washington 公布新一批開放模型與工具。Nemotron 4 將是面向長時間編程及企業知識工作 Agent 的開放多模態模型家族，首款 Nemotron 4 Super 預計 2027 年初推出，之後再有 Ultra 與 Lightning；NVIDIA 聲稱其新架構在編程、數學及多語基準可達最高 5 倍吞吐量，但目前屬廠商測試及未來路線圖，尚未有可供獨立覆核的 Nemotron 4 權重。已確認可用或即將推出的項目包括：CodonFM 5B 與 Alpamayo 2 Edge 已提供、Kumo Transaction 本周推出、8B 參數 Nemotron 3.5 Decision 計劃 12 月中發布、GR00T 2 進入 early access。NVIDIA 同時推出 Model Risk Bench，涵蓋網絡安全、資料保護、內容、人機互動及偏見風險。對香港開發者及企業而言，現階段可評估已上線模型的本地／私有部署與資料處理控制，但不應把 Nemotron 4 的速度數字或 2027 年初時間視為已交付承諾；採用前仍需核對授權、硬件需求、中文／粵語表現及第三方評測。",
+    "category": "AI 開放模型與企業 Agent",
+    "publishedAt": "2026-12-01T10:00:00Z",
+    "sourceLabel": "NVIDIA",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "references": [
+      {
+        "label": "GlobeNewswire｜NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-01-megaspeed-13b-nvidia-deals-live",
     "title": "Reuters：Megaspeed 內部紀錄揭 US$133 億 NVIDIA AI 算力交易安排，未證實晶片流入中國",
     "summary": "Reuters 12 月 1 日取得並分析新加坡雲端公司 Megaspeed 在 2024 至 2025 年的 110 份內部合約審批及交易紀錄，當中涉及受美國對華出口管制影響的 NVIDIA AI 硬件、客戶按金、數據中心協議及貸款，紀錄金額合計約 133 億美元。部分安排涉及阿里巴巴新加坡子公司 Apex Enterprise Solutions，以及與被美國列入黑名單的浪潮信息有股權關係的美國伺服器商 Aivres。必須注意，133 億美元包括可退還按金、合約修訂、貸款及可能重疊的交易，並非已完成銷售或 Megaspeed 收入；文件亦沒有列明最終算力用戶、未證實中國企業是否遙距使用相關算力，亦沒有顯示硬件實際進入中國。Megaspeed、阿里巴巴及美國商務部未回應 Reuters；Megaspeed過往否認違規，NVIDIA 表示正配合國會調查並遵守制裁及出口管制名單。對香港及區內 GPU 雲端、伺服器採購與融資機構而言，重點是把最終用戶、遙距存取地、轉售、按金與貸款安排納入持續盡職審查，不能只核對首次付運目的地。",
@@ -862,30 +902,6 @@
     "sourceLabel": "Google Threat Intelligence Group／Mandiant",
     "sourceUrl": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-us-remote-ai-chip-access-rule",
-    "title": "美國收緊海外數據中心 AI 晶片遙距存取：星馬泰等五地須申請許可",
-    "summary": "美國商務部公布臨時最終規則，要求新加坡、泰國、馬來西亞、印尼及巴西企業取得美國出口許可，才可使用最先進 AI 晶片；規則針對中國企業經第三國數據中心遙距使用受限制算力的漏洞。BIS 表示新制把遙距算力保護與實體晶片出口管制進一步對齊。這是已發布規則而非政策傳聞，但適用門檻、生效及過渡細節仍要按正式條文核對；香港雲端、供應鏈及跨境 AI 團隊要重新檢查算力地點、客戶身分與最終用途。",
-    "category": "AI 晶片與出口管制",
-    "publishedAt": "2026-11-16T13:46:17Z",
-    "sourceLabel": "Reuters／美國商務部 BIS",
-    "sourceUrl": "https://www.reuters.com/legal/litigation/us-issues-rule-protect-advanced-ai-chips-being-accessed-remotely-2026-11-16/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-baidu-q3-ai-cloud-revenue-growth",
-    "title": "百度 AI 雲基建季度收入升 94%，但網絡廣告收入跌 22%",
-    "summary": "百度公布第三季收入 308.1 億元人民幣，與市場預期相若；網絡營銷服務收入按年跌 22% 至 119 億元，但 AI 相關業務收入升 37% 至 132 億元，AI 雲基建收入升 94%。管理層表示更多客戶預付容量並簽較長合約，但 AI 搜尋的使用增長仍需時間轉化成收入。數據顯示 AI 雲正成為新增長來源，同時未完全抵消傳統廣告轉弱；香港企業與投資者應分開看雲端合約、資本回報及搜尋變現。",
-    "category": "AI 雲端與商業",
-    "publishedAt": "2026-11-16T09:07:09Z",
-    "sourceLabel": "Reuters／百度",
-    "sourceUrl": "https://www.reuters.com/world/china/chinas-baidu-reports-quarterly-revenue-in-line-with-estimates-2026-11-16/",
-    "level": "update",
     "verified": true,
     "active": false
   }
