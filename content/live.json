@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-01-canada-ai-enabled-cyber-intrusion-live",
+    "title": "加拿大政府披露 AI 輔助網攻：部分公共網站或暫時下線修補",
+    "summary": "加拿大政府首席資訊官辦公室 11 月 30 日確認，過去數星期在政府網絡偵測到未授權活動，初步看來涉及使用 AI 輔助工具的惡意網絡威脅者；當局仍在調查，尚未公布攻擊者身份、受影響部門、漏洞或資料外洩規模。政府表示會在套用安全修補期間，預防性暫停部分面向公眾的網頁及服務；如最終確認個人或機構資料受影響，相關部門會盡快通知。加拿大網絡安全中心同時指出，AI 正被用來串連、自動化及重複多個攻擊階段，令已知漏洞可更快在多個目標上被利用。對香港政府機構、金融及企業 IT 團隊而言，重點不是假設 AI 發明了新攻擊，而是重新檢視互聯網服務修補時限、身份權限、網絡分段，以及服務要緊急下線時的通訊和備援安排。",
+    "category": "AI 網絡安全與政府服務",
+    "publishedAt": "2026-12-01T01:36:08Z",
+    "sourceLabel": "加拿大政府／Reuters",
+    "sourceUrl": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+    "references": [
+      {
+        "label": "Reuters｜Canada detects AI-enabled cyber intrusion",
+        "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-01-anthropic-lattice-cryptography-live",
     "title": "Anthropic 發布四篇格密碼論文：Claude 找到更快量子攻擊，但現行標準未被破解",
     "summary": "Anthropic 11 月 30 日發布四篇格密碼研究及 Lean 4 形式化證明，研究結果由未公開的內部 Claude 研究模型發現。最受注目的一篇提出針對部分整數格與 module lattice 問題的準多項式時間量子算法；ML-KEM 與 ML-DSA 等 NIST 後量子標準正建基於相關結構。不過官方研究檔案及獨立 Cryptography Incident Review Group（CIRG）均明確指出，結果屬漸近理論改進，對現行 ML-KEM／ML-DSA 參數仍需要遠超實際可行範圍的量子運算，未能破解今日的 RSA、銀行系統、網站憑證、Bitcoin 或現行 NIST 標準。CIRG 建議繼續遷移至後量子密碼、在可行情況採用最高安全級別、混合不同數學基礎並保留算法切換能力。對香港銀行、電訊、雲端與長期資料保密團隊而言，這不是立即換算法的事故警報，但應加快建立密碼資產清單、crypto-agility 及後量子遷移測試，避免把單一標準寫死在系統內。",
@@ -18,6 +36,24 @@
       }
     ],
     "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-01-openai-superintelligence-standards-live",
+    "title": "OpenAI 提議為超級智能設共同能力門檻：越界前須先證明安全措施足夠",
+    "summary": "OpenAI 11 月 30 日由 Sam Altman、Greg Brockman 與公司共同提出兩項超級智能原則：第一，應按人類可理解和控制的程度，為超級智能相對人類的能力設可逐步調整上限；第二，每次越過新能力門檻前，開發者都應先證明安全、保安及對齊措施足夠。OpenAI 指現階段可把模型困惑度配合其他評測，作為共同能力尺度的起點，並把「可監察性」視為首個門檻的重要條件。這仍是公司倡議，沒有公布具體數值、獨立審計方法、執行機構或已獲其他實驗室同意，並非已生效監管規則。對香港企業與開發者而言，現有 ChatGPT／API 價格及可用性未改；實際意義在於日後採購前沿模型時，除 benchmark 外亦應要求供應商交代能力門檻、安全證據、事故通報及暫停機制。",
+    "category": "AI 模型安全與超級智能治理",
+    "publishedAt": "2026-11-30T18:48:23Z",
+    "sourceLabel": "OpenAI",
+    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "references": [
+      {
+        "label": "OpenAI News｜People must remain in control of the future",
+        "url": "https://openai.com/news/?display=list"
+      }
+    ],
+    "level": "update",
     "verified": true,
     "active": true
   },
@@ -840,30 +876,6 @@
     "sourceLabel": "Reuters／美國國務院",
     "sourceUrl": "https://www.reuters.com/world/china/us-allies-team-up-protect-ai-tech-infrastructure-amid-china-rivalry-2026-11-16/",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-ecb-ai-financial-stability-risks",
-    "title": "歐央行副總裁：AI 風險已由高估值擴至債務融資、集中曝險與網絡攻擊",
-    "summary": "歐洲央行副總裁 Boris Vujcic 表示，AI 與主權債務已成為歐元區金融穩定的突出風險。其演說指出，主要美國科技公司到 2030 年或需 5.5 萬億美元融資，可能擴大債券與股權發行、表外安排及循環融資；更自主的 AI 系統亦會提升網攻速度、規模與社交工程成效。這是央行官員的風險評估，並非宣布新監管措施或預測危機必然發生；香港金融機構可留意科技曝險集中度、第三方 AI 操作風險與防守成本。",
-    "category": "AI 金融與風險",
-    "publishedAt": "2026-11-16T08:34:05Z",
-    "sourceLabel": "Reuters／歐洲央行",
-    "sourceUrl": "https://www.reuters.com/legal/transactional/ecb-vp-says-ai-debt-have-become-prominent-stability-risks-2026-11-16/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-faa-smart-ai-airspace-rollout",
-    "title": "FAA 全國部署 8.75 億美元 SMART AI 輔助空域管理，決策權仍由人員掌握",
-    "summary": "美國 FAA 的 SMART 系統已於 11 月 10 日擴展至全國 22 個空管中心覆蓋的空域，整合約 200 組天氣、航線、流量與人手數據，向空域管理人員提供擠塞、改道及天氣影響建議；最終決策仍由人類交通管理員和空管人員作出。FAA 與開發商 Air Space Intelligence 表示，系統與上周五的全國停飛無關，停飛源於通訊問題；眾議院民主黨人此前已要求 GAO 審計培訓、可靠性及 AI 錯誤資訊防護。對香港航空與關鍵基建而言，重點是高風險 AI 必須保留人工決策、可驗證輸出及獨立審計。",
-    "category": "AI 安全與關鍵基建",
-    "publishedAt": "2026-11-16T07:27:35Z",
-    "sourceLabel": "AP／FAA",
-    "sourceUrl": "https://apnews.com/article/08af345749c81fd8364299cd75275fa6",
-    "level": "update",
     "verified": true,
     "active": false
   }
