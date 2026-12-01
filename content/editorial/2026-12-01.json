@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "dailyOneLiner": "今日 AI 主線由『模型有幾勁』轉向『基建同控制能否跟得上』：AI 開始找到韌體深層漏洞，前沿實驗室主動減速，而 GPU 合規變成持續軟件核驗。",
+  "top3Ids": [
+    "2026-12-01-anthropic-edk2-firmware-cve",
+    "2026-12-01-anthropic-frontier-pacing",
+    "2026-12-01-nvidia-fleet-intelligence-compliance"
+  ],
+  "threeThemes": [
+    {
+      "title": "AI 安全由口號走入基礎層",
+      "summary": "AI 協助發現存在 18 年的伺服器韌體漏洞，同時亦壓縮攻守雙方找到弱點的時間。",
+      "watch": "留意 OEM 韌體更新、實際利用證據，以及企業能否完成 PXE 與部署網絡盤點。"
+    },
+    {
+      "title": "前沿模型開始付出可量度的安全成本",
+      "summary": "Anthropic 設 14 日能力研發冷靜期並延後下一代訓練；OpenAI 亦提出共同能力門檻。",
+      "watch": "留意等待期和能力門檻能否被外部審計、其他實驗室是否跟進。"
+    },
+    {
+      "title": "AI 基建進入持續合規與大規模部署",
+      "summary": "NVIDIA 一邊推動逾 20 萬張 GPU 的多年基建，一邊要求海外雲端以軟件持續核驗晶片位置。",
+      "watch": "留意 Neocloud 實施範圍、香港客戶存取變化，以及規劃容量的真正通電進度。"
+    }
+  ],
+  "biggestChange": "AI 的安全與合規已經由發布前檢查，延伸至韌體供應鏈、模型研發節奏及 GPU 全生命週期監察。",
+  "watchTomorrow": "最值得留意 Anthropic 加密研究會否有正式可重現公告、EDK II 主要 OEM 的修補時間表，以及 NVIDIA 位置核驗對亞洲 GPU 雲端客戶的實際條款。"
+}
