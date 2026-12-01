@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-01-anthropic-lattice-cryptography-live",
+    "title": "Anthropic 發布四篇格密碼論文：Claude 找到更快量子攻擊，但現行標準未被破解",
+    "summary": "Anthropic 11 月 30 日發布四篇格密碼研究及 Lean 4 形式化證明，研究結果由未公開的內部 Claude 研究模型發現。最受注目的一篇提出針對部分整數格與 module lattice 問題的準多項式時間量子算法；ML-KEM 與 ML-DSA 等 NIST 後量子標準正建基於相關結構。不過官方研究檔案及獨立 Cryptography Incident Review Group（CIRG）均明確指出，結果屬漸近理論改進，對現行 ML-KEM／ML-DSA 參數仍需要遠超實際可行範圍的量子運算，未能破解今日的 RSA、銀行系統、網站憑證、Bitcoin 或現行 NIST 標準。CIRG 建議繼續遷移至後量子密碼、在可行情況採用最高安全級別、混合不同數學基礎並保留算法切換能力。對香港銀行、電訊、雲端與長期資料保密團隊而言，這不是立即換算法的事故警報，但應加快建立密碼資產清單、crypto-agility 及後量子遷移測試，避免把單一標準寫死在系統內。",
+    "category": "AI 科研與後量子密碼",
+    "publishedAt": "2026-11-30T20:54:18Z",
+    "sourceLabel": "Anthropic／CIRG／AP",
+    "sourceUrl": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "references": [
+      {
+        "label": "CIRG｜Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+        "url": "https://cirg.org/statements/1/"
+      },
+      {
+        "label": "AP｜Anthropic says its AI models found a theoretical way to crack encryption",
+        "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-01-anthropic-edk2-firmware-cve-live",
+    "title": "Anthropic 與 Google 用 AI 揭 18 年伺服器韌體漏洞：PXE 開機前可遭遠端執行程式碼",
+    "summary": "Anthropic 11 月 30 日披露 CVE-2026-97631：一個自 2008 年起存在於 TianoCore EDK II PXE 網絡開機驅動的記憶體越界寫入漏洞，CVSS 4.0 評分 9.5。Anthropic 與 Google 團隊在相近時間分別用 AI 輔助研究找到問題；Anthropic 的內部研究模型亦協助建立測試、修補程式及偵測規則。未授權攻擊者如能在目標以 PXE 開機期間送達特製 ICMP 錯誤訊息，可在作業系統及 Secure Boot 介入前破壞韌體記憶體，甚至執行程式碼；只由本機磁碟開機、沒有走這條網絡路徑的系統不受同一攻擊面影響。TianoCore 已於 10 月 15 日合併參考修正，但修補仍要經晶片商、BIOS 供應商及 OEM 逐層整合，Anthropic 估計可能數月才到終端設備。香港數據中心、企業 IT 與雲端團隊應盤點 PXE、OVMF 及 EDK II 衍生韌體，隔離部署網段；不需要網絡開機的設備可評估停用 PXE，並向 OEM 索取受影響型號及更新時間表。",
+    "category": "AI 安全與伺服器韌體",
+    "publishedAt": "2026-11-30T17:22:00Z",
+    "sourceLabel": "Anthropic Frontier Red Team／TianoCore",
+    "sourceUrl": "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "references": [
+      {
+        "label": "TianoCore｜CVE-2026-97631 advisory",
+        "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-01-nvidia-israel-200k-gpu-buildout-live",
     "title": "NVIDIA 聯同四間夥伴部署逾 20 萬張 GPU：以色列 AI 工廠分階段至 2030 年上線",
     "summary": "NVIDIA 11 月 30 日公布，Crusoe、Highrise AI、Nebius 與 SDS AI 正在以色列興建及擴充 AI 工廠，計劃合共部署超過 20 萬張 NVIDIA Blackwell 與 Rubin GPU，並配套 Grace／Vera CPU、Spectrum-X Ethernet、Quantum-X800 InfiniBand 及 NVIDIA 軟件；相關容量已開始建設，會分階段至 2030 年上線。官方披露，Crusoe 與 Nebius 各自部署數以萬計 GPU，Nebius 在當地已有逾 200MW 已簽約容量；SDS AI 計劃在 2027 年加入 30,240 張 Rubin GPU，並於 2029 年前分階段擴至 10 萬張。以上屬公司及合作夥伴公布的建設與採購計劃，不代表 20 萬張 GPU 已全部交付或投入服務，亦未公布總投資額、客戶價格或香港可用安排。對香港雲端、數據中心與 AI 團隊而言，這會加劇全球對 Blackwell／Rubin、電力及網絡設備的競爭，同時增加一個可供大型模型訓練與推理的區域節點；採購時仍需逐項核對實際上線日期、資料地域、出口合規及服務條款。",
@@ -129,7 +169,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-29-ubtech-walker-s3-live",
@@ -151,7 +191,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-29-samsung-humanoid-ces-2027-live",
@@ -173,7 +213,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-29-google-spacex-compute-interest-live",
@@ -185,7 +225,7 @@
     "sourceUrl": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-28-openai-apple-trade-secrets-counterclaim-live",
@@ -207,7 +247,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-28-japan-ai-law-penalties-live",
@@ -225,7 +265,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-28-nvidia-blackwell-shanghai-live",
@@ -243,7 +283,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-27-uk-agentic-pay-by-bank-live",
@@ -265,7 +305,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-28-singapore-high-end-chip-access-live",
@@ -287,7 +327,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-27-boj-ai-financial-cybersecurity-live",
@@ -305,7 +345,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-27-boe-ai-financing-risk-live",
@@ -823,30 +863,6 @@
     "publishedAt": "2026-11-16T07:27:35Z",
     "sourceLabel": "AP／FAA",
     "sourceUrl": "https://apnews.com/article/08af345749c81fd8364299cd75275fa6",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-alibaba-qwen4-max-safety-upgrades",
-    "title": "Alibaba 推 Qwen4-Max：加強專業工作能力與安全測試，實際表現仍待獨立驗證",
-    "summary": "Alibaba 公布新旗艦模型 Qwen4-Max，稱它可處理 3D 建模、遊戲開發、精密製造、金融、法律、醫療及科學研究等工作，並較 8 月推出的 Qwen3.8-Max 使用更少 token、成本效益更高。公司表示訓練同時進行程式安全檢查，針對 code injection、記憶體安全及存取控制漏洞，亦加強防止模型被用於網絡犯罪和危險物料。以上能力與風險結論來自 Alibaba 內部測試，尚未有獨立 benchmark、完整價格或實際部署數據；香港企業及開發者應等待 API 可用性、中文／粵語表現與第三方安全測試。",
-    "category": "AI 模型與安全",
-    "publishedAt": "2026-11-16T04:29:42Z",
-    "sourceLabel": "Reuters／Alibaba",
-    "sourceUrl": "https://www.reuters.com/business/retail-consumer/alibaba-unveils-new-flagship-ai-model-with-safety-upgrades-2026-11-16/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-us-ai-national-champions-plan-report",
-    "title": "美國據報擬把逾 20 間 AI 公司列為「國家冠軍」，協助海外擴張抗衡中國",
-    "summary": "《華爾街日報》引述知情人士指，特朗普政府計劃把逾 20 間 AI 公司列為美國「國家冠軍」，名單據報包括 NVIDIA、Amazon、Microsoft、OpenAI 及 Anthropic，目標是協助企業拓展海外市場並與中國對手競爭。Reuters 未能即時獨立核實報道，白宮亦未公布計劃細節、完整名單、支援方式或生效時間。對香港企業而言，若計劃最終落實，可能影響政府採購、海外基建合作、技術標準及出口合規，但現階段不應視為已生效政策。",
-    "category": "AI 政策與產業競爭",
-    "publishedAt": "2026-11-16T04:17:19Z",
-    "sourceLabel": "Reuters／Wall Street Journal",
-    "sourceUrl": "https://www.reuters.com/business/retail-consumer/trump-administration-name-nvidia-other-ai-firms-us-national-champions-wsj-2026-11-16/",
     "level": "update",
     "verified": true,
     "active": false
