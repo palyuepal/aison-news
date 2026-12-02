@@ -1,0 +1,526 @@
+[
+  {
+    "id": "2026-12-02-eu-ai-act-article50-labelling",
+    "rank": 1,
+    "featured": true,
+    "title": "歐盟《AI 法案》第 50 條標示過渡期今日屆滿：舊有 AI 工具亦要為生成內容加機器可讀標記",
+    "excerpt": "由今日起，2026 年 8 月 2 日前已上市的 AI 生成系統亦須為輸出加上機器可讀標記；歐盟委員會的透明度指引已於 11 月刊憲，266 間機構簽署了相關行為守則。",
+    "category": "AI 政策與監管",
+    "readTime": "8 分鐘",
+    "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+    "sourceLabel": "EUR-Lex／歐盟官方公報",
+    "sourceType": "歐盟法規",
+    "references": [
+      {
+        "label": "EUR-Lex｜Regulation (EU) 2026/1744",
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+      },
+      {
+        "label": "Unmark｜AI Text Watermark Tracker",
+        "url": "https://unmark.dev/ai-watermark-tracker"
+      }
+    ],
+    "quickTake": "歐盟《AI 法案》第 50(2) 條要求生成式 AI 系統為文字、圖像、音訊及影片輸出加上機器可讀標記；在 2026 年 8 月 2 日前已上市的系統，過渡期於今日（12 月 2 日）屆滿。",
+    "summary": "歐盟《AI 法案》關於 AI 生成內容透明標示的過渡期今日屆滿。根據修訂規例 (EU) 2026/1744，在 2026 年 8 月 2 日前已在歐盟市場提供的生成式 AI 系統，必須在今日之前落實第 50(2) 條要求的機器可讀標記，涵蓋文字、圖像、音訊及影片輸出。歐盟委員會已於 11 月 12 日在官方公報刊登第 50 條的應用指引，而截至 11 月 18 日已有 266 間機構簽署透明度行為守則；但 xAI、DeepSeek、Perplexity 與 Amazon 並未簽署，市場將出現兩種合規節奏。",
+    "whatHappened": "歐盟《AI 法案》第 50 條的透明度義務自 2026 年 8 月 2 日起適用，要求提供生成文字、圖像、音訊或影片的 AI 系統的供應商，為輸出加上機器可讀標記，令人可以偵測到內容由 AI 生成；第 50 條亦要求與人互動的 AI 系統表明身份，並要求深度偽造內容作出披露。對於在該日期之前已經上市的系統，修訂規例 (EU) 2026/1744 第 111(4) 條給予過渡期，限期正是今日——2026 年 12 月 2 日。由今日起，舊有系統與新系統一樣，都要符合標示要求。歐盟委員會已於 11 月 12 日在官方公報刊登第 50 條指引（C/2026/6005），說明如何履行義務；指引本身不具約束力，但為各成員國的市場監察機構提供執法參考。與此同時，關於 AI 生成內容透明度的行為守則最終版本已於 2026 年 6 月 10 日公布，截至 11 月 18 日已有 266 間機構簽署。",
+    "reportingContext": "已確認的是限期本身、修訂規例的條文，以及委員會指引已經刊憲。仍未完全明朗的是執法力度：指引不具約束力，各成員國的市場監察機構會如何抽查、罰則會否即時啟動、首批執法對象會是大型平台還是中小供應商，仍要觀察。另一個變數是技術落差：純文字無法攜帶元數據，行為守則最終版本指出，不可察覺的水印是文字唯一的標示層；約 200 個 token 以下的極短文字獲豁免，而偵測器可能只向經核實的專家用戶開放。換言之，合規不等於公眾隨時可以驗證每一句文字。第三個變數是簽署情況的分化：OpenAI、Anthropic、Google、Meta、Microsoft 與 Mistral 等 266 間機構已簽署行為守則，但 xAI、DeepSeek、Perplexity 與 Amazon 並不在簽署名單上；未簽署不代表違法，卻意味市場會出現兩種合規節奏，而依賴未簽署供應商的下游用戶，要自行確認標示是否到位。通用 AI 模型的行為守則與第 50 條的標示義務屬於不同層次，前者針對模型提供者，後者針對生成系統的輸出；兩者的簽署與合規進度不應混為一談。",
+    "deepDive": "這條規定的真正影響不在歐盟境內，而在全球供應鏈。對供應商而言，標示不只是加一個浮水印：圖像與影片可以嵌入元數據（例如 C2PA 內容憑證）或可見標示，文字卻要靠水印技術，而水印在改寫、翻譯或截取後會減弱，偵測信心亦會下降。Google 的 SynthID-Text 早在 2024 年 10 月開源，OpenAI 亦有 textGrain 技術，聲稱在 1% 誤報率下，400 個 token 的段落偵測率約 95%，200 個 token 約 80%；但換走 10% 詞彙作同義替換後，偵測率跌至約 66%，換走 25% 後更跌至約 17%。這些數字說明，標示制度的成效取決於供應商是否真的部署、以及偵測工具是否開放。對香港企業而言，關鍵問題有三個：第一，所用的 AI 工具供應商是否承諾由今日起交付已標示的檔案，特別是文字輸出有否水印；第二，合約有否寫明標示責任在供應商而非用家，以及供應商能否提供合規證明；第三，面向歐盟客戶的內容工作流程，是否需要保留標示以備查核——例如在改寫、裁剪或轉換格式後，標示會否流失。歐盟今次不是要求內容本身加警告字句，而是要求機器可讀——這是為未來的自動偵測與平台過濾鋪路。當平台開始要求上載內容附帶 AI 標示，合規壓力會由法規傳導至分發渠道：未標示的內容可能被降權、標籤或拒收。對媒體與廣告業而言，標示的保存與否，會成為版權、廣告真實性與新聞可信度的證據鏈一環。長遠來看，今日的限期只是一個起點：真正的考驗在於執法個案、偵測工具的開放程度，以及未簽署行為守則的供應商會否被市場邊緣化。香港沒有同等法例，但向歐盟提供內容或服務的企業無可避免要跟隨；即使只做本地生意的團隊，亦值得把標示要求納入供應商評估，因為平台政策往往比法規走得更快。執法架構亦值得留意：《AI 法案》由歐盟 AI 辦公室統籌，通用 AI 模型的行為守則另行處理，而第 50 條這類透明度義務則由各成員國的市場監察機構執行；這種分工意味執法節奏可能因國家而異，率先執法的成員國將成為判例來源。對供應商而言，合規責任明確落在提供者身上，但下游部署者亦不能置身事外——若採用的工具未有標示，部署者面向歐盟客戶的內容同樣面對風險。因此，實務上的準備應分三層：先做差距分析，盤點哪些工具與工作流程涉及 AI 生成內容；再向供應商發出書面查詢，要求確認標示方案、偵測工具開放程度與合規證明；最後更新合約，把標示責任、證據保存與違約處理寫清楚。對只做本地生意的團隊，雖然沒有直接法律責任，但平台政策往往比法規走得更快——當主要平台開始要求上載內容附帶標示，本地內容同樣要面對。",
+    "whyImportant": "這是全球第一套有硬性限期的 AI 生成內容標示制度正式全面生效。過去的討論停留在自願承諾與平台政策，今日之後，標示變成進入歐盟市場的合規條件。對內容產業而言，標示會改變 AI 生成素材的流通方式：未標示的內容可能被平台降權或拒收，而標示的保存與否，會成為版權、廣告真實性與新聞可信度的證據鏈一環。更重要的是，它確立了一個方向——AI 生成不再是無法追蹤的黑盒，而是供應鏈上可識別、可查核的屬性；這個方向一旦確立，其他司法管轄區跟隨只是時間問題。其他司法管轄區正在觀望歐盟的執行經驗；一旦證明可行，類似的標示要求很可能在更多地方出現。",
+    "hkImpact": [
+      "在香港向歐盟客戶提供 AI 生成內容的公司：即日向工具供應商確認，交付的圖像、影片、音訊及文字檔案是否已帶機器可讀標記，並把要求與違約處理寫入採購合約。",
+      "媒體、廣告與內容團隊：檢查現有工作流程，AI 生成素材在改寫、裁剪或轉格式後標示會否流失；對外發布前保留原始檔案作合規證據，並記錄標示檢查步驟。",
+      "使用 AI 工具的中小企：向供應商查詢標示方案與偵測工具的開放程度，特別是文字水印的覆蓋範圍與偵測準確率，不要假設所有輸出自動合規。"
+    ],
+    "whatToWatch": "留意歐盟成員國市場監察機構會否在限期後公布首批執法或抽查結果，以及罰則的實際尺度；未簽署行為守則的大型供應商（例如 xAI、DeepSeek）會否公布自己的標示方案；主要平台會否開始要求上載內容附帶 AI 標示，令合規壓力由法規傳導至分發渠道；以及香港企業向供應商索取標示確認時，供應商的回應速度與完整程度——這將是衡量市場準備程度的最直接指標。以及歐盟 AI 辦公室會否就標示技術發布進一步指引，收窄現時指引不具約束力帶來的不確定性。",
+    "take": "AIson 判斷：標示制度的重點不是今日的罰款，而是它把「AI 生成」變成內容供應鏈上可追蹤的屬性。香港企業最實際的一步，是今日就向供應商索取書面確認——等執法個案出現才補救，成本會高得多；同時要檢查改寫與轉格式後標示會否流失，否則合規只停留在紙面。",
+    "actionVerdict": "try-now",
+    "actionReason": "今日就是限期：有歐盟業務的團隊應即日向 AI 工具供應商確認標示安排，並檢查合約有否寫明責任歸屬。",
+    "aisonScore": 8.8,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "歐盟",
+      "AI 法案",
+      "AI 標示",
+      "透明度",
+      "水印"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-anthropic-lattice-quantum-attack",
+    "rank": 2,
+    "featured": true,
+    "title": "Anthropic 公布 Claude 搵到嘅格子密碼量子演算法：理論上快過已知方法，現行加密暫時安全",
+    "excerpt": "未公開的內部 Claude 模型找到針對 Ring-LWE 與 Module-LWE 的準多項式時間量子演算法；獨立密碼學家評估認為，對已標準化的 ML-KEM 與 ML-DSA 而言，攻擊成本遠超實際可能。",
+    "category": "AI 安全與研究",
+    "readTime": "8 分鐘",
+    "sourceUrl": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "sourceLabel": "Anthropic／formal-math 研究庫",
+    "sourceType": "公司研究庫",
+    "references": [
+      {
+        "label": "Anthropic｜formal-math lattices 研究庫",
+        "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+      },
+      {
+        "label": "Anthropic｜Discovering cryptographic weaknesses with Claude",
+        "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+      }
+    ],
+    "quickTake": "Anthropic 於 11 月 30 日公布四篇格子密碼學論文：內部 Claude 模型發現的量子演算法，在理論上可以比已知方法更快解決部分 Ring-LWE 與 Module-LWE 問題；但只在遠超實際使用的密鑰規模下才成立，現行後量子加密標準不受實際威脅。",
+    "summary": "Anthropic 於 11 月 30 日公布四篇理論論文，指未公開的內部 Claude 模型發現了一種量子演算法，可以在準多項式時間內解決部分結構化格子問題，包括支撐美國後量子加密標準 ML-KEM 與 ML-DSA 的 Ring-LWE 及 Module-LWE 問題。主論文長 283 頁，Anthropic 同時公開以 Lean 4 寫成的機器驗證證明，涵蓋 132 條主要定理。獨立密碼學家組成的 Cryptography Incident Review Group（21 人）評估後認為，對已標準化的參數而言，新方法的攻擊成本遠高於已知攻擊，現階段不構成實際威脅。",
+    "whatHappened": "Anthropic 在 11 月 30 日發布四篇論文，主論文長 283 頁，題為《Galactic quasi-polynomial quantum algorithms for integral and module lattices》。論文描述的量子演算法，針對部分模格子問題，在固定模秩、環次數不斷增大時，可以準多項式時間求解，包括隨機搜尋 Module-LWE 與 Module-SIS 問題。其餘三篇論文從反方向鞏固非結構化格子的安全性：把其安全歸約至低於平滑參數的最壞情況至平均情況難題、證明對偶攻擊的量子逆命題，以及把傳統加密歸約由 GapSVP 收緊至 Õ(n) 範圍內。Anthropic 表示，結果由未公開的內部研究 Claude 模型發現，而證明的形式化工作亦由 AI 模型撰寫。公司在發布前已於 11 月 16 日把草稿交予外部密碼學家及美國政府審閱，並在發布時公開全部四篇論文與 Lean 4 形式化證明，供外界檢驗。同一時期，Anthropic 亦澄清，今次結果並沒有破解現行加密標準；早前一名工程師的隱晦帖文引發周末揣測，以為 RSA-2048 等加密已被攻破，Anthropic 明確否認。",
+    "reportingContext": "已確認的是四篇論文、Lean 形式化證明、以及獨立評估小組的結論。需要小心的是三個層面：第一，演算法只在漸近意義上更快——當問題規模大到遠超實際使用的密鑰長度時才成立；ML-KEM 與 ML-DSA 透過提高模秩而非環次數來提升安全性，剛好避開了新方法的發力點。第二，證明本身經過機器驗證：Lean 形式化涵蓋 132 條主要定理及 190 條進一步陳述，並以 Comparator 工具對照 Lean 核心與第二個獨立核心核對；但 Anthropic 亦邀請讀者自行判斷形式化陳述是否忠實對應論文主張——證明了正確的陳述，不等於證明了本來想證明的事。第三，同日 Anthropic 與 OpenAI 各自發表以 Lean 驗證的 VP 不等於 VNP 證明，兩者均未經同行評審，亦未解決 P 對 NP 問題；這顯示前沿實驗室正把形式化驗證變成發布研究成果的標準配備，但驗證不等於學界共識。獨立評估小組 Cryptography Incident Review Group 由 21 名學界與業界密碼學家組成，以個人身份參與，成員來自史丹福、麻省理工、EPFL 及 IBM 研究院等地。",
+    "deepDive": "要理解今次結果的分量，需要分開三個問題：演算法本身、對標準的影響，以及 AI 在數學研究中的角色。演算法層面，新方法利用離散高斯抽樣與隱子群態轉換，計算多項式對數秩模格子在二次冪分圓環上的典範濾子；在理論複雜度上，它把部分結構化格子問題推進至準多項式時間，是數學上的實質進展。標準層面，ML-KEM（FIPS 203，負責建立加密密鑰）與 ML-DSA（FIPS 204，負責數碼簽署）都建基於 Module-LWE；但標準化參數把環次數固定在 256，透過模秩擴展安全性，而新演算法的優勢恰恰來自環次數增長，因此在實際參數下比已知攻擊慢得多——評估指出，攻擊成本屬於「天文數字」級別，即使在 1,024 秩下亦需要以千計的類態副本，遠超實際可能。AI 角色層面，這是繼 Anthropic 以 Claude Mythos 發現 HAWK 簽署方案弱點與簡化版 AES 攻擊之後，同一研究線的延續：Mythos 在 60 小時內把 HAWK 的最佳已知攻擊改進至密鑰強度減半，並把簡化版 AES 攻擊加速 200 至 800 倍；同期亦有內部模型解開 NIST 橢圓曲線種子的來源，發現種子來自 1990 年代 C 函式庫的 lrand48 偽隨機數產生器。Anthropic 把這些能力納入 Project Glasswing 計劃，向 40 多間關鍵軟件機構提供 Mythos 掃描能力，承諾 1 億美元使用額度及 400 萬美元直接捐款予開源安全組織。這種「一邊攻擊、一邊鞏固」的發布方式，顯示實驗室有意把 AI 密碼研究納入負責任披露的框架，而非單純炫耀突破。值得留意的是，四篇論文的發布方式本身亦是訊號：全文、證明與評估同時公開，任何人都可以檢驗；這種透明度，正是令「AI 發現數學定理」由宣傳變成可驗證科學的關鍵。四篇論文合共逾 540 頁，連同 Lean 形式化證明一起公開，是今次發布的另一個特點：讀者不需要相信 Anthropic 的說法，可以直接下載論文與證明，自行檢驗。Lean 證明以 Comparator 工具對照 Lean 核心與第二個獨立核心核對，減低單一驗證工具出錯的風險；但 Anthropic 亦坦承，形式化陳述是否忠實對應論文主張，仍要由讀者判斷——這是誠實的保留，也是形式化驗證的固有限制。同一個星期，DeepMind 亦以 Lean 證明其 Gemini 4 智能體改進的量子演算法；兩間實驗室不約而同把形式化證明變成發布標準，顯示 AI 科研正在建立新的信任機制：主張可以由 AI 提出，但證據必須由機器核對、由人類覆核。這種機制若能普及，AI 發現的可信度將不再依賴實驗室的名聲，而依賴公開可驗的證據鏈。",
+    "whyImportant": "這是 AI 首次在後量子密碼學的核心數學上取得可驗證的理論突破，而且由獨立專家即時評估、公開承認局限。對加密社群而言，真正的訊號不是「加密已死」，而是評估周期被壓縮：過去需要數年才有人挑戰的數學假設，現在可能在數月內被 AI 重新檢視。標準制定者與企業的密碼敏捷性——即能否在標準更新時快速更換演算法——因而變得比以往更重要。對 AI 研究而言，今次事件與 DeepMind 的量子演算法研究互相呼應：形式化證明正在成為 AI 科研成果的標準證據，發現的速度與驗證的嚴謹性，第一次有望兼得。對 AI 研究而言，今次事件與 DeepMind 的量子演算法研究互相呼應：形式化證明正在成為 AI 科研成果的標準證據。",
+    "hkImpact": [
+      "香港金融與關鍵基建機構：無須因今次消息緊急更換加密方案，但應確認後量子遷移路線圖有否預留演算法更換的彈性，並跟進 NIST 標準的後續修訂。",
+      "企業安全團隊：把今次事件納入威脅情報簡報，向管理層說明「理論突破」與「實際可利用」之間的距離，避免誤判引發不必要的恐慌或開支。",
+      "開發者與研究者：Anthropic 公開的 Lean 形式化證明可供直接檢驗；有興趣的團隊可從中學習如何以機器驗證為密碼研究提供可重現的證據。"
+    ],
+    "whatToWatch": "留意獨立密碼學家對四篇論文與 Lean 證明的深入審閱會否發現錯誤或局限，特別是形式化陳述與論文主張之間的對應關係；NIST 或其他標準機構會否就 ML-KEM 與 ML-DSA 發表回應；Anthropic 會否公布更多由內部模型發現的數學結果，特別是針對其他密碼假設的研究；以及 Project Glasswing 的防禦性掃描會否發現更多需要協調披露的漏洞。以及 Project Glasswing 的防禦性掃描會否發現更多需要協調披露的漏洞，令 AI 輔助漏洞研究由論文走向實務。",
+    "take": "AIson 判斷：今次事件最值得留意的不是量子演算法本身，而是研究範式的轉變——AI 發現、機器證明、獨立評估、公開局限，四步在同一日完成。加密防禦的節奏正在加快，贏家會是早已準備好更換演算法的機構，而不是等到標準改變才開始規劃的機構。",
+    "actionVerdict": "watch",
+    "actionReason": "現行標準未受實際威脅，無須即時行動；但應把密碼敏捷性列入明年的安全規劃，留意獨立審閱與標準機構的後續回應。",
+    "aisonScore": 9.2,
+    "audienceImpact": {
+      "worker": 1,
+      "sme": 3,
+      "creator": 1,
+      "developer": 5
+    },
+    "tags": [
+      "Anthropic",
+      "密碼學",
+      "後量子加密",
+      "ML-KEM",
+      "Lean"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-google-search-history-ai-training-optout",
+    "rank": 3,
+    "featured": true,
+    "title": "Google 撤回「全有或全無」：搜尋紀錄可以照留，同時拒絕用嚟訓練 AI",
+    "excerpt": "Google 宣布新增獨立設定，用戶可以保留 Search Services History，同時拒絕未來的搜尋服務活動被用作生成式 AI 訓練；新設定將在未來數月全球推出。",
+    "category": "AI 私隱與數據",
+    "readTime": "8 分鐘",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "sourceLabel": "The Hacker News",
+    "sourceType": "科技媒體",
+    "references": [
+      {
+        "label": "The Hacker News｜Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+        "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+      },
+      {
+        "label": "BleepingComputer｜Google lets users opt out of AI training on Search activity",
+        "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
+      }
+    ],
+    "quickTake": "Google 於 11 月 30 日宣布推出新的精細設定：用戶可以保留 Search Services History，同時選擇不讓未來的搜尋服務活動被用作訓練生成式 AI 模型；此舉推翻了 2026 年 6 月起實施的「要拒絕訓練就要關閉整個搜尋紀錄」做法。",
+    "summary": "Google 於 11 月 30 日宣布，將推出一項新的精細私隱設定，讓用戶在保留 Search Services History 的同時，拒絕未來的搜尋服務活動被用作訓練生成式 AI 模型。適用範圍包括 Google Search、Maps、Shopping，以及 Flights、Hotels、News 與 Translate 等搜尋服務。新設定將在未來數月全球推出，Google 亦會以電郵通知用戶。此舉推翻了 Google 在 2026 年 6 月實施的政策——當時用戶若不想搜尋活動被用作 AI 訓練，唯一選擇是整個關閉搜尋紀錄。政策逆轉之前，消費者保障律師事務所 Migliaccio & Rathod 已於 8 月就此展開調查。",
+    "whatHappened": "Google 在 11 月 30 日以簡短公告宣布新設定：「有了這次更新，你可以保留 Search Services History，同時選擇不讓你在搜尋服務（包括 Google Search、Maps 及 Shopping）的未來活動被用作訓練生成式 AI 模型。」新控制將在未來數月全球推出，用戶可於 Search Services History 頁面更改設定，Google 亦會以電郵通知用戶有關變更。這是 Google 對 2026 年 6 月政策的逆轉：當時 Google 開始把用戶上載至搜尋服務的圖像、檔案及音訊與影片錄音納入改善服務的數據來源，包括 AI 模型訓練；用戶若想拒絕，必須整個關閉搜尋紀錄，連帶失去個人化搜尋體驗。政策引起電子前哨基金會及美國消費者聯盟等組織批評，消費者保障律師事務所 Migliaccio & Rathod 亦於 2026 年 8 月就 Search Services History 的 AI 訓練做法展開調查。Search Services History 適用於已登入的用戶，記錄其在 Google 搜尋服務的互動，以提供個人化體驗；新設定把「保存紀錄」與「用作訓練」分開處理。",
+    "reportingContext": "已確認的是新設定的存在、適用於未來活動、以及分階段全球推出。仍未交代的有四點：第一，新設定預設是開啟還是關閉訓練用途——由於大多數用戶不會更改預設，這一點直接決定實際覆蓋面。第二，已經收集的數據會否從訓練集移除；Google 的說法只涵蓋「未來活動」，報道指出已收集數據可能按現有保留期保留最長四年。第三，設定是否完整覆蓋 6 月政策提及的所有數據類型，特別是已上載的媒體檔案；Google 曾說明，即使關閉人工審閱，已儲存的媒體仍可能被用作 AI 訓練。第四，適用範圍的細節：BleepingComputer 引述的範圍包括 Flights、Hotels、News 與 Translate，但 Google 公告正文只列出 Search、Maps 與 Shopping，完整覆蓋仍有待確認。教育帳戶據報一直被排除在訓練之外，顯示 Google 內部早已按帳戶類型劃分數據用途——分拆設定只是把這種劃分擴展至一般用戶。最初報道今次逆轉的是 TechCrunch；Google 隨後以簡短公告確認，公告篇幅之短本身亦反映公司希望低調處理這次政策轉向。",
+    "deepDive": "這次逆轉的背景，是平台數據政策由「綑綁式同意」走向「分拆式同意」的轉變。6 月政策的問題不在於 Google 使用數據訓練模型——業界普遍這樣做——而在於它把兩件不同的事綑綁：保存搜尋紀錄以提供個人化服務，以及把紀錄用作訓練數據。用戶要拒絕後者，就要放棄前者，形同以功能換取私隱。批評者指出，這種設計令同意變得不自由，而調查機構介入後，Google 面對的法律與聲譽風險持續上升。新的分拆設計讓用戶可以逐項決定，符合近年私隱法規對「具體同意」的要求。對其他平台而言，這是一個參照點：同樣把用戶活動與 AI 訓練掛鈎的公司，可能面對同類壓力，而監管機構亦多了一個可參照的行業做法。對香港用戶而言，實際操作值得留意：設定推出後，要主動到 Search Services History 頁面檢查，因為分階段推出意味不同帳戶見到設定的時間不同；即使選擇退出，過去已收集的活動仍可能留在訓練數據中，而上載媒體的處理方式亦可能與文字搜尋紀錄不同。香港《個人資料（私隱）條例》對個人資料的使用目的亦有規限，企業在安排員工或學生使用 Google 搜尋服務時，應留意數據會否被用作訓練用途，並在內部指引中說明。此外，今次事件亦提醒產品團隊：把 AI 訓練同意與核心功能綑綁，短期內看似提高數據量，長期卻會引發信任與法律成本；分拆同意雖然令可用數據減少，卻換來更穩固的用戶信任。放眼全球，訓練數據的取得方式正在由「預設可用」轉向「逐項同意」。歐洲的經驗最具參考價值：Meta 在歐洲設有反對機制，讓用戶可以反對個人資料被用作 AI 訓練；各地監管機構對「正當利益」能否作為訓練法律基礎的取態，直接影響平台的設計選擇。Google 今次的分拆做法，與這個大趨勢一致——把同意拆細，雖然令可用數據減少，卻換來更穩固的法律基礎與用戶信任。技術上亦有另一條出路：愈來愈多運算走向裝置端處理，減少數據上傳本身；但搜尋服務本質上是雲端服務，裝置端處理無法完全取代。對香港企業而言，今次事件的啟示有兩層：對外，要留意客戶與監管機構對訓練數據的期望正在提高，合約與私隱聲明應清楚說明數據用途；對內，員工日常使用的雲端工具——由搜尋到文件協作——都可能涉及訓練用途，值得在內部指引中一次過盤點，而不是逐個工具事後補救。香港《個人資料（私隱）條例》對個人資料的使用目的亦有規限，企業在安排員工或學生使用相關服務時，應把訓練用途納入考慮。",
+    "whyImportant": "這是大型平台首次因外部壓力，把 AI 訓練同意與核心產品功能正式分拆。它的意義不在於一個開關，而在於確立了一個原則：用戶不應為了使用基本功能而被迫交出訓練數據。這個原則一旦成為市場預期，其他平台的綑綁式設計將更難維持，而監管機構亦多了一個可參照的行業做法。對整個 AI 行業而言，訓練數據的取得方式正在由「預設可用」轉向「逐項同意」；能夠在這個轉變中保持用戶信任的平台，將在下一階段的競爭中佔優。對整個 AI 行業而言，訓練數據的取得方式正在由「預設可用」轉向「逐項同意」；能夠在這個轉變中保持用戶信任的平台，將在下一階段的競爭中佔優。",
+    "hkImpact": [
+      "香港 Google 用戶：新設定推出後，主動到 Search Services History 頁面檢查，決定是否退出未來活動的 AI 訓練；留意設定只涵蓋未來活動，已收集的數據不受影響。",
+      "本地企業與學校：檢視員工或學生使用 Google 搜尋服務的數據安排，特別是上載至搜尋服務的檔案與錄音，是否在可接受的訓練用途範圍內。",
+      "產品與私隱團隊：把 Google 的分拆做法納入參考，檢查自家產品有否把 AI 訓練同意與核心功能綑綁，以免日後面對同類投訴或調查。"
+    ],
+    "whatToWatch": "留意新設定在香港帳戶何時出現、預設狀態是開啟還是關閉訓練用途；Google 會否進一步說明已收集數據的處理方式，以及上載媒體的涵蓋範圍；其他大型平台會否跟隨推出同類分拆設定；以及消費者保障機構對 Google 的調查會否因今次逆轉而結束，抑或繼續追究 6 月以來的數據使用情況。以及消費者保障機構對 Google 的調查會否因今次逆轉而結束，抑或繼續追究 6 月以來的數據使用情況；香港用戶亦應留意設定在本地帳戶的推出時間。",
+    "take": "AIson 判斷：這是一次遲來但實質的修正——用戶終於可以魚與熊掌兼得。但要留意，修正只適用於未來活動，而且預設狀態未明；真正的私隱保障，取決於用戶是否主動檢查設定，而不是公告本身。",
+    "actionVerdict": "watch",
+    "actionReason": "設定仍在分階段推出，未必即時見到；推出後應主動檢查 Search Services History 頁面，確認訓練用途的開關狀態。",
+    "aisonScore": 8.4,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 3,
+      "developer": 3
+    },
+    "tags": [
+      "Google",
+      "私隱",
+      "AI 訓練",
+      "搜尋紀錄",
+      "數據同意"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-nvidia-cerebras-disaggregated-inference",
+    "rank": 4,
+    "featured": false,
+    "title": "NVIDIA 聯手 Cerebras：GB300 做提示處理、CS-3 做生成，分拆式推理上雲",
+    "excerpt": "兩間公司在 GTC 華盛頓宣布多年戰略合作：GB300 NVL72 機櫃負責提示處理，Cerebras CS-3 負責極速生成 token，Dynamo 協調兩階段；方案今年內經 Cerebras Cloud 提供。",
+    "category": "AI 算力與基建",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+    "sourceLabel": "NVIDIA 官方公告",
+    "sourceType": "公司官方公告",
+    "references": [
+      {
+        "label": "NVIDIA｜Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+      }
+    ],
+    "quickTake": "NVIDIA 與 Cerebras 在 12 月 1 日宣布多年戰略合作，把推理拆成兩個階段：NVIDIA GB300 NVL72 機櫃做提示處理，Cerebras CS-3 系統做 token 生成，Dynamo 負責協調。",
+    "summary": "NVIDIA 與 Cerebras Systems 於 12 月 1 日在 GTC 華盛頓宣布多年戰略合作，推出分拆式推理方案：NVIDIA GB300 NVL72 機櫃負責提示處理（prefill），Cerebras CS-3 系統負責 token 生成（decode），由 NVIDIA Dynamo 推理軟件協調兩階段。初步方案預計今年內經 Cerebras Cloud 提供，客戶數據中心的部署亦已展開；2027 年路線圖將延伸至 Vera Rubin NVL72 配搭 CS-4 及 CS-5。",
+    "whatHappened": "合作的核心是把推理的兩個階段分開執行：提示處理需要大量並行計算，適合 GPU；token 生成則講求低延遲與高吞吐，Cerebras 的晶圓級引擎在這方面有優勢。Dynamo 透過快取感知路由、快取分層與請求排程協調兩階段，而 Cerebras 的 KVPortal 則利用 RoCE 上的遠端直接記憶體存取，在兩者之間傳送 KV 快取。參考設計讓數據中心營運商可以在同一互聯集群內部部署 NVIDIA GPU 與 Cerebras 系統，並按需要把 GPU 在提示處理與其他工作之間重新分配。",
+    "reportingContext": "已確認的是合作架構、初步配置與 2027 年路線圖。未有公布的是定價、實際效能數字，以及首批客戶名單；Cerebras 於 2026 年內上市，今次是其與 NVIDIA 的首次大型公開合作。值得注意的是，NVIDIA 同日在 GTC 亦宣布 Vera Rubin 上 AWS EC2、本地 AI 系統與開放模型等一系列消息，顯示其策略是同時擴張雲端、本地與合作夥伴三條戰線。",
+    "deepDive": "分拆式推理正在成為 AI 基建的主流架構：提示處理與 token 生成對硬件的要求完全不同，硬把兩者綁在同一硬件上會浪費資源。NVIDIA 選擇與 Cerebras 合作而非自行包辦，反映即使是 GPU 龍頭，也承認晶圓級引擎在延遲敏感的生成階段有結構優勢。對雲端營運商而言，參考設計的價值在於可組合性——同一集群可以同時服務需要高吞吐的批量推理與需要低延遲的代理式應用，而 Dynamo 的快取管理令兩者可以共享工作。長遠來看，2027 年 Vera Rubin NVL72 配 CS-4／CS-5 的路線圖，以及正在探索的 NVLink Fusion 與 MGX 機櫃架構，顯示合作不只是一次產品配對，而是橫跨兩代硬件的架構結盟。",
+    "whyImportant": "這宗合作標誌著 AI 推理基建由「單一加速器稱霸」走向「異構組合」：不同階段用最適合的硬件，再以軟件協調。對買家而言，選擇不再只是買哪一家的晶片，而是買哪一套組合；而 Dynamo 這類協調軟件，正成為新的鎖定點。",
+    "hkImpact": [
+      "香港雲端與數據中心營運商：留意分拆式推理參考設計會否經 Cerebras Cloud 或本地部署提供，評估對代理式 AI 應用的延遲與成本影響。",
+      "使用 NVIDIA 推理堆疊的開發團隊：Dynamo 的快取感知路由與 KV 快取管理值得跟進，即使不採用 Cerebras 硬件，架構思路亦可借鏡。",
+      "企業 IT 採購：推理硬件選型應由單一晶片比較，轉向按工作負載階段評估組合方案，並留意 2027 年 Vera Rubin 世代的升級路徑。"
+    ],
+    "whatToWatch": "留意 Cerebras Cloud 的實際推出時間與定價；首批客戶數據中心的部署成效；以及 NVIDIA 會否把類似的分拆架構擴展至其他合作夥伴。",
+    "take": "AIson 判斷：推理的戰場已由訓練轉向服務階段，而服務階段的勝負在於架構組合。NVIDIA 與 Cerebras 各取所長，是務實的結盟，值得正在規劃代理式 AI 基建的團隊留意。",
+    "actionVerdict": "watch",
+    "actionReason": "方案今年內才經 Cerebras Cloud 推出，現階段宜跟進定價與實測數據，暫時無須改變現有推理部署。",
+    "aisonScore": 8.0,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 1,
+      "developer": 5
+    },
+    "tags": [
+      "NVIDIA",
+      "Cerebras",
+      "推理",
+      "GTC",
+      "Dynamo"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-openai-countersues-apple",
+    "rank": 5,
+    "featured": false,
+    "title": "OpenAI 反訴 Apple：指前員工帶走商業秘密、供應商受壓",
+    "excerpt": "OpenAI 於 11 月 27 日在加州北區聯邦法院提出 12 項反訴，指 Apple 透過回聘的前員工取得其硬件計劃與供應商資料，並向共享供應商施壓；Apple 稱反訴是轉移視線。",
+    "category": "AI 版權與法律",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://www.computerworld.com/article/4255104/apple-v-openai-evidence-is-piling-up-and-so-is-the-spin.html",
+    "sourceLabel": "Computerworld",
+    "sourceType": "科技媒體",
+    "references": [
+      {
+        "label": "Computerworld｜Apple v. OpenAI: Evidence is piling up and so is the spin",
+        "url": "https://www.computerworld.com/article/4255104/apple-v-openai-evidence-is-piling-up-and-so-is-the-spin.html"
+      },
+      {
+        "label": "NeoTeo｜OpenAI countersues Apple with 12 claims in court",
+        "url": "https://www.neoteo.com/en/openai-countersues-apple-with-12-claims-in-existing-case"
+      }
+    ],
+    "quickTake": "OpenAI 在 11 月 27 日向加州聯邦法院提出 12 項反訴，回應 Apple 在 7 月提出的商業秘密訴訟；Apple 其後擴大指控，稱 OpenAI 竊取至少 481 項商業秘密，審訊排期 2027 年 7 月 19 日。",
+    "summary": "OpenAI 於 11 月 27 日在美國加州北區聯邦法院，就 Apple 在 7 月 10 日提出的商業秘密訴訟提出 12 項反訴。OpenAI 指控 Apple 透過回聘一名曾在 OpenAI 工作約六個月的前員工，取得其新裝置計劃與供應商資料，並向共享硬件供應商施壓、阻礙 OpenAI 的裝置項目。Apple 否認指控，稱反訴是轉移視線，並擴大其訴訟，指 OpenAI 竊取至少 481 項商業秘密。案件排期 2027 年 7 月 19 日開審。",
+    "whatHappened": "Apple 在 7 月 10 日率先起訴 OpenAI，指其硬件主管 Tang Tan（前 Apple 產品設計副總裁）與工程師 Chang Liu 竊取 Apple 未發布產品的機密資料。OpenAI 在 11 月 27 日提交的答辯與反訴文件中，提出 12 項申索：OpenAI 與 io Products 提出四項，Chang Liu 提出五項，Tang Tan 提出三項。OpenAI 指控，一名被稱為「Employee X」的前員工在 2025 年 12 月 2 日至 2026 年 6 月 2 日任職 OpenAI 期間，把數十份內部文件傳送至個人電話號碼，回聘至 Apple 後再向 Apple 高層簡報 OpenAI 的策略計劃。OpenAI 亦指控 Apple 鼓勵員工把工作檔案存放在個人 iCloud 帳戶，再以此為由指控離職員工盜竊；以及 Apple 利用僱傭限制與供應商關係阻礙競爭。Apple 方面則提交新證據，指 Tang Tan 在離職前以 Migration Assistant 把數以萬計的機密檔案與整個工作電郵帳戶複製到個人 MacBook Air。",
+    "reportingContext": "雙方指控均未經法庭驗證，現階段只有訴狀與法庭文件中的各自主張。值得注意的程序發展是：法官曾表示「極有可能」批准 Apple 的初步禁制令申請，而 Apple 稱 OpenAI 已被命令停止使用其機密資料；OpenAI 則撤回了要求駁回 Apple 訴訟的動議，轉為提出反訴。案件涉及 OpenAI 去年以 65 億美元收購的設計初創 io Products，亦是被告之一。",
+    "deepDive": "這宗訴訟的實質，是兩間公司在 AI 硬件賽道上的正面碰撞。OpenAI 正由軟件走向實體裝置，Apple 則視裝置為核心業務；人才與供應商成為戰場。對業界而言，有兩個訊號值得留意：第一，法庭對「員工帶走資料」的認定標準，將影響整個科技業的人才流動與離職合規安排，特別是涉及前僱主裝置與雲端帳戶的取證程序。第二，供應商施壓的指控若成立，將牽涉競爭法層面——Apple 作為硬件巨頭，對共享供應商的影響力本身就是監管焦點。無論結果如何，案件將在未來一年持續披露文件，可能揭露更多關於 OpenAI 裝置計劃的細節。",
+    "whyImportant": "AI 競爭已由模型能力擴展至硬件、人才與供應鏈，而法庭正成為新的競爭場地。這宗案件的判決與披露，將為科技業的人才流動、商業秘密保護與供應商關係劃出新的界線。",
+    "hkImpact": [
+      "香港科技公司：檢視離職員工的裝置與帳戶交收程序，特別是個人裝置曾否存取公司機密資料，避免日後陷入同類爭議。",
+      "硬件與供應鏈從業者：留意案件對供應商關係的影響，跨國科技巨頭之間的訴訟可能波及共享供應商的合作條件。",
+      "關注 AI 裝置的用戶：OpenAI 的裝置計劃細節可能在訴訟披露中陸續曝光，可作為評估未來產品的參考。"
+    ],
+    "whatToWatch": "留意法庭會否批准 Apple 的初步禁制令；雙方在審前披露中會否公開更多關於 OpenAI 裝置計劃的文件；以及案件會否在 2027 年 7 月開審前達成和解。",
+    "take": "AIson 判斷：這是一場典型的「以訴訟打競爭」——雙方各有把柄，真相要等法庭文件說話。對旁觀者而言，最有價值的是訴訟披露，而非雙方的公關說法。",
+    "actionVerdict": "watch",
+    "actionReason": "案件未審結，現階段只需跟進披露；有人才流動或供應商合約的公司，可順道檢查自身的離職與保密程序。",
+    "aisonScore": 7.8,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 3
+    },
+    "tags": [
+      "OpenAI",
+      "Apple",
+      "商業秘密",
+      "訴訟",
+      "AI 硬件"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-apple-siri-ai-publishers",
+    "rank": 6,
+    "featured": false,
+    "title": "Apple 與逾 20 間新聞機構簽約：Siri AI 答案引用即時報道",
+    "excerpt": "Apple 於 11 月 30 日宣布與 AP、BBC、CNN、《衛報》、《華盛頓郵報》等逾 20 間新聞機構達成商業合作，Siri AI 回答時事問題時將引用其即時與歷史報道，並附上原文連結。",
+    "category": "AI 產品",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+    "sourceLabel": "Apple Newsroom",
+    "sourceType": "公司官方公告",
+    "references": [
+      {
+        "label": "Apple｜Apple partnerships expand access to news content in Siri AI responses",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+      }
+    ],
+    "quickTake": "Apple 於 11 月 30 日宣布，與逾 20 間新聞機構達成商業合作，Siri AI 回答時事問題時將引用其即時與歷史報道並附上原文連結；據報出版商將按內容使用量從 Apple 設立的資金池中獲得報酬。",
+    "summary": "Apple 於 11 月 30 日宣布，與逾 20 間新聞機構達成商業合作，讓 Siri AI 在回答用戶問題時引用其即時與歷史報道，並附上原文連結。首批合作夥伴包括美聯社、BBC、CNN、《衛報》、《華盛頓郵報》、The Atlantic、Axios、Condé Nast、澳洲廣播公司、《朝鮮日報》等，以及多間美國地方報章。Apple 未有披露付款金額；據 The Information 報道，出版商將按內容使用量從 Apple 設立的資金池中獲得報酬，不設最低保證。",
+    "whatHappened": "Apple 表示，合作將擴大 Siri AI 提供準確及最新網上資訊的能力，同時延續其對新聞業的長期貢獻。Siri AI 目前仍處於測試階段，支援英文、法文、日文、韓文、葡萄牙文及西班牙文，適用於運行 iOS 27.2、iPadOS 27.2、macOS 27.2、watchOS 27.2 及 visionOS 27.2 或更新版本的裝置；但在歐盟境內的 iPhone、iPad 及 Apple Watch 上仍未提供。值得注意的是，《紐約時報》不在首批名單上，而首批名單亦沒有來自拉丁美洲或全球南方的媒體。",
+    "reportingContext": "已確認的是合作名單與引用附連結的安排。付款機制方面，Apple 未有披露細節；The Information 引述知情人士稱報酬來自按使用量分配的資金池，《華爾街日報》早前報道預算介乎 1 億至數億美元。與此同時，Google 在 10 月亦宣布其 AI 新聞計劃擴展至逾 400 間出版物，顯示授權新聞內容已成為 AI 助手競爭的新戰線。與面對逾 30 宗出版商版權訴訟的對手不同，Apple 選擇先授權後使用。",
+    "deepDive": "AI 助手回答時事問題的最大弱點，是訓練數據的時效性；即時引用授權報道，是最直接的修補方法。Apple 的做法有兩個特點：第一，引用附連結，把流量與署名還給出版商，減少「AI 摘要取代原文」的爭議；第二，按使用量付費而非一次性買斷，令報酬與實際引用掛鈎，但同時意味冷門媒體可能分得極少。對出版商而言，這是一個務實但不完美的交易：有收入、有署名，但金額不確定，且依賴 Siri AI 本身能否普及。對用戶而言，答案的可信度將取決於 Siri 引用的是哪間媒體、以及引用是否準確——這是下一步值得驗證的。",
+    "whyImportant": "當 AI 助手成為獲取新聞的主要入口，誰的報道被引用、如何付費，就成為新聞業生死攸關的問題。Apple 的授權模式為業界提供了一個有別於訴訟的出路，但其成敗取決於使用量付費能否真正養活新聞業。",
+    "hkImpact": [
+      "香港 iPhone 用戶：Siri AI 引用授權報道後，回答時事問題時應附上原文連結；使用時可點入核對，避免只信摘要。",
+      "本地媒體：留意 Apple 會否擴大合作至亞洲及香港出版商，授權合作可能成為新的收入來源。",
+      "內容創作者：AI 助手引用附連結的做法若成主流，原文的權威性與可引用性將更重要，值得在寫作時加強來源標示。"
+    ],
+    "whatToWatch": "留意 Siri AI 何時開始在答案中實際引用合作媒體的報道、引用準確度如何；Apple 會否公布擴大至更多地區出版商；以及按使用量付費的實際金額會否曝光。",
+    "take": "AIson 判斷：Apple 選擇付費授權而非先用後訟，是聰明的風險管理。但出版商要留意，報酬與使用量掛鈎，Siri AI 一日未普及，這筆錢都只是期票。",
+    "actionVerdict": "watch",
+    "actionReason": "合作剛宣布，實際引用效果未驗證；用戶可在 Siri AI 推出引用功能後，留意答案有否附上可信的原文連結。",
+    "aisonScore": 7.6,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 4,
+      "developer": 2
+    },
+    "tags": [
+      "Apple",
+      "Siri",
+      "新聞授權",
+      "出版商",
+      "AI 助手"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-mistral-clipstral",
+    "rank": 7,
+    "featured": false,
+    "title": "Mistral 出 Clipstral：1.24B 開源多模態嵌入模型，一個向量空間搜尋圖文片",
+    "excerpt": "Mistral 於 11 月 30 日發布 Mistral Multimodal Embed（別名 Clipstral）：1.24B 參數開源權重模型，把圖像、短片與多語言文字放進同一個 1,024 維向量空間，單張 H100 即可自架。",
+    "category": "AI 開源模型",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "sourceLabel": "Mistral AI",
+    "sourceType": "公司官方公告",
+    "references": [
+      {
+        "label": "Mistral AI｜Mistral Multimodal Embed, aka Clipstral",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+      }
+    ],
+    "quickTake": "Mistral 於 11 月 30 日發布開源多模態嵌入模型 Mistral Multimodal Embed（別名 Clipstral）：1.24B 參數，Apache 2.0 授權，圖像、影片與多語言文字共享同一個向量空間。",
+    "summary": "Mistral AI 於 11 月 30 日發布 Mistral Multimodal Embed（別名 Clipstral），一個 1.24B 參數的開源權重多模態嵌入模型。模型把圖像、短片與多語言文字映射至同一個 1,024 維向量空間，令一句文字、一張相或一段短片都可以互相搜尋。權重、推理程式碼與技術報告以 Apache 2.0 授權在 Hugging Face 公開，Mistral 稱模型可在單張 NVIDIA H100 或 H200 上運行，適合本地或私有雲部署。",
+    "whatHappened": "Clipstral 採用雙編碼器設計：視覺塔 409M 參數、影片編碼器 50M 參數、文字塔 783M 參數，合計 1.24B。Mistral 在 37 項基準上與 14 個開源編碼器比較，聲稱在 4B 參數以下的開源模型中，圖像與影片檢索得分最高：圖像檢索平均 R@1 為 80.2，對手 Qwen3-VL-Embedding-2B 為 77.5；分類表現則居第二。適用場景包括圖文互搜、以圖搜片、零樣本分類、數據集整理（例如近重複偵測與標題篩選）。模型目前列為公開預覽，Mistral 未公布 API 定價，並透過 Mistral Forge 提供針對特定領域的微調服務。",
+    "reportingContext": "所有效能數字均來自 Mistral 自身評估，尚未有獨立基準驗證；比較範圍限於 4B 參數以下的開源模型。技術報告亦指出，影片訓練反而提升了圖像表現，但未公布訓練數據集。與此同時，Mistral 的文件把模型標示為 1.0 版正式提供，但亦有資料顯示為公開預覽，狀態說法並不一致，採用前宜以官方文件為準。",
+    "deepDive": "嵌入模型是搜尋與檢索增強生成的地基：它決定了系統能否「理解」一張相與一段文字在講同一件事。Clipstral 的賣點不是參數量，而是統一：以往要為文字、圖像、影片各建索引，現在一個模型、一個向量空間即可。對中小企而言，最實際的價值在於自架門檻低——單張 H100、Apache 2.0 授權，意味媒體庫、產品目錄或內部文件庫的跨模態搜尋，不再需要依賴雲端 API。但要留意，檢索領先 1.4 至 2.7 分屬於 Mistral 自報，實際效果要以自家數據驗證；影片只取 16 幀均勻抽樣，長片或細節豐富的片段可能未必理想。",
+    "whyImportant": "多模態搜尋正在由研究走向基建：當文字、圖像與影片可以共用一個搜尋索引，產品搜尋、媒體管理與企業知識庫的玩法都會改變。開源、輕量、可自架的模型，會令這項能力更快普及至付不起雲端方案的團隊。",
+    "hkImpact": [
+      "香港電商與媒體團隊：可用 Clipstral 為產品圖、影片與描述建立統一搜尋索引，實現「以圖找片」「以文找圖」，部署成本只是一張 GPU。",
+      "開發者：權重與程式碼已在 Hugging Face 公開，可直接以自家數據驗證檢索效果，再決定是否取代現有嵌入方案。",
+      "中小企：留意模型仍屬公開預覽，API 定價未公布；自架前應先在小規模數據集上測試，確認檢索質素符合預期。"
+    ],
+    "whatToWatch": "留意獨立基準會否驗證 Mistral 的檢索領先說法；API 定價與正式版推出時間；以及 Qwen 等對手會否推出新一代多模態嵌入模型回應。",
+    "take": "AIson 判斷：Clipstral 的價值不在於打贏基準，而在於把跨模態搜尋變成一件可以自架的小事。對有媒體庫的團隊，值得用自家數據試一次。",
+    "actionVerdict": "try-now",
+    "actionReason": "權重已公開、授權寬鬆、單卡可跑；有圖文搜尋需求的團隊可即時下載試用，以自家數據驗證效果。",
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "Mistral",
+      "Clipstral",
+      "嵌入模型",
+      "開源",
+      "多模態搜尋"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-aws-vera-rubin-ergo",
+    "rank": 8,
+    "featured": false,
+    "title": "AWS re:Invent：Vera Rubin 全面上 EC2、Amazon 出開源權重模型 Ergo",
+    "excerpt": "NVIDIA 與 AWS 於 12 月 1 日宣布，Vera Rubin NVL72 系統已在 Amazon EC2 全面提供；AWS 同日在 re:Invent 發布開源權重模型 Amazon Ergo，主攻軟件工程與代理式工作。",
+    "category": "AI 算力與基建",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "sourceLabel": "NVIDIA 官方博客",
+    "sourceType": "公司官方博客",
+    "references": [
+      {
+        "label": "NVIDIA｜NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2",
+        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+      }
+    ],
+    "quickTake": "NVIDIA 與 AWS 在 12 月 1 日宣布，Vera Rubin 平台已在 Amazon EC2 全面提供；AWS 同日在 re:Invent 發布開源權重模型 Amazon Ergo，面向軟件工程與代理式工作。",
+    "summary": "NVIDIA 與 AWS 於 12 月 1 日宣布，Vera Rubin 平台已在 Amazon EC2 全面提供，包括 EC2 P7-VeraRubin UltraServers，GPU 算力較上一代 P6e-GB300 UltraServers 高 2.3 倍。AWS 同日在 re:Invent 發布開源權重模型 Amazon Ergo，定位為快速、低成本、適應性強的前沿模型，主攻軟件工程與代理式工作。兩項宣布延續雙方今年稍早擴大的戰略合作，計劃在 2027 至 2028 年間於 AWS 額外部署 200 萬張 NVIDIA GPU。",
+    "whatHappened": "Vera Rubin NVL72 系統現已可透過 EC2 使用，適用於服務數萬億參數混合專家模型、長上下文推理、微調，以及在 EC2 UltraCluster 規模上訓練與服務最大的前沿模型。AWS 亦在 SageMaker HyperPod Inference 加入對 NVIDIA Dynamo 的支援，讓用戶可以分開擴展提示讀取與答案撰寫步驟，並重用已完成的工作。Amazon Ergo 則是 AWS 在 re:Invent 發布的新一代開源權重模型，強調速度、成本與適應性，面向需要大量代理式編碼與工具調用的工作負載。",
+    "reportingContext": "已確認的是 EC2 全面提供、2.3 倍算力比較，以及 Ergo 的發布。未公布的是 Ergo 的具體參數量、授權條款與基準成績，AWS 亦未說明 Ergo 與其現有模型系列的關係。Vera Rubin 的 2.3 倍數字是與上一代 UltraServers 比較，實際效益取決於工作負載類型。值得注意的是，NVIDIA 同日亦宣布與 Cerebras 的分拆式推理合作，顯示其雲端策略是同時深化 AWS 合作與擴展推理生態。",
+    "deepDive": "Vera Rubin 上 EC2 的意義，在於前沿算力由「預約制」走向「隨用隨取」：過去只有少數客戶能率先取得新一代平台，現在任何 AWS 客戶都可以按需租用。對香港的 AI 團隊而言，這意味著不需要自建 GPU 集群，也可以試用最新一代硬件做微調與推理，但成本仍要精算——UltraServers 的定價通常不低，長時間訓練仍可能以預留容量較划算。Ergo 的發布則值得留意：AWS 過去以託管模型為主，今次推出自家開源權重模型，顯示雲端廠商亦加入開源模型競爭，直接對撼 Qwen、Llama 等生態。開源權重加上 AWS 的部署工具，可能成為中小企「自架＋雲端彈性」的另一選擇。",
+    "whyImportant": "算力與模型正在同時「雲端化」與「開源化」：最新硬件可以隨租隨用，前沿模型亦可以下載自架。兩者結合，令中小團隊的入場門檻進一步降低，但同時令選型更複雜——買算力、租模型、自架模型的組合，需要更精細的成本計算。",
+    "hkImpact": [
+      "香港 AI 開發團隊：Vera Rubin 已上 EC2，可按需試用最新硬件做微調與長上下文推理；使用前應先以小規模工作負載估算成本。",
+      "使用 AWS 的企業：SageMaker HyperPod Inference 支援 Dynamo，可分開擴展推理的不同階段，有助控制代理式應用的延遲與成本。",
+      "關注開源模型的團隊：留意 Amazon Ergo 的授權與基準細節，評估其作為軟件工程與代理式工作基礎模型的潛力。"
+    ],
+    "whatToWatch": "留意 Amazon Ergo 的完整技術細節、授權條款與獨立基準；Vera Rubin 在 EC2 的實際定價與供應情況；以及 AWS 會否進一步擴大開源模型系列。",
+    "take": "AIson 判斷：Vera Rubin 上雲是算力民主化的下一步，但真正的考驗是帳單。Ergo 則是 AWS 由「賣算力」走向「賣模型」的訊號，值得開源模型用戶留意。",
+    "actionVerdict": "watch",
+    "actionReason": "Vera Rubin 已可試用，但應先小規模估算成本；Ergo 的授權與基準未齊，宜等完整細節公布後再評估。",
+    "aisonScore": 7.7,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 1,
+      "developer": 5
+    },
+    "tags": [
+      "AWS",
+      "NVIDIA",
+      "Vera Rubin",
+      "Ergo",
+      "re:Invent"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-qwen-overtakes-llama-downloads",
+    "rank": 9,
+    "featured": false,
+    "title": "Qwen 下載量超車 Llama：半年逾 30 億次，成開源預設",
+    "excerpt": "Hugging Face《State of Open Models》報告數據顯示，Qwen 家族在截至 2026 年 8 月的半年內錄得逾 30 億次下載，遠超 Llama 的約 2.27 億次；到 11 月底，Qwen 佔抽樣下載量逾 54%。",
+    "category": "AI 開源模型",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
+    "sourceLabel": "Crypto Briefing",
+    "sourceType": "科技媒體",
+    "references": [
+      {
+        "label": "Crypto Briefing｜Alibaba's Qwen overtakes Meta's Llama as developers' go-to open AI model",
+        "url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/"
+      },
+      {
+        "label": "Dataconomy｜Alibaba's Qwen Tops 3 Billion Downloads, Overtaking Meta's Llama",
+        "url": "https://dataconomy.com/2026/11/30/alibabas-qwen-tops-3-billion-downloads-overtaking-metas/"
+      }
+    ],
+    "quickTake": "根據 Hugging Face《State of Open Models》報告，阿里巴巴 Qwen 家族在截至 2026 年 8 月的半年內錄得逾 30 億次下載，遠超 Meta Llama 的約 2.27 億次與 Google 模型的約 4.18 億次，成為開發者事實上的開源預設。",
+    "summary": "阿里巴巴 Qwen 開源權重模型家族的下載量已超越 Meta 的 Llama，成為開發者最常用的開源模型。根據 Hugging Face《State of Open Models》報告，在截至 2026 年 8 月前後的半年內，Qwen 錄得逾 30 億次下載，同期 Llama 約 2.27 億次，Google 模型約 4.18 億次。到 2026 年 11 月底，Qwen 在抽樣數據中佔下載量逾 54%，領先優勢持續擴大。",
+    "whatHappened": "數據顯示，Qwen 的領先不只在總量，更在生態廣度：Hugging Face 平台上有 151,448 個源自 Qwen 的衍生模型，是 Llama 衍生數量的 4.7 倍；以 GGUF 量化格式計算，Qwen 每月下載 3,960 萬次，對比 Llama 的 750 萬次、Google Gemma 的 2,080 萬次。阿里巴巴至今已開源逾 460 個 Qwen 模型，涵蓋通用對話、編碼、數學與視覺任務，由不足 10 億參數的小模型以至數萬億參數的混合專家系統。背景是 Meta 的 Llama 4 在 2025 年反應未如理想，公司其後轉向閉源 Muse 系列，開源重心出現真空；Qwen 則以高頻率、多尺寸的發布填補了這個空缺。",
+    "reportingContext": "需要小心解讀下載量：一次下載不代表一個用戶，流水線重複拉取、鏡像同步與清除快取後重新下載都會推高數字；Hugging Face 自己的報告亦警告，下載量不應直接等同模型質素、商業採用或市佔率。此外，30 億次是阿里巴巴按全渠道統計的數字，Hugging Face 平台本身在 2026 年錄得的 Qwen 下載量約為 20.45 億次；無論採用哪個口徑，Qwen 對 Llama 與 Google 的領先幅度都是數倍計。報道於 11 月 29 日刊出，數據窗口截至 8 月前後，11 月底的 54% 佔比則來自更新的抽樣數據。",
+    "deepDive": "開源預設的轉移，影響的不只是下載榜。開發者預設決定了教學、範例、微調工具與部署腳本圍繞哪個家族建立，進而決定下一代應用的起點。Qwen 勝出的原因有三：尺寸齊全，由手機可跑的小模型到前沿大模型都有；發布頻密，持續有新版本維持關注；授權與生態友善，衍生模型數量形成網絡效應。對 Meta 而言，失去開源預設意味 Llama 生態的吸引力下降，開發者轉向後，相關工具與社群亦會跟隨。對香港開發者而言，實際影響是選型慣性：新項目起手用 Qwen 的範例與工具鏈會越來越多，招聘與協作亦會向 Qwen 傾斜；但選型仍應以任務表現為準，下載量高不代表每個任務都最適合。",
+    "whyImportant": "開源模型的王冠易手，是一次靜默的權力轉移：沒有發布會、沒有大模型對決，只是在下載紀錄中悄悄完成。它提醒業界，開源領導地位不是靠一次發布贏回來，而是靠持續的尺寸覆蓋、發布節奏與生態經營。",
+    "hkImpact": [
+      "香港開發者：新項目選型時，Qwen 的範例、微調工具與部署腳本已成主流，起手成本較低；但仍應按任務做基準比較，勿只跟下載量。",
+      "本地 AI 初創：Qwen 小尺寸模型適合本地與邊緣部署，配合 GGUF 格式可在消費級硬件運行，是控制推理成本的實用選擇。",
+      "企業 IT：評估開源模型供應鏈時，應留意 Qwen 生態的集中度，以及授權條款與數據來源的合規要求。"
+    ],
+    "whatToWatch": "留意 Meta 會否以新一代 Llama 或其他開源舉措回應；Qwen 下一代旗艦模型的發布時間；以及 Hugging Face 下一份報告會否確認 Qwen 的領先進一步擴大。",
+    "take": "AIson 判斷：下載量不等於用戶數，但 13 倍的差距已不是統計噪音。開源預設已轉移，開發者選型時要面對這個現實——不是盲目跟隨，而是承認生態重心已經移動。",
+    "actionVerdict": "watch",
+    "actionReason": "數據已反映趨勢，但選型仍應以任務基準為準；新項目可把 Qwen 納入候選，與現有方案同場比較。",
+    "aisonScore": 7.5,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "Qwen",
+      "Llama",
+      "開源模型",
+      "Hugging Face",
+      "阿里巴巴"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-02-deepmind-gemini-quantum-lean",
+    "rank": 10,
+    "featured": false,
+    "title": "DeepMind：Gemini 4 智能體團隊搵到更快量子演算法，全部經 Lean 證明",
+    "excerpt": "Google DeepMind 與 Google Quantum AI 於 11 月 23 日發表研究：多隊 Gemini 4 智能體各自改進著名量子演算法，每個結果均以 Lean 形式化證明核實；反正弦例程的資源成本降低逾 290 倍。",
+    "category": "AI 研究",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://arxiv.org/abs/2611.09822",
+    "sourceLabel": "arXiv／Google DeepMind",
+    "sourceType": "研究論文",
+    "references": [
+      {
+        "label": "arXiv｜Discovering formally verified quantum programs with AI",
+        "url": "https://arxiv.org/abs/2611.09822"
+      },
+      {
+        "label": "GitHub｜google-deepmind/formal-quantum-computation",
+        "url": "https://github.com/google-deepmind/formal-quantum-computation"
+      }
+    ],
+    "quickTake": "Google DeepMind 與 Google Quantum AI 發表論文：多隊 Gemini 4 智能體各自改進著名量子演算法，成果以 Lean 4 形式化證明核實；反正弦例程的量子資源成本降低逾 290 倍，核聚變模擬降低 11.8 倍。",
+    "summary": "Google DeepMind 與 Google Quantum AI 於 11 月 23 日發表研究，展示如何以智能體團隊改進量子演算法。研究中，多隊獨立的 Gemini 4 智能體各自針對五個著名量子演算法尋找更便宜的版本，每個結果的正確性與資源成本均以 Lean 4 定理證明器核實。成果包括反正弦例程資源成本降低逾 290 倍、慣性約束核聚變計算降低 11.8 倍、細胞色素 P450 模擬改善 2.5 倍。Lean 函式庫、問題規格與已驗證解法已在 GitHub 開源。",
+    "whatHappened": "研究團隊為每個問題設立多隊獨立的 Gemini 4 智能體，各隊以通用優化提示工作，不獲針對特定問題的提示。智能體透過共享 wiki 交換引理與程式碼，每四小時舉行一次虛擬會議，交易、辯論與比較想法；只有經 Lean 驗證的想法才能進入共享筆記本。由於資源密集的量子電路無法在傳統電腦或現有小型量子處理器上測試，團隊必須以數學證明其正確性——Lean 的角色就是裁判：填錯任何一格，Lean 就會拒絕整個檔案。團隊亦建立了新的量子演算法 Lean 函式庫，可表達在計算中途量度結果上分支與循環的程式，貼近真實量子演算法的寫法。",
+    "reportingContext": "已確認的是論文、五個問題的改進數字，以及開源函式庫。需要留意的是數字背後的定義：成本以時空體積計算，即邏輯量子位元數目乘以昂貴的非 Clifford T-gate 數目；290 倍的反正弦改進，針對的是多個量子演算法共用的算術例程，而非端到端的科學模擬。所有電路均為未來的容錯量子電腦設計，對現有嘈雜硬件沒有直接影響；研究本身亦分兩階段進行，大部分改進來自第一階段，當時智能體只限於傳統電腦可在數秒內驗證的電路類別。",
+    "deepDive": "這項研究的真正創新不在於數字，而在於方法：把「發現」與「驗證」綁在一起。過去 AI 協助科研的最大弱點，是模型可能提出看似合理、實則錯誤的結果；而 Lean 作為機器裁判，令錯誤主張無法進入共享知識庫。智能體團隊的協作設計亦值得留意：獨立團隊避免集體盲點，定期會議促進想法流通，而共享 wiki 令部分成果與死路都可被後來者重用。這種「多智能體＋形式化驗證」的模式，有望擴展至其他需要嚴格正確性的領域，例如晶片設計、密碼學與控制系統。與 Anthropic 同期公布的格子密碼研究一樣，今次成果亦顯示，前沿實驗室正把形式化證明變成 AI 科研的標準配備。",
+    "whyImportant": "AI 科研的可信度問題，正在由「模型說了算」轉向「證明說了算」。當智能體的每個主張都要經過機器驗證才能成立，AI 發現的速度與人類審核的嚴謹性，第一次有望兼得。這對所有依賴正確性的科研與工程領域都有示範作用。",
+    "hkImpact": [
+      "香港科研與工程團隊：留意「智能體＋形式化驗證」模式，特別是在需要嚴格正確性的場景，例如演算法設計與系統驗證。",
+      "量子計算關注者：DeepMind 的開源 Lean 函式庫可直接取用，作為學習形式化量子演算法的起點。",
+      "開發者：多智能體協作的設計——獨立團隊、共享知識庫、定期同步——可借鏡至複雜軟件任務的代理式工作流程。"
+    ],
+    "whatToWatch": "留意學界對論文的評審意見，特別是 290 倍改進的適用範圍；DeepMind 會否把同一方法擴展至更多量子演算法或跨出量子領域；以及開源函式庫的社群採用情況。",
+    "take": "AIson 判斷：數字令人印象深刻，但方法更值得留意。當 AI 的每個主張都要先過 Lean 這一關，科研的信任機制就由人審改為機審——這可能是今次研究最長遠的影響。",
+    "actionVerdict": "watch",
+    "actionReason": "研究屬於前沿方法示範，對日常開發未有即時影響；有興趣的團隊可先閱讀論文與開源函式庫，了解形式化驗證如何融入智能體工作流程。",
+    "aisonScore": 8.1,
+    "audienceImpact": {
+      "worker": 1,
+      "sme": 2,
+      "creator": 1,
+      "developer": 5
+    },
+    "tags": [
+      "DeepMind",
+      "Gemini 4",
+      "量子演算法",
+      "Lean",
+      "智能體"
+    ],
+    "date": "2026-12-02",
+    "verified": true,
+    "freshness": "24 小時內"
+  }
+]
