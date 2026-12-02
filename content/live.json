@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-03-google-gemini4-live-translate-live",
+    "title": "Google 推出 Gemini 4 Live／Live Translate：首段音訊快逾 3 倍，翻譯覆蓋 70+ 語言",
+    "summary": "Google 12 月 3 日香港時間 01:00 正式發布 Gemini 4 Live 與 Gemini 4 Live Translate，屬 Gemini 4 Audio 系列的重大實時語音更新。官方稱 Gemini 4 Live 相比 Gemini 3.8 Live 的首段音訊延遲降低逾 3 倍，加入可調 thinking level、即時視覺回應與供開發者使用的 proactive video；Gemini 4 Live Translate 則把翻譯啟動時間縮短接近一半，覆蓋 70 多種語言並加入自動回音抑制。消費者版正分批推送至 Gemini app、Search Live、Google Translate 及合資格的 Google Meet 用戶；開發者可在 Google AI Studio 與 Gemini Live API 預覽，2,000 多款預設聲線可用，而自訂聲線複製只限 Tier 3 API 專案。企業 Gemini for business API 仍標示 coming soon；智能眼鏡 12 月 10 日先在美國與韓國推出，未包括香港。Google 表示所有串流音訊都帶不可察覺的 SynthID 水印。香港用戶與開發者應把實際帳戶 rollout、支援語言／口音、API Tier、資料處理及價格逐項實測，不應把全球 rollout 解讀為所有功能已在香港同步開放。",
+    "category": "AI 模型、即時語音、翻譯與開發者 API",
+    "publishedAt": "2026-12-02T17:00:00Z",
+    "sourceLabel": "Google／Google DeepMind",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "references": [
+      {
+        "label": "Google DeepMind｜Gemini 4 Audio model card",
+        "url": "https://deepmind.google/models/model-cards/gemini-4-audio/"
+      },
+      {
+        "label": "Google AI Studio｜Gemini Live API",
+        "url": "https://aistudio.google.com/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-03-eu-ai-dora-supervision-live",
     "title": "歐盟監管官員：AI 公司料日後納入 DORA 直接監督，現時未有公司獲指定",
     "summary": "Reuters 12 月 3 日香港時間 01:11 報道，歐盟金融監管官員表示，隨着銀行及金融市場更依賴 AI，純 AI 公司日後很可能符合《數碼營運韌性法》（DORA）的關鍵第三方供應商指定準則，接受歐盟金融監管機構直接監督。現時官方 19 間指定供應商名單包括 AWS、Google Cloud、Microsoft、IBM 等，但未包括 OpenAI、Anthropic 等純 AI 公司；監管方亦未公布時間表，因此這不是新法例、不是已作出的指定，也不代表 AI 公司已受直接監督。DORA 的正式框架會按供應商的系統重要性、支援關鍵職能程度及可替代性評估，並容許未被列入名單的供應商付費申請加入。官員把焦點放在集中度、停機及網絡攻擊可能同時衝擊多間金融機構的系統性風險。對有歐盟業務的香港銀行、金融科技及其供應商，短期最實際不是更換模型，而是盤點 AI／雲端依賴、事故應變、退出方案、補丁時限及合約審計權；香港本地監管要求並沒有因此即時改變。",
@@ -954,18 +976,6 @@
     "sourceLabel": "Reuters／芝加哥聯儲行",
     "sourceUrl": "https://www.reuters.com/business/feds-goolsbee-says-ai-surge-could-strain-us-capacity-overheat-economy-2026-11-19/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-us-ai-chip-china-license-disclosure",
-    "title": "美國眾議院披露近 87.9 萬枚 AI 晶片獲准售華，阿里、騰訊與百度在名單內",
-    "summary": "美國眾議院外交事務委員會公開商務部牌照資料，顯示 2025 年 12 月至 2026 年 5 月期間，NVIDIA 及 AMD 對華先進 AI 晶片申請中超過 87.9 萬枚獲批，包括阿里巴巴 7.5 萬枚、騰訊 15 萬枚及百度 4.3 萬枚。Reuters 指申請總量超過 340 萬枚，但牌照獲批不等於晶片已實際付運；NVIDIA 亦稱其後已停止向中國付運 H200。對香港投資者及企業而言，這份披露會影響對內地雲端算力供應、合規風險及美國後續收緊政策的判斷，但不能把批准數量當成已交付庫存。",
-    "category": "AI 晶片與供應鏈",
-    "publishedAt": "2026-11-19T20:11:07Z",
-    "sourceLabel": "Reuters／美國眾議院外交事務委員會",
-    "sourceUrl": "https://www.reuters.com/world/license-information-ai-chips-sent-china-released-by-us-house-committee-2026-11-19/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
