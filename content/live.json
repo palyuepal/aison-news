@@ -1,8 +1,8 @@
 [
   {
     "id": "2026-12-03-google-gemini4-live-translate-live",
-    "title": "Google 推出 Gemini 4 Live／Live Translate：即時語音快逾 3 倍，翻譯覆蓋 70+ 語言",
-    "summary": "Google 12 月 3 日香港時間約 01:00 正式發布 Gemini 4 Live 與 Gemini 4 Live Translate，屬 Gemini 4 Audio 系列的重大實時語音更新。官方稱 Gemini 4 Live 相比 Gemini 3.8 Live 的首段音訊延遲降低逾 3 倍，加入可調 thinking level、即時視覺回應與供開發者使用的 proactive video；Gemini 4 Live Translate 則把翻譯啟動時間縮短接近一半，覆蓋 70 多種語言並加入自動回音抑制。消費者版正分批推送至 Gemini app、Search Live、Google Translate 及合資格的 Google Meet 用戶；開發者可在 Google AI Studio 與 Gemini Live API 預覽，2,000 多款預設聲線可用，而自訂聲線複製只限 Tier 3 API 專案。企業 Gemini for business API 仍標示 coming soon；智能眼鏡 12 月 10 日先在美國與韓國推出，未包括香港。Google 表示所有串流音訊都帶不可察覺的 SynthID 水印。香港用戶與開發者應把實際帳戶 rollout、支援語言／口音、API Tier、資料處理及價格逐項實測，不應把全球 rollout 解讀為所有功能已在香港同步開放。",
+    "title": "Google 推出 Gemini 4 Live／Live Translate：首段音訊快逾 3 倍，翻譯覆蓋 70+ 語言",
+    "summary": "Google 12 月 3 日香港時間 01:00 正式發布 Gemini 4 Live 與 Gemini 4 Live Translate，屬 Gemini 4 Audio 系列的重大實時語音更新。官方稱 Gemini 4 Live 相比 Gemini 3.8 Live 的首段音訊延遲降低逾 3 倍，加入可調 thinking level、即時視覺回應與供開發者使用的 proactive video；Gemini 4 Live Translate 則把翻譯啟動時間縮短接近一半，覆蓋 70 多種語言並加入自動回音抑制。消費者版正分批推送至 Gemini app、Search Live、Google Translate 及合資格的 Google Meet 用戶；開發者可在 Google AI Studio 與 Gemini Live API 預覽，2,000 多款預設聲線可用，而自訂聲線複製只限 Tier 3 API 專案。企業 Gemini for business API 仍標示 coming soon；智能眼鏡 12 月 10 日先在美國與韓國推出，未包括香港。Google 表示所有串流音訊都帶不可察覺的 SynthID 水印。香港用戶與開發者應把實際帳戶 rollout、支援語言／口音、API Tier、資料處理及價格逐項實測，不應把全球 rollout 解讀為所有功能已在香港同步開放。",
     "category": "AI 模型、即時語音、翻譯與開發者 API",
     "publishedAt": "2026-12-02T17:00:00Z",
     "sourceLabel": "Google／Google DeepMind",
