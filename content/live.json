@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-02-zai-glm54-api-live",
+    "title": "Z.ai GLM‑5.4 正式開放按量 API：1M context，輸入／輸出每百萬 token US$1.40／US$4.40",
+    "summary": "Z.ai 12 月 2 日香港時間 12:09 宣布，GLM‑5.4 已在 api.z.ai 及合作夥伴生態正式開放按量 API，屬 11 月 23 日模型先向 Coding Plan 上線、API 當時仍待安全評估之後的實質新進展。GLM‑5.4 是 Z.ai 首款採用 Loop Transformer 的旗艦模型，支援視覺、編程與 Agent 工作；官方文件列出 100 萬 token context，並提供 low／high／max thinking level。按量價格維持 GLM‑5.3 水平：每百萬 token 輸入 US$1.40、cached input US$0.26、輸出 US$4.40；Vercel AI Gateway 亦已提供模型。效能與速度數字主要來自廠商測試，現階段未有足夠獨立評測；官方亦提示模型在部分任務可能長時間思考。模型權重仍未公開，只稱會在完成安全強化後負責任地釋出，未公布日期。香港開發者可經 Z.ai 國際端點或合作夥伴測試，但官方未交代香港專屬區域、資料落地或 SLA；正式處理客戶資料前，應核對帳戶可用性、資料保留、跨境傳輸、延遲與供應商風險。",
+    "category": "AI 模型、開發者 API 與 Agent",
+    "publishedAt": "2026-12-02T04:09:00Z",
+    "sourceLabel": "Z.ai",
+    "sourceUrl": "https://z.ai/blog/glm-5.4?lang=en",
+    "references": [
+      {
+        "label": "Z.ai／ZCode｜GLM-5.4 FAQ",
+        "url": "https://zcode.z.ai/en/docs/qa"
+      },
+      {
+        "label": "Z.ai／ZCode｜Connect models",
+        "url": "https://zcode.z.ai/en/docs/configuration"
+      },
+      {
+        "label": "Vercel AI Gateway｜GLM 5.4 now available",
+        "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway"
+      },
+      {
+        "label": "ORIENS｜GLM-5.4 API availability and pricing timestamp",
+        "url": "https://ai-oriens.com/en/news/glm-5-4-api/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-02-openai-gpt6-cyber-bedrock-live",
     "title": "OpenAI GPT‑6 Cyber 正式上 Amazon Bedrock：只限核准防守團隊，GPT‑6.2 Cyber 尚未推出",
     "summary": "OpenAI 與 AWS 12 月 1 日在 re:Invent 確認，合資格客戶現可透過 Daybreak Red 在 Amazon Bedrock 使用 GPT‑6 Cyber，並可透過 Daybreak Blue 使用 GPT‑6 Sol 與 GPT‑6 Luna，處理漏洞發現、程式碼安全審查、惡意程式分析、漏洞可利用性驗證與修補測試。AWS 模型卡列明 GPT‑6 Cyber 是 GPT‑6 Astra 的網絡安全專用版本，context window 為 105 萬 token；官方稱 ExploitGym 得分 48.5%，較 GPT‑5.6 Cyber 的 32.1% 高 51%，但這是廠商評測，未等同所有真實環境表現。存取並非一般公開 API：企業須先加入 OpenAI Trusted Access／Daybreak 並由 AWS 帳戶團隊批准；Private Safety Processing 現處 preview，可把自動安全審查所保留的輸入及輸出放在客戶自己的 S3、以自有 KMS key 加密。OpenAI 另提供總額最高 US$2,500 萬的 AWS credits，合資格必要服務機構每間最高 US$50,000，有效至 2027 年 3 月 31 日。香港 ap-east-1 未列入支援來源區域，團隊或要由新加坡、台北等支援 Global inference 的區域呼叫，須先評估資料地域、延遲、授權與攻防測試管治。OpenAI 同時預告 GPT‑6.2 Cyber 將稍後加入 Bedrock，但目前仍未推出，不可與已上線的 GPT‑6 Cyber 混為一談。",
@@ -925,18 +955,6 @@
     "publishedAt": "2026-11-19T19:34:28Z",
     "sourceLabel": "Reuters／美國眾議員 Chellie Pingree",
     "sourceUrl": "https://www.reuters.com/legal/government/democratic-lawmakers-probe-doj-filing-openai-copyright-case-2026-11-19/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-alibaba-cloud-september-quarter",
-    "title": "阿里巴巴公布 AI Cloud and Compute 收入按年升 53%，新美國晶片規則或影響海外擴張",
-    "summary": "阿里巴巴 11 月 19 日公布截至 9 月 30 日季度業績，AI Cloud and Compute Services 收入約人民幣 609.73 億元，按年升 53%；集團表示多個行業增加 AI 與雲端採用。AP 同日報道指阿里巴巴警告，美國針對先進晶片遙距使用的新限制可能影響部分全球數據中心擴張計劃。53% 是公司正式財報中的分類收入增幅，並非純模型 API 收入增長；出口規則對個別項目造成的實際影響尚待披露。香港企業要把雲服務擴張能力、可用區及跨境算力合規分開評估。",
-    "category": "AI 雲端與商業",
-    "publishedAt": "2026-11-19T15:40:54Z",
-    "sourceLabel": "Alibaba Group 財報／AP",
-    "sourceUrl": "https://home.alibabagroup.com/en-US/document-2060213191907999744",
     "level": "update",
     "verified": true,
     "active": false
