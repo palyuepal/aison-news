@@ -81,7 +81,7 @@
         '<div class="cc-cards">' + rest.map((n, i) => {
           const s = Number(n.aisonScore) || Math.max(3, 11 - (Number(n.rank) || 10));
           return '<a class="cc-card" href="' + url(n) + '">' + cardMedia(n, i + 2) +
-            '<div class="cc-card-body"><div class="cc-card-overline"><span class="cc-cat">' + esc(n.category || 'AI NEWS') + '</span><span class="cc-score-chip">AIson Score ' + s.toFixed(1) + '</span><span class="cc-sbar"><span style="width:' + (s * 10).toFixed(0) + '%"></span></span></div>' +
+            '<div class="cc-card-body"><div class="cc-card-overline"><span class="cc-cat">' + esc(n.category || 'AI NEWS') + '</span><span class="cc-score-text">AIson Score <b>' + s.toFixed(1) + '</b></span></div>' +
             '<h3>' + esc(n.title) + '</h3><p>' + esc(brief(n.quickTake || n.excerpt || n.summary, 108)) + '</p>' +
             '<div class="cc-card-meta">' + (n.verified ? '<span class="cc-verified">✓ 已核實</span>' : '') + '<time class="cc-card-date">' + esc(fmt(n.date)) + '</time></div></div></a>';
         }).join('') + '</div>' +
