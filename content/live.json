@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-02-amazon-ergo-trainium3sr-live",
+    "title": "Amazon 推出 Ergo 1.0 開放權重模型與 Trainium3SR：Bedrock 每百萬輸入 token US$1",
+    "summary": "Amazon 12 月 1 日在 re:Invent 正式推出 Ergo 1.0 開放權重模型，主攻長時間軟件工程與 Agent 工作；模型採用 1.1 萬億總參數、每個 token 啟用 550 億參數的 MoE 架構，1M context、最高 128K 輸出，權重可下載自架。AWS 文件列明 Bedrock Global cross-region 定價為每百萬輸入／輸出 token US$1／US$3，並支援 Codex CLI、OpenCode、Kiro 及經 LiteLLM 接駁的 Claude Code；官方稱標準 Bedrock 速度逾每秒 400 個輸出 token。Amazon 同時公布 Trainium3SR 推理系統，把 Trainium3 與 SRAM 晶片結合，現處 limited preview；廠商稱配合 Ergo Turbo 可達每秒 2,200 個輸出 token，但未有獨立測試，容量會在未來數月擴充。對香港團隊而言，ap-east-1 香港區域目前不支援 Ergo，須由新加坡、台北等支援 Global cross-region 的區域呼叫，資料地域、延遲及合規要先評估；開放權重授權容許商用與修改，但模型即服務業務如連續 12 個月總收入超過 US$2,000 萬，須先與 Amazon 另簽書面協議。",
+    "category": "AI 開放模型、Agent 與推理晶片",
+    "publishedAt": "2026-12-01T17:48:35Z",
+    "sourceLabel": "AWS／Amazon／Reuters",
+    "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+    "references": [
+      {
+        "label": "Amazon｜Trainium3SR、Trainium4、Graviton5 與 Nitro v7",
+        "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+      },
+      {
+        "label": "AWS｜Amazon Ergo Open-Weights License",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html"
+      },
+      {
+        "label": "AWS｜Use Amazon Ergo-1.0 with coding tools",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-coding-tools.html"
+      },
+      {
+        "label": "Reuters｜Amazon unveils new open-weight AI model, faster chip",
+        "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-01-nvidia-cerebras-disaggregated-inference-live",
     "title": "NVIDIA 與 Cerebras 合作分拆 AI 推理：GB300 處理 Prompt、CS-3 負責高速生成",
     "summary": "NVIDIA 與 Cerebras 12 月 1 日宣布多年策略合作，把 NVIDIA GB300 NVL72、Dynamo 推理軟件與 Cerebras CS-3 Wafer Scale Engine 組成分離式推理架構：NVIDIA GPU 負責 prompt processing／prefill，Cerebras 系統負責 token generation／decode，Dynamo 則協調快取路由、分層及排程。Cerebras Cloud 正在部署首個參考設計，官方稱今年內提供服務，客戶數據中心部署亦已開始；2027 年路線圖計劃延伸至 Vera Rubin NVL72、Cerebras CS-4／CS-5，並研究 NVLink Fusion、MGX 及 attention–FFN 分拆。兩家公司未公布價格、香港區域、獨立效能測試或具名客戶，因此「更低延遲、每瓦更高吞吐」現階段主要屬廠商主張。對香港開發者及企業而言，呢種混合加速器架構可能令長 context、編程及研究 Agent 的推理更快，但實際採用要先核對資料地域、API 可用性、跨系統故障處理、成本及出口合規。",
@@ -889,18 +919,6 @@
     "publishedAt": "2026-11-16T18:45:00Z",
     "sourceLabel": "Reuters／加州總檢察長",
     "sourceUrl": "https://www.reuters.com/business/california-sues-openai-over-ai-models-cyberattacks-hugging-face-other-companies-2026-11-16/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-16-google-gtig-autonomous-exploit-agent",
-    "title": "Google 首次發現攻擊者用 AI 全自動由修補程式製作並執行漏洞攻擊",
-    "summary": "Google Threat Intelligence Group 表示，首次觀察到威脅行動者以 LLM 框架在沒有人類介入下，自動完成漏洞發現與利用。研究人員在一部暴露的測試伺服器發現名為 exploit_agent 的多代理框架，會持續比較熱門網頁軟件修補前後的程式碼、識別漏洞、撰寫並執行 exploit；伺服器亦載有受害者資料，以及偵察、暴力破解和安裝 webshell 等工具。Google 指這是由輔助式 AI 走向自主攻擊的重要門檻；香港企業應縮短高風險修補時間、監察異常掃描並限制開發與雲端憑證。",
-    "category": "AI 安全與網絡攻擊",
-    "publishedAt": "2026-11-16T14:00:00Z",
-    "sourceLabel": "Google Threat Intelligence Group／Mandiant",
-    "sourceUrl": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
     "level": "breaking",
     "verified": true,
     "active": false
