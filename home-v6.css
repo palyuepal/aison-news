@@ -1256,11 +1256,11 @@ html:not([data-theme="dark"]) .v6-watch-card h2{color:#14213a!important}
 .footer-social a:focus-visible{outline:3px solid #F2B705;outline-offset:3px}
 body[data-page="home"].v6-ready #today .newsroom-newsletter .newsletter-terms{margin:3px 0 14px;color:#c7d5e4;font-size:12px;line-height:1.5}
 
-/* Score chip pilot (2026-12-02, Impeccable audit §5): homepage #today ranking cards only.
-   Score moves from the card footer into the overline row as a navy/gold chip + 64px bar. */
+/* Score pilot v2 (2026-12-02): low-key editorial style — homepage #today ranking cards only.
+   Plain text in the overline row: gold-ink label + navy bold number. No pill, no progress bar
+   (v1 navy chip + bar was judged too app-like for a news site). */
 #newsGrid .home-rank-row .card-overline{flex-wrap:wrap}
-#newsGrid .home-rank-row .score-chip-wrap{display:inline-flex;align-items:center;gap:8px;margin-right:auto}
-#newsGrid .home-rank-row .aison-score-chip{display:inline-flex;align-items:center;background:#071A33;color:#F6C547;font-size:13px;font-weight:900;line-height:1.2;padding:5px 10px;border-radius:8px;white-space:nowrap;letter-spacing:normal}
-#newsGrid .home-rank-row .aison-score-bar{display:inline-block;width:64px;height:6px;background:#EADFC6;border-radius:99px;overflow:hidden;flex:none}
-#newsGrid .home-rank-row .aison-score-bar>span{display:block;height:100%;background:#F2A900;border-radius:99px}
-@media(max-width:620px){#newsGrid .home-rank-row .score-chip-wrap{flex-wrap:wrap}}
+#newsGrid .home-rank-row .aison-score-text{font-size:13px;font-weight:600;letter-spacing:.04em;color:#705008;white-space:nowrap;margin-right:auto}
+#newsGrid .home-rank-row .aison-score-text b{font-weight:900;color:#14273d;letter-spacing:0}
+html[data-theme="dark"] body[data-page="home"] #today #newsGrid .home-rank-row .home-rank-copy .aison-score-text{color:#c9a84c!important}
+html[data-theme="dark"] body[data-page="home"] #today #newsGrid .home-rank-row .home-rank-copy .aison-score-text b{color:#ffd45a!important}
