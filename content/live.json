@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-03-eu-ai-dora-supervision-live",
+    "title": "歐盟監管官員：AI 公司料日後納入 DORA 直接監督，現時未有公司獲指定",
+    "summary": "Reuters 12 月 3 日香港時間 01:11 報道，歐盟金融監管官員表示，隨着銀行及金融市場更依賴 AI，純 AI 公司日後很可能符合《數碼營運韌性法》（DORA）的關鍵第三方供應商指定準則，接受歐盟金融監管機構直接監督。現時官方 19 間指定供應商名單包括 AWS、Google Cloud、Microsoft、IBM 等，但未包括 OpenAI、Anthropic 等純 AI 公司；監管方亦未公布時間表，因此這不是新法例、不是已作出的指定，也不代表 AI 公司已受直接監督。DORA 的正式框架會按供應商的系統重要性、支援關鍵職能程度及可替代性評估，並容許未被列入名單的供應商付費申請加入。官員把焦點放在集中度、停機及網絡攻擊可能同時衝擊多間金融機構的系統性風險。對有歐盟業務的香港銀行、金融科技及其供應商，短期最實際不是更換模型，而是盤點 AI／雲端依賴、事故應變、退出方案、補丁時限及合約審計權；香港本地監管要求並沒有因此即時改變。",
+    "category": "AI 監管、金融科技與營運韌性",
+    "publishedAt": "2026-12-02T17:11:07Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/",
+    "references": [
+      {
+        "label": "EBA｜DORA 關鍵 ICT 第三方供應商指定公告",
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital"
+      },
+      {
+        "label": "ESMA｜DORA Oversight 官方框架與名單",
+        "url": "https://www.esma.europa.eu/dora-oversight"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-02-zai-glm54-api-live",
     "title": "Z.ai GLM‑5.4 正式開放按量 API：1M context，輸入／輸出每百萬 token US$1.40／US$4.40",
     "summary": "Z.ai 12 月 2 日香港時間 12:09 宣布，GLM‑5.4 已在 api.z.ai 及合作夥伴生態正式開放按量 API，屬 11 月 23 日模型先向 Coding Plan 上線、API 當時仍待安全評估之後的實質新進展。GLM‑5.4 是 Z.ai 首款採用 Loop Transformer 的旗艦模型，支援視覺、編程與 Agent 工作；官方文件列出 100 萬 token context，並提供 low／high／max thinking level。按量價格維持 GLM‑5.3 水平：每百萬 token 輸入 US$1.40、cached input US$0.26、輸出 US$4.40；Vercel AI Gateway 亦已提供模型。效能與速度數字主要來自廠商測試，現階段未有足夠獨立評測；官方亦提示模型在部分任務可能長時間思考。模型權重仍未公開，只稱會在完成安全強化後負責任地釋出，未公布日期。香港開發者可經 Z.ai 國際端點或合作夥伴測試，但官方未交代香港專屬區域、資料落地或 SLA；正式處理客戶資料前，應核對帳戶可用性、資料保留、跨境傳輸、延遲與供應商風險。",
@@ -944,18 +966,6 @@
     "sourceLabel": "Reuters／美國眾議院外交事務委員會",
     "sourceUrl": "https://www.reuters.com/world/license-information-ai-chips-sent-china-released-by-us-house-committee-2026-11-19/",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-us-lawmakers-doj-openai-copyright-probe",
-    "title": "美國 12 名眾議員追問司法部介入 OpenAI 版權案，要求交代有否外部機構影響",
-    "summary": "12 名美國民主黨眾議員去信司法部長 Todd Blanche，要求解釋司法部在《紐約時報》等媒體控告 OpenAI 及 Microsoft 的版權案中支持 OpenAI 前，為何沒有先諮詢美國版權局及專利商標局，並要求披露有否外部公司或組織影響該文件。議員要求司法部在 11 月 30 日前回覆。這是國會查詢，不是法院裁決，也未改變現行版權規則；但案件日後對 AI 訓練是否屬合理使用的判斷，會直接影響香港內容創作者及出版商的授權、報酬與風險管理。",
-    "category": "AI 政策與版權",
-    "publishedAt": "2026-11-19T19:34:28Z",
-    "sourceLabel": "Reuters／美國眾議員 Chellie Pingree",
-    "sourceUrl": "https://www.reuters.com/legal/government/democratic-lawmakers-probe-doj-filing-openai-copyright-case-2026-11-19/",
-    "level": "update",
     "verified": true,
     "active": false
   }
