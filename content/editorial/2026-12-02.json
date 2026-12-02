@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "dailyOneLiner": "今日 AI 主線由「模型有幾勁」轉向「規則同證據跟唔跟得上」：歐盟標示限期今日屆滿，AI 搵到嘅密碼突破要經獨立評估，而 Google 亦要把訓練同意與搜尋功能分拆。",
+  "top3Ids": [
+    "2026-12-02-eu-ai-act-article50-labelling",
+    "2026-12-02-anthropic-lattice-quantum-attack",
+    "2026-12-02-google-search-history-ai-training-optout"
+  ],
+  "threeThemes": [
+    {
+      "title": "AI 生成內容進入強制標示時代",
+      "summary": "歐盟《AI 法案》第 50 條的過渡期今日屆滿，舊有 AI 工具亦要為生成內容加上機器可讀標記，標示由自願承諾變成市場准入條件。",
+      "watch": "留意成員國會否公布首批執法或抽查，以及平台會否開始要求上載內容附帶 AI 標示。"
+    },
+    {
+      "title": "AI 科研進入「證明說了算」的時代",
+      "summary": "Anthropic 的格子密碼突破與 DeepMind 的量子演算法改進，同樣以 Lean 形式化證明為證據，AI 發現的速度首次配上機器驗證的嚴謹性。",
+      "watch": "留意獨立密碼學家對 Anthropic 四篇論文的深入審閱，以及形式化驗證會否擴展至更多科研領域。"
+    },
+    {
+      "title": "平台數據政策走向分拆式同意",
+      "summary": "Google 把 AI 訓練同意與搜尋紀錄分拆，Apple 則以授權合作為 Siri AI 引入新聞報道；兩者都顯示，用戶數據與內容授權正成為 AI 競爭的新戰線。",
+      "watch": "留意 Google 新設定的預設狀態與推出時間，以及其他平台會否跟隨分拆訓練同意。"
+    }
+  ],
+  "biggestChange": "AI 的合規與可信度正式由口號變成硬性要求：歐盟標示限期今日生效，密碼突破要經獨立評估，訓練數據要逐項取得同意。",
+  "watchTomorrow": "最值得留意歐盟標示限期後的第一批執法訊號、Anthropic 格子密碼論文的獨立審閱進展，以及 NVIDIA 與 Cerebras 分拆式推理方案的實際推出時間。",
+  "source": "manual-recovery"
+}
