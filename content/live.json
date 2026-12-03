@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-03-openai-spacex-grok-build-deal-live",
+    "title": "OpenAI 與 SpaceX 達成新協議：GPT‑6.2 Astra／Sol 留喺 Grok Build，撤回停供計劃",
+    "summary": "Reuters 12 月 3 日香港時間 08:04 報道，OpenAI 與 SpaceX 已達成新協議，OpenAI 模型會繼續在 Grok Build（前身 Cursor）提供，並把 Astra 模型開放予更多開發者及企業。這項安排推翻 OpenAI 8 月提出、原定 11 月 12 日終止供應的計劃；OpenAI 當時以無法確信 SpaceX 會按其服務條款使用技術為理由。新協議加入更嚴格的模型及輸出用途保障，OpenAI 亦表示已改善自身安全措施；Grok Build 確認 GPT‑6 系列，包括 Astra 與 Sol 6.2，會在平台提供，但雙方沒有公開財務條款。Grok Build 官方說明顯示，第三方模型一般只向 Premium 或以上、Teams 及 Enterprise 方案提供，按供應商 API 定價收費，實際型號亦可能受地區限制。香港開發者與企業應在帳戶模型選單核實可用型號、方案、地區及費用，並重新檢查程式碼、提示、輸出及客戶資料的合約與保留政策；今次協議只代表模型供應延續，不等於 SpaceX 或 Grok Build 可不受限制使用 OpenAI 模型及輸出。",
+    "category": "AI 編程平台、模型供應與商業合作",
+    "publishedAt": "2026-12-03T00:04:19Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+    "references": [
+      {
+        "label": "OpenAI｜8 月公布擬終止 Cursor 模型供應的原決定",
+        "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+      },
+      {
+        "label": "Grok Build｜官方可用模型與方案說明",
+        "url": "https://grok.com/help/models-and-usage/available-models"
+      },
+      {
+        "label": "Grok Build｜產品頁",
+        "url": "https://grok.com/product/build"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-03-google-gemini4-live-translate-live",
     "title": "Google 推出 Gemini 4 Live／Live Translate：首段音訊快逾 3 倍，翻譯覆蓋 70+ 語言",
     "summary": "Google 12 月 3 日香港時間 01:00 正式發布 Gemini 4 Live 與 Gemini 4 Live Translate，屬 Gemini 4 Audio 系列的重大實時語音更新。官方稱 Gemini 4 Live 相比 Gemini 3.8 Live 的首段音訊延遲降低逾 3 倍，加入可調 thinking level、即時視覺回應與供開發者使用的 proactive video；Gemini 4 Live Translate 則把翻譯啟動時間縮短接近一半，覆蓋 70 多種語言並加入自動回音抑制。消費者版正分批推送至 Gemini app、Search Live、Google Translate 及合資格的 Google Meet 用戶；開發者可在 Google AI Studio 與 Gemini Live API 預覽，2,000 多款預設聲線可用，而自訂聲線複製只限 Tier 3 API 專案。企業 Gemini for business API 仍標示 coming soon；智能眼鏡 12 月 10 日先在美國與韓國推出，未包括香港。Google 表示所有串流音訊都帶不可察覺的 SynthID 水印。香港用戶與開發者應把實際帳戶 rollout、支援語言／口音、API Tier、資料處理及價格逐項實測，不應把全球 rollout 解讀為所有功能已在香港同步開放。",
@@ -964,18 +990,6 @@
     "sourceLabel": "Business Insider／Reuters／Nasdaq",
     "sourceUrl": "https://www.businessinsider.com/anthropic-ipo-ant-stock-market-nasdaq-2026-11",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-fed-goolsbee-ai-inflation",
-    "title": "美國芝加哥聯儲行總裁警告 AI 投資熱潮可能推高通脹，並非宣布新利率政策",
-    "summary": "芝加哥聯儲銀行總裁 Austan Goolsbee 11 月 19 日表示，AI 可能長遠提高生產力，但大型數據中心及相關建設帶來的當前投資與需求，亦可能令美國經濟產能受壓、通脹升溫；聯儲局需要兼顧這些短期影響。這是官員對經濟風險的公開評估，並非聯儲局已因 AI 改變利率或宣布新措施。香港雲端採購及投資者可留意電力、機房、融資成本與 AI 基建支出的連鎖風險，不應把官員評論直接當成已實施政策。",
-    "category": "AI 金融與風險",
-    "publishedAt": "2026-11-19T20:34:06Z",
-    "sourceLabel": "Reuters／芝加哥聯儲行",
-    "sourceUrl": "https://www.reuters.com/business/feds-goolsbee-says-ai-surge-could-strain-us-capacity-overheat-economy-2026-11-19/",
-    "level": "update",
     "verified": true,
     "active": false
   }
