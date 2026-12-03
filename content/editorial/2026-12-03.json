@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "dailyOneLiner": "今日 AI 真正轉折唔只係模型再快啲，而係主動代理、即時語音同企業治理一齊進入可用階段：AI 開始長駐工作、跨應用執行，同時逼企業重做權限、成本與資料邊界。",
+  "top3Ids": [
+    "2026-12-03-openai-dots-plus-worldwide",
+    "2026-12-03-google-gemini4-live-translate",
+    "2026-12-03-aws-anthropic-claude-onprem"
+  ],
+  "threeThemes": [
+    {
+      "title": "主動式代理走入大眾方案",
+      "summary": "OpenAI Dots 擴展至全球 Plus，AI 由等你提問變成持續跟進責任。",
+      "watch": "留意香港可用連接、企業定價與高風險行動的審批紀錄。"
+    },
+    {
+      "title": "即時語音進入自然對話門檻",
+      "summary": "Gemini 4 Live 把首段語音降至 0.39 秒，Live Translate 覆蓋 70+ 語言。",
+      "watch": "用真實粵語、噪音與跨語言流程驗證，而不是只看英文 benchmark。"
+    },
+    {
+      "title": "企業 AI 控制面成為新戰場",
+      "summary": "Claude 可進入受管自建機房，AWS 同時推出 agent 規則、模型路由與資料層新工具。",
+      "watch": "留意香港區域、正式價格、管理平面資料流與供應商鎖定。"
+    }
+  ],
+  "biggestChange": "AI 平台由提供一次性答案，升級為持續代理與即時互動層；企業採購焦點亦由模型分數轉向權限、資料駐留、每個完成任務成本與可審計性。",
+  "watchTomorrow": "最值得留意 Dots 在香港帳戶的實際功能邊界、Gemini 4 Live 的粵語與 Meet 推出節奏，以及 AWS re:Invent 各項 preview 公布正式地區、價格與一般可用時間。",
+  "source": "codex-automation"
+}
