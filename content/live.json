@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-03-google-gemini-tasks-free-190-live",
+    "title": "Google 將 Gemini Tasks 免費擴至 190 個國家及地區：香港個人帳戶毋須 AI 月費亦可用",
+    "summary": "Google Gemini 官方帳戶於 12 月 3 日香港時間 03:00 宣布，Gemini Tasks 免費使用範圍由原有 6 個市場擴至 190 個國家及地區；Google 最新產品頁列明香港所在的支援範圍並未被排除。Tasks 可在背景處理多步工作及持續排程，例如整理電郵、監察機票／酒店價格、研究資料並產生 PDF、文件、試算表或簡報；亦可使用 Gmail、Calendar、Drive、Docs、Sheets、Slides、YouTube、Maps 及部分第三方應用。現階段只供年滿 18 歲、使用個人 Google 帳戶並開啟 Gemini Apps Activity 的用戶，工作或學校帳戶暫不支援；可在 Gemini 流動版、Mac app 及網頁版使用，同時最多運行 15 個 Tasks。Google 明確提醒不要直接在任務對話輸入登入或付款資料，敏感排程仍需人工監察，離線期間執行的任務亦可能無法及時停止。香港用戶應先在低風險工作試用，並逐項核對帳戶 rollout、Connected Apps 權限及實際用量上限；Google Pay 結帳、代打電話等美國先行功能不應視為已在香港開放。",
+    "category": "AI Agent、消費者平台與方案可用性",
+    "publishedAt": "2026-12-02T19:00:00Z",
+    "sourceLabel": "Google Gemini",
+    "sourceUrl": "https://gemini.google/overview/productivity/",
+    "references": [
+      {
+        "label": "Google Gemini 官方公告（X，2026-12-02 14:00 ET）",
+        "url": "https://x.com/GeminiApp/status/2128202754875441383"
+      },
+      {
+        "label": "Google Gemini Help｜Manage your tasks & workflows",
+        "url": "https://support.google.com/gemini/answer/17094507"
+      },
+      {
+        "label": "Google Gemini｜支援國家及地區（包括香港）",
+        "url": "https://support.google.com/gemini/answer/13575153"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-03-ai-firms-pqc-migration-live",
     "title": "Anthropic、OpenAI 等八大科技公司聯署：加速轉用抗量子加密，美方稱未有即時廣泛威脅",
     "summary": "Reuters 12 月 3 日香港時間 12:07 報道，Anthropic、Amazon、Apple、Cloudflare、Google、Microsoft、OpenAI 與 Oracle 發表聯合聲明，支持美國政府指引，促請機構盡快轉用 NIST 後量子密碼學（PQC）標準。美國白宮、國家網絡總監辦公室、NSA 與 CISA 的官方聲明指出，前沿 AI 公司近期披露的研究確實影響部分現行加密技術的安全評估，但目前不構成即時及廣泛威脅；重點是加快基建升級，而不是把所有現有加密視為已失效。NIST IR 8547 已識別量子脆弱標準及相應遷移方向。香港企業、網站營運者與開發團隊現階段應盤點 TLS 憑證、PKI、程式碼簽署、備份、長期保存資料及雲端供應商的 PQC 路線圖，優先處理需多年保密或更新週期長的系統；今次屬美國政策與業界立場更新，並沒有即時改變香港法規，亦不代表要未經測試便全面更換演算法。",
@@ -991,18 +1017,6 @@
     "publishedAt": "2026-11-20T09:02:00Z",
     "sourceLabel": "Signal／Reuters",
     "sourceUrl": "https://signal.org/blog/protecting-your-privacy/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-openai-gpt-live-1-1-api",
-    "title": "OpenAI GPT‑Live‑1.1 API 上線，靜默待機費低至每分鐘 0.02 美元",
-    "summary": "OpenAI 11 月 20 日正式把 GPT‑Live‑1.1 開放予 API 開發者，模型可在說話時繼續聆聽，並改善多語言發音、口音一致性、字母與數字辨識及指令跟從；開發者亦可把複雜推理或工具工作交予自選後端模型。新 Standby 設定可在靜默 5 至 60 秒後暫停推理但保持 WebRTC 通話，收費為每分鐘 0.02 美元，低於 active 的 0.05 美元；後端模型與工具用量另行計費。這不是香港專屬 rollout，也不代表粵語表現已獲獨立驗證；本地客服、預約及語音 Agent 團隊應以真實口音、噪音、同意與錄音流程測試總成本。",
-    "category": "AI 語音與 API",
-    "publishedAt": "2026-11-20T04:12:00Z",
-    "sourceLabel": "OpenAI",
-    "sourceUrl": "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537",
     "level": "breaking",
     "verified": true,
     "active": false
