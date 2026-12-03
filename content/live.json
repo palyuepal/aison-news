@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-03-ai-firms-pqc-migration-live",
+    "title": "Anthropic、OpenAI 等八大科技公司聯署：加速轉用抗量子加密，美方稱未有即時廣泛威脅",
+    "summary": "Reuters 12 月 3 日香港時間 12:07 報道，Anthropic、Amazon、Apple、Cloudflare、Google、Microsoft、OpenAI 與 Oracle 發表聯合聲明，支持美國政府指引，促請機構盡快轉用 NIST 後量子密碼學（PQC）標準。美國白宮、國家網絡總監辦公室、NSA 與 CISA 的官方聲明指出，前沿 AI 公司近期披露的研究確實影響部分現行加密技術的安全評估，但目前不構成即時及廣泛威脅；重點是加快基建升級，而不是把所有現有加密視為已失效。NIST IR 8547 已識別量子脆弱標準及相應遷移方向。香港企業、網站營運者與開發團隊現階段應盤點 TLS 憑證、PKI、程式碼簽署、備份、長期保存資料及雲端供應商的 PQC 路線圖，優先處理需多年保密或更新週期長的系統；今次屬美國政策與業界立場更新，並沒有即時改變香港法規，亦不代表要未經測試便全面更換演算法。",
+    "category": "AI 網絡安全、抗量子加密與平台政策",
+    "publishedAt": "2026-12-03T04:07:47Z",
+    "sourceLabel": "Reuters／白宮／NSA",
+    "sourceUrl": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
+    "references": [
+      {
+        "label": "White House｜Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/"
+      },
+      {
+        "label": "NSA／ONCD／CISA｜加密與網絡安全能力聯合聲明",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+      },
+      {
+        "label": "NIST｜Transition to Post-Quantum Cryptography Standards（IR 8547）",
+        "url": "https://www.nist.gov/publications/transition-post-quantum-cryptography-standards"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-03-openai-spacex-grok-build-deal-live",
     "title": "OpenAI 與 SpaceX 達成新協議：GPT‑6.2 Astra／Sol 留喺 Grok Build，撤回停供計劃",
     "summary": "Reuters 12 月 3 日香港時間 08:04 報道，OpenAI 與 SpaceX 已達成新協議，OpenAI 模型會繼續在 Grok Build（前身 Cursor）提供，並把 Astra 模型開放予更多開發者及企業。這項安排推翻 OpenAI 8 月提出、原定 11 月 12 日終止供應的計劃；OpenAI 當時以無法確信 SpaceX 會按其服務條款使用技術為理由。新協議加入更嚴格的模型及輸出用途保障，OpenAI 亦表示已改善自身安全措施；Grok Build 確認 GPT‑6 系列，包括 Astra 與 Sol 6.2，會在平台提供，但雙方沒有公開財務條款。Grok Build 官方說明顯示，第三方模型一般只向 Premium 或以上、Teams 及 Enterprise 方案提供，按供應商 API 定價收費，實際型號亦可能受地區限制。香港開發者與企業應在帳戶模型選單核實可用型號、方案、地區及費用，並重新檢查程式碼、提示、輸出及客戶資料的合約與保留政策；今次協議只代表模型供應延續，不等於 SpaceX 或 Grok Build 可不受限制使用 OpenAI 模型及輸出。",
@@ -977,18 +1003,6 @@
     "publishedAt": "2026-11-20T04:12:00Z",
     "sourceLabel": "OpenAI",
     "sourceUrl": "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-anthropic-ipo-first-day-close",
-    "title": "Anthropic Nasdaq 首日收報 97.17 美元，較 83 美元招股價升約 17%，盤中升幅明顯收窄",
-    "summary": "Anthropic 的 ANT 股份 11 月 19 日正式在 Nasdaq 開始交易，開市報 111.50 美元，較 83 美元 IPO 定價高約 34%；其後一度見 115 美元，但收市回落至 97.17 美元，仍較發售價高約 17%。這是 11 月 20 日 DAILY 所報『定價及預期掛牌』之後的實際交易新進展，並非再把招股公告當新消息。美股整體同日下跌，首日股價波動不足以證明長期商業價值。對香港投資者而言，需把招股價、開市價與收市價分開，不宜以首日短線升幅推斷 Claude 產品或 API 的未來定價。",
-    "category": "AI 商業與資本市場",
-    "publishedAt": "2026-11-19T21:09:55Z",
-    "sourceLabel": "Business Insider／Reuters／Nasdaq",
-    "sourceUrl": "https://www.businessinsider.com/anthropic-ipo-ant-stock-market-nasdaq-2026-11",
     "level": "breaking",
     "verified": true,
     "active": false
