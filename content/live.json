@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-04-meta-unlabelled-ai-content-recommendations-live",
+    "title": "Meta 收緊 AI 內容標示：未披露的逼真 AI 圖像、影片或聲音可被 Instagram／Facebook 停止推薦",
+    "summary": "Meta 於 12 月 3 日香港時間 00:00 更新 AI 生成內容政策並開始執行：Instagram 與 Facebook 上未有披露的逼真 AI 圖像、影片或聲音，一旦被系統判定需要「AI info」標籤，可失去推薦資格；在部分情況下，持續發布這類內容的整個帳戶亦可能不再獲推薦。Meta 表示受影響創作者會收到觸及受限通知，可補回 AI 披露以恢復推薦資格，或在認為系統誤判時要求覆核；內容並非單純因使用 AI 就被刪除，但如同時違反其他平台政策，仍可被移除。這項變動直接影響香港品牌、商戶與內容創作者的自然觸及：凡 AI 生成到足以被合理誤認為真人、真實事件或真實錄音的素材，應在發布前主動標示並保留原始檔、生成紀錄及人工修改證據；只有輕微 AI 修圖或明顯卡通化內容是否需要標示，仍應以帳戶內實際提示及 Meta 最新規則為準。Meta 承認偵測並不完美，因此被誤判時要使用覆核流程，不應靠刪文重發規避標籤。",
+    "category": "社交平台、AI 內容政策與創作者觸及",
+    "publishedAt": "2026-12-02T16:00:00Z",
+    "sourceLabel": "Meta",
+    "sourceUrl": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+    "references": [
+      {
+        "label": "Meta Transparency Center｜AI-generated content",
+        "url": "https://transparency.meta.com/features/explaining-ranking/ai-generated-content/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-03-google-gemini-tasks-free-190-live",
     "title": "Google 將 Gemini Tasks 免費擴至 190 個國家及地區：香港個人帳戶毋須 AI 月費亦可用",
     "summary": "Google Gemini 官方帳戶於 12 月 3 日香港時間 03:00 宣布，Gemini Tasks 免費使用範圍由原有 6 個市場擴至 190 個國家及地區；Google 最新產品頁列明香港所在的支援範圍並未被排除。Tasks 可在背景處理多步工作及持續排程，例如整理電郵、監察機票／酒店價格、研究資料並產生 PDF、文件、試算表或簡報；亦可使用 Gmail、Calendar、Drive、Docs、Sheets、Slides、YouTube、Maps 及部分第三方應用。現階段只供年滿 18 歲、使用個人 Google 帳戶並開啟 Gemini Apps Activity 的用戶，工作或學校帳戶暫不支援；可在 Gemini 流動版、Mac app 及網頁版使用，同時最多運行 15 個 Tasks。Google 明確提醒不要直接在任務對話輸入登入或付款資料，敏感排程仍需人工監察，離線期間執行的任務亦可能無法及時停止。香港用戶應先在低風險工作試用，並逐項核對帳戶 rollout、Connected Apps 權限及實際用量上限；Google Pay 結帳、代打電話等美國先行功能不應視為已在香港開放。",
@@ -1006,18 +1024,6 @@
     "sourceLabel": "Reuters／歐洲央行",
     "sourceUrl": "https://www.reuters.com/legal/government/ecbs-lagarde-cyber-threat-boosted-by-ai-is-my-top-worry-2026-11-20/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-signal-blocks-os-ai-agent-screen-capture",
-    "title": "Signal 阻止 Siri／Gemini 等 AI Agent 擷取私訊畫面，macOS 保護仍有限",
-    "summary": "Signal 正式宣布在 iOS 27 阻止 App 截圖並加入「Block Siri AI」，Android 則會在偵測到 AI 助手嘗試讀取畫面時自動開啟 Screen Security，避免 OS 級 AI Agent 把加密訊息帶離 Signal 的受保護環境。用戶可關閉設定，但會重新暴露畫面內容；Signal 同時承認措施不完整，無法阻止所有檔案系統存取，也未能在 macOS 可靠封鎖截圖，建議 macOS 27 用戶把 Signal 加入 Siri 的 Excluded Apps。這不代表 Signal 端到端加密已被破解，而是 AI Agent 可利用作業系統權限繞過應用層私隱邊界；香港用戶及處理客戶資料的商戶應重新檢查 AI 助手的螢幕、輔助使用與通知權限。",
-    "category": "AI 私隱與平台安全",
-    "publishedAt": "2026-11-20T09:02:00Z",
-    "sourceLabel": "Signal／Reuters",
-    "sourceUrl": "https://signal.org/blog/protecting-your-privacy/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
