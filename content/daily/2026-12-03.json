@@ -1,0 +1,510 @@
+[
+  {
+    "id": "2026-12-03-openai-dots-plus-worldwide",
+    "rank": 1,
+    "featured": true,
+    "title": "OpenAI 將 Dots 推至全球 ChatGPT Plus：主動式助手開始由「等你問」變成「持續替你跟進」",
+    "excerpt": "Dots 今日擴展至全球 Plus、Pro、Business 及 Enterprise，用戶可交代持續責任，讓助手跨電郵、日曆、網站與工作工具主動追蹤並在關鍵行動前要求確認。",
+    "category": "AI Agent",
+    "readTime": "7 分鐘",
+    "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "sourceLabel": "OpenAI",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "OpenAI｜Bringing dots to more people in ChatGPT",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      }
+    ],
+    "quickTake": "OpenAI 於 12 月 2 日把 Dots 擴展至全球 ChatGPT Plus，並覆蓋 Pro、Business 及 Enterprise。Dots 可以持續監察任務、跨已連接的應用與網站執行工作，重要行動仍要由用戶確認；Wallet 結帳目前只限美國 Plus／Pro。",
+    "summary": "ChatGPT 的核心互動正式由單次對話走向長期委派。Dots 已在全球 Plus、Pro、Business Standard、Business Premium 提供，Enterprise 預設開啟；它可跟進電郵、日曆、Slack／Teams、網站及已連接插件，主動發現變化並繼續工作。",
+    "whatHappened": "OpenAI 宣布 Dots 全球擴展。用戶可以交代一項持續責任，例如每日整理待決事項、追蹤銷售線索、監察帳單或檢查產品價格，Dot 會在背景工作並回報進度。新版亦改善登入網站與檢視正在處理的工作；可連接 Google、Microsoft 或 iCloud 的電郵與日曆，以及 Google Drive。重要動作例如寄信、付款或高風險操作仍設確認步驟。",
+    "reportingContext": "已確認的是方案覆蓋、功能範圍與地區限制。ChatGPT Wallet 只在美國向 Plus／Pro 提供，短訊、iMessage／RCS 等部分入口亦視乎方案與資格；Enterprise 可免費試用至 2027 年 1 月 13 日，其後是否收費與收費方式要留意。香港屬全球 Plus 覆蓋，但實際可用的網站、插件及第三方服務仍受各供應商地區政策影響。",
+    "deepDive": "Dots 的改變不只是加一個排程器，而是把對話、記憶、工具使用與背景執行放在同一個代理層。它會根據你允許的資料來源找出需要處理的事項，並在多個工作階段之間保持責任清單。對企業而言，這意味 AI 由「員工每次打開先使用」變成「持續存在的工作隊友」；價值會由回答質素轉向交付可靠性、權限治理與可追蹤性。OpenAI 同時推出 Dots Privacy Center，讓用戶管理可存取及可執行的範圍，但企業仍要自行設定最小權限、資料保留及人工覆核。",
+    "whyImportant": "主動式代理一旦進入 Plus 大眾方案，企業採用門檻會大幅下降。競爭重點將由模型回答，轉向誰可以安全地跨應用完成長期任務，亦會令 SaaS 工具面對被代理直接操作的新入口。",
+    "hkImpact": [
+      "香港中小企可先以低風險流程試用，例如每日銷售跟進清單、會議前摘要或供應商價格監察，避免一開始就授權付款或對外發送。",
+      "創作者可把選題追蹤、合作邀請與發布清單交由 Dot 持續整理，但上載客戶資料前要先確認保密條款與資料地區要求。",
+      "企業 IT 應為電郵、Drive、Slack／Teams 連接設定最小權限、審批與撤銷流程；「可以做」不等於「應該自動做」。"
+    ],
+    "whatToWatch": "留意香港帳戶實際可連接的插件與網站、Enterprise 在 2027 年 1 月 14 日後的定價，以及 Dots 對外發送、登入與付款等高風險行動的審批紀錄是否足以應付企業稽核。",
+    "take": "AIson 分析：Dots 最值得留意的不是「更主動」，而是它把 AI 變成一個長駐工作層。香港團隊應由可回復、可核對的任務開始，先建立權限與覆核習慣，再逐步放大自動化。",
+    "actionVerdict": "try-now",
+    "actionReason": "Plus 已在香港可用；可即日用一項低風險、可覆核的持續任務做小規模測試。",
+    "aisonScore": 9.4,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 5,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Dots",
+      "AI Agent",
+      "自動化"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-03-google-gemini4-live-translate",
+    "rank": 2,
+    "featured": true,
+    "title": "Google 推 Gemini 4 Live／Live Translate：首段語音快逾 3 倍、70+ 語言即時翻譯近乎減半等待",
+    "excerpt": "Gemini 4 Live 已進入 Gemini app、Search、AI Studio 與 Live API；Live Translate 同步進入 Translate 與 Meet，並加入 2,000 多把預設聲線及主動影片理解。",
+    "category": "AI 模型與平台",
+    "readTime": "7 分鐘",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "sourceLabel": "Google",
+    "sourceType": "官方模型公告",
+    "references": [
+      {
+        "label": "Google｜Gemini 4 Live and Live Translate",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    ],
+    "quickTake": "Gemini 4 Live 把首段語音延遲降至 0.39 秒，較 Gemini 3.8 Live 快逾 3 倍；Live Translate 支援 70+ 語言，開始翻譯時間由逾 3 秒降至 2 秒內。企業 API 版本仍標示 coming soon。",
+    "summary": "Google 於 12 月 2 日推出兩個即時音訊模型，重點是速度、推理與翻譯同步改善。Gemini 4 Live 支援可調思考層級、即時視覺回應及主動影片；Live Translate 進入 Translate 與 Meet，所有模型音訊都帶 SynthID。",
+    "whatHappened": "Gemini 4 Live 已在 Gemini app、Antigravity、Google AI Studio 與 Gemini Live API 推出，Search Live 會在未來數周全球推送。Gemini 4 Live Translate 正在 Android／iOS Google Translate 全球推出，合資格 Google AI 或 Workspace 用戶亦可在 Meet 使用。開發者可使用 2,000 多把預設聲線；自訂聲線複製只向 Gemini API Tier 3 項目提供，並要求語音同意驗證。",
+    "reportingContext": "Google 公布的速度與 benchmark 是公司測試結果，部分競爭者分數引用各自公告，仍需留意真實網絡、口音及語言配對下的表現。眼鏡產品 12 月 10 日只先在美國與韓國上市，不代表香港硬件同步供應；Gemini for business 的 API 仍未正式上線。",
+    "deepDive": "Gemini 4 Live 把首段回應由一秒以上降至 0.39 秒，並讓開發者為簡單問題使用低思考、複雜多步工具調用提高思考層級。Google 報稱 Tau Voice v2 由 65.1% 升至 79.6%。Live Translate 針對串流翻譯的三個矛盾——準確、自然與低延遲——加入回聲抑制，減少喇叭輸出被重新收音翻譯。主動影片則讓模型在畫面有變化時自行提示，用於無障礙或即時操作指導；但「何時開口」本身是安全與體驗問題，需要避免過度打擾。",
+    "whyImportant": "即時語音由示範走向產品層：客服、銷售、會議與跨語言內容可以用同一 API 建構。速度一旦接近自然對話，語音代理的可用性會大幅提升，競爭亦會由文字模型延伸到電話、Meet、眼鏡與無障礙服務。",
+    "hkImpact": [
+      "香港跨境客服與旅遊零售可測試粵語、普通話、英文與其他語言的真實口音及噪音情境；官方「70+ 語言」不等於每個配對同樣準確。",
+      "創作者與品牌可用預設聲線做即時直播或互動內容，但自訂品牌聲線只限 Tier 3，亦要取得清楚語音授權。",
+      "使用 Google Meet 的跨國團隊可留意翻譯功能資格與 Workspace 方案；企業 API 尚未正式上線，不應把「coming soon」寫成已可部署。"
+    ],
+    "whatToWatch": "留意香港帳戶在 Gemini app、Search Live、Translate 與 Meet 的實際推出節奏、API 價格與用量限制，以及 SynthID 偵測工具與自訂聲線同意機制是否足夠透明。",
+    "take": "AIson 分析：真正的轉折是語音延遲跌到接近日常對話，再加可調思考與工具調用。香港團隊應用真實粵語流程測試，不要只看英文 benchmark。",
+    "actionVerdict": "try-now",
+    "actionReason": "消費者與開發者版本已開始推出，可用低風險會議、翻譯或客服原型即時試驗。",
+    "aisonScore": 9.2,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 5,
+      "creator": 5,
+      "developer": 5
+    },
+    "tags": [
+      "Google",
+      "Gemini 4",
+      "語音 AI",
+      "即時翻譯",
+      "Live API"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-03-aws-anthropic-claude-onprem",
+    "rank": 3,
+    "featured": true,
+    "title": "Claude 首次可透過 AWS AI Factories 留喺企業自建機房：高敏感 AI 工作負載唔一定上公有雲",
+    "excerpt": "AWS 與 Anthropic 擴大合作，讓企業在自家數據中心透過 Bedrock 運行 Claude，並推出 Claude Managed Agents for Amazon Bedrock 預覽。",
+    "category": "企業 AI",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+    "sourceLabel": "Amazon／AWS",
+    "sourceType": "官方合作公告",
+    "references": [
+      {
+        "label": "Amazon｜AWS and Anthropic extend partnership",
+        "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+      }
+    ],
+    "quickTake": "Claude 首次可以經 AWS AI Factories 在客戶自家數據中心運行，資料與運算環境由企業控制；Claude Managed Agents for Bedrock 同步進入預覽。實際資格、硬件規模與地區供應仍要向 AWS 核實。",
+    "summary": "AWS 與 Anthropic 把 Claude 帶到企業自建機房，瞄準金融、能源、政府與其他不能把敏感資料完全移到公有雲的客戶。另一項 Managed Agents 預覽把 Anthropic 的 agent harness 與 Bedrock 的安全、監控及管治能力結合。",
+    "whatHappened": "AWS AI Factories 將 AWS 的運算、儲存、網絡、安全與 Bedrock 能力部署在客戶數據中心，今次首次加入 Claude。AWS 表示其環境符合 Anthropic 的安全要求。同期推出的 Claude Managed Agents for Amazon Bedrock 由 AWS 營運，讓企業建立代理而毋須自行維護完整執行層。",
+    "reportingContext": "已確認的是合作方向與預覽狀態；公告未提供統一定價、最低部署規模或香港可用日期。所謂 on-premises 仍然是 AWS AI Factories 管理架構，不等於下載 Claude 權重自行運行，亦不代表所有資料處理細節天然符合香港或跨境法規。",
+    "deepDive": "企業部署前要分清三層：模型在甚麼硬件運行、管理平面由誰控制、日誌與支援資料會否離開機房。AI Factories 解決的是把受管雲能力帶入客戶環境，但採購、容量、升級與事故處理仍依賴 AWS／Anthropic。Managed Agents 則把代理執行、工具調用和管治托管化，減少自建負擔，同時令供應商集中度更高。",
+    "whyImportant": "前沿模型由公有雲走入受管自建環境，令高敏感行業可以考慮更複雜的 AI 工作；亦顯示主權 AI 的競爭開始由「哪個模型」變成「哪個供應商能提供完整受控基礎設施」。",
+    "hkImpact": [
+      "銀行、保險、醫療與公共機構可把這類架構納入資料駐留評估，但要逐項核對管理平面、遙測、支援與備份資料流向。",
+      "大型企業可降低自建 agent runtime 的技術負擔，但供應商鎖定、容量與災難復原成本要在合約前計清。",
+      "香港中小企一般毋須追求自建機房版本，Bedrock 公有雲方案可能更實際；不要把「本地運行」當成自動合規。"
+    ],
+    "whatToWatch": "留意 AWS 公布的支援地區、硬件與最低合約規模、Claude 模型版本更新方式，以及香港金融機構會否公開採用或監管指引。",
+    "take": "AIson 分析：這是企業 AI 架構的實質變化，但只適合資料敏感、規模足夠的組織。最大問題不是模型能力，而是管理平面、審計與供應商依賴。",
+    "actionVerdict": "watch",
+    "actionReason": "合作已公布但價格、香港供應與最低規模未清楚，企業應先做架構與資料流評估。",
+    "aisonScore": 8.9,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "AWS",
+      "Anthropic",
+      "Claude",
+      "AI Factories",
+      "主權 AI"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-03-aws-athena-duckdb",
+    "rank": 4,
+    "featured": false,
+    "title": "AWS 將 DuckDB 帶入 Athena：大型資料查詢最高快 2 倍、成本最多低 50%",
+    "excerpt": "Athena powered by DuckDB 進入預覽，讓開發者由本機 DuckDB SQL 直接擴展到 S3 大型資料，東京區亦首批支援。",
+    "category": "數據與雲端",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+    "sourceLabel": "AWS",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "AWS｜Athena powered by DuckDB preview",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/"
+      }
+    ],
+    "quickTake": "Athena powered by DuckDB 進入預覽，AWS 報稱大型資料集查詢較 Athena v3 最多快 2 倍、成本最多低 50%。首批區域包括東京，未包括香港／新加坡。",
+    "summary": "AWS 把單機分析引擎 DuckDB 帶入無伺服器 Athena，並加入跨節點 DuckDB Scales、Arrow 串流與 Iceberg v3 支援，針對代理一次發出大量小查詢的工作模式。",
+    "whatHappened": "用戶可在 Athena 建立或切換 DuckDB workgroup，透過 SageMaker Unified Studio、CLI、SDK 與 JDBC／ODBC／ADBC 使用；開源 DuckDB extension 讓本機 SQL 在需要時直接放大至 Athena。預覽在維珍尼亞、俄亥俄、俄勒岡、愛爾蘭與東京提供。",
+    "reportingContext": "速度與成本數字是 AWS 的「最多」結果，實際表現取決於資料格式、查詢及區域。DuckDB Scales 仍在預覽，計劃 2027 年才開源。",
+    "deepDive": "AI agent 會為一個答案連續探索大量資料，查詢數與延遲比人手分析更敏感。Athena 選擇 DuckDB，是希望小型查詢用單機效率，大型工作再自動分散，避免所有工作一開始就付分散式系統成本。",
+    "whyImportant": "資料層成本會直接限制代理可做幾多輪自我檢查。更低的查詢成本與本機到雲端一致 SQL，可縮短原型到生產的距離。",
+    "hkImpact": [
+      "使用 AWS 東京區的香港數據團隊可試驗，但跨境資料、延遲與費用要按實際工作負載測試。",
+      "中小企可把大量探索式查詢由固定叢集轉向按需服務，但預覽功能不宜直接承擔關鍵生產流程。",
+      "開發者可重用本機 DuckDB SQL，減少重寫；要留意 Athena 權限與 S3 資料治理。"
+    ],
+    "whatToWatch": "留意一般可用時間、正式價格、更多亞太區域，以及 AWS 公開 benchmark 方法與 DuckDB Scales 開源進度。",
+    "take": "AIson 分析：對 agentic analytics，查詢成本係隱形瓶頸。香港團隊應以自己數據做 A/B 測試，而唔係直接套用「快 2 倍」宣傳數字。",
+    "actionVerdict": "watch",
+    "actionReason": "功能仍是預覽；適合測試，不宜未驗證就遷移關鍵分析。",
+    "aisonScore": 8.3,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 1,
+      "developer": 5
+    },
+    "tags": [
+      "AWS",
+      "Athena",
+      "DuckDB",
+      "數據分析",
+      "AI Agent"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "48 小時內"
+  },
+  {
+    "id": "2026-12-03-aws-greenlight-agent-guardrails",
+    "rank": 5,
+    "featured": false,
+    "title": "AWS Greenlight 用自動推理管住 AI Agent：每次行動前以確定性規則檢查",
+    "excerpt": "Greenlight 進入預覽，可由政策與 agent traces 草擬規則，在模型以外阻止越權行動；首批支援 Kiro、Claude Code 與 Codex。",
+    "category": "AI 安全與治理",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+    "sourceLabel": "AWS",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "AWS｜Greenlight preview",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+      }
+    ],
+    "quickTake": "AWS Greenlight 預覽把自然語言政策轉成可審核規則，並在 agent 行動執行前做外部確定性檢查。首批區域有悉尼但未有香港。",
+    "summary": "Greenlight 讓團隊由法規、流程與過往 agent traces 建立政策，找出規則矛盾與權限組合風險，再部署到 Bedrock AgentCore Gateway 或 Strands Box。",
+    "whatHappened": "AWS 表示 Greenlight 會先草擬規則供人審閱，再從 traces 建議漏寫的限制；批准後，檢查在 agent 之外執行，避免模型自己決定是否遵守。服務現為 Kiro power，以及 Claude Code、Codex plugin 預覽。",
+    "reportingContext": "自動推理可以證明規則內的行動符合條件，但不能證明規則本身完整或業務判斷正確。預覽區域包括澳洲悉尼、歐美多區，未列香港。",
+    "deepDive": "傳統 guardrail 多在輸入／輸出文字層過濾，Greenlight 針對工具行動：例如退款前是否完成身份與金額檢查。它把模型生成與政策判斷分離，降低 prompt injection 或模型誤判直接轉成行動的風險。",
+    "whyImportant": "AI agent 真正進入付款、客服與營運後，控制點必須在模型外。確定性行動政策有機會成為企業代理的基本安全層。",
+    "hkImpact": [
+      "金融及零售可用退款、資料查閱等流程做概念驗證，但規則要由合規與業務共同簽核。",
+      "開發者要保存政策版本、trace 與拒絕原因，方便事故調查。",
+      "香港未列首批區域，正式部署前要核對資料流與區域可用性。"
+    ],
+    "whatToWatch": "留意香港／新加坡區域、價格、規則語言可解釋性，以及實際誤阻與漏阻率。",
+    "take": "AIson 分析：Greenlight 最有價值之處係將「模型話安全」變成「外部規則放行」。但錯規則仍會穩定地做錯事，人手治理不可省。",
+    "actionVerdict": "watch",
+    "actionReason": "概念值得測試，但仍是預覽且香港未列首批區域。",
+    "aisonScore": 8.2,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "AWS",
+      "Greenlight",
+      "AI Agent",
+      "自動推理",
+      "治理"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "48 小時內"
+  },
+  {
+    "id": "2026-12-03-bedrock-gateway-smart-routing",
+    "rank": 6,
+    "featured": false,
+    "title": "Bedrock Gateway 統一管多模型兼自動慳成本：AWS 稱 smart routing 可低 40–50%",
+    "excerpt": "新 Gateway 可用身份、預算與日誌統一管理 Bedrock 及外部模型；smart routing 按任務難度選模型，現為 gated preview。",
+    "category": "AI 平台與成本",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+    "sourceLabel": "AWS",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "AWS｜Bedrock Gateway and smart routing",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+      }
+    ],
+    "quickTake": "Bedrock Gateway 可統一身份、模型權限、預算、fallback 與日誌；smart routing 由 AWS 自動按任務選模型。AWS 早期結果稱質素相若下成本低 40–50%，但只向部分客戶 gated preview。",
+    "summary": "企業可把 Okta、Entra ID 或 IAM 接到單一 Gateway，管理 Bedrock 與支援的外部模型，並為用戶或群組設每日、每周、每月美元上限。",
+    "whatHappened": "Gateway 會把每次請求連結至發送者，記錄模型與成本到 S3，並支援 CloudWatch、OpenTelemetry、CloudTrail。smart routing 可先以 shadow mode 觀察選擇與預計節省，再正式切換。",
+    "reportingContext": "40–50% 是 AWS 早期結果，不是保證；外部模型仍用客戶自己的憑證，提示是否離開 AWS 取決於路由目標。功能未全面開放，價格與支援模型仍會變。",
+    "deepDive": "多模型策略最大難題通常不是 API 呼叫，而是誰可用哪個模型、花幾多、失敗時轉去哪裡、紀錄放哪裡。Gateway 把這些控制集中；smart routing 則嘗試把每次任務的能力與成本配對，避免所有請求都用最貴模型。",
+    "whyImportant": "模型數量上升後，企業需要一個政策與成本控制平面。若路由可靠，模型選擇會由開發者硬編碼轉成平台能力。",
+    "hkImpact": [
+      "香港企業可先盤點模型用量與身份，否則上 Gateway 只會把混亂集中。",
+      "中小企要驗證路由會否影響粵語、繁中與特定行業任務質素。",
+      "開發者應用 shadow mode 比較真實流量，不要用平均成本數字代替自己的測試。"
+    ],
+    "whatToWatch": "留意正式支援的外部供應商、路由解釋、地區與價格，以及繁中／粵語任務的質素差異。",
+    "take": "AIson 分析：模型路由會成為新 FinOps。真正 KPI 應係每個完成任務成本，而唔係每百萬 token 單價。",
+    "actionVerdict": "watch",
+    "actionReason": "gated preview 未全面開放，先做用量基線與質素測試。",
+    "aisonScore": 8,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "AWS",
+      "Bedrock",
+      "模型路由",
+      "FinOps",
+      "AI 成本"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "48 小時內"
+  },
+  {
+    "id": "2026-12-03-google-cellgemma-cancer",
+    "rank": 7,
+    "featured": false,
+    "title": "Google DeepMind 開放 CellGemma：單張工作站 GPU 可模擬癌細胞對藥物反應",
+    "excerpt": "CellGemma 建基於 Gemma 4 E4B，為近 20,000 個人類基因設專用 token，協助研究員先在電腦篩選治療策略。",
+    "category": "AI 科學與醫療",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://deepmind.google/models/gemma/cellgemma/",
+    "sourceLabel": "Google DeepMind",
+    "sourceType": "官方模型頁與模型卡",
+    "references": [
+      {
+        "label": "Google DeepMind｜CellGemma",
+        "url": "https://deepmind.google/models/gemma/cellgemma/"
+      },
+      {
+        "label": "Google DeepMind｜Model cards",
+        "url": "https://deepmind.google/models/model-cards/"
+      }
+    ],
+    "quickTake": "CellGemma 是可下載的生物基礎模型，專門預測人類細胞受到藥物、基因或細胞因子干預後的反應；E4B 體積可在單張現代工作站 GPU 運行。它是研究工具，不是臨床診斷或治療建議。",
+    "summary": "模型把一個細胞表示成活躍基因排序的「cell sentence」，並結合藥物分子結構或蛋白網絡，預測哪些基因會因治療真正上升或下降。",
+    "whatHappened": "Google DeepMind 於 12 月 1 日更新 CellGemma 模型卡並開放 Hugging Face、Colab 與 Google AI Edge 入口。模型為近 20,000 個人類基因配置專用 token，減少把基因名拆碎造成的資訊損失。",
+    "reportingContext": "官方稱 CellGemma 在研究的 32 項評估全部勝過 population average，但這是研究 benchmark；虛擬篩選不能取代實驗室驗證、臨床試驗或醫療判斷。",
+    "deepDive": "模型不嘗試重建所有背景基因，而集中生成相對平均反應真正變動的基因清單，讓研究員更容易辨認抗藥或替代生存路徑。小型化亦降低學術團隊使用門檻。",
+    "whyImportant": "生物模型由大型雲端服務走向可在本地 GPU 運行，令更多研究團隊可以做大規模虛擬篩選，縮短候選治療進入濕實驗前的探索。",
+    "hkImpact": [
+      "香港大學與生科公司可在本地工作站試驗，降低雲端成本與敏感資料外流風險。",
+      "醫療機構不可把預測直接用於病人決策，必須保留倫理、數據偏差與實驗驗證。",
+      "開發者要核對模型授權、資料來源與重現性，再整合到研究流程。"
+    ],
+    "whatToWatch": "留意論文同行評審、不同族群與罕見癌症資料上的外部驗證，以及香港研究團隊會否公開採用。",
+    "take": "AIson 分析：CellGemma 最實際的突破係可負擔的研究入口；真正價值要由獨立濕實驗證明，而唔係 benchmark。",
+    "actionVerdict": "watch",
+    "actionReason": "研究人員可試驗，但結果不可當臨床證據。",
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 1,
+      "developer": 4
+    },
+    "tags": [
+      "Google DeepMind",
+      "CellGemma",
+      "醫療 AI",
+      "癌症研究",
+      "開放模型"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "48 小時內"
+  },
+  {
+    "id": "2026-12-03-aws-aurora-database-branching",
+    "rank": 8,
+    "featured": false,
+    "title": "Aurora PostgreSQL 加 database branching：AI coding agent 可複製生產資料庫做隔離測試",
+    "excerpt": "新預覽以 copy-on-write 建安全分支，繼承加密、權限與資料遮罩，配合 scale-to-zero 與 TTL 控制成本。",
+    "category": "開發工具與數據庫",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+    "sourceLabel": "AWS",
+    "sourceType": "官方技術公告",
+    "references": [
+      {
+        "label": "AWS｜AWS helps agents do more with your data",
+        "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+      }
+    ],
+    "quickTake": "Aurora PostgreSQL database branching 進入預覽，讓開發者與 coding agent 建立不影響生產的隔離分支，繼承安全設定與動態資料遮罩。正式價格與香港區域未確認。",
+    "summary": "AI coding agent 會更頻密地建資料庫、改 schema 與跑測試；branching 以 copy-on-write 避免每次完整複製生產資料，並可在閒置時 scale to zero。",
+    "whatHappened": "AWS 宣布 Aurora PostgreSQL branching 與 data groups 預覽。分支繼承父叢集加密、IAM、使用者與 masking 政策；可設定 TTL 自動清理。資料只在分支修改後額外佔用。",
+    "reportingContext": "功能仍預覽，來源公告未承諾香港區域。由生產資料建立分支仍涉及個人資料、測試用途與存取審批，繼承政策不代表所有法規要求已滿足。",
+    "deepDive": "branching 把程式碼世界的 Git 模式帶到資料庫：每個 agent 或開發者可有短命隔離環境，失敗後丟棄。copy-on-write 減少儲存與建立時間，但敏感資料遮罩、分支壽命與審計仍是核心。",
+    "whyImportant": "當 agent 以機器速度開發，傳統手工開測試資料庫會成為瓶頸。安全分支可提升速度，同時把生產風險隔離。",
+    "hkImpact": [
+      "開發團隊可加快 schema migration 與 AI coding 測試，但要禁止未遮罩個人資料流入低權限環境。",
+      "中小企應先設定 TTL、預算與分支數上限，避免 agent 大量建立資源。",
+      "受監管企業要把分支納入資料盤點、保留期與審計。"
+    ],
+    "whatToWatch": "留意支援區域、一般可用日期、收費，以及分支失效／刪除後的資料清除證明。",
+    "take": "AIson 分析：coding agent 要安全落地，資料庫亦要變成可分支、可回復的資源；速度之外，短命環境治理先係關鍵。",
+    "actionVerdict": "watch",
+    "actionReason": "預覽適合非生產測試；先建立資料遮罩與資源上限。",
+    "aisonScore": 7.8,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 1,
+      "developer": 5
+    },
+    "tags": [
+      "AWS",
+      "Aurora",
+      "PostgreSQL",
+      "database branching",
+      "AI coding"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-03-eu-dora-ai-provider-oversight",
+    "rank": 9,
+    "featured": false,
+    "title": "歐盟監管機構：OpenAI、Anthropic 等 AI 供應商日後料納入 DORA 金融科技直接監督",
+    "excerpt": "目前 19 間關鍵第三方名單未有純 AI 公司，但監管官員指隨金融業依賴加深，被指定只是時間問題，暫未有時間表。",
+    "category": "AI 政策與金融",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/",
+    "sourceLabel": "Reuters",
+    "sourceType": "可靠新聞報道",
+    "references": [
+      {
+        "label": "Reuters｜AI companies and DORA oversight",
+        "url": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/"
+      },
+      {
+        "label": "EBA｜Critical ICT third-party providers",
+        "url": "https://www.eba.europa.eu/activities/direct-oversight-and-oversight-convergence/digital-operational-resilience-act/critical-ict-third-party-providers"
+      }
+    ],
+    "quickTake": "歐盟 DORA 目前直接監督 19 間關鍵科技供應商，未包括純 AI 公司。官員認為 AI 供應商日後很可能符合指定條件，但尚未指定公司或公布時間表。",
+    "summary": "隨銀行與市場機構把 AI 放入核心流程，歐盟監管者開始把模型供應商視為潛在系統性科技依賴，焦點由銀行自己合規延伸至上游 AI 供應商。",
+    "whatHappened": "Reuters 引述 DORA 聯合監督主管及中央銀行官員，指 OpenAI、Anthropic 等純 AI 公司目前不在名單，但未來很可能被考慮為 critical third-party provider。現有名單包括 AWS、Google Cloud 與 Microsoft 等 19 間供應商。",
+    "reportingContext": "這是監管方向與官員判斷，不是已作出的指定。沒有時間表，亦不能說 OpenAI 或 Anthropic 已受 DORA 直接監督。",
+    "deepDive": "DORA 讓歐盟金融監管機構直接檢視關鍵第三方的營運韌性、事故與集中風險。AI 供應商若被指定，將面對更直接的檢查與改進要求，金融機構的採購與退出計劃亦會更嚴格。",
+    "whyImportant": "AI 一旦成為風控、客服、交易或合規流程的一部分，單一供應商故障會放大成金融穩定問題。監管正由模型安全轉向營運韌性與集中度。",
+    "hkImpact": [
+      "服務歐盟金融客戶的香港 fintech 應保存供應商依賴、事故與替代方案證據。",
+      "本地銀行可預先把 AI 模型納入第三方集中風險與退出計劃。",
+      "採購文件要分清模型商、雲商與整合商責任，避免只審核最表層供應商。"
+    ],
+    "whatToWatch": "留意三大歐盟監管機構下一輪指定、AI 供應商是否正式入列，以及檢查範圍會否涵蓋模型更新與資料處理。",
+    "take": "AIson 分析：訊號好清楚，但未到「已監管」。香港金融團隊最值得做係建立可切換、可審計的供應商架構。",
+    "actionVerdict": "watch",
+    "actionReason": "尚無正式指定或時間表；先更新第三方風險盤點。",
+    "aisonScore": 7.7,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 1,
+      "developer": 4
+    },
+    "tags": [
+      "歐盟",
+      "DORA",
+      "金融科技",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "24 小時內"
+  },
+  {
+    "id": "2026-12-03-korea-public-ai-service",
+    "rank": 10,
+    "featured": false,
+    "title": "韓國 12 月 15 日推出政府公共 AI：免費查稅務、證明文件，主打國家數據留在本土",
+    "excerpt": "韓國科學及 ICT 部長宣布公共 AI 服務兩周內上線，政府稱質素接近海外付費服務九成，仍待公開技術與私隱細節。",
+    "category": "公共服務與主權 AI",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/",
+    "sourceLabel": "Reuters",
+    "sourceType": "可靠新聞報道",
+    "references": [
+      {
+        "label": "Reuters｜South Korea public AI service",
+        "url": "https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/"
+      }
+    ],
+    "quickTake": "韓國政府宣布 12 月 15 日推出面向公眾的 AI 服務，協助稅務及政府證明等事項，並以國家數據自主為主要理由。功能與「接近九成」質素仍待上線後驗證。",
+    "summary": "韓國把主權 AI 由基建與模型政策推到公民服務，計劃用免費聊天介面提供政府資訊，並按用戶位置推薦相關服務。",
+    "whatHappened": "科學及 ICT 部長裴慶勳在內閣會議公布上線日期。政府表示服務會處理稅務與證明文件指引，亦提出用戶分享使用紀錄或可換取「數據紅利」的構想。",
+    "reportingContext": "官方尚未公開完整模型、資料保留、評測方法與紅利制度。部長所稱接近外國付費服務九成是政府說法，不應視為獨立 benchmark。",
+    "deepDive": "公共 AI 同時涉及便利與權力集中：若連接身份、位置與行政紀錄，可大幅縮短辦事流程，但錯誤答案、偏差、監察與資料用途都需要清楚申訴和刪除機制。",
+    "whyImportant": "這是國家級 AI 直接面向市民的例子，主權 AI 競爭由「訓練模型」轉向「提供公共服務」。成效會影響其他政府是否跟隨。",
+    "hkImpact": [
+      "香港公共服務可觀察其身份驗證、錯誤更正與多語言設計，而不是只比較模型分數。",
+      "本地 govtech 供應商可留意主權資料架構與採購需求。",
+      "市民應關注位置與使用紀錄是否自願提供、如何刪除，以及 AI 回答是否具法律效力。"
+    ],
+    "whatToWatch": "12 月 15 日實際上線範圍、私隱政策、模型與評測文件，以及數據紅利是否落實。",
+    "take": "AIson 分析：公共 AI 的成功標準唔係「似 ChatGPT」，而係答案可追溯、出錯可申訴、資料用途可選擇。",
+    "actionVerdict": "watch",
+    "actionReason": "服務尚未上線，關鍵私隱與技術文件未公開。",
+    "aisonScore": 7.3,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 2,
+      "creator": 1,
+      "developer": 3
+    },
+    "tags": [
+      "韓國",
+      "公共 AI",
+      "主權 AI",
+      "政府服務",
+      "數據私隱"
+    ],
+    "date": "2026-12-03",
+    "verified": true,
+    "freshness": "48 小時內"
+  }
+]
