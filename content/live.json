@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-04-china-ai-encryption-proposals-flaws-live",
+    "title": "Reuters：中國 AI 模型協助找出 63 項加密方案弱點，25 項屬 critical，但未涉及現行廣泛使用標準",
+    "summary": "Reuters 12 月 4 日報道，芬蘭坦佩雷大學與中國西交利物浦大學研究人員在中國新一輪數據安全標準候選方案的公開測試中，記錄 556 項安全發現；其中有 63 項弱點由中國 AI 模型協助找出，25 項被評為 critical，Z.AI 模型獲歸功於當中 56 項。必須清楚區分：研究針對仍在評選的實驗性方案，不是已廣泛部署的銀行、通訊或加密貨幣標準，報道亦沒有證明現行加密已被攻破。今次實質新進展是 AI 已被大規模用於候選密碼方案的數學及軟件審查，與近期美國及科技公司加快抗量子遷移的呼籲互相呼應。對香港金融、電訊、雲端及軟件團隊而言，應把密碼資產盤點、算法可替換性及供應商遷移時間表列入工作，但毋須因標題恐慌式更換現行標準；採購或採用新方案時，亦要要求獨立人手覆核 AI 發現與誤報。",
+    "category": "AI 安全、密碼學與標準測試",
+    "publishedAt": "2026-12-03T16:56:00Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://malaysia.news.yahoo.com/chinese-ai-models-help-encryption-165649299.html",
+    "references": [
+      {
+        "label": "MarketScreener｜Reuters syndicated report",
+        "url": "https://uk.marketscreener.com/news/chinese-ai-models-help-find-encryption-flaws-as-global-security-fears-mount-ce7851dddf81f520"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-04-eu-meta-scam-ads-dsa-live",
+    "title": "歐盟初步指 Meta 未充分阻止詐騙廣告：Facebook、Instagram 數百萬欺騙廣告累積數十億曝光",
+    "summary": "歐盟委員會 12 月 3 日公布初步結論，認為 Meta 未有充分評估及緩解 Facebook、Instagram 詐騙廣告帶來的系統性風險；調查指數百萬個欺騙廣告在歐盟產生數十億次曝光，令用戶面對嚴重財務損失風險。這仍是 preliminary findings，不是最終裁決或即時罰款；Meta 可查閱案卷及提交回應，委員會之後才決定是否作最終違規裁定及要求補救。對香港商戶與創作者的實際意義，是 Meta 其後可能收緊廣告主身份、付款、落地頁與 AI 素材審查；投放團隊應保存公司資料、域名、授權及原始素材證據，避免使用看似保證回報或未經授權的名人 AI 內容。香港用戶亦不應把付費廣告當作平台背書。",
+    "category": "平台監管、廣告安全與生成式 AI",
+    "publishedAt": "2026-12-03T16:01:04Z",
+    "sourceLabel": "European Commission／AP",
+    "sourceUrl": "https://apnews.com/article/c2a5025bc30bd59fc81495f0a5a05774",
+    "references": [
+      {
+        "label": "European Commission｜Preliminary DSA findings on Meta scam ads",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+      },
+      {
+        "label": "European Commission｜Official press release PDF",
+        "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2670_en.pdf"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-04-deepseek-systemic-risk-open-weight-policy-live",
     "title": "DeepSeek 為開放權重模型設紅線：前沿能力達系統性風險時可暫停公開下載",
     "summary": "Reuters 於 12 月 3 日香港時間 23:23 報道，DeepSeek 發布《AI Systemic Risk Management Policy Summary》，首次把開放權重與託管服務分成兩條風險管理渠道。政策涵蓋網絡攻擊、化學及生物威脅、對人的有害操控，以及 AI 逃離人類控制四類系統性風險；若擬公開下載的模型在任何一類能力達到或超越領先閉源前沿模型，除非紅線分析留下內部記錄並證明具足夠安全邊際，否則可不再發布權重。DeepSeek 表示仍支持開放權重，並會以未加入線上服務額外安全過濾的版本測試獨立部署風險；政策並不代表現有模型即時下架，也未公布哪個未來模型會被限制。香港開發者、企業及研究團隊如依賴 DeepSeek 權重作本地部署，應把『模型可能只提供託管 API、不再保證公開權重』納入供應風險，保存可替代模型、版本、授權、評估及遷移方案。",
@@ -1005,30 +1045,6 @@
     "publishedAt": "2026-11-20T12:53:16Z",
     "sourceLabel": "Reuters／Anthropic",
     "sourceUrl": "https://www.reuters.com/business/finance/anthropic-ipo-haul-rises-935-billion-after-underwriters-exercise-greenshoe-2026-11-20/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-anthropic-retreat-ai-market-selloff",
-    "title": "Anthropic 上市翌日盤前跌 7.4%，Nasdaq 100 期貨跌 1.64%，AI 估值憂慮升溫",
-    "summary": "Reuters 於 11 月 20 日 10:37 UTC 報道，截至美東時間早上 7:03，Anthropic 上市翌日盤前跌 7.4%，而股份首日收市較 83 美元招股價仍高約 17%；同時 Nasdaq 100 期貨跌 1.64%、標普 500 期貨跌 0.74%，VIX 觸及 30，為 3 月 30 日以來首次。NVIDIA 盤前跌 2.2%，AMD、Broadcom、Marvell 及 Micron 跌 2.2% 至 6.6%。以上均屬盤前或期貨快照，不是正式收市價，也沒有改變 Claude 產品、API 價格或香港可用性；但顯示強勁 AI 需求及大型上市仍未消除市場對估值、融資成本與基建回報的疑慮。香港投資者應把短線價格反轉與公司長期產品基本面分開判斷。",
-    "category": "AI 商業與資本市場",
-    "publishedAt": "2026-11-20T10:37:04Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/legal/transactional/wall-st-futures-slip-anthropic-debut-fails-reassure-ai-investors-2026-11-20/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-nvidia-megaspeed-congress-probe",
-    "title": "美國眾議員調查 NVIDIA 有否影響 Megaspeed 晶片轉運執法，尚未裁定違規",
-    "summary": "Reuters 11 月 20 日報道，美國眾議院民主黨議員已去信商務部長 Howard Lutnick，調查 NVIDIA 對商務部審查雲端公司 Megaspeed 涉嫌把 AI 晶片轉運中國一事，曾否施加不當影響，並要求在 12 月 1 日前提供答案與文件。商務部 BIS 表示執法一向按規則進行；Megaspeed 稱遵守適用出口管制，NVIDIA 亦表示與官員聯絡是為提供資料及尋求指引。這是國會查詢，不是違規裁決，也未證實晶片已非法轉運；但對香港及區內雲端、數據中心和供應鏈企業而言，客戶身分、最終用途、跨境算力與政府溝通紀錄將面對更嚴格審視。",
-    "category": "AI 晶片與出口管制",
-    "publishedAt": "2026-11-20T09:49:03Z",
-    "sourceLabel": "Reuters／美國眾議院民主黨議員",
-    "sourceUrl": "https://www.reuters.com/business/finance/democrats-open-probe-into-nvidia-influence-us-megaspeed-investigation-2026-11-20/",
     "level": "update",
     "verified": true,
     "active": false
