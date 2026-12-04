@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "dailyOneLiner": "今日 AI 主線由模型能力轉到真正落地：ChatGPT 入 CRM、Gemini Agent 可中途改規則，而平台監管、內容標記與安全評估亦同步收緊。",
+  "top3Ids": [
+    "2026-12-04-salesforce-openai-chatgptforce",
+    "2026-12-04-google-interactions-mid-conversation-system",
+    "2026-12-04-eu-meta-scam-ads-dsa"
+  ],
+  "threeThemes": [
+    {"title": "AI Agent 進入核心業務系統", "summary": "ChatGPTforce 把 ChatGPT、Dots、Salesforce 資料與企業審批接在一起，代理開始直接參與銷售及營運。", "watch": "留意香港 rollout、beta 條款、權限與審計能力。"},
+    {"title": "長期代理控制面成熟", "summary": "Gemini Interactions API 可中途更新 system instructions 與工具而保留 cache；Perplexity 亦把多工具調用改成程式化並行。", "watch": "測試動態權限、狀態一致性、成本及 sandbox 邊界。"},
+    {"title": "平台責任與內容證據升級", "summary": "歐盟針對 Meta scam ads 作初步違規結論，Mistral 推出水印與 C2PA，NVIDIA 建立模型風險評估框架。", "watch": "留意最終監管結論、平台執行及第三方獨立驗證。"}
+  ],
+  "biggestChange": "AI 不再只留在聊天介面：它開始直接連接 CRM、動態改變代理規則及批量操作工具，令身份、權限、審批、內容來源與持續風險測試成為產品本身的一部分。",
+  "watchTomorrow": "重點留意 ChatGPTforce 在香港 workspace 的實際可用性、Gemini system_input public preview 的行為與 Google Argon 遷移測試，以及 Meta 對歐盟 scam ads 初步結論的正式回應。",
+  "source": "codex-automation"
+}
