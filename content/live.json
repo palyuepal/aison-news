@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-05-qwen4-35b-a3b-open-model-live",
+    "title": "阿里 Qwen 推出 Qwen4‑35B‑A3B：首款 Qwen4 開放權重多模態模型，原生 100 萬 token",
+    "summary": "阿里巴巴 Qwen 團隊於 12 月 4 日正式發布 Qwen4‑35B‑A3B，官方 GitHub 更新時間為香港時間 11:40。這是 Qwen4 系列首款開放權重模型，採用稀疏混合專家架構，語言模型約 350 億參數、每次推理啟用約 30 億，另設 n‑gram embedding 與多 token 預測模組；可接收文字、圖片及影片，輸出文字，原生 context window 為 1,048,576 tokens，權重以 Apache 2.0 釋出至 Hugging Face 與 ModelScope。官方文件亦列出 function calling、structured output、web search、thinking control、cache 及 fine-tuning 支援；香港區域標為 Global deployment，現行文件列出的標準 API 價格為每百萬 input token 約 US$0.057、output token 約 US$0.339，但企業應以實際控制台及合約為準。對香港開發者與商戶，實際改變是可在開放權重自託管與香港區託管 API 之間選擇，長文件、多模態內容及 agent 工作流成本有望下降；正式採用前仍要自行評估廣東話、繁體中文、資料駐留、幻覺、安全及一百萬 token 的真實延遲與記憶體需求，官方／合作夥伴基準不等同個別工作負載表現。",
+    "category": "AI 模型、開放權重與開發者 API",
+    "publishedAt": "2026-12-04T03:40:15Z",
+    "sourceLabel": "Qwen／Alibaba Cloud",
+    "sourceUrl": "https://github.com/QwenLM/Qwen4",
+    "references": [
+      {
+        "label": "Qwen｜Qwen4‑35B‑A3B 模型卡與開放權重",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "label": "Qwen Cloud｜模型更新紀錄",
+        "url": "https://docs.qwencloud.com/changelog/models"
+      },
+      {
+        "label": "Alibaba Cloud Model Studio｜Qwen4‑35B‑A3B 能力、區域與價格",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-04-stepfun-infinigence-hk-ipo-halt-live",
     "title": "Reuters：階躍星辰、無問芯穹據報暫停香港上市計劃，兩公司及監管機構未回應",
     "summary": "Reuters 12 月 4 日引述兩名知情人士報道，中國 AI 初創階躍星辰（StepFun）與無問芯穹（Infinigence AI）在上海市委書記陳吉寧於 11 月 24 日被宣布接受調查後不久，暫停原有香港上市計劃；另有消息人士稱，監管部門正在審視與陳相關的科技投資，包括上海未來產業基金的投資。這是 Reuters 的獨家消息，不是兩家公司或監管機構的正式公告：階躍星辰、無問芯穹、中國證監會及中紀委均未回應 Reuters 查詢，香港交易所亦只表示不評論個別公司，Reuters 沒有認定文中公司涉及不當行為。早前可交叉核實的背景是，Reuters 4 月曾報道階躍星辰拆除境外架構為赴港上市作準備；Bloomberg 10 月則引述消息指無問芯穹已秘密提交香港上市申請、目標 2027 年上半年掛牌。對香港資本市場而言，若停頓獲公司或監管文件確認，將減少兩宗 AI／算力企業潛在新股供應，亦反映國資背景與監管審查可能拉長科技公司上市時間；投資者與服務商現階段應把它視作可靠媒體報道、等待招股文件或公司聲明，不應當成已撤回申請或已遭監管否決。",
@@ -1044,18 +1070,6 @@
     "sourceLabel": "Reuters／美國財長 Scott Bessent",
     "sourceUrl": "https://www.reuters.com/world/china/trump-xi-agreed-that-military-ai-decisions-should-involve-humans-bessent-says-2026-11-20/",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-nvidia-below-alphabet-market-cap",
-    "title": "NVIDIA 市值跌至 Alphabet 之後，連跌七周創 2008 年以來最長紀錄",
-    "summary": "Reuters 於 11 月 20 日 15:31 UTC 報道，截至發稿時 NVIDIA 股價跌約 3%，市值約 3.4 萬億美元，落後 Alphabet 約 3.44 萬億美元，成為美國市值第四大公司；股份同時勢將連跌第七周，為 2008 年以來最長周跌紀錄。這是即市估值快照，不是正式全日收市排名，也不代表 NVIDIA 產品需求或 Vera Rubin 出貨突然改變；但顯示投資者正把領導層變動、AI 基建回報及融資成本重新計價。香港投資者應把短線市值排名與晶片訂單、毛利及客戶資本開支分開判斷。",
-    "category": "AI 晶片與資本市場",
-    "publishedAt": "2026-11-20T15:31:22Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/business/retail-consumer/nvidias-share-slide-knocks-it-below-alphabet-valuation-2026-11-20/",
-    "level": "update",
     "verified": true,
     "active": false
   }
