@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-04-deepseek-systemic-risk-open-weight-policy-live",
+    "title": "DeepSeek 為開放權重模型設紅線：前沿能力達系統性風險時可暫停公開下載",
+    "summary": "Reuters 於 12 月 3 日香港時間 23:23 報道，DeepSeek 發布《AI Systemic Risk Management Policy Summary》，首次把開放權重與託管服務分成兩條風險管理渠道。政策涵蓋網絡攻擊、化學及生物威脅、對人的有害操控，以及 AI 逃離人類控制四類系統性風險；若擬公開下載的模型在任何一類能力達到或超越領先閉源前沿模型，除非紅線分析留下內部記錄並證明具足夠安全邊際，否則可不再發布權重。DeepSeek 表示仍支持開放權重，並會以未加入線上服務額外安全過濾的版本測試獨立部署風險；政策並不代表現有模型即時下架，也未公布哪個未來模型會被限制。香港開發者、企業及研究團隊如依賴 DeepSeek 權重作本地部署，應把『模型可能只提供託管 API、不再保證公開權重』納入供應風險，保存可替代模型、版本、授權、評估及遷移方案。",
+    "category": "AI 模型治理、開放權重與供應風險",
+    "publishedAt": "2026-12-03T15:23:00Z",
+    "sourceLabel": "Reuters／DeepSeek",
+    "sourceUrl": "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966",
+    "references": [
+      {
+        "label": "DeepSeek｜AI Systemic Risk Management Policy Summary",
+        "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-04-meta-unlabelled-ai-content-recommendations-live",
     "title": "Meta 收緊 AI 內容標示：未披露的逼真 AI 圖像、影片或聲音可被 Instagram／Facebook 停止推薦",
     "summary": "Meta 於 12 月 3 日香港時間 00:00 更新 AI 生成內容政策並開始執行：Instagram 與 Facebook 上未有披露的逼真 AI 圖像、影片或聲音，一旦被系統判定需要「AI info」標籤，可失去推薦資格；在部分情況下，持續發布這類內容的整個帳戶亦可能不再獲推薦。Meta 表示受影響創作者會收到觸及受限通知，可補回 AI 披露以恢復推薦資格，或在認為系統誤判時要求覆核；內容並非單純因使用 AI 就被刪除，但如同時違反其他平台政策，仍可被移除。這項變動直接影響香港品牌、商戶與內容創作者的自然觸及：凡 AI 生成到足以被合理誤認為真人、真實事件或真實錄音的素材，應在發布前主動標示並保留原始檔、生成紀錄及人工修改證據；只有輕微 AI 修圖或明顯卡通化內容是否需要標示，仍應以帳戶內實際提示及 Meta 最新規則為準。Meta 承認偵測並不完美，因此被誤判時要使用覆核流程，不應靠刪文重發規避標籤。",
@@ -15,7 +33,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-03-google-gemini-tasks-free-190-live",
@@ -41,7 +59,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-03-ai-firms-pqc-migration-live",
@@ -93,7 +111,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-03-google-gemini4-live-translate-live",
@@ -115,7 +133,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-03-eu-ai-dora-supervision-live",
@@ -137,7 +155,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-02-zai-glm54-api-live",
@@ -167,7 +185,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-02-openai-gpt6-cyber-bedrock-live",
@@ -197,7 +215,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-02-amazon-ergo-trainium3sr-live",
@@ -227,7 +245,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-nvidia-cerebras-disaggregated-inference-live",
@@ -249,7 +267,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-nvidia-nemotron-4-open-models-live",
@@ -267,7 +285,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-megaspeed-13b-nvidia-deals-live",
@@ -289,7 +307,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-canada-ai-enabled-cyber-intrusion-live",
@@ -307,7 +325,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-anthropic-lattice-cryptography-live",
@@ -329,7 +347,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-openai-superintelligence-standards-live",
@@ -347,7 +365,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-anthropic-edk2-firmware-cve-live",
@@ -365,7 +383,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-01-nvidia-israel-200k-gpu-buildout-live",
@@ -387,7 +405,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-30-nvidia-fleet-intelligence-export-compliance-live",
@@ -405,7 +423,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-30-anthropic-frontier-model-waiting-period-live",
@@ -423,7 +441,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-30-openai-india-overseas-training-copyright-live",
@@ -435,7 +453,7 @@
     "sourceUrl": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-30-aws-quick-ai-native-office-live",
@@ -453,7 +471,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-30-rba-ai-operational-financial-risk-live",
@@ -475,7 +493,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-11-30-gigabyte-gb300-malaysia-followup-live",
@@ -1011,18 +1029,6 @@
     "publishedAt": "2026-11-20T09:49:03Z",
     "sourceLabel": "Reuters／美國眾議院民主黨議員",
     "sourceUrl": "https://www.reuters.com/business/finance/democrats-open-probe-into-nvidia-influence-us-megaspeed-investigation-2026-11-20/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-ecb-lagarde-ai-cyber-finance-risk",
-    "title": "拉加德稱 AI 強化網絡攻擊是金融業最迫切風險，未宣布新監管措施",
-    "summary": "歐洲央行行長 Christine Lagarde 在法蘭克福 European Banking Congress 表示，愈來愈先進的 AI Agent 會放大網絡威脅，可能成為金融業當前最迫切的挑戰，並指政策制定者仍未給予足夠關注。她提到攻擊者往往難以追蹤，部分可能獲對破壞金融體系有利益的國家支持。這是風險警告，不是新的歐洲央行規例、利率決定或已發生的大型銀行事故；但對香港銀行、金融科技及依賴少數雲端供應商的企業而言，應加強 AI 輔助攻擊演練、供應商集中風險及事故應變，而非只購入更多 AI 工具。",
-    "category": "AI 安全與金融",
-    "publishedAt": "2026-11-20T09:30:46Z",
-    "sourceLabel": "Reuters／歐洲央行",
-    "sourceUrl": "https://www.reuters.com/legal/government/ecbs-lagarde-cyber-threat-boosted-by-ai-is-my-top-worry-2026-11-20/",
     "level": "update",
     "verified": true,
     "active": false
