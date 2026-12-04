@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-04-stepfun-infinigence-hk-ipo-halt-live",
+    "title": "Reuters：階躍星辰、無問芯穹據報暫停香港上市計劃，兩公司及監管機構未回應",
+    "summary": "Reuters 12 月 4 日引述兩名知情人士報道，中國 AI 初創階躍星辰（StepFun）與無問芯穹（Infinigence AI）在上海市委書記陳吉寧於 11 月 24 日被宣布接受調查後不久，暫停原有香港上市計劃；另有消息人士稱，監管部門正在審視與陳相關的科技投資，包括上海未來產業基金的投資。這是 Reuters 的獨家消息，不是兩家公司或監管機構的正式公告：階躍星辰、無問芯穹、中國證監會及中紀委均未回應 Reuters 查詢，香港交易所亦只表示不評論個別公司，Reuters 沒有認定文中公司涉及不當行為。早前可交叉核實的背景是，Reuters 4 月曾報道階躍星辰拆除境外架構為赴港上市作準備；Bloomberg 10 月則引述消息指無問芯穹已秘密提交香港上市申請、目標 2027 年上半年掛牌。對香港資本市場而言，若停頓獲公司或監管文件確認，將減少兩宗 AI／算力企業潛在新股供應，亦反映國資背景與監管審查可能拉長科技公司上市時間；投資者與服務商現階段應把它視作可靠媒體報道、等待招股文件或公司聲明，不應當成已撤回申請或已遭監管否決。",
+    "category": "中國 AI、香港 IPO 與科技融資",
+    "publishedAt": "2026-12-04T09:58:00Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://uk.marketscreener.com/news/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chief-s-downfall-sources-say-ce7851d2d880fe2d",
+    "references": [
+      {
+        "label": "Reuters｜階躍星辰 4 月拆除境外架構準備香港 IPO",
+        "url": "https://www.reuters.com/world/china/chinese-ai-startup-stepfun-unwind-offshore-structure-pave-way-ipo-sources-say-2026-04-13/"
+      },
+      {
+        "label": "Bloomberg｜無問芯穹 10 月據報已秘密提交香港上市申請",
+        "url": "https://www.bloomberg.com/news/articles/2026-10-01/tencent-backed-ai-cloud-unicorn-said-to-file-for-hong-kong-ipo"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-04-china-ai-encryption-proposals-flaws-live",
     "title": "Reuters：中國 AI 模型協助找出 63 項加密方案弱點，25 項屬 critical，但未涉及現行廣泛使用標準",
     "summary": "Reuters 12 月 4 日報道，芬蘭坦佩雷大學與中國西交利物浦大學研究人員在中國新一輪數據安全標準候選方案的公開測試中，記錄 556 項安全發現；其中有 63 項弱點由中國 AI 模型協助找出，25 項被評為 critical，Z.AI 模型獲歸功於當中 56 項。必須清楚區分：研究針對仍在評選的實驗性方案，不是已廣泛部署的銀行、通訊或加密貨幣標準，報道亦沒有證明現行加密已被攻破。今次實質新進展是 AI 已被大規模用於候選密碼方案的數學及軟件審查，與近期美國及科技公司加快抗量子遷移的呼籲互相呼應。對香港金融、電訊、雲端及軟件團隊而言，應把密碼資產盤點、算法可替換性及供應商遷移時間表列入工作，但毋須因標題恐慌式更換現行標準；採購或採用新方案時，亦要要求獨立人手覆核 AI 發現與誤報。",
@@ -1033,18 +1055,6 @@
     "publishedAt": "2026-11-20T15:31:22Z",
     "sourceLabel": "Reuters",
     "sourceUrl": "https://www.reuters.com/business/retail-consumer/nvidias-share-slide-knocks-it-below-alphabet-valuation-2026-11-20/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-20-anthropic-ipo-greenshoe-proceeds",
-    "title": "Anthropic 承銷商行使超額配股權，IPO 總集資增至約 935 億美元",
-    "summary": "Reuters 於 11 月 20 日 12:53 UTC 報道，Anthropic 表示承銷商已行使超額配股權，購入額外股份，令今次 IPO 總集資額由原先約 810 億美元增至約 935 億美元。這是上市融資規模的實質新進展，不是重複首日股價表現；集資增加亦不會改變 Claude 產品、API 價格或香港可用性，更不保證股份往後表現。對香港投資者及 AI 企業而言，額外資金可擴大算力、產品和銷售投入，但仍要對照 Anthropic 的長期運算承諾、收入增長與資本消耗。",
-    "category": "AI 商業與資本市場",
-    "publishedAt": "2026-11-20T12:53:16Z",
-    "sourceLabel": "Reuters／Anthropic",
-    "sourceUrl": "https://www.reuters.com/business/finance/anthropic-ipo-haul-rises-935-billion-after-underwriters-exercise-greenshoe-2026-11-20/",
     "level": "update",
     "verified": true,
     "active": false
