@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-05-google-commitment-tuning-reasoning-live",
+    "title": "Google 提出 Commitment Tuning：毋須標註推理鏈，單靠問答配對訓練推理模型",
+    "summary": "Google Research 於 12 月 4 日發表 Commitment Tuning，提出以單一 commitment 參數連接監督微調與可驗證獎勵強化學習，並衍生單階段演算法 GARL。研究者在 Qwen 3 0.6B、8B 及 Gemma 4 E4B 的文字問答實驗中，稱模型毋須人工標註推理步驟，只靠問題與正確答案亦可跨過 cold start；較高 commitment 能放大困難樣本的訓練訊號，但亦較易記住錯誤標籤。已確認的證據只涵蓋 FinQA、HotPotQA、MuSiQue 等文字基準，部分結果只有單次實驗，未證明已適用於機械人、科學或實際產品，也不是 Gemini 新功能。對香港 AI 開發與研究團隊，潛在價值是降低整理 chain-of-thought 訓練資料的成本；正式採用前應以自家任務、噪音標籤及多次種子實驗重現結果。",
+    "category": "AI 研究、模型訓練與推理",
+    "publishedAt": "2026-12-04T16:05:00Z",
+    "sourceLabel": "Google Research",
+    "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "references": [
+      {
+        "label": "arXiv｜How Fast Should a Model Commit to Supervision? Training Reasoning Models on the JQ Loss Continuum",
+        "url": "https://arxiv.org/abs/2612.02549"
+      },
+      {
+        "label": "AI.info｜Google researchers report reasoning training without annotated rationales",
+        "url": "https://ai.info/news/google-commitment-tuning-reasoning-without-rationales"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-05-dumfries-house-ai-principles-live",
     "title": "英王查理斯與主要 AI 公司提出 10 項人本原則：要求高風險系統嚴格測試及獨立監督",
     "summary": "Ditchley Foundation 於 12 月 4 日在白金漢宮公布 Dumfries House Principles on AI；Google DeepMind、NVIDIA、OpenAI、Anthropic 等公司代表參與形成框架。10 項原則把人類責任、問責、可追溯性、嚴格測試及獨立監督放在核心，並要求對可能造成嚴重傷害的系統在部署前作充分評估。官方與 AP／Reuters 報道均確認，這是一套自願、非規範性的共同原則，不是法律、監管制度或公司已接受具約束力審計的證明。對香港企業與內容創作者，實際意義是採購或部署高風險 AI 時應保留人手決策、測試紀錄、事故處理與供應商問責條款；現階段毋須把它誤讀成新增合規義務，下一步要看參與公司會否公布可量度的落實方法。",
@@ -1067,18 +1089,6 @@
     "publishedAt": "2026-11-20T18:30:00Z",
     "sourceLabel": "Meta",
     "sourceUrl": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-trump-overseas-ai-data-center-tax-live",
-    "title": "特朗普稱美企海外建 AI 數據中心將面對「巨額稅項」，細節仍未交代",
-    "summary": "Reuters 於 11 月 20 日 18:08 UTC 報道，美國總統特朗普表示，華府將懲罰在海外興建數據中心的美國公司，並會徵收「巨額稅項」。他未交代法律依據、稅率、涵蓋企業或實施時間；美聯社亦引述他承認尚未把計劃告知相關官員。這是政策威脅，不是已生效稅制。香港及亞洲數據中心、雲端客戶與基建投資者應留意，美資雲端商若因潛在稅務或政策風險調整海外選址，可能影響區內容量、價格與供應安排。",
-    "category": "AI 基建與政策",
-    "publishedAt": "2026-11-20T18:08:18Z",
-    "sourceLabel": "Reuters／Associated Press",
-    "sourceUrl": "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/",
     "level": "update",
     "verified": true,
     "active": false
