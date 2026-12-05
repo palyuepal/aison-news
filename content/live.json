@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-05-nvidia-delays-10q-control-weakness-live",
+    "title": "NVIDIA 延遲提交 10‑Q：正式披露財務報告內部控制存在重大缺陷",
+    "summary": "NVIDIA 於 12 月 4 日向美國 SEC 提交 Form NT 10‑Q，表示未能按期提交截至 10 月 25 日季度的完整 10‑Q；公司在獨立董事監督的調查及出口合規檢視期間，確認財務報告內部控制（ICFR）存在 material weaknesses，包括高層未按政策申報可能構成利益衝突的關係、相關資料未及時送達財務與披露人員，以及舉報個案升級機制不足。NVIDIA 因而表示，管理層及核數師先前就部分內部控制有效性作出的結論不應再依賴。公司同時明確指出，已識別缺陷並未令過往已發布的綜合財務報表出現錯報，亦不等同已宣布重列盈利；完整季度文件仍待補交。對香港投資者、晶片採購商及科技供應鏈，今次增加公司治理、出口管制及披露風險，但不應把內控缺陷直接寫成財務造假。下一步要看正式 10‑Q、董事會調查結果、補救時程，以及台灣受管制產品出貨檢視有否導致罰款、供應限制或會計調整。",
+    "category": "AI 晶片、公司治理與監管披露",
+    "publishedAt": "2026-12-04T21:45:13Z",
+    "sourceLabel": "NVIDIA／SEC",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "references": [
+      {
+        "label": "SEC｜NVIDIA Form NT 10-Q filing detail",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+      },
+      {
+        "label": "Reuters｜Nvidia delays 10-Q and discloses control weaknesses",
+        "url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-05-google-mozilla-p256-ca-distrust-live",
     "title": "Google、Mozilla 加速棄用 P‑256 CA：Chrome 2027 年 3 月起向未遷移網站顯示全頁警告",
     "summary": "Google Chrome 與 Mozilla 在美國政府披露 AI 公司發現影響現行密碼系統後，加快網站憑證及瀏覽器組件的遷移。Google 官方確認，Chrome 計劃由 2027 年 3 月 15 日起停止信任憑證鏈中使用 ECDSA P‑256（secp256r1）的 CA 金鑰；受影響網站若未取得替代憑證鏈，Chrome 用戶會看到全頁安全警告。Mozilla 未設定相同截止日，但正與憑證機構合作移除 P‑256，並加速後量子部署。必須區分：美國聯合聲明仍指目前未有即時及廣泛威脅，Google、Mozilla亦沒有證實 P‑256 已被破解；今次是防禦性遷移及明確產品截止日期。香港網站、電商、金融與 SaaS 團隊應立即向 CDN、主機及 CA 核對完整憑證鏈，而不只檢查網站端憑證；在正式更換前要於 Chrome 測試環境驗證兼容性，避免 2027 年截止後流失登入、付款及轉換。",
@@ -1092,18 +1114,6 @@
     "sourceLabel": "Associated Press",
     "sourceUrl": "https://apnews.com/article/c10b797a17c2acf37924d834efebe135",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-nvidia-sec-accounting-probe",
-    "title": "Reuters：美國 SEC 正調查 NVIDIA 會計處理，具體範圍與時間仍未公開",
-    "summary": "Reuters 於 11 月 20 日 19:13 UTC 引述兩名獲簡報人士報道，美國證券交易委員會執法人員正審視 NVIDIA 的潛在會計問題；SEC 拒絕置評，NVIDIA 未有即時回應。報道指出，外界近期重新檢視 NVIDIA 去年改用客戶總部而非帳單地址呈報地區收入，以及晶片商協助客戶融資建數據中心的安排，但 Reuters 未能確定調查何時展開、具體查甚麼；調查本身不等於公司違規。對香港投資者與區內供應鏈而言，下一步要看正式文件、公司披露，以及收入地域與融資承擔會否需要修訂。",
-    "category": "AI 晶片與監管",
-    "publishedAt": "2026-11-20T19:13:43Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
