@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "dailyOneLiner": "今日 AI 由『模型更強』走向三個現實問題：長時間代理能否安全運作、前沿實驗室守不守得住，以及晶片政策如何直接改變亞洲融資成本。",
+  "top3Ids": [
+    "2026-12-05-minimax-m4-frontier-model",
+    "2026-12-05-openai-anthropic-security-level-review",
+    "2026-12-05-asia-ai-datacentre-financing-chip-curbs"
+  ],
+  "threeThemes": [
+    {
+      "title": "旗艦模型進入長時間代理競爭",
+      "summary": "MiniMax M4 用 100 萬 token、低價 API 及長時間工具任務挑戰現有前沿模型，語音、醫療及圖像模型亦加速專門化。",
+      "watch": "留意權重、安全評估、真實任務成功率及香港服務條款。"
+    },
+    {
+      "title": "模型能力愈高，實驗室本身愈成攻擊目標",
+      "summary": "FT 的安全審查披露雖未獲 Reuters 獨立核實，仍凸顯模型權重、研究與訓練基建已成國家級資安問題。",
+      "watch": "等待 OpenAI、Anthropic 及審查方公開證據與改善時間表。"
+    },
+    {
+      "title": "晶片管制開始改寫亞洲 AI 資本成本",
+      "summary": "貸款人要求先證明晶片許可及最終用戶，令部分 neocloud 與數據中心融資延誤，政策風險正式進入提款條件。",
+      "watch": "留意東南亞貸款、出口許可與中國相關遠端算力合規。"
+    }
+  ],
+  "biggestChange": "AI 競爭的瓶頸由模型分數擴展到安全、晶片許可、融資、資料治理與可控工作流；能否可靠部署，開始比單次生成效果更重要。",
+  "watchTomorrow": "重點留意 MiniMax M4 的第三方測試及權重安排、OpenAI／Anthropic 對安全級別報道的回應，以及亞洲數據中心貸款人會否普遍加入出口許可先決條件。",
+  "source": "codex-automation"
+}
