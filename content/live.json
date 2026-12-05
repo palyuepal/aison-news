@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-05-google-mozilla-p256-ca-distrust-live",
+    "title": "Google、Mozilla 加速棄用 P‑256 CA：Chrome 2027 年 3 月起向未遷移網站顯示全頁警告",
+    "summary": "Google Chrome 與 Mozilla 在美國政府披露 AI 公司發現影響現行密碼系統後，加快網站憑證及瀏覽器組件的遷移。Google 官方確認，Chrome 計劃由 2027 年 3 月 15 日起停止信任憑證鏈中使用 ECDSA P‑256（secp256r1）的 CA 金鑰；受影響網站若未取得替代憑證鏈，Chrome 用戶會看到全頁安全警告。Mozilla 未設定相同截止日，但正與憑證機構合作移除 P‑256，並加速後量子部署。必須區分：美國聯合聲明仍指目前未有即時及廣泛威脅，Google、Mozilla亦沒有證實 P‑256 已被破解；今次是防禦性遷移及明確產品截止日期。香港網站、電商、金融與 SaaS 團隊應立即向 CDN、主機及 CA 核對完整憑證鏈，而不只檢查網站端憑證；在正式更換前要於 Chrome 測試環境驗證兼容性，避免 2027 年截止後流失登入、付款及轉換。",
+    "category": "AI 網絡安全、網站憑證與後量子遷移",
+    "publishedAt": "2026-12-05T00:02:00Z",
+    "sourceLabel": "Reuters／Google／Mozilla",
+    "sourceUrl": "https://new.streetinsider.com/Reuters/Google%2C%2BMozilla%2Bmove%2Bto%2Bditch%2Bwidely%2Bused%2Bcryptographic%2Bstandard%2Bafter%2BNSA%2Bwarning/27440438.html",
+    "references": [
+      {
+        "label": "Google｜Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      },
+      {
+        "label": "Mozilla｜Accelerating our post-quantum transition",
+        "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+      },
+      {
+        "label": "White House／ONCD｜Encryption statement",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-05-google-commitment-tuning-reasoning-live",
     "title": "Google 提出 Commitment Tuning：毋須標註推理鏈，單靠問答配對訓練推理模型",
     "summary": "Google Research 於 12 月 4 日發表 Commitment Tuning，提出以單一 commitment 參數連接監督微調與可驗證獎勵強化學習，並衍生單階段演算法 GARL。研究者在 Qwen 3 0.6B、8B 及 Gemma 4 E4B 的文字問答實驗中，稱模型毋須人工標註推理步驟，只靠問題與正確答案亦可跨過 cold start；較高 commitment 能放大困難樣本的訓練訊號，但亦較易記住錯誤標籤。已確認的證據只涵蓋 FinQA、HotPotQA、MuSiQue 等文字基準，部分結果只有單次實驗，未證明已適用於機械人、科學或實際產品，也不是 Gemini 新功能。對香港 AI 開發與研究團隊，潛在價值是降低整理 chain-of-thought 訓練資料的成本；正式採用前應以自家任務、噪音標籤及多次種子實驗重現結果。",
@@ -1078,18 +1104,6 @@
     "sourceLabel": "Reuters",
     "sourceUrl": "https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-meta-uma-nitro-open-science",
-    "title": "Meta 釋出 UMA Nitro：加速原子級模擬，開源 AI 科學工具再擴張",
-    "summary": "Meta 於 11 月 20 日 18:30 UTC 發布 Open Source AI for Science Summit 總結，宣布釋出 Universal Model for Atoms 的較快版本 UMA Nitro，並介紹 UMA Playground、擴大 Digital Brain Project 的開放腦部數據目標至 25,000 小時，以及 ATLAS 數學推理工具。這是科研與開源工具更新，不代表已有新藥或材料突破；Meta 亦未在公告中量化 UMA Nitro 的整體效能提升。對香港大學、材料、生命科學與 AI 開發團隊而言，可評估開源模型與數據能否降低原子模擬及科研原型成本，但正式研究仍需按領域數據、授權與可重現性驗證。",
-    "category": "AI 研究與開源科學",
-    "publishedAt": "2026-11-20T18:30:00Z",
-    "sourceLabel": "Meta",
-    "sourceUrl": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
-    "level": "update",
     "verified": true,
     "active": false
   }
