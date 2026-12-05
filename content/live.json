@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-05-binance-post-quantum-support-program-live",
+    "title": "Binance 推 1,000 萬美元後量子支援計劃：加速冷錢包與加密遷移",
+    "summary": "Binance 於 12 月 5 日宣布成立後量子支援計劃，首筆承諾不少於 1,000 萬美元，資助 Bitcoin Core、Ethereum 等開源團隊及密碼學研究者，開發遷移指南、相容性測試、審計方法與實際遷移試點；獲資助項目、金額及年度第三方審計將公開。平台亦會分批把冷錢包資產整合至未曾公開公鑰的新地址，完成後更新儲備證明。Binance 強調目前沒有公開證據顯示 Bitcoin、Ethereum 等主要網絡的簽名演算法已被攻破，用戶毋須搬走資產，亦不應回應任何要求提供助記詞或私鑰的「量子升級」訊息。對香港加密資產用戶與 Web3 團隊，今次重要之處是業界開始把 AI／量子密碼風險轉成具體資金與遷移工程；下一步要看正式路線圖、首批受資助項目，以及各鏈何時採用後量子簽名標準。",
+    "category": "AI 安全、加密資產與後量子遷移",
+    "publishedAt": "2026-12-05T09:32:00Z",
+    "sourceLabel": "Binance／Reuters",
+    "sourceUrl": "https://www.binance.com/en/square/post/395537984563408",
+    "references": [
+      {
+        "label": "Binance｜Post-Quantum Support Program",
+        "url": "https://www.binance.com/en/square/post/395537984563408"
+      },
+      {
+        "label": "Reuters｜Binance launches $10 million program",
+        "url": "https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-05-nvidia-delays-10q-control-weakness-live",
     "title": "NVIDIA 延遲提交 10‑Q：正式披露財務報告內部控制存在重大缺陷",
     "summary": "NVIDIA 於 12 月 4 日向美國 SEC 提交 Form NT 10‑Q，表示未能按期提交截至 10 月 25 日季度的完整 10‑Q；公司在獨立董事監督的調查及出口合規檢視期間，確認財務報告內部控制（ICFR）存在 material weaknesses，包括高層未按政策申報可能構成利益衝突的關係、相關資料未及時送達財務與披露人員，以及舉報個案升級機制不足。NVIDIA 因而表示，管理層及核數師先前就部分內部控制有效性作出的結論不應再依賴。公司同時明確指出，已識別缺陷並未令過往已發布的綜合財務報表出現錯報，亦不等同已宣布重列盈利；完整季度文件仍待補交。對香港投資者、晶片採購商及科技供應鏈，今次增加公司治理、出口管制及披露風險，但不應把內控缺陷直接寫成財務造假。下一步要看正式 10‑Q、董事會調查結果、補救時程，以及台灣受管制產品出貨檢視有否導致罰款、供應限制或會計調整。",
@@ -1101,18 +1123,6 @@
     "publishedAt": "2026-11-20T22:11:13Z",
     "sourceLabel": "Reuters／Oracle",
     "sourceUrl": "https://www.reuters.com/business/oracle-says-openai-infrastructure-deal-is-fully-funded-after-final-capital-raise-2026-11-20/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-ai-stocks-market-close-correction",
-    "title": "AI 股收市急挫：S&P 500 跌 3.7% 入調整區，Nasdaq 跌 5.3% 轉為全年負回報",
-    "summary": "美聯社在美股 11 月 20 日收市後報道，S&P 500 單日跌 3.7%，較 10 月 6 日歷史高位回落逾 10%，進入市場通常所稱的「調整區」；Nasdaq 跌 5.3%，年內回報轉負。半導體指數跌 10.7%，NVIDIA、AMD、Micron、Broadcom 分別跌 14%、13.3%、13.9%及 12.2%；Anthropic 跌 8.5%至 88.91 美元，但仍高於 83 美元招股價。這是正式收市數據，更新早前盤前／即市 LIVE，而非產品需求突然消失的證據；香港投資者應把估值重定價與實際訂單、現金流及 AI 基建回報分開判斷。",
-    "category": "AI 商業與資本市場",
-    "publishedAt": "2026-11-20T21:30:16Z",
-    "sourceLabel": "Associated Press",
-    "sourceUrl": "https://apnews.com/article/c10b797a17c2acf37924d834efebe135",
     "level": "update",
     "verified": true,
     "active": false
