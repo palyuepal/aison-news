@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-05-dumfries-house-ai-principles-live",
+    "title": "英王查理斯與主要 AI 公司提出 10 項人本原則：要求高風險系統嚴格測試及獨立監督",
+    "summary": "Ditchley Foundation 於 12 月 4 日在白金漢宮公布 Dumfries House Principles on AI；Google DeepMind、NVIDIA、OpenAI、Anthropic 等公司代表參與形成框架。10 項原則把人類責任、問責、可追溯性、嚴格測試及獨立監督放在核心，並要求對可能造成嚴重傷害的系統在部署前作充分評估。官方與 AP／Reuters 報道均確認，這是一套自願、非規範性的共同原則，不是法律、監管制度或公司已接受具約束力審計的證明。對香港企業與內容創作者，實際意義是採購或部署高風險 AI 時應保留人手決策、測試紀錄、事故處理與供應商問責條款；現階段毋須把它誤讀成新增合規義務，下一步要看參與公司會否公布可量度的落實方法。",
+    "category": "AI 安全、治理與平台政策",
+    "publishedAt": "2026-12-04T12:43:45Z",
+    "sourceLabel": "Ditchley Foundation／Associated Press",
+    "sourceUrl": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+    "references": [
+      {
+        "label": "Associated Press｜King Charles III and tech leaders unveil principles to head off existential risks of AI",
+        "url": "https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625"
+      },
+      {
+        "label": "Reuters｜King Charles and tech giants set out principles for human-centred AI",
+        "url": "https://theprint.in/world/king-charles-and-tech-giants-set-out-principles-for-human-centred-ai/3118134/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-05-qwen4-35b-a3b-open-model-live",
     "title": "阿里 Qwen 推出 Qwen4‑35B‑A3B：首款 Qwen4 開放權重多模態模型，原生 100 萬 token",
     "summary": "阿里巴巴 Qwen 團隊於 12 月 4 日正式發布 Qwen4‑35B‑A3B，官方 GitHub 更新時間為香港時間 11:40。這是 Qwen4 系列首款開放權重模型，採用稀疏混合專家架構，語言模型約 350 億參數、每次推理啟用約 30 億，另設 n‑gram embedding 與多 token 預測模組；可接收文字、圖片及影片，輸出文字，原生 context window 為 1,048,576 tokens，權重以 Apache 2.0 釋出至 Hugging Face 與 ModelScope。官方文件亦列出 function calling、structured output、web search、thinking control、cache 及 fine-tuning 支援；香港區域標為 Global deployment，現行文件列出的標準 API 價格為每百萬 input token 約 US$0.057、output token 約 US$0.339，但企業應以實際控制台及合約為準。對香港開發者與商戶，實際改變是可在開放權重自託管與香港區託管 API 之間選擇，長文件、多模態內容及 agent 工作流成本有望下降；正式採用前仍要自行評估廣東話、繁體中文、資料駐留、幻覺、安全及一百萬 token 的真實延遲與記憶體需求，官方／合作夥伴基準不等同個別工作負載表現。",
@@ -63,7 +85,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-04-eu-meta-scam-ads-dsa-live",
@@ -85,7 +107,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-04-deepseek-systemic-risk-open-weight-policy-live",
@@ -103,7 +125,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-04-meta-unlabelled-ai-content-recommendations-live",
@@ -173,7 +195,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-03-openai-spacex-grok-build-deal-live",
@@ -1058,18 +1080,6 @@
     "sourceLabel": "Reuters／Associated Press",
     "sourceUrl": "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-us-china-military-ai-human-control-live",
-    "title": "貝森特稱中美元首同意重大軍事 AI 決策必須有人類參與",
-    "summary": "Reuters 於 11 月 20 日 16:48 UTC 報道，美國財長 Scott Bessent 表示，特朗普與中國國家主席習近平已同意，在重大的軍事 AI 決策中「必須始終有人類參與」，不能由 AI 自主執行重大軍事行動。現時未見中美共同文本、中方獨立確認、具體定義、核查或落實機制，因此應視為美方官員對領袖共識的陳述，而非已簽署條約。對香港雙用途技術、雲端及 AI 開發團隊而言，後續若形成規範，可能提高人類審批、可追溯紀錄與最終用途審查要求。",
-    "category": "AI 安全與地緣政治",
-    "publishedAt": "2026-11-20T16:48:39Z",
-    "sourceLabel": "Reuters／美國財長 Scott Bessent",
-    "sourceUrl": "https://www.reuters.com/world/china/trump-xi-agreed-that-military-ai-decisions-should-involve-humans-bessent-says-2026-11-20/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
