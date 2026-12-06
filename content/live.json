@@ -67,7 +67,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-05-google-mozilla-p256-ca-distrust-live",
@@ -93,7 +93,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-05-google-commitment-tuning-reasoning-live",
@@ -115,7 +115,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-05-dumfries-house-ai-principles-live",
@@ -137,7 +137,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-05-qwen4-35b-a3b-open-model-live",
@@ -163,7 +163,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-04-stepfun-infinigence-hk-ipo-halt-live",
@@ -185,7 +185,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-04-china-ai-encryption-proposals-flaws-live",
