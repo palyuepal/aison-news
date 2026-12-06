@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "dailyOneLiner": "今日 AI 由「模型更大」轉向「工作流程更落地」：語音、設計、安全、裝置端與代理管治都在壓低成本、提高可控性。",
+  "top3Ids": [
+    "2026-12-06-microsoft-mai-transcribe-25",
+    "2026-12-06-intuit-openai-nightfalcon",
+    "2026-12-06-canva-craft-image-references"
+  ],
+  "threeThemes": [
+    {
+      "title": "專用模型壓低成本",
+      "summary": "MAI-Transcribe、Ash 與 VisionPsy2 把語音、機械人及視覺能力壓到更便宜的推理與邊緣硬件。",
+      "watch": "實際廣東話、繁體中文與真實硬件表現能否重現官方成績。"
+    },
+    {
+      "title": "創作與代理流程更可控",
+      "summary": "Canva 參考圖與 Gemini 對話中途規則更新，令生成與代理不再只靠一次提示。",
+      "watch": "權限、素材授權與審計能否跟上新功能。"
+    },
+    {
+      "title": "企業由試用走向治理",
+      "summary": "NightFalcon、AWS 使用儀表板與加州採購協議，反映企業開始把安全、成本與採購納入 AI 日常管理。",
+      "watch": "官方案例能否由其他機構獨立重現及量度回報。"
+    }
+  ],
+  "biggestChange": "MAI-Transcribe-2.5 把 65 種語言的企業級語音轉錄推廣價壓至每小時音訊 0.1 美元，令全量會議、客服與字幕分析更接近可負擔。",
+  "watchTomorrow": "最值得追蹤的是 MAI-Transcribe-2.5 的廣東話混合語境實測，以及 Canva Craft、Gemini API 預覽功能的方案限制與正式定價。",
+  "source": "manual"
+}
