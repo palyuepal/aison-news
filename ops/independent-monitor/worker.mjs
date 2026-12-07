@@ -74,22 +74,29 @@ async function inspectMode(now,fetcher,ordinary) {
     result.checks.push('main-source');if(!preparing)result.observations.daily={failed:false};
   } catch(error) {fail(error);}
   // A DAILY failure must not mask a LIVE failure.
-  phase='live-integrity';
+  // Evaluate source freshness even if the public LIVE feed is stale or unreachable.
+  let liveSource;
+  phase='live-freshness';
   try {
-    const [liveSource,livePublic]=await Promise.all([read(RAW+'content/live.json').then(JSON.parse),read(SITE+'data/live.js').then(t=>payload(t,'AISON_LIVE'))]);
-    if (canonical(liveSource)!==canonical(livePublic)) throw new Error('main LIVE differs from public');
-    if (!Array.isArray(liveSource)) throw new Error('Invalid LIVE feed');
-    result.observations['live-integrity']={failed:false};phase='live-freshness';
-    const currentItems=liveSource.filter(item=>item.active===true && item.verified===true);
+    liveSource=JSON.parse(await read(RAW+'content/live.json'));
+    if(!Array.isArray(liveSource))throw new Error('Invalid LIVE feed');
+    const currentItems=liveSource.filter(item=>item.active===true&&item.verified===true);
     const publishedTimes=currentItems.map(item=>Date.parse(item.publishedAt));
-    if (!publishedTimes.length || publishedTimes.some(time=>!Number.isFinite(time))) throw new Error('No valid active verified LIVE items');
-    const latest=Math.max(...publishedTimes);
-    const ageMs=now.getTime()-latest;
+    if(!publishedTimes.length||publishedTimes.some(time=>!Number.isFinite(time)))throw new Error('No valid active verified LIVE items');
+    const latest=Math.max(...publishedTimes),ageMs=now.getTime()-latest;
     result.latestLiveAt=new Date(latest).toISOString();
     result.liveAgeHours=Math.round(ageMs/360000)/10;
-    if (ageMs>MAX_LIVE_AGE_MS) throw new Error('LIVE editorial freshness overdue: latest '+result.latestLiveAt+' ('+result.liveAgeHours+'h old). Content matches main but needs a verified new LIVE scan; redeploying stale sources will not help.');
-    result.observations['live-freshness']={failed:false};result.checks.push('live-source','live-freshness');
-  } catch(error) {fail(error);}
+    if(ageMs>MAX_LIVE_AGE_MS)throw new Error('LIVE editorial freshness overdue: latest '+result.latestLiveAt+' ('+result.liveAgeHours+'h old). Content needs a verified new LIVE scan; redeploying stale sources will not help.');
+    if(ageMs<0)throw new Error('LIVE publication timestamp is in the future');
+    result.observations['live-freshness']={failed:false};result.checks.push('live-freshness');
+  }catch(error){fail(error);}
+  phase='live-integrity';
+  try{
+    const livePublic=payload(await read(SITE+'data/live.js'),'AISON_LIVE');
+    if(!Array.isArray(liveSource))throw new Error('LIVE source unavailable; public equality unverified');
+    if(canonical(liveSource)!==canonical(livePublic))throw new Error('main LIVE differs from public');
+    result.observations['live-integrity']={failed:false};result.checks.push('live-source');
+  }catch(error){fail(error);}
   if(!result.errors.length)result.state=preparing?'preparing':'healthy';
   return result;
 }
@@ -187,6 +194,6 @@ export default {
     const state=await env.MONITOR_STATE.get('status',{type:'json'});
     const stale=!state||Date.now()-Date.parse(state.checkedAt)>12*60000;
     return Response.json({state:stale?'monitor-stale':state.state,checkedAt:state?.checkedAt||null,edition:state?.edition||null,alertState:state?.alertState||'not-configured'},
-      {status:!stale&&state.state==='healthy'?200:503,headers:{'Cache-Control':'no-store'}});
+      {status:!stale&&state.state==='healthy'&&state.alertState!=='delivery-failed'?200:503,headers:{'Cache-Control':'no-store'}});
   }
 };

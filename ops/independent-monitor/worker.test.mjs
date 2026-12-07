@@ -133,3 +133,14 @@ test('failed or skipped verification never sends false recovery',async()=>{
  await processTick(env,new Date(+now+1200000),async()=>{throw Error('offline')},notify);
  assert.equal(events.includes(true),false);
 });
+
+test('LIVE source overdue remains visible while public LIVE differs',async()=>{
+ const state=await inspect(new Date('2026-11-20T23:59:00Z'),await fixture('live'));
+ assert.equal(state.observations['live-integrity'].failed,true);
+ assert.equal(state.observations['live-freshness'].failed,true);
+});
+test('healthy site with failed alert delivery is not HTTP 200',async()=>{
+ const env={MONITOR_STATE:kv()};
+ await env.MONITOR_STATE.put('status',JSON.stringify({state:'healthy',checkedAt:new Date().toISOString(),alertState:'delivery-failed'}));
+ assert.equal((await worker.fetch(new Request('https://watch/health'),env)).status,503);
+});

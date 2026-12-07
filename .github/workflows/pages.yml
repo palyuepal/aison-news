@@ -115,7 +115,7 @@ jobs:
           echo "Verifying due public edition $edition after Pages deployment"
           python tools/check_freshness.py --source-only --date "$edition"
           for attempt in $(seq 1 4); do
-            if python tools/check_freshness.py --live-only --date "$edition"; then
+            if python tools/check_freshness.py --live-only --date "$edition" --commit "$GITHUB_SHA"; then
               echo "Verified: public edition matches $edition"
               exit 0
             fi

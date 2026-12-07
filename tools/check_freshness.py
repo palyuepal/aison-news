@@ -53,7 +53,7 @@ def parse_latest(text):
     return json.loads(match.group(1))
 
 
-def validate_live_mode(date, ordinary=False):
+def validate_live_mode(date, ordinary=False, commits=None, expected_commit=None):
     stamp=datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S')
     def url(path):
         return BASE+path+('' if ordinary else f'?health={stamp}')
@@ -87,6 +87,11 @@ def validate_live_mode(date, ordinary=False):
         from publication import receipt
         import hashlib
         published = json.loads(fetch_text(url('data/publication.json')))
+        commit = published.get('commitSha','')
+        if not isinstance(commit,str) or not re.fullmatch(r'[0-9a-f]{40}',commit):
+            raise ValueError('invalid publication commit')
+        if expected_commit and commit != expected_commit:
+            raise ValueError(f'publication commit differs: expected={expected_commit} actual={commit}')
         expected = receipt(date, ROOT)
         for key, value in expected.items():
             if published.get(key) != value:
@@ -106,14 +111,18 @@ def validate_live_mode(date, ordinary=False):
             raise ValueError(f'public / hash differs from deployment receipt: actual={home}')
     except (Exception, SystemExit) as exc:
         return False, f'publication verification failed: {exc}'
+    if commits is not None: commits.append(commit)
     return True,f'live ok: editionDate={edition}, {len(latest)} current stories'
 
 
-def validate_live(date):
+def validate_live(date, expected_commit=None):
+    commits=[]
     for ordinary in (False, True):
-        ok,message=validate_live_mode(date,ordinary)
+        ok,message=validate_live_mode(date,ordinary,commits,expected_commit)
         if not ok: return False, ('ordinary: ' if ordinary else 'cache-bust: ')+message
-    return True, f'live ok: both ordinary and cache-busted routes match {date}'
+    if commits[0]!=commits[1]:
+        return False, 'ordinary and cache-busted publication commits differ'
+    return True, f'live ok: both ordinary and cache-busted routes match {date}, commit={commits[0]}'
 
 
 def main():
@@ -121,13 +130,14 @@ def main():
     parser.add_argument('--source-only',action='store_true')
     parser.add_argument('--live-only',action='store_true')
     parser.add_argument('--date',default='')
+    parser.add_argument('--commit',default=None,help='expected deployed commit SHA')
     args=parser.parse_args()
     date=args.date or publication.due_date()
     checks=[]
     if not args.live_only:
         checks.append(('source',)+validate_source(date))
     if not args.source_only:
-        checks.append(('live',)+validate_live(date))
+        checks.append(('live',)+validate_live(date,args.commit))
     failed=[]
     for name,ok,message in checks:
         prefix='OK' if ok else 'FAIL'

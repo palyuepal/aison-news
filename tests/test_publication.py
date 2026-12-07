@@ -68,7 +68,7 @@ class PublicationTests(unittest.TestCase):
         rows=json.loads((self.root/'content/daily'/f'{self.date}.json').read_text())
         responses=['window.AISON_STATUS = {"editionDate":"2026-11-20"};',
                    'window.AISON_NEWS = '+json.dumps(rows)+';',
-                   json.dumps({'editionDate':self.date,'dailySha256':'wrong'})]
+                   json.dumps({'editionDate':self.date,'dailySha256':'wrong','commitSha':'a'*40})]
         with patch.object(f,'ROOT',self.root), patch.object(f,'DAILY_DIR',self.root/'content/daily'), patch.object(f,'fetch_text',side_effect=responses):
             ok,message=f.validate_live(self.date)
         self.assertFalse(ok);self.assertIn('receipt differs',message)
@@ -78,6 +78,7 @@ class PublicationTests(unittest.TestCase):
         rows=json.loads((self.root/'content/daily'/f'{self.date}.json').read_text())
         artifacts={name: name+' content' for name in ('data/latest.js','data/editorial.js','index.html','daily.html')}
         published=p.receipt(self.date,self.root)
+        published['commitSha']='a'*40
         published['artifacts']={name:hashlib.sha256(text.encode()).hexdigest() for name,text in artifacts.items()}
         responses=['window.AISON_STATUS = {"editionDate":"2026-11-20"};',
                    'window.AISON_NEWS = '+json.dumps(rows)+';',json.dumps(published)]
@@ -91,6 +92,13 @@ class PublicationTests(unittest.TestCase):
         with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses*2),patch.object(f,'fetch_bytes',side_effect=raw_responses+raw_responses[:-1]+[b'stale ordinary home']):
             ok,message=f.validate_live(self.date)
         self.assertFalse(ok);self.assertIn('ordinary:',message)
+        changed={**published,'commitSha':'b'*40}
+        with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses+responses[:2]+[json.dumps(changed)]),patch.object(f,'fetch_bytes',side_effect=raw_responses*2):
+            ok,message=f.validate_live(self.date)
+        self.assertFalse(ok);self.assertIn('commits differ',message)
+        with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses):
+            ok,message=f.validate_live(self.date,'b'*40)
+        self.assertFalse(ok);self.assertIn('publication commit differs',message)
 
     def test_default_monitor_date_uses_due_edition_before_0800(self):
         with patch.object(p,'due_date',return_value='2026-11-19'), \
