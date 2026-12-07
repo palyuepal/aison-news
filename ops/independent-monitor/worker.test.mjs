@@ -94,3 +94,42 @@ test('DAILY failure does not mask overdue LIVE',async()=>{
  assert.ok(state.errors.some(x=>x.includes('Public hash mismatch')));
  assert.ok(state.errors.some(x=>x.includes('LIVE editorial freshness overdue')));
 });
+
+test('ordinary URL stale despite fresh query is rejected',async()=>{
+ const good=await fixture();const fetcher=async url=>url==='https://aison.hk/'?new Response('stale ordinary home'):good(url);
+ const state=await inspect(now,fetcher);assert.equal(state.state,'failed');assert.ok(state.errors.some(e=>e.startsWith('ordinary: Public hash mismatch')));
+});
+test('new LIVE incident alerts independently during hash cooldown',async()=>{
+ const env={MONITOR_STATE:kv(),ALERT_TO:'configured'},events=[];
+ const bad=await fixture('html'),liveBad=await fixture('live');
+ const both=async url=>url.startsWith('https://aison.hk/data/live.js')?liveBad(url):bad(url);
+ const notify=async(s,recovery)=>{events.push([recovery,s.notificationKeys]);return true};
+ for(let i=0;i<4;i++)await processTick(env,new Date(+now+i*300000),bad,notify);
+ await processTick(env,new Date(+now+1200000),both,notify);
+ await processTick(env,new Date(+now+1500000),both,notify);
+ assert.deepEqual(events,[[false,['hash']],[false,['live-integrity']]]);
+});
+test('alternating errors trigger an alert within overall deadline',async()=>{
+ const env={MONITOR_STATE:kv(),ALERT_TO:'configured'},events=[];
+ const bad=await fixture('html'),offline=async()=>{throw Error('offline')};
+ const notify=async(s,recovery)=>{events.push([recovery,s.notificationKeys]);return true};
+ for(let i=0;i<4;i++)await processTick(env,new Date(+now+i*300000),i%2?offline:bad,notify);
+ assert.ok(events.some(([recovery])=>!recovery));
+});
+test('independent recovery does not claim another failed scope healthy',async()=>{
+ const env={MONITOR_STATE:kv(),ALERT_TO:'configured'},events=[];
+ const bad=await fixture('html'),liveBad=await fixture('live');
+ const both=async url=>url.startsWith('https://aison.hk/data/live.js')?liveBad(url):bad(url);
+ const notify=async(s,recovery)=>{events.push([recovery,s.notificationKeys]);return true};
+ for(let i=0;i<4;i++)await processTick(env,new Date(+now+i*300000),both,notify);
+ const state=await processTick(env,new Date(+now+1200000),liveBad,notify);
+ assert.equal(state.state,'failed');assert.ok(events.some(([recovery,keys])=>recovery&&keys.includes('hash')));
+ assert.ok(state.incidents['live-integrity'].open);
+});
+test('failed or skipped verification never sends false recovery',async()=>{
+ const env={MONITOR_STATE:kv(),ALERT_TO:'configured'},events=[];
+ const bad=await fixture('html'),notify=async(s,recovery)=>{events.push(recovery);return true};
+ for(let i=0;i<4;i++)await processTick(env,new Date(+now+i*300000),bad,notify);
+ await processTick(env,new Date(+now+1200000),async()=>{throw Error('offline')},notify);
+ assert.equal(events.includes(true),false);
+});
