@@ -41,10 +41,12 @@ jobs:
         run: |
           set +e
           {
-            python tools/check_freshness.py --live-only --date "$AISON_DATE" &&
+            python tools/check_freshness.py --live-only --date "$AISON_DATE"
+            daily_code=$?
             python tools/check_live_publish.py
+            live_code=$?
           } > "$RUNNER_TEMP/aison-live-check.log" 2>&1
-          code=$?
+          code=$(( daily_code || live_code ))
           cat "$RUNNER_TEMP/aison-live-check.log"
           exit "$code"
       - name: Re-deploy when source is healthy but public site is stale
@@ -56,6 +58,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          running="$(gh run list --workflow=pages.yml --branch main --limit 30 --json status --jq '[.[] | select(.status != "completed")] | length')"
+          if [ "$running" -gt 0 ]; then echo "Pages already running; next sentinel rechecks" >&2; exit 1; fi
           cutoff="$(date -u -d "$AISON_DATE 00:00:00 +0800" +%Y-%m-%dT%H:%M:%SZ)"
           attempts="$(gh run list --workflow=pages.yml --branch main --event workflow_dispatch --limit 100 --json createdAt --jq '[.[] | select(.createdAt >= "'"$cutoff"'")] | length')"
           if [ "$attempts" -ge 2 ]; then echo "Daily redeploy limit reached; incident remains open" >&2; exit 1; fi

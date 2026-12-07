@@ -27,10 +27,14 @@ def validate_source(date):
         return False, f'paired source invalid: {exc}'
 
 
-def fetch_text(url):
-    req=urllib.request.Request(url,headers={'User-Agent':'AIson-healthcheck/1.0','Cache-Control':'no-cache'})
+def fetch_bytes(url):
+    req=urllib.request.Request(url,headers={'User-Agent':'AIson-healthcheck/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'})
     with urllib.request.urlopen(req,timeout=20) as response:
-        return response.read().decode('utf-8','replace')
+        return response.read()
+
+
+def fetch_text(url):
+    return fetch_bytes(url).decode('utf-8')
 
 
 def parse_status(text):
@@ -86,11 +90,16 @@ def validate_live(date):
         for name, digest in published['artifacts'].items():
             if name not in ('data/latest.js', 'data/editorial.js', 'index.html', 'daily.html'):
                 raise ValueError('unexpected publication artifact')
-            actual = hashlib.sha256(fetch_text(BASE+name+f'?health={stamp}').encode()).hexdigest()
+            raw = fetch_bytes(BASE+name+f'?health={stamp}')
+            actual = hashlib.sha256(raw).hexdigest()
             if actual != digest:
-                raise ValueError(f'public {name} hash differs from deployment receipt')
+                marker = b'/cdn-cgi/l/email-protection' in raw or b'data-cfemail' in raw or b'email-decode.min.js' in raw
+                raise ValueError(f'public {name} hash differs from deployment receipt: expected={digest} actual={actual} cloudflare_email_rewrite_marker={marker}')
         if set(published['artifacts']) != {'data/latest.js', 'data/editorial.js', 'index.html', 'daily.html'}:
             raise ValueError('publication artifact hashes missing')
+        home = hashlib.sha256(fetch_bytes(BASE+f'?health={stamp}')).hexdigest()
+        if home != published['artifacts']['index.html']:
+            raise ValueError(f'public / hash differs from deployment receipt: actual={home}')
     except (Exception, SystemExit) as exc:
         return False, f'publication verification failed: {exc}'
     return True,f'live ok: editionDate={edition}, {len(latest)} current stories'

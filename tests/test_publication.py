@@ -79,11 +79,12 @@ class PublicationTests(unittest.TestCase):
         published=p.receipt(self.date,self.root)
         published['artifacts']={name:hashlib.sha256(text.encode()).hexdigest() for name,text in artifacts.items()}
         responses=['window.AISON_STATUS = {"editionDate":"2026-11-20"};',
-                   'window.AISON_NEWS = '+json.dumps(rows)+';',json.dumps(published),*artifacts.values()]
+                   'window.AISON_NEWS = '+json.dumps(rows)+';',json.dumps(published)]
+        raw_responses=[v.encode() for v in artifacts.values()]+[artifacts['index.html'].encode()]
         for tamper in (False,True):
-            data=responses.copy()
-            if tamper: data[-1]='stale landing page'
-            with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=data):
+            data=raw_responses.copy()
+            if tamper: data[3]=b'stale landing page'
+            with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses),patch.object(f,'fetch_bytes',side_effect=data):
                 ok,message=f.validate_live(self.date)
             self.assertEqual(ok,not tamper,message)
 

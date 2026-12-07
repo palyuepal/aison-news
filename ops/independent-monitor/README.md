@@ -4,7 +4,7 @@ A read-only Cloudflare Worker checks the existing public AIson site and public G
 
 The scheduled handler verifies the due Hong Kong edition, all four publication-receipt artifact hashes, story count/ranks/verification, editorial metadata, every source DAILY field, and the full LIVE array. It also verifies the newest active, verified LIVE item is at most 24 hours old; a matching-but-stale source is an editorial incident, **not** a reason to redeploy unchanged files or fabricate a publication timestamp. `latestLiveAt` and `liveAgeHours` are included in status for triage. The 08:00–09:15 preparation window accepts only yesterday's fully verified edition, never arbitrarily old content. Responses have a 15-second timeout and a 1MiB cap.
 
-State is stored in a dedicated KV namespace under `status`. Two consecutive failures open an incident; an unchanged incident can send at most one reminder per six hours. A successful delivery is tracked separately; delivery failure remains visible and recovery notification failure is retried. KV is eventually consistent, so delivery deduplication is best effort, not an exactly-once guarantee.
+State is stored in a dedicated KV namespace under `status`. Two consecutive non-hash failures open an incident; hash-only failures receive three scheduled five-minute retries. A continuous incident can send at most one delivered reminder per twelve hours, including across midnight. Failed first delivery retries; recovery is sent once after full healthy verification, only for an incident that actually alerted. A successful delivery is tracked separately; delivery failure remains visible and recovery notification failure is retried. KV is eventually consistent, so delivery deduplication is best effort, not an exactly-once guarantee.
 
 `GET /health` only reads saved status and cannot send mail or trigger upstream requests. It returns 503 when no check exists, monitoring stopped for over twelve minutes, or the site is not verified healthy. It exposes no recipient addresses or credentials. Other paths/methods return 404.
 
@@ -21,3 +21,5 @@ No paid-plan upgrade is required by this code. Approximately 288 scheduled invoc
 Tests: `node --test ops/independent-monitor/worker.test.mjs`. They cover midnight/deadline behavior, artifact and LIVE mismatch, network failure, stopped monitor, notification deduplication and failed recovery-mail retry. Full required repository checks remain in force.
 
 This closes independent monitoring, not independent editorial production. Research still needs an online editor with available capacity, or a separately authorized cloud research system. GitHub's sentinel remains responsible for bounded redeployment when source is valid.
+
+See [publication integrity rollout](../../docs/PUBLICATION-INTEGRITY-ROLLOUT.md). A repository merge does not update the independently deployed Worker.

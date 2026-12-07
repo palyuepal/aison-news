@@ -22,24 +22,26 @@ export function payload(text, variable) {
   if (!match || match[1]!==variable) throw new Error('Invalid '+prefix+' payload');
   return JSON.parse(match[2]);
 }
-async function boundedText(url, fetcher) {
+async function boundedBytes(url, fetcher) {
   const res = await fetcher(url, {headers:{'Cache-Control':'no-cache','User-Agent':'AIson-independent-watchdog/1.0'},signal:AbortSignal.timeout(15000)});
   if (!res.ok) { const e=new Error(new URL(url).pathname+' HTTP '+res.status); e.status=res.status; throw e; }
   const reader=res.body.getReader(); const chunks=[]; let size=0;
   try { while(true) {const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>MAX_BYTES)throw new Error('Response exceeds monitor limit');chunks.push(value);} }
   finally {await reader.cancel();}
   const bytes=new Uint8Array(size);let pos=0;for(const part of chunks){bytes.set(part,pos);pos+=part.byteLength;}
-  return new TextDecoder().decode(bytes);
+  return bytes;
 }
-async function sha(text) {return [...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))].map(x=>x.toString(16).padStart(2,'0')).join('');}
+async function sha(bytes) {return [...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');}
 export async function inspect(now=new Date(),fetcher=fetch) {
   const clock=editionClock(now); const stamp=now.getTime();
-  const read = url=>boundedText(url+(url.includes('?')?'&':'?')+'watch='+stamp,fetcher);
+  const readBytes=url=>boundedBytes(url+(url.includes('?')?'&':'?')+'watch='+stamp,fetcher);
+  const read=async url=>new TextDecoder('utf-8',{fatal:true}).decode(await readBytes(url));
   const result={checkedAt:now.toISOString(),dueEdition:clock.due,edition:null,state:'failed',checks:[],errors:[]};
+  let preparing=false;
   try {
     const receipt=JSON.parse(await read(SITE+'data/publication.json'));
     const yesterday = new Date(Date.parse(clock.calendar+'T00:00:00Z')-86400000).toISOString().slice(0,10);
-    const preparing = clock.grace && receipt.editionDate===yesterday;
+    preparing = clock.grace && receipt.editionDate===yesterday;
     if (receipt.editionDate !== clock.due && !preparing) throw new Error('Public edition '+receipt.editionDate+'; expected '+clock.due);
     const edition=receipt.editionDate;
     result.edition=receipt.editionDate;result.commit=receipt.commitSha;
@@ -48,8 +50,9 @@ export async function inspect(now=new Date(),fetcher=fetch) {
     const texts={};
     // Keep simultaneous outgoing connections below platform limits.
     for (const group of [ARTIFACTS.slice(0,2),ARTIFACTS.slice(2)]) {
-      await Promise.all(group.map(async path=>{texts[path]=await read(SITE+path);if(await sha(texts[path])!==receipt.artifacts[path])throw new Error('Public hash mismatch: '+path);}));
+      await Promise.all(group.map(async path=>{const raw=await readBytes(SITE+path);const actual=await sha(raw);if(actual!==receipt.artifacts[path])throw new Error('Public hash mismatch: '+path+' expected='+receipt.artifacts[path]+' actual='+actual);texts[path]=new TextDecoder('utf-8',{fatal:true}).decode(raw);}));
     }
+    if(await sha(await readBytes(SITE))!==receipt.artifacts['index.html'])throw new Error('Public hash mismatch: /');
     result.checks.push('public-artifacts');
     const rows=payload(texts['data/latest.js'],'AISON_NEWS');
     const editorial=payload(texts['data/editorial.js'],'AISON_EDITORIAL');
@@ -62,6 +65,10 @@ export async function inspect(now=new Date(),fetcher=fetch) {
     const [source,meta]=sources;
     if (source.length!==rows.length||source.some(r=>!rows.some(pub=>pub.id===r.id&&Object.keys(r).every(k=>canonical(r[k])===canonical(pub[k]))))) throw new Error('main DAILY differs from public');
     if (Object.keys(meta).some(k=>canonical(meta[k])!==canonical(editorial[k]))) throw new Error('main editorial differs from public');
+    result.checks.push('main-source');
+  } catch(error) {result.errors.push(error instanceof Error?error.message:String(error));}
+  // A DAILY failure must not mask a LIVE failure.
+  try {
     const [liveSource,livePublic]=await Promise.all([read(RAW+'content/live.json').then(JSON.parse),read(SITE+'data/live.js').then(t=>payload(t,'AISON_LIVE'))]);
     if (canonical(liveSource)!==canonical(livePublic)) throw new Error('main LIVE differs from public');
     if (!Array.isArray(liveSource)) throw new Error('Invalid LIVE feed');
@@ -73,27 +80,51 @@ export async function inspect(now=new Date(),fetcher=fetch) {
     result.latestLiveAt=new Date(latest).toISOString();
     result.liveAgeHours=Math.round(ageMs/360000)/10;
     if (ageMs>MAX_LIVE_AGE_MS) throw new Error('LIVE editorial freshness overdue: latest '+result.latestLiveAt+' ('+result.liveAgeHours+'h old). Content matches main but needs a verified new LIVE scan; redeploying stale sources will not help.');
-    result.checks.push('main-source','live-source','live-freshness');result.state=preparing?'preparing':'healthy';
+    result.checks.push('live-source','live-freshness');
   } catch(error) {result.errors.push(error instanceof Error?error.message:String(error));}
+  if(!result.errors.length)result.state=preparing?'preparing':'healthy';
   return result;
 }
 export async function processTick(env,now=new Date(),fetcher=fetch,notify=async()=>false) {
   const previous=await env.MONITOR_STATE.get('status',{type:'json'});
   const current=await inspect(now,fetcher);
-  current.failures=current.state==='failed'?(previous?.failures||0)+1:0;
+  if(previous?.checkedAt&&Date.parse(previous.checkedAt)>=now.getTime())return previous;
+  const failed=current.state==='failed';
+  // Hash-only failures receive three scheduled 5-minute retries. Keep faster
+  // two-observation alerts for editorial or other integrity failures.
+  const hashOnly=failed&&current.errors.every(e=>e.startsWith('Public hash mismatch:'));
+  const kind=hashOnly?'hash':'other';
+  const same=failed&&previous?.state==='failed'&&previous.failureKind===kind;
+  current.failureKind=kind;
+  current.failures=failed?(same?(previous.failures||0)+1:1):0;
+  current.firstFailureAt=failed?(same&&previous.firstFailureAt?previous.firstFailureAt:now.toISOString()):null;
   current.alertState=env.ALERT_TO?'configured':'not-configured';
   current.lastNotification=previous?.lastNotification||null;
-  const incident=current.state==='failed'&&current.failures>=2;
-  const recovering=current.state==='healthy'&&(previous?.incidentOpen||previous?.recoveryPending);
-  current.recoveryPending=Boolean(recovering);
-  const repeatDue=!previous?.lastNotification||now.getTime()-Date.parse(previous.lastNotification)>=6*3600000;
-  current.incidentOpen=incident||Boolean(previous?.incidentOpen&&current.state!=='healthy');
-  if ((incident&&(!previous?.incidentOpen||repeatDue))||recovering) {
-    try {
-      const sent=await notify(current,recovering);
-      if(sent){current.lastNotification=now.toISOString();current.recoveryPending=false;}
-      else current.alertState='not-configured';
-    }catch(error){current.alertState='delivery-failed';current.alertError=String(error);}
+  current.incidentOpen=Boolean(previous?.incidentOpen);
+  current.recoveryPending=Boolean(previous?.recoveryPending);
+  current.incidentNotified=Boolean(previous?.incidentNotified??(previous?.incidentOpen&&previous.lastNotification));
+  if(failed){
+    const confirmed=current.failures>=(hashOnly?4:2)&&now.getTime()-Date.parse(current.firstFailureAt)>=(hashOnly?15:5)*60000;
+    if(confirmed)current.incidentOpen=true;
+    current.recoveryPending=false;
+    const repeatDue=!current.lastNotification||now.getTime()-Date.parse(current.lastNotification)>=12*3600000;
+    // A failed send is not a delivered alert and must retry next eligible tick.
+    if(confirmed&&(!current.incidentNotified||repeatDue)){
+      try{
+        if(await notify(current,false)){
+          current.lastNotification=now.toISOString();current.incidentNotified=true;
+        }else current.alertState='not-configured';
+      }catch(error){current.alertState='delivery-failed';current.alertError=String(error);}
+    }
+  }else if(current.state==='healthy'){
+    const recovering=current.incidentNotified&&(current.incidentOpen||current.recoveryPending);
+    current.incidentOpen=false;current.recoveryPending=Boolean(recovering);
+    if(recovering){
+      try{
+        if(await notify(current,true)){current.lastNotification=now.toISOString();current.recoveryPending=false;current.incidentNotified=false;}
+        else current.alertState='not-configured';
+      }catch(error){current.alertState='delivery-failed';current.alertError=String(error);}
+    }else current.incidentNotified=false;
   }
   // Only scheduled events write, so public reads cannot trigger work or emails.
   await env.MONITOR_STATE.put('status',JSON.stringify(current));
