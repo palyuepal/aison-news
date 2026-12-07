@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import publication as p
 import check_freshness as f
 import check_live_publish as live
+import deployment_state as ds
 
 class PublicationTests(unittest.TestCase):
     def setUp(self):
@@ -67,7 +68,7 @@ class PublicationTests(unittest.TestCase):
         rows=json.loads((self.root/'content/daily'/f'{self.date}.json').read_text())
         responses=['window.AISON_STATUS = {"editionDate":"2026-11-20"};',
                    'window.AISON_NEWS = '+json.dumps(rows)+';',
-                   json.dumps({'editionDate':self.date,'dailySha256':'wrong'})]
+                   json.dumps({'editionDate':self.date,'dailySha256':'wrong','commitSha':'a'*40})]
         with patch.object(f,'ROOT',self.root), patch.object(f,'DAILY_DIR',self.root/'content/daily'), patch.object(f,'fetch_text',side_effect=responses):
             ok,message=f.validate_live(self.date)
         self.assertFalse(ok);self.assertIn('receipt differs',message)
@@ -77,15 +78,27 @@ class PublicationTests(unittest.TestCase):
         rows=json.loads((self.root/'content/daily'/f'{self.date}.json').read_text())
         artifacts={name: name+' content' for name in ('data/latest.js','data/editorial.js','index.html','daily.html')}
         published=p.receipt(self.date,self.root)
+        published['commitSha']='a'*40
         published['artifacts']={name:hashlib.sha256(text.encode()).hexdigest() for name,text in artifacts.items()}
         responses=['window.AISON_STATUS = {"editionDate":"2026-11-20"};',
-                   'window.AISON_NEWS = '+json.dumps(rows)+';',json.dumps(published),*artifacts.values()]
+                   'window.AISON_NEWS = '+json.dumps(rows)+';',json.dumps(published)]
+        raw_responses=[v.encode() for v in artifacts.values()]+[artifacts['index.html'].encode()]
         for tamper in (False,True):
-            data=responses.copy()
-            if tamper: data[-1]='stale landing page'
-            with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=data):
+            data=raw_responses.copy()
+            if tamper: data[3]=b'stale landing page'
+            with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses*2),patch.object(f,'fetch_bytes',side_effect=data*2):
                 ok,message=f.validate_live(self.date)
             self.assertEqual(ok,not tamper,message)
+        with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses*2),patch.object(f,'fetch_bytes',side_effect=raw_responses+raw_responses[:-1]+[b'stale ordinary home']):
+            ok,message=f.validate_live(self.date)
+        self.assertFalse(ok);self.assertIn('ordinary:',message)
+        changed={**published,'commitSha':'b'*40}
+        with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses+responses[:2]+[json.dumps(changed)]),patch.object(f,'fetch_bytes',side_effect=raw_responses*2):
+            ok,message=f.validate_live(self.date)
+        self.assertFalse(ok);self.assertIn('commits differ',message)
+        with patch.object(f,'ROOT',self.root),patch.object(f,'DAILY_DIR',self.root/'content/daily'),patch.object(f,'fetch_text',side_effect=responses):
+            ok,message=f.validate_live(self.date,'b'*40)
+        self.assertFalse(ok);self.assertIn('publication commit differs',message)
 
     def test_default_monitor_date_uses_due_edition_before_0800(self):
         with patch.object(p,'due_date',return_value='2026-11-19'), \
@@ -129,4 +142,21 @@ class PublicationTests(unittest.TestCase):
         with patch.object(live,'items_from_source',return_value=[]), patch.object(live,'items_from_public',side_effect=OSError('offline')), patch.object(sys,'argv',['check_live_publish']):
             with self.assertRaises(SystemExit): live.main()
 
-if __name__=='__main__': unittest.main()
+class DeploymentStateTests(unittest.TestCase):
+    def test_pending_tracks_same_id_and_never_redispatches(self):
+        now=datetime.fromisoformat('2026-12-07T01:00:00+00:00')
+        run={'databaseId':42,'status':'in_progress','createdAt':'2026-12-07T00:30:00Z','event':'workflow_dispatch'}
+        self.assertEqual(ds.decide([run],'2026-12-07',now)['state'],'pending')
+        self.assertEqual(ds.decide([run],'2026-12-07',now)['runId'],42)
+        self.assertEqual(ds.decide([run],'2026-12-07',datetime.fromisoformat('2026-12-07T02:00:00+00:00'))['state'],'failed')
+    def test_cap_and_completed_run(self):
+        now=datetime.fromisoformat('2026-12-07T01:00:00+00:00')
+        run={'databaseId':42,'status':'completed','createdAt':'2026-12-07T00:30:00Z','event':'workflow_dispatch'}
+        self.assertEqual(ds.decide([run],'2026-12-07',now)['state'],'dispatch')
+        self.assertEqual(ds.decide([run,{**run,'databaseId':43}],'2026-12-07',now)['state'],'failed')
+    def test_live_ordinary_cache_mismatch(self):
+        row={'id':'test','publishedAt':'2026-12-07T00:00:00Z'}
+        with patch.object(live,'items_from_source',return_value=[row]),patch.object(live,'items_from_public',side_effect=[[row],[]]),patch.object(sys,'argv',['check_live_publish']):
+            with self.assertRaises(SystemExit): live.main()
+
+if __name__ == '__main__': unittest.main()

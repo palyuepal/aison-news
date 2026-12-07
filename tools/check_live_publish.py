@@ -21,11 +21,11 @@ def items_from_source():
     return rows
 
 
-def items_from_public():
+def items_from_public(ordinary=False):
     stamp = int(datetime.now(timezone.utc).timestamp())
     request = Request(
-        f"{PUBLIC}?verify={stamp}",
-        headers={"User-Agent": "AIson-live-verifier/1.0", "Cache-Control": "no-cache"},
+        PUBLIC if ordinary else f"{PUBLIC}?verify={stamp}",
+        headers={"User-Agent": "AIson-live-verifier/2.0", **({} if ordinary else {"Cache-Control": "no-cache"})},
     )
     with urlopen(request, timeout=20) as response:
         raw = response.read().decode("utf-8")
@@ -76,7 +76,10 @@ def main():
         print(f"Public LIVE: {len(public)} items; latest {newest(public)}")
         if signature(source) != signature(public):
             raise ValueError("Public LIVE items differ from source: content, provenance, flags or ordering mismatch")
-        print("OK: public LIVE feed matches content/live.json")
+        ordinary = items_from_public(ordinary=True)
+        if signature(source) != signature(ordinary):
+            raise ValueError("Ordinary public LIVE differs from source")
+        print("OK: both public LIVE routes match content/live.json")
     except Exception as exc:
         print(f"FAIL: LIVE publication verification: {exc}", file=sys.stderr)
         raise SystemExit(1)

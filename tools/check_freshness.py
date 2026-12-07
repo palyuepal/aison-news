@@ -27,10 +27,16 @@ def validate_source(date):
         return False, f'paired source invalid: {exc}'
 
 
-def fetch_text(url):
-    req=urllib.request.Request(url,headers={'User-Agent':'AIson-healthcheck/1.0','Cache-Control':'no-cache'})
+def fetch_bytes(url):
+    headers={'User-Agent':'AIson-healthcheck/2.0','Accept-Encoding':'identity'}
+    if '?' in url: headers['Cache-Control']='no-cache'
+    req=urllib.request.Request(url,headers=headers)
     with urllib.request.urlopen(req,timeout=20) as response:
-        return response.read().decode('utf-8','replace')
+        return response.read()
+
+
+def fetch_text(url):
+    return fetch_bytes(url).decode('utf-8')
 
 
 def parse_status(text):
@@ -47,11 +53,13 @@ def parse_latest(text):
     return json.loads(match.group(1))
 
 
-def validate_live(date):
+def validate_live_mode(date, ordinary=False, commits=None, expected_commit=None):
     stamp=datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S')
+    def url(path):
+        return BASE+path+('' if ordinary else f'?health={stamp}')
     try:
-        status=parse_status(fetch_text(BASE+f'data/status.js?health={stamp}'))
-        latest=parse_latest(fetch_text(BASE+f'data/latest.js?health={stamp}'))
+        status=parse_status(fetch_text(url('data/status.js')))
+        latest=parse_latest(fetch_text(url('data/latest.js')))
     except Exception as exc:
         return False,f'public fetch/parse failed: {exc}'
     edition=str(status.get('editionDate') or '')
@@ -78,7 +86,12 @@ def validate_live(date):
     try:
         from publication import receipt
         import hashlib
-        published = json.loads(fetch_text(BASE+f'data/publication.json?health={stamp}'))
+        published = json.loads(fetch_text(url('data/publication.json')))
+        commit = published.get('commitSha','')
+        if not isinstance(commit,str) or not re.fullmatch(r'[0-9a-f]{40}',commit):
+            raise ValueError('invalid publication commit')
+        if expected_commit and commit != expected_commit:
+            raise ValueError(f'publication commit differs: expected={expected_commit} actual={commit}')
         expected = receipt(date, ROOT)
         for key, value in expected.items():
             if published.get(key) != value:
@@ -86,14 +99,30 @@ def validate_live(date):
         for name, digest in published['artifacts'].items():
             if name not in ('data/latest.js', 'data/editorial.js', 'index.html', 'daily.html'):
                 raise ValueError('unexpected publication artifact')
-            actual = hashlib.sha256(fetch_text(BASE+name+f'?health={stamp}').encode()).hexdigest()
+            raw = fetch_bytes(url(name))
+            actual = hashlib.sha256(raw).hexdigest()
             if actual != digest:
-                raise ValueError(f'public {name} hash differs from deployment receipt')
+                marker = b'/cdn-cgi/l/email-protection' in raw or b'data-cfemail' in raw or b'email-decode.min.js' in raw
+                raise ValueError(f'public {name} hash differs from deployment receipt: expected={digest} actual={actual} cloudflare_email_rewrite_marker={marker}')
         if set(published['artifacts']) != {'data/latest.js', 'data/editorial.js', 'index.html', 'daily.html'}:
             raise ValueError('publication artifact hashes missing')
+        home = hashlib.sha256(fetch_bytes(url(''))).hexdigest()
+        if home != published['artifacts']['index.html']:
+            raise ValueError(f'public / hash differs from deployment receipt: actual={home}')
     except (Exception, SystemExit) as exc:
         return False, f'publication verification failed: {exc}'
+    if commits is not None: commits.append(commit)
     return True,f'live ok: editionDate={edition}, {len(latest)} current stories'
+
+
+def validate_live(date, expected_commit=None):
+    commits=[]
+    for ordinary in (False, True):
+        ok,message=validate_live_mode(date,ordinary,commits,expected_commit)
+        if not ok: return False, ('ordinary: ' if ordinary else 'cache-bust: ')+message
+    if commits[0]!=commits[1]:
+        return False, 'ordinary and cache-busted publication commits differ'
+    return True, f'live ok: both ordinary and cache-busted routes match {date}, commit={commits[0]}'
 
 
 def main():
@@ -101,13 +130,14 @@ def main():
     parser.add_argument('--source-only',action='store_true')
     parser.add_argument('--live-only',action='store_true')
     parser.add_argument('--date',default='')
+    parser.add_argument('--commit',default=None,help='expected deployed commit SHA')
     args=parser.parse_args()
     date=args.date or publication.due_date()
     checks=[]
     if not args.live_only:
         checks.append(('source',)+validate_source(date))
     if not args.source_only:
-        checks.append(('live',)+validate_live(date))
+        checks.append(('live',)+validate_live(date,args.commit))
     failed=[]
     for name,ok,message in checks:
         prefix='OK' if ok else 'FAIL'

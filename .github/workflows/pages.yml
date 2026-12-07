@@ -12,6 +12,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    outputs:
+      edition: ${{ steps.receipt.outputs.edition }}
     timeout-minutes: 20
     runs-on: ubuntu-24.04
     steps:
@@ -77,10 +79,12 @@ jobs:
       - name: Use dated social preview URLs
         run: python tools/patch_share_meta.py public
       - name: Write publication receipt from actual deploy artifact
+        id: receipt
         working-directory: public
         run: |
           # Receipt hashes final HTML after all patches, not the checkout templates.
           python ../tools/publication.py --write data/publication.json --artifact-root . --source-root "$RUNNER_TEMP/aison-source"
+          echo "edition=$(python -c 'import json; print(json.load(open("data/publication.json"))["editionDate"])')" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -89,7 +93,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    timeout-minutes: 20
+    timeout-minutes: 35
     runs-on: ubuntu-24.04
     needs: build
     steps:
@@ -101,25 +105,29 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
       - name: Verify public edition after deployment
+        env:
+          AISON_DEPLOY_EDITION: ${{ needs.build.outputs.edition }}
         shell: bash
         run: |
           set -euo pipefail
-          edition="$(python -c 'from tools.publication import effective_date; print(effective_date())')"
+          edition="$AISON_DEPLOY_EDITION"
+          test -n "$edition"
           echo "Verifying due public edition $edition after Pages deployment"
           python tools/check_freshness.py --source-only --date "$edition"
-          for attempt in $(seq 1 8); do
-            if python tools/check_freshness.py --live-only --date "$edition"; then
+          for attempt in $(seq 1 4); do
+            if python tools/check_freshness.py --live-only --date "$edition" --commit "$GITHUB_SHA"; then
               echo "Verified: public edition matches $edition"
               exit 0
             fi
-            if [ "$attempt" -lt 8 ]; then
-              echo "Public edition not ready (attempt $attempt/8); retrying in 20s"
-              sleep 20
+            if [ "$attempt" -lt 4 ]; then
+              echo "Public edition not ready (attempt $attempt/4); retrying in 5 minutes"
+              sleep 300
             fi
           done
-          echo "::error::Pages deployed, but public edition did not match $edition after 8 attempts"
+          echo "::error::Pages deployed, but public edition did not match $edition after 4 attempts"
           exit 1
       - name: Verify LIVE feed matches published source
+        if: always() && steps.deployment.outcome == 'success'
         shell: bash
         run: |
           set -euo pipefail

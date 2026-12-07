@@ -1,0 +1,19 @@
+name: Read-only publication evidence (PR 234)
+on:
+  push:
+    branches: [fix/publication-integrity-alerts-20261207]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch exact historical artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 47724554557 --name github-pages --dir "$RUNNER_TEMP/aison-evidence"
+      - name: Compare receipt, raw origin and CDN response (read only)
+        run: python tools/compare_publication_artifact.py "$RUNNER_TEMP/aison-evidence/artifact.tar"
