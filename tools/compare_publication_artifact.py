@@ -4,6 +4,7 @@ import argparse
 import difflib
 import hashlib
 import json
+import re
 import subprocess
 import tarfile
 import tempfile
@@ -18,6 +19,28 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 def markers(data):
     return {m.decode():data.count(m) for m in MARKERS}
+def changed_regions(source, raw):
+    # Isolate only changed bytes inside changed line regions. Public HTML is
+    # already public, but redact emails, long identifiers and URL query values.
+    def redact(data):
+        text=data.decode('utf-8','replace')
+        text=re.sub(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}', '[email]', text)
+        text=re.sub(r'[A-Za-z0-9_-]{20,}', '[identifier]', text)
+        text=re.sub(r'([?&][\w-]+=)[^"\'<>\s]+', r'\1[redacted]', text)
+        return text[:700]
+    old=source.splitlines(keepends=True);new=raw.splitlines(keepends=True)
+    out=[]
+    for op,i,j,k,l in difflib.SequenceMatcher(None,old,new,autojunk=False).get_opcodes():
+        if op=='equal':continue
+        before=b''.join(old[i:j]);after=b''.join(new[k:l])
+        prefix=0
+        while prefix<min(len(before),len(after)) and before[prefix]==after[prefix]:prefix+=1
+        before=before[prefix:];after=after[prefix:]
+        suffix=0
+        while suffix<min(len(before),len(after)) and before[-suffix-1]==after[-suffix-1]:suffix+=1
+        if suffix:before=before[:-suffix];after=after[:-suffix]
+        out.append({'old_bytes':len(before),'new_bytes':len(after),'old_excerpt':redact(before),'new_excerpt':redact(after)})
+    return out[:8]
 def get(url, origin=None):
     with tempfile.TemporaryDirectory() as tmp:
         body=Path(tmp)/'body';headers=Path(tmp)/'headers'
@@ -75,6 +98,7 @@ def main():
                             evidence['changed_line_regions']=len(changes)
                             # Print only counts of known edge transform signatures; no page content, token or recipient data.
                             evidence['edge_marker_delta']={k:v-markers(source)[k] for k,v in markers(raw).items()}
+                            evidence['redacted_changed_regions']=changed_regions(source,raw)
                     print('COMPARE',json.dumps(evidence))
                 except Exception as exc:print('UNAVAILABLE',label,path or '/',str(exc))
             after,_,_=get(BASE+'data/publication.json'+suffix,origin)
