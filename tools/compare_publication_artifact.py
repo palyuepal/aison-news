@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ARTIFACTS=('data/latest.js','data/editorial.js','index.html','daily.html')
-MARKERS=(b'data-cfemail',b'/cdn-cgi/l/email-protection',b'email-decode.min.js',b'mailto:')
+MARKERS=(b'data-cfemail',b'/cdn-cgi/l/email-protection',b'email-decode.min.js',b'mailto:',b'static.cloudflareinsights.com',b'data-cf-beacon',b'/cdn-cgi/challenge-platform',b'__CF$cv$params',b'cf-browser-verification')
 BASE='https://aison.hk/'
 def sha(data):
     return hashlib.sha256(data).hexdigest()
@@ -73,6 +73,8 @@ def main():
                         if path in ('index.html','daily.html','') and raw!=source:
                             changes=[op for op in difflib.SequenceMatcher(None,source.splitlines(),raw.splitlines(),autojunk=False).get_opcodes() if op[0]!='equal']
                             evidence['changed_line_regions']=len(changes)
+                            # Print only counts of known edge transform signatures; no page content, token or recipient data.
+                            evidence['edge_marker_delta']={k:v-markers(source)[k] for k,v in markers(raw).items()}
                     print('COMPARE',json.dumps(evidence))
                 except Exception as exc:print('UNAVAILABLE',label,path or '/',str(exc))
             after,_,_=get(BASE+'data/publication.json'+suffix,origin)
