@@ -569,30 +569,31 @@ def _article_body_html(story):
         return ''.join('<p>'+html.escape(part.strip())+'</p>' for part in str(value or '').split('\n') if part.strip())
 
     sections=[]
+    if story.get('take'):
+        sections.append('<section class="take take-first"><h2>AIson 判斷</h2>'+paragraphs(story['take'])+'</section>')
     opening=story.get('summary') or story.get('excerpt')
     if opening:
         sections.append('<section class="report-opening"><h2>30 秒睇明</h2>'+paragraphs(opening)+'</section>')
-    confirmed=story.get('confirmedFacts') or [str(story.get('whatHappened') or opening or '').split('。')[0]]
-    pending=story.get('openQuestions') or [str(story.get('whatToWatch') or '').split('。')[0]]
-    if confirmed or pending:
-        facts=''.join('<li>'+html.escape(str(x))+'</li>' for x in confirmed if x)
-        questions=''.join('<li>'+html.escape(str(x))+'</li>' for x in pending if x)
-        sections.append('<section class="info-block fact-status"><h2>已確認／仍待確認</h2><h3>已確認</h3><ul>'+facts+'</ul><h3>仍待確認</h3><ul>'+questions+'</ul></section>')
-    for field,heading in (
-        ('whatHappened','事件詳情'),
-        ('reportingContext','背景與脈絡'),
-        ('deepDive','深入分析'),
-        ('whyImportant','點解重要？'),
-        ('whatToWatch','下一步睇甚麼？'),
-    ):
-        if story.get(field):
-            sections.append('<section class="info-block"><h2>'+heading+'</h2>'+paragraphs(story[field])+'</section>')
+    event_parts=[]
+    if story.get('whatHappened'):
+        event_parts.append(paragraphs(story['whatHappened']))
+    if story.get('reportingContext'):
+        event_parts.append(paragraphs(story['reportingContext']))
+    if event_parts:
+        sections.append('<section class="info-block"><h2>事件與背景</h2>'+''.join(event_parts)+'</section>')
+    deep_parts=[]
+    if story.get('deepDive'):
+        deep_parts.append(paragraphs(story['deepDive']))
+    if story.get('whyImportant'):
+        deep_parts.append(paragraphs(story['whyImportant']))
     impacts=story.get('hkImpact') or []
     if impacts:
         items=''.join('<li>'+html.escape(str(item))+'</li>' for item in impacts)
-        sections.append('<section class="hkbox"><h2>香港影響</h2><ul>'+items+'</ul></section>')
-    if story.get('take'):
-        sections.append('<section class="take"><h2>AIson Take</h2>'+paragraphs(story['take'])+'</section>')
+        deep_parts.append('<div class="hkbox"><h2>對香港嘅影響</h2><ul>'+items+'</ul></div>')
+    if deep_parts:
+        sections.append('<section class="info-block"><h2>深入解讀</h2>'+''.join(deep_parts)+'</section>')
+    if story.get('whatToWatch'):
+        sections.append('<section class="info-block"><h2>下一步睇甚麼？</h2>'+paragraphs(story['whatToWatch'])+'</section>')
     source=str(story.get('sourceUrl') or '')
     if source.startswith('https://'):
         label=html.escape(str(story.get('sourceLabel') or '原始來源'))
