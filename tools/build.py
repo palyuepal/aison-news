@@ -740,7 +740,7 @@ def apply_reader_ui():
         if '<header class="topbar"' not in text:
             continue
         if '/theme.css?' not in text:
-            text = text.replace('</head>', '<link rel="stylesheet" href="/theme.css?v=20261208-theme-repair"></head>', 1)
+            text = text.replace('</head>', '<link rel="stylesheet" href="/theme.css?v=20261208-theme-repair2"></head>', 1)
         if '/reader-ui.css?' not in text:
             text = text.replace('</head>', '<link rel="stylesheet" href="/reader-ui.css?v=20261029-design-review"></head>', 1)
         if 'broadsheet.css?' not in text:
