@@ -167,3 +167,17 @@ html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):n
 html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs a{color:#3d362c!important}
 html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs{color:#b3a888!important}
 html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs a{color:#e8dfc8!important}
+/* Theme repair round 2 (2026-12-08): light-mode leftovers.
+   The footer and LIVE hero are fixed-dark surfaces whose backgrounds get
+   repainted paper in light mode while their text stays light; and .panel.dark
+   blocks are flattened onto paper in light mode, stranding their light link /
+   small print / ghost buttons. Pin the missing pieces for light mode only. */
+html[data-theme="light"] body .footer{background:#0B2345!important}
+html[data-theme="light"] body .live-stat{background:rgba(11,35,69,.055)!important}
+html[data-theme="light"] body .live-stat b{color:#14213A!important}
+html[data-theme="light"] body .live-stat span{color:#5A6B84!important}
+html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .panel.dark a:not(.primary-btn){color:#174C92!important}
+html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .panel.dark small{color:#5A6B84!important}
+html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .panel.dark li{color:#3C4A63!important}
+html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .panel.dark .daily-toolbar .ghost-btn{color:#174C92!important;border-color:#B9C9DE!important;background:rgba(23,76,146,.06)!important}
+html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .footer{background:#0B2345!important}
