@@ -144,3 +144,26 @@ html[data-theme="dark"] body[data-page="home"].b2-ready .b2-pulse-row p{
 html[data-theme="dark"] body[data-page="home"].b2-ready .b2-story-meta b{
   color:#FFD45E!important;
 }
+
+/* === 2026-12-08 theme repair ===
+   Fixed-light "paper" surfaces (white/cream cards and panels) do not flip
+   with the theme, so in dark mode their headings and text must stay dark.
+   Conversely, fixed-dark heroes keep light titles in both themes. */
+html[data-theme="dark"] body #articleBody .article-quick-item{background:#fff!important;border-color:#d9e7f7!important}
+html[data-theme="dark"] body #articleBody .article-quick-item b{color:#123b78!important}
+html[data-theme="dark"] body #articleBody .article-quick-item p{color:#324b6c!important}
+html:not([data-theme="dark"]) body #articleBody .article-quick-item p{color:#324b6c!important}
+html:not([data-theme="dark"]) body #articleBody .article-quick-item b{color:#123b78!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .guide-card :is(h2,h3){color:#14213a!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .guide-card .rv-cta{color:#174c92!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .guide-card :is(p,li,small,.card-footer){color:#3c4a63!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-nav h2{color:#1c1814!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-nav-head p{color:#57503f!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-link b{color:#1c1814!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-link span{color:#57503f!important}
+html[data-theme="dark"] body .weekly-take{background:linear-gradient(135deg,#2A2416,#14243A)!important;border-color:#8a6d1f!important}
+.guides-hero h1,.weekly-hero h1{color:#F5F8FF!important}
+html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs{color:#5d5646!important}
+html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs a{color:#3d362c!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs{color:#b3a888!important}
+html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs a{color:#e8dfc8!important}
