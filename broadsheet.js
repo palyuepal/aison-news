@@ -66,12 +66,12 @@
     const sectionHead = document.querySelector('#today .section-head');
     if (sectionHead) {
       const label = sectionHead.querySelector('.mini-label'), title = sectionHead.querySelector('h2');
-      if (label) label.textContent = "TODAY'S FULL LIST";
-      if (title) title.textContent = '今日新聞一覽';
+      if (label) label.textContent = 'MORE TOP STORIES';
+      if (title) title.textContent = '更多重點報道';
       if (!sectionHead.parentElement.querySelector('.d-today-note')) {
         const note = document.createElement('p');
         note.className = 'd-today-note';
-        note.textContent = '第 01–03 名全文見頭版；呢度一覽全部 ' + news.length + ' 條，可按分類篩選。';
+        note.textContent = '第 01–03 名全文見頭版；呢度係第 04 名起嘅重點報道，可按分類篩選。';
         sectionHead.after(note);
       }
     }
