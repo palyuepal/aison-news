@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "dailyOneLiner": "今日焦點集中喺 AI 安全與政策、開源模型與開發者工具、AI Agent 與開發者工具；最值得留意係「OpenAI × Anthropic 公開前沿「速度表」：量度方法各異，煞車門檻未有共識」。",
+  "top3Ids": [
+    "2026-12-09-openai-anthropic-speedometer",
+    "2026-12-09-nvidia-neurips-open-models",
+    "2026-12-09-interoperable-context"
+  ],
+  "threeThemes": [
+    {
+      "title": "前沿治理：速度表、限速與證據公開",
+      "summary": "OpenAI 同 Anthropic 首次公開前沿模型「速度表」數據，但量度方法同煞車門檻各有各講；同一日，Anthropic 拒絕向英國國會交出 METR 安全報告未刪節版，撞正 CEO 自己要求實驗室向評估員開放證據；Vance 就話黃仁勳唔受調查，同時促國會立法收緊晶片出口。三件事合起嚟講緊同一樣嘢：前沿發展太快，邊個定義速度、邊個有權煞車、邊個可以檢查，全部未有共識。",
+      "watch": "留意加州新法案會否授權獨立評估員暫停模型訓練或發布，以及英國國會 12 月 11 日限期前 Anthropic 會否以保密方式交出報告。"
+    },
+    {
+      "title": "開放模型與代理互通：由各自為政到聯盟標準",
+      "summary": "NVIDIA 喺 NeurIPS 一口氣開放推理模型、區塊生成模型同氣候模擬模型，連同機械人同自動駕駛工具；同一日，OpenAI、NVIDIA、微軟同 Notion 結盟推 Interoperable Context，承諾 Agent 嘅知識庫同技能應該跟得用戶走；GitHub 嘅 Copilot Fusion 就用路由器策略登頂編程 Agent 榜。三件事指向同一個方向：競爭重心正由邊個模型最聰明，轉向邊個生態最開放、邊個用得最平。",
+      "watch": "留意 Anthropic 同 Google 會否加入互通聯盟，以及 Nemotron-Cascade 嘅獨立評測會否確認 NVIDIA 嘅基準數字。"
+    },
+    {
+      "title": "實證檢驗：AI 幫到幾多，要數字話事",
+      "summary": "Anthropic 發表首個編程 Agent 隨機對照試驗：學者多開 14% 項目，但論文數目零增長；Google 一口氣出四個模型，CellGemma 幫科學家喺電腦篩藥，MedGemma 2 幫醫護喺醫院查病歷；《紐約時報》就告 SpaceXAI 用數百萬篇文章訓練 Grok，仲話 Grok 逐字背誦付費內容。執行快咗唔等於成品多咗，模型多咗唔等於證據足夠，呢個就係今日三則實證新聞嘅共同訊息。",
+      "watch": "留意隨機試驗會否有跟進研究，以及《紐約時報》告 SpaceXAI 一案 SpaceXSI 會否回應。"
+    }
+  ],
+  "biggestChange": "OpenAI 同 Anthropic 首次公開前沿模型「速度表」數據，但量度方法同煞車門檻各有各講，標誌住前沿治理辯論由「應唔應該慢落嚟」轉向「點樣量度先算慢、邊個有權煞車」。",
+  "watchTomorrow": "留意加州新法案會否授權獨立評估員暫停模型訓練或發布、英國國會 12 月 11 日限期前 Anthropic 會否以保密方式交出 METR 報告，以及 NVIDIA 季度報告會否如期喺 12 月 9 日提交。",
+  "source": "manual-recovery"
+}
