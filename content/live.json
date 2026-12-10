@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-10-nvidia-delayed-10q-investigations-live",
+    "title": "NVIDIA 補交延遲 10‑Q：多部門調查擴大，台灣出貨或招重大罰款",
+    "summary": "NVIDIA 的延遲季度報告於美國東岸時間 12 月 9 日 16:41 獲 SEC 接納，趕及延長期限。文件披露，SEC、司法部、商務部及多個州級機關正調查 Megaspeed、其他前任或現任客戶、出口管制合規、行政總裁黃仁勳的關係與行動、公司公開披露，以及董事會相關決定；公司亦表示，若對台灣客戶的若干出貨違反出口規則，罰款或處分屬合理可能並可能達重大程度。這是相對 12 月 4 日「延遲交表及內控重大缺陷」的實質 follow‑up，但文件沒有裁定 NVIDIA 已違法，公司亦未宣布重列已公布業績。對香港投資者及 AI 晶片供應鏈，風險焦點由延遲披露進一步轉向監管調查、出口合規成本與潛在供應限制；下一步要看調查結論、罰款金額、內控補救，以及會否影響涵蓋香港的中國出口規則執行。",
+    "category": "AI 晶片、出口管制與公司治理",
+    "publishedAt": "2026-12-09T21:41:29Z",
+    "sourceLabel": "NVIDIA／SEC／AP",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "references": [
+      {
+        "label": "SEC｜NVIDIA Form 10‑Q filing detail",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+      },
+      {
+        "label": "Associated Press｜NVIDIA warns Taiwan-delivery fines could be material",
+        "url": "https://apnews.com/article/4d11f1f603f376e65ce56a45adeed408"
+      },
+      {
+        "label": "Reuters｜NVIDIA files delayed quarterly report",
+        "url": "https://live.euronext.com/en/financial-news/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts"
+      }
+    ],
+    "level": "followup",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-10-openai-violence-interventions-live",
     "title": "ChatGPT 全球逐步加入暴力風險介入：可結束對話及暫停帳戶 24 小時",
     "summary": "OpenAI 12 月 9 日公布與網絡安全機構 Moonshot 合作設計的新介入機制，正逐步向全球個人 ChatGPT 帳戶的文字聊天推出。當系統識別到持續而令人關注的暴力傾向，可先顯示警告、結束並隱藏相關對話；若風險跨對話持續，帳戶可被暫停 24 小時。OpenAI 強調，一般討論暴力新聞或避險不會單獨觸發措施；功能暫不適用於 Business、Enterprise、Edu、Healthcare、Work mode、Codex 或語音。公司內部初步比較稱，啟用保護的帳戶發出涉及傷害他人風險的訊息平均少 43%，但未披露樣本規模或誤判率。對香港用戶與企業，實際改變集中在個人帳戶的可用性、申訴和私隱邊界；下一步應留意 2027 年初 Community Safety Report 會否交代誤判、人工覆核及地區執行情況。",
@@ -1145,18 +1171,6 @@
     "publishedAt": "2026-11-21T13:55:00Z",
     "sourceLabel": "Lean／Mathlib communities",
     "sourceUrl": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-    "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-un-autonomous-weapons-talks-2028-followup",
-    "title": "聯合國同意兩年內繼續制定自主武器規則，具法律約束力仍未有共識",
-    "summary": "Reuters 於 11 月 21 日 05:36 UTC 報道，聯合國《特定常規武器公約》成員國經通宵談判後，同意在未來兩年繼續制定規管自主武器的新規則。約 100 個國家支持盡快建立具法律約束力的制度，但美國、俄羅斯及以色列等主要軍事國家反對，最終協議沒有確定未來措施是否具法律效力。這是 11 月 20 日談判延長後的正式結果，但不等於國際禁令已經成立。對香港雙用途 AI、無人系統及相關研究團隊而言，下一步要留意人類監督、目標識別、責任追蹤與出口合規會否形成具體國際標準。",
-    "category": "AI 政策與自主武器",
-    "publishedAt": "2026-11-21T05:36:06Z",
-    "sourceLabel": "Reuters／聯合國《特定常規武器公約》",
-    "sourceUrl": "https://www.reuters.com/world/states-agree-to-un-talks-aiming-regulate-killer-robots-by-2028-2026-11-21/",
     "level": "followup",
     "verified": true,
     "active": false
