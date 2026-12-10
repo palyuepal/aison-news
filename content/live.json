@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-10-openai-violence-interventions-live",
+    "title": "ChatGPT 全球逐步加入暴力風險介入：可結束對話及暫停帳戶 24 小時",
+    "summary": "OpenAI 12 月 9 日公布與網絡安全機構 Moonshot 合作設計的新介入機制，正逐步向全球個人 ChatGPT 帳戶的文字聊天推出。當系統識別到持續而令人關注的暴力傾向，可先顯示警告、結束並隱藏相關對話；若風險跨對話持續，帳戶可被暫停 24 小時。OpenAI 強調，一般討論暴力新聞或避險不會單獨觸發措施；功能暫不適用於 Business、Enterprise、Edu、Healthcare、Work mode、Codex 或語音。公司內部初步比較稱，啟用保護的帳戶發出涉及傷害他人風險的訊息平均少 43%，但未披露樣本規模或誤判率。對香港用戶與企業，實際改變集中在個人帳戶的可用性、申訴和私隱邊界；下一步應留意 2027 年初 Community Safety Report 會否交代誤判、人工覆核及地區執行情況。",
+    "category": "AI 安全、ChatGPT 與平台政策",
+    "publishedAt": "2026-12-09T18:00:00Z",
+    "sourceLabel": "OpenAI",
+    "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "references": [
+      {
+        "label": "OpenAI Help Center｜暴力風險介入的適用範圍與申訴",
+        "url": "https://help.openai.com/en/articles/20001424-why-chatgpt-ended-your-conversation-or-temporarily-suspended-your-account-over-concerns-about-violence"
+      },
+      {
+        "label": "The Verge｜OpenAI rolls out violence-risk interventions",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-10-google-gemini-agent-global-live",
+    "title": "Google Gemini Agent 全球推出：企業可在同一平台調用 Claude，OpenAI 模型下周預覽",
+    "summary": "Google 12 月 9 日宣布把 Gemini Agent for business 擴展至全球，並直接接入 Gmail、Sheets、BigQuery、Microsoft 365、Salesforce、ServiceNow、Slack 等工作系統。管理員現可選用 Anthropic Claude Opus 5.5、Sonnet 5.5；OpenAI 模型預計下周在 Gemini Agent 內以 preview 形式推出。Google 同時推出可長期協作的個人及團隊「minis」，團隊 minis 有獨立 Workspace 帳戶，可在 Chat、Docs 等環境執行持續工作。對香港企業，重大改變是企業 Agent 平台開始由單一模型產品變成多模型編排層；但實際可用方案、地區定價、資料駐留及第三方模型的治理邊界仍要由管理員逐項核實。",
+    "category": "AI Agent、企業平台與模型生態",
+    "publishedAt": "2026-12-09T14:00:57Z",
+    "sourceLabel": "Google／Axios",
+    "sourceUrl": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+    "references": [
+      {
+        "label": "Google｜Bringing the Gemini agent to businesses everywhere",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      },
+      {
+        "label": "The Verge｜Google is rolling out its Gemini AI agent for work",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-06-openai-anthropic-cryptography-disclosure-live",
     "title": "OpenAI、Anthropic 首次確認未發布模型發現加密弱點：自家系統遷移提前至 2027 上半年",
     "summary": "OpenAI 與 Anthropic 於 12 月 5 日發表聯合聲明，首次正式確認兩家公司研究人員在測試未發布模型期間，各自發現部分保護互聯網的密碼學存在弱點，並已迅速報告美國政府。兩家公司強調，弱點源於一直存在的底層數學問題，不影響 NIST 後量子密碼標準，亦不構成對公眾的即時威脅；基於披露風險，暫不公開方法、涉及的具體系統或精確發現時間。實質新進展是 OpenAI 與 Anthropic 已把自家系統的後量子遷移由原定數年後，提前至 2027 年上半年完成，關鍵系統更早處理，並收緊未發布、商用及內部模型的存取與防濫用措施。對香港金融、電商、雲端及軟件團隊，現階段毋須恐慌式更換加密標準，但應立即盤點憑證、PKI、長期保存資料及供應商遷移路線，優先處理一旦被日後解密會造成重大損失的系統；下一步要看官方會否披露受影響算法範圍，以及主要雲端、瀏覽器、CA 與企業供應商公布的實際時間表。",
@@ -1114,30 +1158,6 @@
     "sourceLabel": "Reuters／聯合國《特定常規武器公約》",
     "sourceUrl": "https://www.reuters.com/world/states-agree-to-un-talks-aiming-regulate-killer-robots-by-2028-2026-11-21/",
     "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-22-korea-ulsan-sk-aws-ai-data-center-live",
-    "title": "南韓總統視察 SK／AWS 蔚山 AI 數據中心，首批設施 2027 年啟用",
-    "summary": "Reuters 於 11 月 21 日 05:34 UTC 報道，南韓總統李在明視察 SK Group 與 AWS 在蔚山興建的 AI 數據中心，強調全球 AI 基建競爭重視建設速度。南韓總統府其後公布，工地進度約 71%，項目預計 2027 年底開始運作；科學技術情報通信部早前規劃先以 41MW 局部啟用，再於 2029 年達到 103MW。Reuters 指整體投資估算約 7 萬億韓圜，長遠另有接近 900MW 的擴建構想，但今次視察沒有公布新增投資額或首批客戶。對香港數據中心、雲端客戶與工程人才而言，這反映亞洲競爭正由宣布投資轉向能否準時通電、交付機架、取得 GPU 與培訓電力及冷卻人才。",
-    "category": "AI 基建與亞洲算力",
-    "publishedAt": "2026-11-21T05:34:34Z",
-    "sourceLabel": "Reuters／南韓總統府",
-    "sourceUrl": "https://www.reuters.com/business/media-telecom/south-koreas-lee-says-speed-is-vital-ai-race-data-centre-visit-2026-11-21/",
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-bessent-older-nvidia-chip-curbs",
-    "title": "貝森特稱舊款 NVIDIA 對華晶片毋須再收緊，遠端高階算力限制已足夠",
-    "summary": "美聯社於 11 月 20 日 22:36 UTC 報道，美國財長 Scott Bessent 表示，針對向中國出售較舊款 NVIDIA 晶片，目前毋須再加限制，因為華府已對中國經第三國數據中心遠端使用先進晶片實施管制。他又稱現有措施已屬適當限制。眾議院一份報告顯示，截至 5 月 11 日，商務部工業與安全局已批准 21 宗許可申請、涉及 879,868 枚 NVIDIA 及 AMD 晶片；獲批不等於已出貨，NVIDIA 亦稱即使許可已批，仍停止 H200 對華付運。這是政策取態，不是新規例或恢復出貨決定；香港晶片、雲端及數據中心企業應繼續按實際出口規則、許可與遠端存取限制判斷合規。",
-    "category": "AI 晶片與出口管制",
-    "publishedAt": "2026-11-20T22:36:47Z",
-    "sourceLabel": "Associated Press",
-    "sourceUrl": "https://apnews.com/article/nvidia-chip-export-restrictions-china-bessent-lutnick-88142455395552afe74caec3399a648b",
-    "level": "update",
     "verified": true,
     "active": false
   }
