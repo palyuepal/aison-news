@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-11-google-gemini-transcribe-1-live",
+    "title": "Google 推出 Gemini Transcribe 1：即時電話與 8 小時錄音轉錄，支援逾 85 種語言",
+    "summary": "Google 正式推出 Gemini Transcribe Live 1 與 Gemini Transcribe 1，兩款語音轉文字模型分別針對即時串流／電話通話，以及最長 8 小時的預錄音訊。Live 版支援 88 種語言；批次版支援 93 種語言、字詞級時間戳，並可在 15 分鐘內錄音辨識最多 8 位講者；兩者亦可加入最多 1,000 個自訂詞彙，改善專業名詞及嘈雜環境辨識。開發者及企業現可經 Google AI Studio、Gemini API 與 Gemini for business 使用，並會整合至 Gemini app、YouTube、Chrome 及 Antigravity。對香港開發者、客服與內容團隊，今次可直接降低電話機械人、會議紀錄、字幕及長錄音整理成本，但 Google Cloud 文件目前只列美國與歐洲多區域處理，廣東話準確度、延遲、價格及資料落區仍要先以真實香港語料測試。",
+    "category": "AI 模型、語音轉錄與開發者工具",
+    "publishedAt": "2026-12-10T17:08:00Z",
+    "sourceLabel": "Google／Google DeepMind",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "references": [
+      {
+        "label": "Google DeepMind｜Gemini Transcribe 1 & Live 1 model card",
+        "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
+      },
+      {
+        "label": "Google Cloud｜Gemini Transcribe 1 documentation",
+        "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+      },
+      {
+        "label": "The Verge｜Google launches two Gemini transcription models",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-11-meta-muse-hong-kong-launch-live",
     "title": "Meta Muse 正式登陸香港：免 VPN 使用，接入 OpenRice、Keeta 等 8 個平台",
     "summary": "Meta 旗下個人 AI Agent Muse 已正式在香港推出，官方 Muse 帳戶於 12 月 10 日確認香港上線；香港用戶可經 iOS、Android 及 muse.ai 使用，毋須再以 VPN 繞過地區限制。首批公布的本地及常用合作夥伴包括 OpenRice、THE GULU、Keeta、HKMovie、Klook、KKday、Agoda 及 Trip.com，涵蓋餐廳搜尋與訂座、遙距取票排隊、外賣篩選、戲院場次及旅遊規劃；個別連接功能會分階段開放，不代表上線首日全部帳戶已同時可用。Muse 不只回答問題，亦可在獲授權後跨服務整理資料及執行任務，敏感操作仍須用戶確認。對香港商戶與創作者，今次是具直接市場影響的平台變動：本地服務可被 Agent 搜尋及調用，內容、商品資料、預訂流程與私隱權限將直接影響曝光及轉換；下一步要核實廣東話表現、各連接器實際開放率、香港收費與資料政策是否完全同步更新。",
@@ -1178,18 +1204,6 @@
     "sourceLabel": "Reuters／CBS News",
     "sourceUrl": "https://www.reuters.com/world/china/us-seeks-answers-nvidias-sale-chips-china-bessent-says-2026-11-22/",
     "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-23-germany-ai-targeting-lithuania-live",
-    "title": "德軍首次在立陶宛實測 AI 目標分析與自殺式無人機",
-    "summary": "Reuters 於 11 月 22 日 14:47 UTC 報道，德國陸軍在立陶宛 Freedom Shield 演習中首次戰術測試 Helsing 及 Stark 製造的滯空彈藥，並在數日前試用 Helsing Clarity，把衛星、無人機與其他感測器資料快速分析後向指揮官提出行動建議。演習使用惰性彈頭；報道只證實系統建議行動，未證實 AI 可自行授權致命攻擊，測試亦不等於全面部署。這顯示歐洲軍事 AI 已由單一無人機走向感測、分析、指揮與武器整合。對香港雙用途 AI、航拍、感測器及研究團隊而言，需留意人類監督、用途限制、責任追蹤與出口合規。",
-    "category": "軍事 AI 與自主系統",
-    "publishedAt": "2026-11-22T14:47:16Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/business/aerospace-defense/german-army-starts-testing-kamikaze-drones-ai-targeting-tool-lithuania-2026-11-22/",
-    "level": "update",
     "verified": true,
     "active": false
   }
