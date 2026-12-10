@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-11-meta-muse-hong-kong-launch-live",
+    "title": "Meta Muse 正式登陸香港：免 VPN 使用，接入 OpenRice、Keeta 等 8 個平台",
+    "summary": "Meta 旗下個人 AI Agent Muse 已正式在香港推出，官方 Muse 帳戶於 12 月 10 日確認香港上線；香港用戶可經 iOS、Android 及 muse.ai 使用，毋須再以 VPN 繞過地區限制。首批公布的本地及常用合作夥伴包括 OpenRice、THE GULU、Keeta、HKMovie、Klook、KKday、Agoda 及 Trip.com，涵蓋餐廳搜尋與訂座、遙距取票排隊、外賣篩選、戲院場次及旅遊規劃；個別連接功能會分階段開放，不代表上線首日全部帳戶已同時可用。Muse 不只回答問題，亦可在獲授權後跨服務整理資料及執行任務，敏感操作仍須用戶確認。對香港商戶與創作者，今次是具直接市場影響的平台變動：本地服務可被 Agent 搜尋及調用，內容、商品資料、預訂流程與私隱權限將直接影響曝光及轉換；下一步要核實廣東話表現、各連接器實際開放率、香港收費與資料政策是否完全同步更新。",
+    "category": "AI Agent、香港平台與本地商業",
+    "publishedAt": "2026-12-10T02:08:00Z",
+    "sourceLabel": "Meta Muse／SCMP",
+    "sourceUrl": "https://x.com/Muse",
+    "references": [
+      {
+        "label": "Meta for Business｜Meta AI now available in Hong Kong",
+        "url": "https://en-gb.facebook.com/business/news/meta-ai-now-available-in-hongkong"
+      },
+      {
+        "label": "South China Morning Post｜Muse launches in Hong Kong",
+        "url": "https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price"
+      },
+      {
+        "label": "am730｜Muse 香港實試及 8 個合作平台",
+        "url": "https://www.am730.com.hk/article/1068325"
+      },
+      {
+        "label": "unwire.hk｜Meta Muse 香港發布",
+        "url": "https://unwire.hk/2026/12/10/muse-hong-kong-launch/ai/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-10-nvidia-delayed-10q-investigations-live",
     "title": "NVIDIA 補交延遲 10‑Q：多部門調查擴大，台灣出貨或招重大罰款",
     "summary": "NVIDIA 的延遲季度報告於美國東岸時間 12 月 9 日 16:41 獲 SEC 接納，趕及延長期限。文件披露，SEC、司法部、商務部及多個州級機關正調查 Megaspeed、其他前任或現任客戶、出口管制合規、行政總裁黃仁勳的關係與行動、公司公開披露，以及董事會相關決定；公司亦表示，若對台灣客戶的若干出貨違反出口規則，罰款或處分屬合理可能並可能達重大程度。這是相對 12 月 4 日「延遲交表及內控重大缺陷」的實質 follow‑up，但文件沒有裁定 NVIDIA 已違法，公司亦未宣布重列已公布業績。對香港投資者及 AI 晶片供應鏈，風險焦點由延遲披露進一步轉向監管調查、出口合規成本與潛在供應限制；下一步要看調查結論、罰款金額、內控補救，以及會否影響涵蓋香港的中國出口規則執行。",
@@ -1160,18 +1190,6 @@
     "sourceLabel": "Reuters",
     "sourceUrl": "https://www.reuters.com/business/aerospace-defense/german-army-starts-testing-kamikaze-drones-ai-targeting-tool-lithuania-2026-11-22/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-21-lean-mathlib-riemann-proof-verified-live",
-    "title": "Lean／Mathlib 社群完成核驗 Claude 輔助黎曼猜想形式化證明，Clay 仍列「未解」",
-    "summary": "Lean 與 Mathlib 社群於 11 月 21 日 13:55 UTC 發表聯合聲明，表示已核對 Levent Alpöge 與 Claude 合作產生、以 Lean 編寫的 1,700 萬行形式化證明，並確認程式編譯、所證命題與 Mathlib 的黎曼猜想定義一致，原始證明亦通過 Lean 官方核心及多個獨立檢查器。MIT 等團隊公開了可重現核驗紀錄，令 11 月 20 日仍屬待驗證的主張出現實質新進展。不過，Clay Mathematics Institute 目前仍把黎曼猜想列為「未解」，人類可讀的完整論證與傳統數學界審閱亦未完成，因此不應稱為 Clay 已正式認可或百萬美元獎金已批出。對香港科研、金融量化及 AI 開發團隊而言，今次事件顯示 AI 生成的大型形式化證明可透過可重現建置與獨立核心交叉核驗，但仍需把機器驗證、數學理解與正式學術認可分開。",
-    "category": "AI 科學與形式化驗證",
-    "publishedAt": "2026-11-21T13:55:00Z",
-    "sourceLabel": "Lean／Mathlib communities",
-    "sourceUrl": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-    "level": "followup",
     "verified": true,
     "active": false
   }
