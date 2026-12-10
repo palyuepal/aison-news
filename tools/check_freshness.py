@@ -33,6 +33,64 @@ def fetch_text(url):
         return response.read().decode('utf-8','replace')
 
 
+def _cfemail_decode(hexstr):
+    """Decode a Cloudflare email-obfuscation payload.
+
+    First byte is the XOR key; every following byte XORed with it is the
+    original text. The payload carries the bare address (and query, if any),
+    without the ``mailto:`` prefix.
+    """
+    raw = bytes.fromhex(hexstr)
+    key = raw[0]
+    return bytes(byte ^ key for byte in raw[1:]).decode('utf-8')
+
+
+def strip_cloudflare_rewrites(text):
+    """Undo Cloudflare's in-transit rewrites of a served HTML page.
+
+    Since aison.hk sits behind the Cloudflare proxy (Dec 2026), two features
+    rewrite every HTML response, so the bytes served never match the bytes
+    deployed -- even though the deployed content is correct:
+
+    1. Email Address Obfuscation rewrites each ``mailto:`` link into a
+       ``/cdn-cgi/l/email-protection#...`` href plus a ``__cf_email__``
+       span, and injects the ``email-decode.min.js`` script. The encoding
+       uses a random XOR key per response, so served bytes differ on every
+       fetch. Decoding restores the exact deployed bytes.
+    2. Search for Agents injects four ``agent:*`` meta tags into every
+       HTML page. The deployed files contain no such tags (verified against
+       the repo), so removing them restores the exact deployed bytes.
+
+    Only these two known rewrites are undone. Anything else that changes
+    the served bytes still makes the receipt hash comparison fail, so the
+    check stays fail-closed: an unknown modification is reported, never
+    silently accepted. If Cloudflare changes either rewrite's format, the
+    patterns below stop matching, the leftover markup breaks the hash, and
+    the check fails loudly -- which is the correct outcome.
+    """
+    # 1a. drop the injected email-decode script
+    text = re.sub(
+        r'<script data-cfasync="false" src="/cdn-cgi/scripts/[^"]*?/email-decode\.min\.js"></script>',
+        '', text)
+    # 1b. restore obfuscated mailto hrefs (payload is bare address/query)
+    def _restore_href(match):
+        decoded = _cfemail_decode(match.group(1))
+        if not decoded.startswith('mailto:'):
+            decoded = 'mailto:' + decoded
+        return 'href="' + decoded + '"'
+    text = re.sub(
+        r'href="/cdn-cgi/l/email-protection#([0-9a-fA-F]+)"', _restore_href, text)
+    # 1c. restore obfuscated visible email text
+    text = re.sub(
+        r'<span class="__cf_email__" data-cfemail="([0-9a-fA-F]+)">\[email&#160;protected\]</span>',
+        lambda match: _cfemail_decode(match.group(1)), text)
+    # 2. drop the injected Search-for-Agents meta tags
+    text = re.sub(
+        r'<meta name="agent:(?:instructions|endpoint|method|documentation)" content="[^"]*">',
+        '', text)
+    return text
+
+
 def parse_status(text):
     match=re.search(r'window\.AISON_STATUS\s*=\s*(\{.*\})\s*;?\s*$',text,re.S)
     if not match:
@@ -86,7 +144,13 @@ def validate_live(date):
         for name, digest in published['artifacts'].items():
             if name not in ('data/latest.js', 'data/editorial.js', 'index.html', 'daily.html'):
                 raise ValueError('unexpected publication artifact')
-            actual = hashlib.sha256(fetch_text(BASE+name+f'?health={stamp}').encode()).hexdigest()
+            served = fetch_text(BASE+name+f'?health={stamp}')
+            if name.endswith('.html'):
+                # Cloudflare rewrites HTML in transit (see
+                # strip_cloudflare_rewrites); undo the known rewrites before
+                # comparing with the deploy receipt.
+                served = strip_cloudflare_rewrites(served)
+            actual = hashlib.sha256(served.encode()).hexdigest()
             if actual != digest:
                 raise ValueError(f'public {name} hash differs from deployment receipt')
         if set(published['artifacts']) != {'data/latest.js', 'data/editorial.js', 'index.html', 'daily.html'}:
