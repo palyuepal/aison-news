@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-11-anthropic-ai-rd-risk-update-live",
+    "title": "Anthropic 上調自動化 AI 研發風險：內部模型已可獨立產出可用改進",
+    "summary": "Anthropic 更新 8 月風險報告，把以 AI 自動推進下一代 AI 研發的災難風險評級由「低」改為「不確定」：公司表示已不能有信心斷言風險仍低，但稱評為中或高亦屬過度。官方確認尚未全面自動化 AI 研發，不過已見到模型由頭到尾自行提出、完成並產出足以直接投入 production 的改進；最新內部模型「Model 7」能力亦明顯高於 8 月評估時的模型。Anthropic 同時強調，今次並非源於內部事故或具體失控行為，而是能力提升、模型權重保安及評估不確定性令風險判斷收緊；公司已把下一代前沿模型預訓練延至最早 2027 年 1 月，並試行新前沿模型 14 日能力研發等候期。對香港企業與開發者，現有 Claude 產品、價格及可用性未有即時改動，但採購前沿模型及建立 Agent 時，應要求供應商交代模型權重保安、能力評估、事故通報與暫停機制，並保留多模型及人工覆核方案。",
+    "category": "AI 安全、模型治理與自動化研發",
+    "publishedAt": "2026-12-11T01:10:04Z",
+    "sourceLabel": "Anthropic／Reuters",
+    "sourceUrl": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
+    "references": [
+      {
+        "label": "Anthropic｜Updating the alignment and AI R&D risk assessments",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-11-nscale-anthropic-monarch-pause-live",
     "title": "Nscale 暫停 Anthropic 西維珍尼亞算力園區：融資延至 2027 年首季",
     "summary": "NVIDIA 支持的算力供應商 Nscale 宣布，正分階段收縮西維珍尼亞 Monarch Compute Campus 的施工，並會在處理項目融資期間暫停工程。公司表示完整融資仍未落實，預計在 2027 年第一季完成後恢復並加速建設；今次並非即時全場停工，關鍵團隊仍留守維持安全及合規。該園區原定為 Anthropic 提供大規模 AI 算力，事件顯示即使模型公司需求龐大，資料中心項目仍受融資、電力與交付條件制約。對香港企業而言，採購海外 GPU 或 neocloud 容量時，應把實際上線日期、融資狀況、服務等級承諾及替代供應方案一併納入評估。",
@@ -1202,18 +1220,6 @@
     "sourceLabel": "Reuters",
     "sourceUrl": "https://www.reuters.com/legal/litigation/some-us-banks-tighten-ai-agent-controls-concern-about-models-escaping-safeguards-2026-11-23/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-23-openai-perplexity-common-limits-live",
-    "title": "OpenAI 首席科學家倡以「困惑度」設共同能力紅線，監測未達標前不再跨越",
-    "summary": "OpenAI 首席科學家 Jakub Pachocki 於 11 月 22 日發表研究文章，首次公開部分內部預訓練困惑度數據，倡議主要模型開發商以困惑度或交叉熵損失等可比較指標設定共同能力上限；在理解及監測 AI 行為的技術未達到明確里程碑前，各公司應承諾不跨越上限。Reuters 於 11 月 22 日 23:09 UTC 報道，OpenAI CEO Sam Altman 已公開支持共同限制。這是業界安全倡議，不是已生效的監管規例，亦未見其他主要模型公司承諾採用；不同訓練資料及評估集的可比性仍待解決。對香港企業與開發者而言，採購前沿模型時應保留版本鎖定、回歸測試及回退流程，並要求供應商交代能力躍升、監測與安全放行標準。",
-    "category": "AI 安全與前沿模型",
-    "publishedAt": "2026-11-22T23:09:53Z",
-    "sourceLabel": "OpenAI／Reuters",
-    "sourceUrl": "https://www.reuters.com/business/openai-scientist-proposes-industry-ai-limits-tied-model-intelligence-metric-2026-11-22/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
