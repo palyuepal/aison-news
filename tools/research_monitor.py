@@ -31,7 +31,7 @@ def hash_payload(path, data):
         locations=[]
         for node in root.findall("{*}url/{*}loc"):
             u=urlsplit(node.text or "")
-            if u.scheme=="https" and u.hostname=="aison.hk" and re.fullmatch(r"/research(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?\\.html",u.path):
+            if u.scheme=="https" and u.hostname=="aison.hk" and re.fullmatch(r"/research(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?\.html",u.path):
                 locations.append(u.path)
         if "/research.html" not in locations or len(locations)!=len(set(locations)):
             raise ValueError("Missing Research hub or duplicate sitemap entry")
