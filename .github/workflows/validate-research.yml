@@ -6,6 +6,8 @@ on:
       - 'data/research-published.json'
       - 'tools/research_release.py'
       - 'tests/test_research_release.py'
+      - 'tools/research_monitor.py'
+      - 'tests/test_research_monitor.py'
       - '.github/workflows/validate-research.yml'
   workflow_dispatch:
 permissions:
@@ -20,6 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -p 'test_research_release.py' -v
+      - run: python -m unittest discover -s tests -p 'test_research_monitor.py' -v
       - run: node --check research.js
       - run: python tools/research_release.py --inventory
       - run: |
