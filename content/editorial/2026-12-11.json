@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "source": "scheduled",
+  "dailyOneLiner": "AI 熱潮今日同時進入三個現實考驗：晶片公司要面對出口合規與巨額基建風險，新語音模型開始落地到電話與長錄音，而 Agent 平台正由示範走向香港商戶真正可用的工作流程。",
+  "top3Ids": [
+    "2026-12-11-nvidia-10q-export-risk",
+    "2026-12-11-google-gemini-transcribe",
+    "2026-12-11-meta-muse-hong-kong"
+  ],
+  "threeThemes": [
+    "AI 基建由需求故事走向融資、出口合規與實際上電考驗",
+    "語音及創作工具由通用模型走向專用產品與跨平台連接器",
+    "Agent 競爭由示範轉向香港可用性、評估、權限與治理"
+  ],
+  "biggestChange": "AI 競爭今日由純粹追求模型能力，轉向三個更難的落地問題：基建資金是否撐得住、監管與資料風險能否管得住，以及 Agent 能否真正接入商戶與企業工作流程。",
+  "watchTomorrow": "留意 Google 公布 Gemini Transcribe 1 價格與廣東話表現、NVIDIA 出口調查新文件、Nscale 融資安排，以及 Meta Muse 香港連接器實際可用範圍。"
+}
