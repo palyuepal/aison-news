@@ -32,11 +32,12 @@
     "actionVerdict": "watch",
     "actionReason": "屬供應鏈與政策風險訊號，先監察後續文件及產品可用性，毋須因單一披露即改動全部部署。",
     "aisonScore": 9.2,
-    "audienceImpact": [
-      "企業管理層",
-      "開發者",
-      "投資者"
-    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
     "tags": [
       "NVIDIA",
       "GPU",
@@ -85,11 +86,12 @@
     "actionVerdict": "try-now",
     "actionReason": "模型已正式推出，適合以非敏感廣東話樣本做 A/B 測試。",
     "aisonScore": 8.9,
-    "audienceImpact": [
-      "香港商戶",
-      "創作者",
-      "開發者"
-    ],
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 5,
+      "developer": 5
+    },
     "tags": [
       "Google",
       "Gemini",
@@ -138,11 +140,12 @@
     "actionVerdict": "try-now",
     "actionReason": "香港已正式推出，適合用低風險客服場景做受控試驗。",
     "aisonScore": 8.8,
-    "audienceImpact": [
-      "香港商戶",
-      "營銷團隊",
-      "客服團隊"
-    ],
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 4,
+      "developer": 3
+    },
     "tags": [
       "Meta",
       "Muse",
@@ -187,11 +190,12 @@
     "actionVerdict": "watch",
     "actionReason": "項目仍在融資商討，等待正式重啟或縮減資料。",
     "aisonScore": 8.3,
-    "audienceImpact": [
-      "企業IT",
-      "雲端買家",
-      "投資者"
-    ],
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 1,
+      "developer": 4
+    },
     "tags": [
       "Nscale",
       "Anthropic",
@@ -236,11 +240,12 @@
     "actionVerdict": "watch",
     "actionReason": "適合作治理參考，等待其在標準與採購要求中的實際採用。",
     "aisonScore": 8.1,
-    "audienceImpact": [
-      "企業管治",
-      "合規團隊",
-      "開發者"
-    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
     "tags": [
       "AISI",
       "AI安全",
@@ -285,11 +290,12 @@
     "actionVerdict": "try-now",
     "actionReason": "已公布連接器，適合在測試專案驗證權限與效率。",
     "aisonScore": 7.9,
-    "audienceImpact": [
-      "創作者",
-      "品牌團隊",
-      "企業IT"
-    ],
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 5,
+      "developer": 3
+    },
     "tags": [
       "Adobe",
       "Claude",
@@ -339,11 +345,12 @@
     "actionVerdict": "watch",
     "actionReason": "研究有參考價值，但需先理解樣本與方法限制。",
     "aisonScore": 7.7,
-    "audienceImpact": [
-      "產品團隊",
-      "僱主",
-      "政策研究者"
-    ],
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 3,
+      "creator": 2,
+      "developer": 3
+    },
     "tags": [
       "Anthropic",
       "研究",
@@ -388,11 +395,12 @@
     "actionVerdict": "wait",
     "actionReason": "先等香港帳戶與功能範圍清楚，再決定實際採用。",
     "aisonScore": 7.3,
-    "audienceImpact": [
-      "教育工作者",
-      "初學者",
-      "開發者"
-    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 3,
+      "developer": 3
+    },
     "tags": [
       "Google",
       "Playground",
@@ -436,11 +444,12 @@
     "actionVerdict": "try-now",
     "actionReason": "屬低風險產品探索功能，可由個人帳戶試用。",
     "aisonScore": 7.2,
-    "audienceImpact": [
-      "知識工作者",
-      "團隊主管",
-      "Claude用戶"
-    ],
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 3,
+      "creator": 3,
+      "developer": 3
+    },
     "tags": [
       "Anthropic",
       "Claude",
@@ -489,11 +498,12 @@
     "actionVerdict": "watch",
     "actionReason": "合作方向重要，但需等香港可用性、價格與實際產品範圍。",
     "aisonScore": 7.1,
-    "audienceImpact": [
-      "企業IT",
-      "開發者",
-      "採購團隊"
-    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
     "tags": [
       "Scale AI",
       "Google Cloud",
