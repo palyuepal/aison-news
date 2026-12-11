@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "source": "scheduled",
+  "dailyOneLiner": "AI 熱潮今日同時進入三個現實考驗：晶片公司要面對出口合規與巨額基建風險，新語音模型開始落地到電話與長錄音，而 Agent 平台正由示範走向香港商戶真正可用的工作流程。",
+  "top3Ids": [
+    "2026-12-11-nvidia-10q-export-risk",
+    "2026-12-11-google-gemini-transcribe",
+    "2026-12-11-meta-muse-hong-kong"
+  ],
+  "threeThemes": [
+    {
+      "title": "AI 基建：由需求故事走向資金與合規考驗",
+      "summary": "NVIDIA 的正式監管文件把出口限制、監管查詢與大型基建承諾列為核心風險；Nscale 暫停一項支援 Anthropic 的算力園區，亦顯示融資、電力與建設條件會直接限制擴張。算力需求仍然強，但市場開始要求項目交代資金來源、實際上電時間與政策風險。",
+      "watch": "留意 NVIDIA 後續出口牌照與監管文件，以及 Nscale 融資安排、工程是否重啟和規模有否調整。"
+    },
+    {
+      "title": "專用模型與連接器：AI 開始進入真實工作流",
+      "summary": "Gemini Transcribe 1 把語音轉錄拆成專用產品，Adobe 則把創意資產接入 Muse、Copilot 與 Claude。競爭重點由單一模型能力轉向延遲、成本、權限與跨平台資料流，亦令香港客服、字幕及內容團隊更容易做實際試驗。",
+      "watch": "留意 Gemini Transcribe 1 定價、廣東話與中英夾雜表現，以及 Adobe 連接器在香港帳戶的方案、權限與內容憑證範圍。"
+    },
+    {
+      "title": "Agent 落地：香港可用性、評估與治理成關鍵",
+      "summary": "Meta Muse 正式進入香港，Claude Explore 改善功能發現，Scale AI 與 Google Cloud 則把 Agent 評估與部署推向企業生產環境。Agent 已由示範走向客服、內容與營運流程，但人工接管、資料權限和本地測試集會決定能否安全擴大。",
+      "watch": "留意 Meta Muse 的 WhatsApp／Messenger 連接器與廣東話效果、Claude Explore 的帳戶範圍，以及 Scale × Google Cloud 在香港的地區與定價安排。"
+    }
+  ],
+  "biggestChange": "AI 競爭今日由純粹追求模型能力，轉向三個更難的落地問題：基建資金是否撐得住、監管與資料風險能否管得住，以及 Agent 能否真正接入商戶與企業工作流程。",
+  "watchTomorrow": "留意 Google 公布 Gemini Transcribe 1 價格與廣東話表現、NVIDIA 出口調查新文件、Nscale 融資安排，以及 Meta Muse 香港連接器實際可用範圍。"
+}
