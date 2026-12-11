@@ -7,13 +7,13 @@
     "excerpt": "NVIDIA 最新季度文件顯示，出口管制、監管查詢與大型基建承諾正同時影響其增長路線。",
     "category": "晶片與供應鏈",
     "readTime": "4 分鐘",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000246/nvda-20251026.htm",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
     "sourceLabel": "NVIDIA 10-Q／美國 SEC",
     "sourceType": "公司監管文件",
     "references": [
       {
         "label": "NVIDIA｜Quarterly Report (Form 10-Q)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000246/nvda-20251026.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
       }
     ],
     "quickTake": "AI 晶片需求仍強，但 NVIDIA 自己的監管文件提醒：出口限制、合規調查與基建承諾已變成不可忽略的增長成本。",
@@ -57,17 +57,17 @@
     "excerpt": "Google 正式發布 Gemini Transcribe 1，將語音轉錄能力帶到 Gemini API、Vertex AI 與電話場景。",
     "category": "模型與工具",
     "readTime": "4 分鐘",
-    "sourceUrl": "https://blog.google/technology/ai/gemini-transcribe-1/",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "sourceLabel": "Google",
     "sourceType": "官方模型公告",
     "references": [
       {
         "label": "Google｜Gemini Transcribe 1 launch",
-        "url": "https://blog.google/technology/ai/gemini-transcribe-1/"
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
       },
       {
-        "label": "Google DeepMind｜Gemini Transcribe model information",
-        "url": "https://deepmind.google/models/gemini/transcribe/"
+        "label": "Google DeepMind｜Gemini Transcribe 1 model card",
+        "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
       }
     ],
     "quickTake": "Google 把專用語音轉錄模型推入開發者與雲端產品線，焦點是長錄音、低延遲及電話音訊。",
@@ -215,13 +215,13 @@
     "excerpt": "英國 AI Security Institute 整理前沿模型開發的技術最佳實務，涵蓋評估、監察與風險控制。",
     "category": "AI 政策與安全",
     "readTime": "3 分鐘",
-    "sourceUrl": "https://www.aisi.gov.uk/blog/frontier-ai-technical-best-practices",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
     "sourceLabel": "UK AI Security Institute",
     "sourceType": "官方原則公告",
     "references": [
       {
         "label": "UK AISI｜Frontier AI technical best practices",
-        "url": "https://www.aisi.gov.uk/blog/frontier-ai-technical-best-practices"
+        "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
       }
     ],
     "quickTake": "前沿 AI 安全開始由抽象原則走向可檢查的技術流程，企業可以用來反問供應商。",
@@ -316,17 +316,17 @@
     "excerpt": "Anthropic 發布大規模全球訪談結果，嘗試理解不同地區人士對 AI 的期待與憂慮。",
     "category": "研究與社會",
     "readTime": "3 分鐘",
-    "sourceUrl": "https://www.anthropic.com/research/anthropic-interview",
+    "sourceUrl": "https://institute.anthropic.com/your-thoughts-on-ai/",
     "sourceLabel": "Anthropic",
     "sourceType": "官方研究文章",
     "references": [
       {
-        "label": "Anthropic｜Anthropic Interview research",
-        "url": "https://www.anthropic.com/research/anthropic-interview"
+        "label": "Anthropic Institute｜Your thoughts on AI",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
       },
       {
-        "label": "Anthropic｜Interview methodology",
-        "url": "https://www.anthropic.com/research/anthropic-interview-methodology"
+        "label": "Anthropic Institute｜Download the interview data",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/download/"
       }
     ],
     "quickTake": "一項超大型 AI 訪談把焦點由模型能力拉回使用者期望、工作影響與治理憂慮。",
@@ -370,13 +370,13 @@
     "excerpt": "Google 擴大 Playground 的地區覆蓋，讓更多使用者以互動方式探索 AI 概念與工具。",
     "category": "AI 教育",
     "readTime": "2 分鐘",
-    "sourceUrl": "https://blog.google/technology/ai/google-ai-playground-expansion/",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
     "sourceLabel": "Google",
     "sourceType": "官方產品發布",
     "references": [
       {
-        "label": "Google｜AI Playground expansion",
-        "url": "https://blog.google/technology/ai/google-ai-playground-expansion/"
+        "label": "Google｜Playground expands to 30+ new countries",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
       }
     ],
     "quickTake": "Google 擴大 AI 體驗平台覆蓋，但香港是否在完整名單及功能範圍內要按官方頁面核對。",
@@ -419,13 +419,17 @@
     "excerpt": "Anthropic 為 Claude 推出 Explore Beta，讓使用者更容易發現可用功能、連接器與工作方式。",
     "category": "模型與工具",
     "readTime": "2 分鐘",
-    "sourceUrl": "https://support.claude.com/en/articles/13315932-explore-claude",
+    "sourceUrl": "https://claude.com/changelog/explore-is-now-in-beta",
     "sourceLabel": "Anthropic Support",
     "sourceType": "官方產品發布",
     "references": [
       {
-        "label": "Anthropic Support｜Explore Claude",
-        "url": "https://support.claude.com/en/articles/13315932-explore-claude"
+        "label": "Claude｜Explore is now in beta",
+        "url": "https://claude.com/changelog/explore-is-now-in-beta"
+      },
+      {
+        "label": "Claude Help Center｜Use Explore",
+        "url": "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts"
       }
     ],
     "quickTake": "Claude 用 Explore 改善功能發現，重點不是新模型，而是把複雜能力變得較易用。",
@@ -469,17 +473,17 @@
     "excerpt": "Scale AI 與 Google Cloud 擴大合作，聚焦企業 Agent 的資料、評估與生產部署。",
     "category": "AI Agent",
     "readTime": "3 分鐘",
-    "sourceUrl": "https://scale.com/blog/google-cloud-partnership",
+    "sourceUrl": "https://scale.com/partnership/google-cloud",
     "sourceLabel": "Scale AI",
     "sourceType": "官方聯合聲明",
     "references": [
       {
         "label": "Scale AI｜Google Cloud partnership",
-        "url": "https://scale.com/blog/google-cloud-partnership"
+        "url": "https://scale.com/partnership/google-cloud"
       },
       {
-        "label": "Google Cloud｜AI agent evaluation architecture",
-        "url": "https://cloud.google.com/architecture/ai-agent-evaluation"
+        "label": "Scale AI｜Deploying enterprise agents with Google Cloud",
+        "url": "https://scale.com/blog/deploying-enterprise-ai-agents-with-scale-and-google-cloud"
       }
     ],
     "quickTake": "企業 Agent 的競爭開始落在資料準備、評估與部署管線，而不只是示範效果。",
