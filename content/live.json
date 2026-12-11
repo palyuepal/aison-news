@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-11-nscale-anthropic-monarch-pause-live",
+    "title": "Nscale 暫停 Anthropic 西維珍尼亞算力園區：融資延至 2027 年首季",
+    "summary": "NVIDIA 支持的算力供應商 Nscale 宣布，正分階段收縮西維珍尼亞 Monarch Compute Campus 的施工，並會在處理項目融資期間暫停工程。公司表示完整融資仍未落實，預計在 2027 年第一季完成後恢復並加速建設；今次並非即時全場停工，關鍵團隊仍留守維持安全及合規。該園區原定為 Anthropic 提供大規模 AI 算力，事件顯示即使模型公司需求龐大，資料中心項目仍受融資、電力與交付條件制約。對香港企業而言，採購海外 GPU 或 neocloud 容量時，應把實際上線日期、融資狀況、服務等級承諾及替代供應方案一併納入評估。",
+    "category": "AI 基建、算力與融資",
+    "publishedAt": "2026-12-10T01:23:21Z",
+    "sourceLabel": "Reuters／Nscale",
+    "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+    "references": [
+      {
+        "label": "WV News｜Nscale announces temporary pause at Monarch Compute Campus",
+        "url": "https://www.wvnews.com/news/wvnews/nscale-announces-temporary-pause-in-construction-at-monarch-compute-campus-amid-financing-efforts/article_5c0af76b-e735-4913-8d56-86827727d00d.html"
+      },
+      {
+        "label": "Data Center Dynamics｜Construction paused at Anthropic Monarch campus",
+        "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-11-google-gemini-transcribe-1-live",
     "title": "Google 推出 Gemini Transcribe 1：即時電話與 8 小時錄音轉錄，支援逾 85 種語言",
     "summary": "Google 正式推出 Gemini Transcribe Live 1 與 Gemini Transcribe 1，兩款語音轉文字模型分別針對即時串流／電話通話，以及最長 8 小時的預錄音訊。Live 版支援 88 種語言；批次版支援 93 種語言、字詞級時間戳，並可在 15 分鐘內錄音辨識最多 8 位講者；兩者亦可加入最多 1,000 個自訂詞彙，改善專業名詞及嘈雜環境辨識。開發者及企業現可經 Google AI Studio、Gemini API 與 Gemini for business 使用，並會整合至 Gemini app、YouTube、Chrome 及 Antigravity。對香港開發者、客服與內容團隊，今次可直接降低電話機械人、會議紀錄、字幕及長錄音整理成本，但 Google Cloud 文件目前只列美國與歐洲多區域處理，廣東話準確度、延遲、價格及資料落區仍要先以真實香港語料測試。",
@@ -79,7 +101,7 @@
     ],
     "level": "followup",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-10-openai-violence-interventions-live",
@@ -101,7 +123,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-10-google-gemini-agent-global-live",
@@ -123,7 +145,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-06-openai-anthropic-cryptography-disclosure-live",
@@ -149,7 +171,7 @@
     ],
     "level": "followup",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-05-binance-post-quantum-support-program-live",
@@ -171,7 +193,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-05-nvidia-delays-10q-control-weakness-live",
@@ -1192,18 +1214,6 @@
     "sourceLabel": "OpenAI／Reuters",
     "sourceUrl": "https://www.reuters.com/business/openai-scientist-proposes-industry-ai-limits-tied-model-intelligence-metric-2026-11-22/",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-23-us-nvidia-china-chip-compliance-answers-followup",
-    "title": "美國政府稱 Nvidia 中國晶片合規答覆仍未到，正追查責任層級",
-    "summary": "Reuters 於 11 月 22 日 17:48 UTC 報道，美國財長 Scott Bessent 表示，政府已與 Nvidia 臨時管理層、首席董事及律師聯絡，但仍未取得所需答案，並會查明中國晶片銷售合規問題由公司哪一層負責。CBS《Face the Nation》訪談紀錄亦確認，相關答案須交予美國政府，Nvidia 內部委員會正進行調查。這是既有出口管制爭議的實質監管進展，但並非 Nvidia 已被裁定違規，亦未公布新禁令、罰款或完成調查。對香港及區內雲端、數據中心、晶片轉售與供應鏈企業而言，客戶身分、最終用途、第三地轉運及遠端算力存取紀錄會繼續面對更嚴格審查；下一步要看 Nvidia 正式答覆、政府調查結果及任何新增實施細則。",
-    "category": "AI 晶片與出口管制",
-    "publishedAt": "2026-11-22T17:48:34Z",
-    "sourceLabel": "Reuters／CBS News",
-    "sourceUrl": "https://www.reuters.com/world/china/us-seeks-answers-nvidias-sale-chips-china-bessent-says-2026-11-22/",
-    "level": "followup",
     "verified": true,
     "active": false
   }
