@@ -7,13 +7,13 @@
     "excerpt": "NVIDIA 最新季度文件顯示，出口管制、監管查詢與大型基建承諾正同時影響其增長路線。",
     "category": "晶片與供應鏈",
     "readTime": "4 分鐘",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
     "sourceLabel": "NVIDIA 10-Q／美國 SEC",
     "sourceType": "公司監管文件",
     "references": [
       {
         "label": "NVIDIA｜Quarterly Report (Form 10-Q)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
       }
     ],
     "quickTake": "AI 晶片需求仍強，但 NVIDIA 自己的監管文件提醒：出口限制、合規調查與基建承諾已變成不可忽略的增長成本。",
@@ -47,6 +47,8 @@
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
+    "updatedAt": "2026-12-11",
+    "correctionNote": "更正 Rank #1 的 SEC 來源連結：原連結誤指向 2025 年 10-Q，現已改為 2026 年 12 月 9 日提交、報告期截至 2026 年 10 月 25 日的最新 10-Q；文章分析與排序不變。",
     "actionVerdictSource": "AIson editorial assessment"
   },
   {
