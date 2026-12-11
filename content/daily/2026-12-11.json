@@ -11,7 +11,10 @@
     "sourceLabel": "NVIDIA 10-Q／美國 SEC",
     "sourceType": "公司監管文件",
     "references": [
-      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000246/nvda-20251026.htm"
+      {
+        "label": "NVIDIA｜Quarterly Report (Form 10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000246/nvda-20251026.htm"
+      }
     ],
     "quickTake": "AI 晶片需求仍強，但 NVIDIA 自己的監管文件提醒：出口限制、合規調查與基建承諾已變成不可忽略的增長成本。",
     "summary": "NVIDIA 在最新 10-Q 披露出口管制、監管查詢、供應與大型基建承諾等風險。文件不是業績新聞稿，而是管理層須向投資者交代的正式風險清單。",
@@ -29,8 +32,17 @@
     "actionVerdict": "watch",
     "actionReason": "屬供應鏈與政策風險訊號，先監察後續文件及產品可用性，毋須因單一披露即改動全部部署。",
     "aisonScore": 9.2,
-    "audienceImpact": ["企業管理層", "開發者", "投資者"],
-    "tags": ["NVIDIA", "GPU", "出口管制", "AI基建"],
+    "audienceImpact": [
+      "企業管理層",
+      "開發者",
+      "投資者"
+    ],
+    "tags": [
+      "NVIDIA",
+      "GPU",
+      "出口管制",
+      "AI基建"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -48,8 +60,14 @@
     "sourceLabel": "Google",
     "sourceType": "官方模型公告",
     "references": [
-      "https://blog.google/technology/ai/gemini-transcribe-1/",
-      "https://deepmind.google/models/gemini/transcribe/"
+      {
+        "label": "Google｜Gemini Transcribe 1 launch",
+        "url": "https://blog.google/technology/ai/gemini-transcribe-1/"
+      },
+      {
+        "label": "Google DeepMind｜Gemini Transcribe model information",
+        "url": "https://deepmind.google/models/gemini/transcribe/"
+      }
     ],
     "quickTake": "Google 把專用語音轉錄模型推入開發者與雲端產品線，焦點是長錄音、低延遲及電話音訊。",
     "summary": "Gemini Transcribe 1 已正式公布，面向實時與批次語音轉錄。Google 同時提供模型資料與雲端接入資訊，但實際語言、地區和價格仍要按產品頁核對。",
@@ -67,8 +85,17 @@
     "actionVerdict": "try-now",
     "actionReason": "模型已正式推出，適合以非敏感廣東話樣本做 A/B 測試。",
     "aisonScore": 8.9,
-    "audienceImpact": ["香港商戶", "創作者", "開發者"],
-    "tags": ["Google", "Gemini", "語音轉錄", "廣東話"],
+    "audienceImpact": [
+      "香港商戶",
+      "創作者",
+      "開發者"
+    ],
+    "tags": [
+      "Google",
+      "Gemini",
+      "語音轉錄",
+      "廣東話"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -86,8 +113,14 @@
     "sourceLabel": "Meta for Business",
     "sourceType": "官方產品發布",
     "references": [
-      "https://en-gb.facebook.com/business/news/meta-ai-now-available-in-hongkong",
-      "https://www.scmp.com/tech/big-tech/article/3335848/meta-launches-muse-ai-agent-platform-hong-kong"
+      {
+        "label": "Meta for Business｜Meta AI in Hong Kong",
+        "url": "https://en-gb.facebook.com/business/news/meta-ai-now-available-in-hongkong"
+      },
+      {
+        "label": "SCMP｜Meta launches Muse in Hong Kong",
+        "url": "https://www.scmp.com/tech/big-tech/article/3335848/meta-launches-muse-ai-agent-platform-hong-kong"
+      }
     ],
     "quickTake": "香港商戶開始可在 Meta 生態建立 AI Agent，把社交平台對話接到客服、銷售與營運流程。",
     "summary": "Meta 宣布 Muse 在香港推出，定位為企業建立及管理 AI Agent 的平台。實際功能、連接器與方案範圍需按香港帳戶逐一確認。",
@@ -105,8 +138,17 @@
     "actionVerdict": "try-now",
     "actionReason": "香港已正式推出，適合用低風險客服場景做受控試驗。",
     "aisonScore": 8.8,
-    "audienceImpact": ["香港商戶", "營銷團隊", "客服團隊"],
-    "tags": ["Meta", "Muse", "AI Agent", "香港"],
+    "audienceImpact": [
+      "香港商戶",
+      "營銷團隊",
+      "客服團隊"
+    ],
+    "tags": [
+      "Meta",
+      "Muse",
+      "AI Agent",
+      "香港"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -124,7 +166,10 @@
     "sourceLabel": "Reuters",
     "sourceType": "通訊社報道",
     "references": [
-      "https://www.reuters.com/business/nscale-pauses-anthropic-data-centre-campus-financing-talks-continue-sources-say-2026-12-10/"
+      {
+        "label": "Reuters｜Nscale pauses Anthropic data centre campus",
+        "url": "https://www.reuters.com/business/nscale-pauses-anthropic-data-centre-campus-financing-talks-continue-sources-say-2026-12-10/"
+      }
     ],
     "quickTake": "一個大型 AI 算力園區暫停，顯示再強的需求故事都要通過融資、電力與建設可行性考驗。",
     "summary": "Reuters 引述消息指，Nscale 暫停一項與 Anthropic 算力需求相關的資料中心園區，融資商討仍在進行。",
@@ -142,8 +187,17 @@
     "actionVerdict": "watch",
     "actionReason": "項目仍在融資商討，等待正式重啟或縮減資料。",
     "aisonScore": 8.3,
-    "audienceImpact": ["企業IT", "雲端買家", "投資者"],
-    "tags": ["Nscale", "Anthropic", "資料中心", "融資"],
+    "audienceImpact": [
+      "企業IT",
+      "雲端買家",
+      "投資者"
+    ],
+    "tags": [
+      "Nscale",
+      "Anthropic",
+      "資料中心",
+      "融資"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -161,7 +215,10 @@
     "sourceLabel": "UK AI Security Institute",
     "sourceType": "官方原則公告",
     "references": [
-      "https://www.aisi.gov.uk/blog/frontier-ai-technical-best-practices"
+      {
+        "label": "UK AISI｜Frontier AI technical best practices",
+        "url": "https://www.aisi.gov.uk/blog/frontier-ai-technical-best-practices"
+      }
     ],
     "quickTake": "前沿 AI 安全開始由抽象原則走向可檢查的技術流程，企業可以用來反問供應商。",
     "summary": "英國 AISI 公布 frontier AI 技術最佳實務，聚焦模型評估、監察、風險管理與開發流程。",
@@ -179,8 +236,17 @@
     "actionVerdict": "watch",
     "actionReason": "適合作治理參考，等待其在標準與採購要求中的實際採用。",
     "aisonScore": 8.1,
-    "audienceImpact": ["企業管治", "合規團隊", "開發者"],
-    "tags": ["AISI", "AI安全", "治理", "前沿模型"],
+    "audienceImpact": [
+      "企業管治",
+      "合規團隊",
+      "開發者"
+    ],
+    "tags": [
+      "AISI",
+      "AI安全",
+      "治理",
+      "前沿模型"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -198,7 +264,10 @@
     "sourceLabel": "Adobe",
     "sourceType": "官方產品發布",
     "references": [
-      "https://news.adobe.com/news/2026/12/adobe-connectors-agentic-ai"
+      {
+        "label": "Adobe｜Connectors for agentic AI workflows",
+        "url": "https://news.adobe.com/news/2026/12/adobe-connectors-agentic-ai"
+      }
     ],
     "quickTake": "Adobe 正把創意資產由單一應用程式帶入多個 Agent 平台，重點是權限與版本管理。",
     "summary": "Adobe 公布連接器擴展，涵蓋 Meta Muse、Microsoft Copilot 及 Anthropic Claude 等環境，讓內容與資產工作流跨平台使用。",
@@ -216,8 +285,18 @@
     "actionVerdict": "try-now",
     "actionReason": "已公布連接器，適合在測試專案驗證權限與效率。",
     "aisonScore": 7.9,
-    "audienceImpact": ["創作者", "品牌團隊", "企業IT"],
-    "tags": ["Adobe", "Claude", "Copilot", "Muse", "連接器"],
+    "audienceImpact": [
+      "創作者",
+      "品牌團隊",
+      "企業IT"
+    ],
+    "tags": [
+      "Adobe",
+      "Claude",
+      "Copilot",
+      "Muse",
+      "連接器"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -235,8 +314,14 @@
     "sourceLabel": "Anthropic",
     "sourceType": "官方研究文章",
     "references": [
-      "https://www.anthropic.com/research/anthropic-interview",
-      "https://www.anthropic.com/research/anthropic-interview-methodology"
+      {
+        "label": "Anthropic｜Anthropic Interview research",
+        "url": "https://www.anthropic.com/research/anthropic-interview"
+      },
+      {
+        "label": "Anthropic｜Interview methodology",
+        "url": "https://www.anthropic.com/research/anthropic-interview-methodology"
+      }
     ],
     "quickTake": "一項超大型 AI 訪談把焦點由模型能力拉回使用者期望、工作影響與治理憂慮。",
     "summary": "Anthropic 公開大規模訪談研究，匯集逾 49 萬名參與者的意見，並另行說明方法。",
@@ -254,8 +339,17 @@
     "actionVerdict": "watch",
     "actionReason": "研究有參考價值，但需先理解樣本與方法限制。",
     "aisonScore": 7.7,
-    "audienceImpact": ["產品團隊", "僱主", "政策研究者"],
-    "tags": ["Anthropic", "研究", "AI社會", "訪談"],
+    "audienceImpact": [
+      "產品團隊",
+      "僱主",
+      "政策研究者"
+    ],
+    "tags": [
+      "Anthropic",
+      "研究",
+      "AI社會",
+      "訪談"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -273,7 +367,10 @@
     "sourceLabel": "Google",
     "sourceType": "官方產品發布",
     "references": [
-      "https://blog.google/technology/ai/google-ai-playground-expansion/"
+      {
+        "label": "Google｜AI Playground expansion",
+        "url": "https://blog.google/technology/ai/google-ai-playground-expansion/"
+      }
     ],
     "quickTake": "Google 擴大 AI 體驗平台覆蓋，但香港是否在完整名單及功能範圍內要按官方頁面核對。",
     "summary": "Google 宣布 Playground 擴展至 30 多個國家及地區，主打互動式 AI 學習與體驗。",
@@ -291,8 +388,16 @@
     "actionVerdict": "wait",
     "actionReason": "先等香港帳戶與功能範圍清楚，再決定實際採用。",
     "aisonScore": 7.3,
-    "audienceImpact": ["教育工作者", "初學者", "開發者"],
-    "tags": ["Google", "Playground", "AI教育"],
+    "audienceImpact": [
+      "教育工作者",
+      "初學者",
+      "開發者"
+    ],
+    "tags": [
+      "Google",
+      "Playground",
+      "AI教育"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -310,7 +415,10 @@
     "sourceLabel": "Anthropic Support",
     "sourceType": "官方產品發布",
     "references": [
-      "https://support.claude.com/en/articles/13315932-explore-claude"
+      {
+        "label": "Anthropic Support｜Explore Claude",
+        "url": "https://support.claude.com/en/articles/13315932-explore-claude"
+      }
     ],
     "quickTake": "Claude 用 Explore 改善功能發現，重點不是新模型，而是把複雜能力變得較易用。",
     "summary": "Anthropic 公布 Explore Beta，作為 Claude 內探索工具、範例及工作方式的入口。",
@@ -328,8 +436,17 @@
     "actionVerdict": "try-now",
     "actionReason": "屬低風險產品探索功能，可由個人帳戶試用。",
     "aisonScore": 7.2,
-    "audienceImpact": ["知識工作者", "團隊主管", "Claude用戶"],
-    "tags": ["Anthropic", "Claude", "Explore", "Beta"],
+    "audienceImpact": [
+      "知識工作者",
+      "團隊主管",
+      "Claude用戶"
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Explore",
+      "Beta"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
@@ -347,8 +464,14 @@
     "sourceLabel": "Scale AI",
     "sourceType": "官方聯合聲明",
     "references": [
-      "https://scale.com/blog/google-cloud-partnership",
-      "https://cloud.google.com/architecture/ai-agent-evaluation"
+      {
+        "label": "Scale AI｜Google Cloud partnership",
+        "url": "https://scale.com/blog/google-cloud-partnership"
+      },
+      {
+        "label": "Google Cloud｜AI agent evaluation architecture",
+        "url": "https://cloud.google.com/architecture/ai-agent-evaluation"
+      }
     ],
     "quickTake": "企業 Agent 的競爭開始落在資料準備、評估與部署管線，而不只是示範效果。",
     "summary": "Scale AI 與 Google Cloud 公布合作進展，將 Scale 的資料與評估能力接到 Google Cloud 企業 AI 堆疊。",
@@ -366,8 +489,17 @@
     "actionVerdict": "watch",
     "actionReason": "合作方向重要，但需等香港可用性、價格與實際產品範圍。",
     "aisonScore": 7.1,
-    "audienceImpact": ["企業IT", "開發者", "採購團隊"],
-    "tags": ["Scale AI", "Google Cloud", "AI Agent", "評估"],
+    "audienceImpact": [
+      "企業IT",
+      "開發者",
+      "採購團隊"
+    ],
+    "tags": [
+      "Scale AI",
+      "Google Cloud",
+      "AI Agent",
+      "評估"
+    ],
     "freshness": "24h",
     "date": "2026-12-11",
     "verified": true,
