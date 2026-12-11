@@ -1,0 +1,32 @@
+name: Research V1 validation (no deploy)
+on:
+  pull_request:
+    paths:
+      - 'research*'
+      - 'data/research-published.json'
+      - 'tools/research_release.py'
+      - 'tests/test_research_release.py'
+      - '.github/workflows/validate-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_research_release.py' -v
+      - run: node --check research.js
+      - run: python tools/research_release.py --inventory
+      - run: |
+          python - <<'PY'
+          import json,pathlib
+          rows=json.loads(pathlib.Path('data/research-published.json').read_text())
+          assert isinstance(rows,list)
+          assert all(pathlib.Path('research-'+r['slug']+'.html').is_file() for r in rows)
+          assert set(pathlib.Path('.').glob('research-*.html')) == {pathlib.Path('research-'+r['slug']+'.html') for r in rows}
+          PY
