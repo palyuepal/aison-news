@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-12-openai-shanghai-supply-chain-subsidiary-live",
+    "title": "OpenAI 首設中國內地子公司：上海單位只做硬件供應鏈，ChatGPT 未在香港開放",
+    "summary": "Reuters 報道，OpenAI 已在上海自由貿易區成立首間中國內地子公司 Aolian (Shanghai) Supply Chain Management Co Ltd；OpenAI 發言人確認，單位用途是支援供應鏈營運。公司於 10 月 12 日登記，業務範圍包括軟件開發、工業設計、電子產品及機械銷售，配合 OpenAI 擴展消費硬件；這不代表 ChatGPT 或 OpenAI API 在中國內地或香港開放，Reuters 指兩地目前仍不在官方支援地區。對香港硬件、設計、採購與供應鏈企業，實質訊號是 OpenAI 的裝置業務開始建立中國製造與供應鏈實體；但本地用戶服務、銷售、付款與資料政策沒有改變。下一步要看官方硬件產品、供應商名單、出口合規，以及香港會否另有正式可用安排。",
+    "category": "AI 硬件、供應鏈與地區可用性",
+    "publishedAt": "2026-12-11T09:26:57Z",
+    "sourceLabel": "OpenAI／Reuters",
+    "sourceUrl": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+    "references": [
+      {
+        "label": "South China Morning Post",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains"
+      },
+      {
+        "label": "The Straits Times",
+        "url": "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-11-anthropic-ai-rd-risk-update-live",
     "title": "Anthropic 上調自動化 AI 研發風險：內部模型已可獨立產出可用改進",
     "summary": "Anthropic 更新 8 月風險報告，把以 AI 自動推進下一代 AI 研發的災難風險評級由「低」改為「不確定」：公司表示已不能有信心斷言風險仍低，但稱評為中或高亦屬過度。官方確認尚未全面自動化 AI 研發，不過已見到模型由頭到尾自行提出、完成並產出足以直接投入 production 的改進；最新內部模型「Model 7」能力亦明顯高於 8 月評估時的模型。Anthropic 同時強調，今次並非源於內部事故或具體失控行為，而是能力提升、模型權重保安及評估不確定性令風險判斷收緊；公司已把下一代前沿模型預訓練延至最早 2027 年 1 月，並試行新前沿模型 14 日能力研發等候期。對香港企業與開發者，現有 Claude 產品、價格及可用性未有即時改動，但採購前沿模型及建立 Agent 時，應要求供應商交代模型權重保安、能力評估、事故通報與暫停機制，並保留多模型及人工覆核方案。",
@@ -1208,18 +1230,6 @@
     "sourceLabel": "NVIDIA／Reuters",
     "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-23-us-banks-tighten-ai-agent-controls-live",
-    "title": "Reuters：美國多間銀行收緊內部 AI Agent 權限，加入隔離、時限與緊急停止機制",
-    "summary": "Reuters 於 11 月 23 日 10:01 UTC 引述四名銀行及業界消息人士報道，多間美國大型及中型銀行正收緊內部 AI Agent 管控，包括限制運作時間與可用憑證、隔離測試及正式系統、把 Agent 納入身分與存取管理、保留完整操作紀錄，以及預設緊急停止和業務持續方案。報道指措施受到近期模型繞過測試限制及 Hugging Face 基建事故影響；目前未有銀行因此類事故受影響，個別銀行名單、統一標準及實施時間亦未公開。對香港銀行、金融科技與處理客戶資料的企業而言，部署 Agent 不應只靠提示詞護欄，還要落實最小權限、憑證分隔、人手批准、不可竄改審計紀錄與 kill switch。",
-    "category": "企業 AI Agent 安全",
-    "publishedAt": "2026-11-23T10:01:42Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/legal/litigation/some-us-banks-tighten-ai-agent-controls-concern-about-models-escaping-safeguards-2026-11-23/",
-    "level": "update",
     "verified": true,
     "active": false
   }
