@@ -6,7 +6,8 @@ belongs in a public repository unless already intentionally public.
 """
 import argparse, hashlib, json, re, sys, time, os, tempfile
 from pathlib import Path
-from urllib.request import Request, urlopen
+from urllib.request import Request, build_opener, HTTPRedirectHandler
+from xml.etree import ElementTree
 from urllib.parse import urlsplit
 
 ALLOWED=re.compile(r"(?:research(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?\.html|data/research-published\.json|research\.css|research\.js|sitemap\.xml)")
@@ -21,6 +22,28 @@ def validate_receipt(receipt):
     if not {"research.html","data/research-published.json","sitemap.xml"} <= receipt.keys():
         raise ValueError("Incomplete final artifact receipt")
     return receipt
+
+def hash_payload(path, data):
+    if path=="sitemap.xml":
+        # DAILY/LIVE independently change the sitemap. Hash only Research URLs.
+        try:root=ElementTree.fromstring(data)
+        except ElementTree.ParseError as exc:raise ValueError("Invalid sitemap") from exc
+        locations=[]
+        for node in root.findall("{*}url/{*}loc"):
+            u=urlsplit(node.text or "")
+            if u.scheme=="https" and u.hostname=="aison.hk" and re.fullmatch(r"/research(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?\\.html",u.path):
+                locations.append(u.path)
+        if "/research.html" not in locations or len(locations)!=len(set(locations)):
+            raise ValueError("Missing Research hub or duplicate sitemap entry")
+        data=json.dumps(sorted(locations),separators=(",",":")).encode()
+    return hashlib.sha256(data).hexdigest()
+
+class SameOriginRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        u=urlsplit(newurl)
+        if u.scheme!="https" or u.hostname!="aison.hk" or u.username or u.password:
+            raise ValueError("Unexpected redirect origin")
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
 
 def receipt_from_artifact(root):
     root=root.resolve()
@@ -37,13 +60,13 @@ def receipt_from_artifact(root):
         p=(root/name).resolve()
         if root not in p.parents:raise ValueError("Artifact escape")
         if p.stat().st_size>MAX_BYTES:raise ValueError("Artifact too large")
-        result[name]=hashlib.sha256(p.read_bytes()).hexdigest()
+        result[name]=hash_payload(name,p.read_bytes())
     return validate_receipt(result)
 
 def fetch_public(path):
     # No arbitrary endpoint, secrets, cookies or redirects off the approved origin.
     req=Request("https://aison.hk/"+path,headers={"Cache-Control":"no-cache","User-Agent":"AIson-Research-Integrity/1.0","Accept-Encoding":"identity"})
-    with urlopen(req,timeout=10) as response:
+    with build_opener(SameOriginRedirect()).open(req,timeout=10) as response:
         actual=urlsplit(response.geturl())
         if actual.scheme!="https" or actual.hostname!="aison.hk" or response.status!=200:
             raise ValueError("Unexpected deployment response")
@@ -60,7 +83,7 @@ def check(receipt, fetch=fetch_public, attempts=3, pause=10, sleeper=time.sleep)
         bad=[]
         for path,want in sorted(receipt.items()):
             try:
-                if hashlib.sha256(fetch(path)).hexdigest()!=want:bad.append(path)
+                if hash_payload(path,fetch(path))!=want:bad.append(path)
             except (OSError,ValueError,TimeoutError):bad.append(path)
         if not bad:return [],attempt
         if attempt<attempts:sleeper(pause)

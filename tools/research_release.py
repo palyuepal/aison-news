@@ -78,7 +78,8 @@ def article(row):
     return f'<!doctype html><html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><meta name="description" content="{r["summary"]}"><link rel="canonical" href="{url}"><meta property="og:type" content="article"><meta property="og:title" content="{title}"><meta property="og:description" content="{r["summary"]}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="AIson"><meta property="og:locale" content="zh_HK"><meta property="og:image" content="{BASE}assets/icon-512.png"><meta name="twitter:card" content="summary"><link rel="stylesheet" href="/research.css"><script src="/theme.js" defer></script></head><body><header><nav class="research-nav"><a class="research-brand" href="/index.html">AIson</a><a href="/research.html">研究雷達</a><button id="themeToggle" type="button">切換主題</button></nav></header><main class="research-wrap research-main research-article"><p class="eyebrow">AIson RESEARCH · {r["edition"]} · {r["category"]}</p><h1>{r["title"]}</h1><p>{r["summary"]}</p><p class="meta">證據可信度：{r["grade"]} · 原始研究：{r["sourceDate"]}</p><p><a href="{r["sourceUrl"]}" rel="noopener noreferrer">{r["sourceTitle"]}</a></p>{content}<p><a href="/research.html">返回研究雷達</a> · <a href="/corrections.html">更正紀錄</a></p></main></body></html>\n'
 def encode(rows): return json.dumps(rows,ensure_ascii=False,indent=2)+"\n"
 def stage(root,batch_path,out):
-    root=root.resolve();out=out.resolve()
+    root=root.resolve();out=out.resolve();batch_path=batch_path.resolve()
+    require(root not in batch_path.parents and batch_path!=root,"Keep private batch outside public repository")
     require(not out.exists() and root not in out.parents and out!=root,"Use a fresh staging directory outside repository")
     existing=load(root/"data/research-published.json")
     require(isinstance(existing,list),"Invalid public inventory")
