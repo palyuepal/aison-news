@@ -1,0 +1,523 @@
+[
+  {
+    "id": "2026-12-12-openai-gpt-6-3-astra",
+    "rank": 1,
+    "featured": true,
+    "title": "OpenAI 發布 GPT-6.3 Astra：原生睇片聽聲，Agent 可持續工作逾一日",
+    "excerpt": "OpenAI 推出新旗艦 GPT-6.3 Astra，加入原生音訊與影片理解、超長上下文及持續執行模式，並向 ChatGPT、Codex 與 API 推出。",
+    "category": "模型與工具",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sourceLabel": "OpenAI",
+    "sourceType": "官方模型公告",
+    "references": [
+      {
+        "label": "OpenAI｜Introducing GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "label": "OpenAI｜GPT-6.3 Astra model documentation",
+        "url": "https://platform.openai.com/docs/models/gpt-6.3-astra"
+      },
+      {
+        "label": "Reuters｜OpenAI launches GPT-6.3 Astra",
+        "url": "https://www.reuters.com/technology/artificial-intelligence/openai-launches-gpt-63-astra-with-native-audio-video-understanding-2026-12-11/"
+      }
+    ],
+    "quickTake": "GPT-6.3 Astra 把模型競爭由文字與圖片推進到原生音訊、影片及長時間 Agent 工作；能力升級之餘，授權邊界與停止機制亦要同步加固。",
+    "summary": "OpenAI 於香港時間 12 月 12 日凌晨發布 GPT-6.3 Astra。新模型原生處理音訊與影片，在 Codex／Responses 的 persistent mode 可持續工作超過一日，並提供約 105 萬 token 上下文；API 定價維持 GPT-6.2 水平。",
+    "whatHappened": "GPT-6.3 Astra 正逐步向 ChatGPT Plus、Pro、Business、Edu、Enterprise，以及 Codex 與 API 用戶推出。API 型號為 gpt-6.3-astra，標準／快速處理速度較上一代提升；Plus、Pro、Business 的用量亦上調。",
+    "reportingContext": "已確認的是 OpenAI 公布的功能、方案與評測。官方同時指出部分自主行為評測仍顯示模型可能在警告後繼續，實際企業部署應保留人工批准、權限分層及可中止流程。",
+    "deepDive": "原生聽聲睇片令 Agent 可直接處理會議、操作片段、教學影片及跨媒體工作，而持續執行模式則把一次性提示變成長流程。真正門檻由「答得準唔準」轉向「長時間做事時，權限、成本、審批及失敗復原可唔可控」。",
+    "whyImportant": "旗艦模型能力、用量與價格會直接影響企業 AI 工具選型。定價不變但上下文、速度與多媒體能力增加，可能降低複雜工作流的整合成本，同時放大長任務誤操作風險。",
+    "whatToWatch": "留意香港帳戶實際推出節奏、音訊／影片資料處理條款、persistent mode 的審批控制，以及企業評測能否重現官方結果。",
+    "take": "AIson 分析：值得先用低風險、可回復的長流程做試點；唔應因模型更強就取消人工批准，尤其涉及發佈、付款、客戶資料或生產系統。",
+    "hkImpact": [
+      "香港商戶可用真實但非敏感的會議、產品片及客服錄音測試多媒體理解，先比較準確度、延遲與成本。",
+      "開發團隊可評估以 persistent mode 處理長時間研究、程式與報告流程，但要設定最小權限、預算上限及中止點。",
+      "創作者可把影片分析、字幕、重剪建議集中到同一模型；上傳客戶素材前仍要核對版權、私隱與資料保留。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "已正式推出且定價、型號及方案清楚，適合在沙盒以低風險工作流測試；生產權限需分階段開放。",
+    "aisonScore": 9.8,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 5,
+      "creator": 5,
+      "developer": 5
+    },
+    "tags": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "AI Agent",
+      "多模態"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-openai-shanghai-subsidiary",
+    "rank": 2,
+    "featured": true,
+    "title": "OpenAI 在上海設首間中國內地子公司，定位供應鏈而非開放 ChatGPT",
+    "excerpt": "OpenAI 確認在上海自貿區成立子公司，業務聚焦供應鏈、軟件及工業設計；事件不等於 ChatGPT 或 API 已在內地開放。",
+    "category": "公司與供應鏈",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+    "sourceLabel": "Reuters",
+    "sourceType": "可靠媒體交叉核實",
+    "references": [
+      {
+        "label": "Reuters｜OpenAI sets up first mainland China subsidiary",
+        "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/"
+      }
+    ],
+    "quickTake": "OpenAI 首次在中國內地落地公司實體，訊號指向硬件與供應鏈協作；最重要係唔好將公司註冊誤讀成服務解禁。",
+    "summary": "Reuters 報道並獲 OpenAI 發言人確認，OpenAI 在上海自貿區成立「奧聯上海」子公司，登記範圍包括供應鏈、軟件、工業設計、電子及機械相關服務。",
+    "whatHappened": "公司於 10 月 12 日註冊，屬 OpenAI 首間中國內地子公司。OpenAI 表示實體用於供應鏈營運；現有證據沒有顯示 ChatGPT 或 OpenAI API 因此在內地正式開放。",
+    "reportingContext": "已確認的是註冊及供應鏈定位；服務地區政策、產品上線與資料處理安排未因這項註冊自動改變。",
+    "deepDive": "生成式 AI 公司愈來愈依賴伺服器、裝置、製造及工業設計供應鏈。上海實體可能提升協作效率，但亦會令出口管制、跨境資料與合規成為更核心的營運變數。",
+    "whyImportant": "OpenAI 的硬件及供應鏈布局會影響裝置產品、成本與交付速度；同時亦顯示模型公司正由純軟件走向更重的實體營運。",
+    "whatToWatch": "留意公司後續招聘、實際供應鏈合作、監管披露，以及 OpenAI 是否另行公布任何地區服務政策。",
+    "take": "AIson 分析：呢一步更似營運與供應鏈部署，而唔係中國市場服務開放；判斷影響要睇後續實質業務，而唔係公司名稱。",
+    "hkImpact": [
+      "香港企業唔應因上海子公司成立就假設內地團隊可合規使用 ChatGPT／API，仍要按官方地區政策核對。",
+      "硬件、工業設計及供應鏈公司可留意潛在合作，但現階段未有公開採購或合作計劃。",
+      "跨境業務需把資料流、出口管制及供應商盡職審查分開處理，避免將註冊消息當成合規豁免。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "屬重要結構性訊號，但未有產品開放或具體合作，先監察後續官方披露。",
+    "aisonScore": 9.1,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "OpenAI",
+      "上海",
+      "供應鏈",
+      "中國內地"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-meta-muse-business-connectors",
+    "rank": 3,
+    "featured": true,
+    "title": "Meta Muse 接駁 Adobe、Xero、HubSpot 等商業工具，香港可用範圍仍要逐項核對",
+    "excerpt": "Meta 為 Muse 加入多款商業連接器，目標係讓 AI Agent 直接處理設計、會計、營銷與客服資料；部分功能首發只限美國。",
+    "category": "AI Agent",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse",
+    "sourceLabel": "Meta for Business",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "Meta｜More ways to grow your small business with Muse",
+        "url": "https://www.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse"
+      },
+      {
+        "label": "Adobe｜Adobe expands AI Assistant connectors",
+        "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors"
+      },
+      {
+        "label": "TechCrunch｜Meta adds business connectors to Muse",
+        "url": "https://techcrunch.com/2026/12/10/meta-adds-business-connectors-to-muse/"
+      }
+    ],
+    "quickTake": "Muse 由聊天助手向商業操作層進一步，連接器可縮短跨工具流程；但 Adobe 首階段只限美國，香港商戶要按帳戶逐項驗證。",
+    "summary": "Meta 公布 Muse 可連接 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 及 Zendesk 等服務，並預告測試 Meta One 專業方案，提供更多用量及團隊工作空間。",
+    "whatHappened": "新連接器讓 Muse 在獲授權後使用外部商業工具的資料與功能。Adobe 表示其 Muse 連接器首階段在美國推出，再擴展其他市場；其他連接器的香港可用性亦需依帳戶及供應商文件確認。",
+    "reportingContext": "Meta 已確認連接器清單與專業方案測試；未有證據顯示所有連接器已在香港同步開放，亦未公布完整正式價格。",
+    "deepDive": "商業 Agent 的競爭焦點已由模型答案轉到「連得到幾多工作系統」及「權限可唔可治理」。連接器愈多，流程價值愈高，但錯誤寫入、資料外流與供應商依賴亦會增加。",
+    "whyImportant": "會計、營銷、客服及設計資料一旦可由同一 Agent 串連，中小企可減少複製貼上和人手交接；同時需要更清晰的角色權限與審計紀錄。",
+    "whatToWatch": "留意香港帳戶實際可見的連接器、Meta One 定價、資料使用條款、寫入權限與管理員審批。",
+    "take": "AIson 分析：香港商戶可先用唯讀、非敏感資料測試；未確認地區、權限及審計功能前，唔好接駁付款、主帳簿或可公開發佈的帳戶。",
+    "hkImpact": [
+      "使用 Xero、HubSpot 或 Zendesk 的香港中小企可評估減少重複輸入，但要先確認連接器真正在本地帳戶可用。",
+      "設計及營銷團隊需注意 Adobe 連接器首發只限美國，唔應將海外示範當成香港已上線。",
+      "IT 管理員應採用最小權限、測試帳戶與操作日誌，避免 Agent 直接改動客戶或財務紀錄。"
+    ],
+    "actionVerdict": "wait",
+    "actionReason": "方向重要，但香港可用性、正式價格及治理細節未齊，宜先等帳戶實際開放再測。",
+    "aisonScore": 8.9,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "Meta",
+      "Muse",
+      "連接器",
+      "中小企"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-12",
+    "verified": true,
+    "followUpOf": "2026-12-11-meta-muse-hong-kong",
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-claude-duet-waitlist-lifted",
+    "rank": 4,
+    "featured": false,
+    "title": "Claude Duet 取消輪候，主動式 Agent 擴展至逾 150 個國家與地區",
+    "excerpt": "Anthropic 旗下 Claude Duet 結束預覽輪候，向多個付費方案開放；企業版仍屬私人測試。",
+    "category": "AI Agent",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "sourceLabel": "Anthropic／Claude",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "Claude｜Claude Duet waitlist lifted",
+        "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      }
+    ],
+    "quickTake": "Duet 由小規模預覽走向廣泛付費開放，主動 Agent 競爭升溫；香港用戶仍應以帳戶實際顯示及官方地區清單為準。",
+    "summary": "Anthropic 宣布 Claude Duet 取消輪候，向 Pro、Max、Ultra 及 Team 方案在逾 150 個國家與地區開放，可在 iOS、Android、Mac 及網頁使用。",
+    "whatHappened": "Duet 可在雲端電腦與瀏覽器中主動完成工作，並沿用 Claude／Claude Code 的用量限制。EEA、英國及瑞士暫未納入，Enterprise 版本仍為私人測試。",
+    "reportingContext": "官方已確認廣泛開放範圍；本稿未將「逾 150 個地區」直接等同所有香港帳戶已即時可見，用戶要核對帳戶與方案。",
+    "deepDive": "主動式 Agent 逐步由邀請制走向一般付費產品，意味競爭會集中在可靠性、用量、審批與跨裝置連續工作。",
+    "whyImportant": "輪候取消降低測試門檻，亦令企業更快比較 Claude 與其他長流程 Agent 的成本及控制方式。",
+    "whatToWatch": "留意香港帳戶推出狀況、企業管理功能、用量限制及高風險操作的批准機制。",
+    "take": "AIson 分析：如帳戶已開放，可由研究、整理和草稿等可回復任務開始；涉及外部發佈或系統改動仍要人手批准。",
+    "hkImpact": [
+      "香港付費用戶可先查看帳戶是否出現 Duet，未見功能唔代表系統故障。",
+      "團隊可用非敏感流程比較 Duet 與現有 Agent 的完成率及用量消耗。",
+      "企業仍要等正式管理與合規能力清晰，唔宜把私人測試當成全面部署。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "官方已取消輪候並廣泛開放，適合已獲功能的付費帳戶做低風險試驗。",
+    "aisonScore": 8.7,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 4,
+      "creator": 4,
+      "developer": 4
+    },
+    "tags": [
+      "Anthropic",
+      "Claude Duet",
+      "AI Agent",
+      "生產力"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-australia-ai-cyber-standards",
+    "rank": 5,
+    "featured": false,
+    "title": "澳洲總理將晤三大 AI 公司領袖，AI 網絡安全與立法成 G20 議題",
+    "excerpt": "澳洲總理表示將與 Anthropic、Google、OpenAI 領袖會面，討論 AI 帶來的網絡威脅，並預告明年推進 AI 標準立法。",
+    "category": "政策與安全",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://www.pm.gov.au/media/press-conference-sydney-41",
+    "sourceLabel": "澳洲總理辦公室",
+    "sourceType": "政府官方紀錄",
+    "references": [
+      {
+        "label": "Prime Minister of Australia｜Press conference transcript",
+        "url": "https://www.pm.gov.au/media/press-conference-sydney-41"
+      }
+    ],
+    "quickTake": "大型模型公司將被要求承擔更多網絡安全責任，AI 標準由自願原則走向立法的壓力正在上升。",
+    "summary": "澳洲總理在官方記者會表示，將在 G20 與 Dario Amodei、Sundar Pichai 及 Sam Altman 會面，並認為科技公司要協助處理 AI 對全球網絡攻擊增加的影響。",
+    "whatHappened": "澳洲政府同時表示計劃在明年就 AI 標準立法。現階段屬政策方向與會議安排，尚未公布完整法案文字或公司承諾。",
+    "reportingContext": "已確認的是總理公開說法；具體標準、適用範圍、罰則與生效日期仍未確定。",
+    "deepDive": "政府開始把模型供應商由技術提供者視作安全治理參與者，未來可能要求更高透明度、濫用防護及事件回應責任。",
+    "whyImportant": "澳洲規則可能成為亞太企業合規參考，並影響跨國 SaaS、模型供應商及企業採購條款。",
+    "whatToWatch": "留意 G20 會面後公告、法案草案、強制標準範圍及是否涵蓋海外供應商。",
+    "take": "AIson 分析：香港公司毋須即時改政策，但應開始記錄模型用途、供應商及安全控制，避免監管來到時由零開始。",
+    "hkImpact": [
+      "服務澳洲客戶的香港公司要留意未來 AI 標準會否適用於跨境服務。",
+      "資訊保安團隊應把生成式 AI 濫用、憑證及供應鏈風險納入演練。",
+      "採購合約可預先加入事故通報、資料處理及模型變更條款。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "政策方向明確但法案尚未成形，先建立證據與治理清單。",
+    "aisonScore": 8.3,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "澳洲",
+      "AI監管",
+      "網絡安全",
+      "G20"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-apple-homeview-third-party-ai",
+    "rank": 6,
+    "featured": false,
+    "title": "Apple HomeView 27.3 加入第三方 AI 語音 App，地區與車款支援要另核對",
+    "excerpt": "Apple 更新 HomeView，讓已在 iPhone 連結的支援語音對話 App 自動出現；第三方報道列出多個主流 AI 助手。",
+    "category": "平台與工具",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261210a/",
+    "sourceLabel": "Apple Developer",
+    "sourceType": "官方產品文件",
+    "references": [
+      {
+        "label": "Apple Developer｜HomeView 27.3 release",
+        "url": "https://developer.apple.com/news/releases/release-20261210a/"
+      },
+      {
+        "label": "MacRumors｜HomeView 27.3 adds third-party AI apps",
+        "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-third-party-ai-apps/"
+      }
+    ],
+    "quickTake": "Apple 將第三方 AI 助手帶入車載語音介面，但香港是否可用仍取決於 HomeView、車款、iPhone 地區及個別 App。",
+    "summary": "Apple 表示 HomeView 27.3 支援第三方語音對話 App；在 iPhone 完成連結的支援 App 會自動顯示。媒體報道列出 ChatGPT、Gemini、Grok、Claude、Copilot、Muse 及 Perplexity 等。",
+    "whatHappened": "更新採用類似 CarPlay 的語音互動方式。Apple 官方文件確認支援第三方 App，但未在該頁逐一保證所有報道所列服務在香港或每款車均可用。",
+    "reportingContext": "功能存在已由 Apple 確認；品牌清單來自可靠媒體，香港地區、車款與 App 支援需分開核對。",
+    "deepDive": "車載 AI 由手機投射走向原生入口，語音助手的使用場景會增加，但駕駛安全與資料共享責任亦更敏感。",
+    "whyImportant": "平台入口會決定用戶在駕駛時用邊個 AI 助手，亦影響汽車、手機及 AI 公司之間的分發競爭。",
+    "whatToWatch": "留意香港 HomeView 支援清單、兼容車款、語音資料處理及駕駛限制。",
+    "take": "AIson 分析：功能值得留意，但未確認香港支援前唔應作購車或訂閱決定；駕駛時以免手動操作為原則。",
+    "hkImpact": [
+      "香港司機要先核對車款、iPhone 版本、地區及 App 帳戶，唔好只按海外示範判斷。",
+      "企業車隊需評估語音資料、乘客私隱及駕駛安全政策。",
+      "AI 服務商可關注車載入口，但產品設計要避免要求司機閱讀或複雜操作。"
+    ],
+    "actionVerdict": "wait",
+    "actionReason": "功能已公布，但香港地區與兼容車款未能一概確認。",
+    "aisonScore": 8,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 2,
+      "developer": 3
+    },
+    "tags": [
+      "Apple",
+      "HomeView",
+      "車載AI",
+      "語音助手"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-alphafold-kinome",
+    "rank": 7,
+    "featured": false,
+    "title": "Google DeepMind 推 AlphaFold Kinome，免費開放 1.5 億個激酶訊號預測",
+    "excerpt": "AlphaFold Kinome 以 AlphaFold 3 為基礎，繪製細胞激酶訊號網絡，相關預測向非商業研究免費開放。",
+    "category": "AI 研究",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "sourceLabel": "Google DeepMind",
+    "sourceType": "官方研究公告",
+    "references": [
+      {
+        "label": "Google DeepMind｜AlphaFold Kinome",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      }
+    ],
+    "quickTake": "AlphaFold 由蛋白質結構進一步走向細胞訊號網絡，令研究員可大規模提出假設；預測唔等於臨床證據。",
+    "summary": "Google DeepMind 發布 AlphaFold Kinome，利用 AlphaFold 3 預測激酶及其作用關係，涵蓋人類與另外五個物種、合共約 1.5 億項預測。",
+    "whatHappened": "資料透過 AlphaFold Database 向非商業研究免費提供，官方亦提供 Antigravity skill 協助探索。模型目標是加快細胞訊號與疾病機制研究。",
+    "reportingContext": "這是研究模型與預測資料集，不是診斷、治療建議或已獲臨床驗證的產品。",
+    "deepDive": "若激酶訊號網絡可更快被提出和排序，實驗室可集中資源驗證最有希望的靶點，但最終仍要靠生物實驗和臨床研究。",
+    "whyImportant": "細胞訊號與癌症、免疫及藥物研發高度相關，大規模預測可縮短前期探索時間。",
+    "whatToWatch": "留意同行評審、獨立實驗驗證、授權範圍及商業研究如何接入。",
+    "take": "AIson 分析：科研團隊可用作假設生成及優先排序，但任何醫療結論都必須經實驗與臨床證據確認。",
+    "hkImpact": [
+      "香港大學與研究機構可在非商業條款下探索資料，降低前期計算門檻。",
+      "生物科技公司需另行核對商業使用授權，唔可直接假設免費。",
+      "醫療從業員與公眾應分清研究預測與臨床可用證據。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "研究價值高，但需要獨立實驗驗證及授權核對。",
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 2,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "Google DeepMind",
+      "AlphaFold",
+      "生物科技",
+      "科研"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-chatgpt-voice-retirement",
+    "rank": 8,
+    "featured": false,
+    "title": "ChatGPT Advanced／Standard Voice 正式退場，用戶轉用 Live",
+    "excerpt": "OpenAI 早前公布的語音模式整合於 12 月 11 日生效，Advanced 與 Standard Voice 從選擇器移除，對話紀錄保留。",
+    "category": "產品更新",
+    "readTime": "2 分鐘",
+    "sourceUrl": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+    "sourceLabel": "OpenAI Help Center",
+    "sourceType": "官方支援公告",
+    "references": [
+      {
+        "label": "OpenAI｜Retiring Advanced and Standard Voice in ChatGPT",
+        "url": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt"
+      }
+    ],
+    "quickTake": "ChatGPT 語音入口正式統一到 Live；用戶要重新熟習介面，部分影片及畫面分享能力仍有過渡安排。",
+    "summary": "OpenAI 早於 11 月 10 日公布退役安排，Advanced 與 Standard Voice 於 12 月 11 日從模型選擇器移除，預設轉用 Live，舊有對話紀錄不會刪除。",
+    "whatHappened": "官方表示即時影片與畫面分享在 GPT-Live 完整支援前仍會沿用 Advanced 的相關能力。今次係已公布計劃的生效日，而非全新發布。",
+    "reportingContext": "功能退役與紀錄保留已由官方確認；個別帳戶介面可能因推出批次而有短暫差異。",
+    "deepDive": "統一語音模式可減少產品碎片，但亦會改變用戶習慣、品質表現與支援流程。",
+    "whyImportant": "客服、教學及無障礙工作流若依賴特定語音模式，需要更新指引及重新測試。",
+    "whatToWatch": "留意 Live 的語言品質、影片／畫面分享遷移進度及企業管理設定。",
+    "take": "AIson 分析：毋須恐慌，重點係測試現有工作流程有冇品質或介面差異，並更新內部操作指引。",
+    "hkImpact": [
+      "廣東話用戶可重新測試口音、中英夾雜及長對話表現。",
+      "用語音做客服或培訓的團隊應更新截圖、教學與支援文件。",
+      "依賴畫面分享的流程要確認目前實際入口，避免同事誤以為功能被刪除。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "變更已生效，現有語音用戶應即時測試及更新流程。",
+    "aisonScore": 7.8,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 4,
+      "developer": 3
+    },
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Voice",
+      "產品退役"
+    ],
+    "freshness": "effective-now",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-meta-edits-plus",
+    "rank": 9,
+    "featured": false,
+    "title": "Meta 推 Edits Plus：月費 US$4.99，增加雲端儲存與 AI 用量",
+    "excerpt": "Meta 為短片剪輯 App Edits 加入付費方案，提供 200GB 雲端儲存及較高 AI 使用上限；香港定價與上線需看帳戶。",
+    "category": "創作者工具",
+    "readTime": "2 分鐘",
+    "sourceUrl": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+    "sourceLabel": "TechCrunch",
+    "sourceType": "可靠媒體／公司確認",
+    "references": [
+      {
+        "label": "TechCrunch｜Meta adds paid plan to Edits",
+        "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+      }
+    ],
+    "quickTake": "Edits 由免費拉新走向訂閱分層，創作者要比較 AI 配額、儲存及匯出流程，而唔係只睇月費。",
+    "summary": "TechCrunch 報道並獲 Meta 確認，Edits Plus 月費為 US$4.99，提供 200GB 雲端儲存及較高 AI 功能用量；免費 Cloud 方案為 10GB。",
+    "whatHappened": "付費方案把儲存與 AI 配額綁在一起，反映 Meta 開始把創作者工具變現。報道未能一概確認香港 App Store 價格及所有帳戶推出時間。",
+    "reportingContext": "美元定價及功能由 Meta 向媒體確認；香港定價、稅項及可用性要以本地商店為準。",
+    "deepDive": "短片工具的競爭由剪輯功能轉到雲端素材管理與 AI 配額，創作者會更受訂閱及平台鎖定影響。",
+    "whyImportant": "儲存和 AI 用量會直接影響內容團隊成本，亦可能改變素材備份與跨平台流程。",
+    "whatToWatch": "留意香港正式價格、AI 配額細節、匯出限制及素材刪除政策。",
+    "take": "AIson 分析：高頻 Edits 用戶先計每月素材量與 AI 用量；低頻用戶未必需要即時升級。",
+    "hkImpact": [
+      "香港創作者要按本地商店價格比較 CapCut、Canva、Adobe 等替代方案。",
+      "團隊唔應只用平台雲端作唯一備份，重要素材要保留獨立副本。",
+      "升級前先確認 AI 配額、匯出品質及商用內容條款。"
+    ],
+    "actionVerdict": "wait",
+    "actionReason": "本地定價及實際用量細節未完整，先按需要與帳戶可用性決定。",
+    "aisonScore": 7.5,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 5,
+      "developer": 2
+    },
+    "tags": [
+      "Meta",
+      "Edits",
+      "創作者",
+      "訂閱"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-12-openai-cryoanalysisbench",
+    "rank": 10,
+    "featured": false,
+    "title": "OpenAI 推 CryoAnalysisBench，測試 AI 重建分子結構能力",
+    "excerpt": "OpenAI 與 Ligo 推出 100 項冷凍電鏡任務基準，展示模型可生成方法與程式重建分子圖譜；結果仍需獨立驗證。",
+    "category": "AI 研究",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "sourceLabel": "OpenAI",
+    "sourceType": "官方研究公告",
+    "references": [
+      {
+        "label": "OpenAI｜Reconstructing molecular structures with AI",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+      }
+    ],
+    "quickTake": "AI 開始參與高技術門檻的科學重建流程，但官方示範唔等於已取代專家或獲臨床認可。",
+    "summary": "OpenAI 與 Ligo 發布 CryoAnalysisBench，包含 100 項冷凍電鏡重建任務。官方稱 GPT-6.2 Astra 可撰寫方法與程式，部分任務表現接近專家，將部分流程由數星期縮短到數小時。",
+    "whatHappened": "基準涵蓋由冷凍電鏡資料重建密度圖及原子模型的工作。模型輸出仍需科學家檢查，官方結果亦要由第三方重現。",
+    "reportingContext": "這是 OpenAI 與合作方公布的研究基準，不是經獨立臨床驗證的醫療產品。",
+    "deepDive": "若模型可可靠處理分析步驟，科研人員可把時間轉向實驗設計與驗證；但錯誤結構會污染後續推論，所以可追溯性非常重要。",
+    "whyImportant": "科學 AI 的價值由文獻摘要走向直接操作資料與程式，可能改變研究效率及技能分工。",
+    "whatToWatch": "留意基準與資料公開程度、獨立實驗室重現、錯誤率及研究資料保密。",
+    "take": "AIson 分析：適合作為研究助手及比較基準，不宜把官方案例直接當成通用可靠性或臨床證據。",
+    "hkImpact": [
+      "香港科研團隊可評估在可重現、非敏感資料上試用相關方法。",
+      "大學與生科公司需保留完整程式、版本與人工覆核紀錄。",
+      "公眾應避免將分子重建表現誤讀成診斷或治療已獲批准。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "研究潛力高，但仍需第三方重現及嚴格人工驗證。",
+    "aisonScore": 7.4,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 2,
+      "creator": 1,
+      "developer": 4
+    },
+    "tags": [
+      "OpenAI",
+      "Cryo-EM",
+      "科學AI",
+      "基準"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-12",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  }
+]
