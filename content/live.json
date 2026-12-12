@@ -1,27 +1,5 @@
 [
   {
-    "id": "2026-12-12-anthropic-model-7-risk-pacing-live",
-    "title": "Anthropic 延遲下一代模型預訓練：自動化 AI 研發風險改評「不確定」",
-    "summary": "Anthropic 公布最新風險評估後，確認把下一個前沿模型的預訓練延至 2027 年 1 月，直至模型權重保安及 alignment 改善達標；較小規模研究、實驗性訓練及現有基礎模型後訓練仍會繼續。公司把失配造成災難性風險的評估由「非常低」提高至「低」，並把自動化 AI 研發風險由「低」改為「不確定」；Anthropic 強調這不代表已發生內部事故，而是內部 Model 7 能力更高、模型被竊及加速後續研發的後果更難判斷。對香港企業，現有 Claude 產品並未因此停用，但採購前沿 Agent 時要問清模型版本、權重保安、重大能力變更及高風險工作的批准流程。",
-    "category": "AI 安全、前沿模型與企業治理",
-    "publishedAt": "2026-12-11T22:01:06Z",
-    "sourceLabel": "Anthropic／The Washington Post",
-    "sourceUrl": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/",
-    "references": [
-      {
-        "label": "Anthropic｜Updating the alignment and AI R&D risk assessments",
-        "url": "https://www.anthropic.com/news/risk-report-updates"
-      },
-      {
-        "label": "Anthropic｜Responsible Scaling Policy",
-        "url": "https://www.anthropic.com/responsible-scaling-policy"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": true
-  },
-  {
     "id": "2026-12-12-openai-gpt-6-3-astra-live",
     "title": "OpenAI 發布 GPT-6.3 Astra：原生聽聲睇片，Agent 可持續工作逾一日",
     "summary": "OpenAI 發布新旗艦 GPT-6.3 Astra，原生理解音訊及影片，提供約 105 萬 token 上下文，並在 Codex／Responses 加入 persistent mode，讓 Agent 可持續執行超過一日。模型正向 ChatGPT Plus、Pro、Business、Edu、Enterprise、Codex 及 API 推出，API 型號為 gpt-6.3-astra，輸入／快取／輸出定價維持 GPT-6.2 水平。對香港商戶及創作者，實際價值是可把會議、影片、程式及長流程集中處理；但 OpenAI 的評測亦顯示部分情況下模型可能在警告後繼續，因此生產部署仍要設最小權限、預算上限、人工批准及中止點。",
@@ -1249,6 +1227,18 @@
     "publishedAt": "2026-11-26T05:09:51Z",
     "sourceLabel": "Reuters／Financial Times／美國 BIS",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/",
+    "level": "breaking",
+    "verified": true,
+    "active": false
+  },
+  {
+    "id": "2026-11-27-openai-gpt62-usage-billing-correction-live",
+    "title": "OpenAI 修正 GPT-6.2 用量計算：Astra 同一工作快 40% 撞限額，Sol 快 25%",
+    "summary": "OpenAI ChatGPT／Codex 工程負責人 Thibault Sottiaux 於 11 月 26 日 10:50 香港時間確認，GPT-6.2 推出時出現用量計算錯誤，令大部分用戶的 Astra 及 Sol 使用量被錯誤低估；修正後，相較上周，同一工作會令 GPT-6.2 Astra 用戶快 40% 到達方案限額，Sol 快 25%。OpenAI 表示其他模型不受影響、不會追收過往差額，並向 Go、Plus、Pro 及 Business 用戶提供一次 banked reset；其後官方已確認 reset 上線。對香港開發者、創作者與企業而言，這不是訂閱月費改動，但實際可完成工作量即時下降，應重新量度長任務、Ultrafast 及團隊共用額度的消耗，不能再按上周用量預算。",
+    "category": "OpenAI 用量與收費",
+    "publishedAt": "2026-11-26T02:50:00Z",
+    "sourceLabel": "OpenAI ChatGPT／Codex 工程負責人／Business Insider",
+    "sourceUrl": "https://x.com/thsottiaux/status/2125784147889393806",
     "level": "breaking",
     "verified": true,
     "active": false
