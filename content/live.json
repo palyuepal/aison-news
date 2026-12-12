@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-13-us-nspm19-ai-cybersecurity-live",
+    "title": "白宮簽 NSPM‑19：聯邦機構 30 日內盤點外露系統，AI 網攻推動全面加固",
+    "summary": "美國白宮簽發國家安全總統備忘錄 NSPM‑19，要求聯邦文職機構在 30 日內建立並持續更新所有對外聯網 IT／OT 系統清單，90 日內按風險完成評估及修補，並在最遲 12 個月內淘汰或更換過時系統；機構可在合適及獲授權情況下使用先進 AI 工具協助防禦。備忘錄亦要求 60 日內檢視把部分聯邦資助與最低網絡安全標準掛鈎、更新事故通報及回應流程，並鼓勵企業善意分享漏洞與事故資訊。措施公布之際，美國多州政府系統遭 AI 輔助網攻，馬里蘭州更因失業保險平台停機宣布緊急狀態。對香港企業，規則不會自動適用於一般本地公司，但向美國政府、關鍵基建或其供應鏈提供軟件、雲端及網安服務的團隊，可能面對更嚴格的資產盤點、Zero Trust、漏洞披露及供應商證明要求；現時應先核對客戶合約與聯邦資助條件，不要把美國備忘錄誤當成香港本地法例。",
+    "category": "AI 網絡安全、政府政策與關鍵基建",
+    "publishedAt": "2026-12-11T21:56:28Z",
+    "sourceLabel": "白宮／AP／Reuters",
+    "sourceUrl": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+    "references": [
+      {
+        "label": "The White House｜National Security Presidential Memorandum/NSPM-19",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+      },
+      {
+        "label": "Maryland Governor｜State of Emergency over AI-driven cyber incidents",
+        "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+      },
+      {
+        "label": "Reuters｜Maryland governor declares state of emergency amid cyberattacks",
+        "url": "https://www.reuters.com/legal/litigation/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-2026-12-11/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-12-cloudflare-clef-2-workers-ai-live",
     "title": "Cloudflare 推出 Clef 2：開放權重決策模型最高快 2.7 倍，一次可判讀 32 張圖",
     "summary": "Cloudflare 正式在 Workers AI 推出第二代開放權重決策模型 Clef 2，採用 Qwen4 混合專家骨幹，可同時讀取文字、JSON 與最多 32 張圖片，並以固定選項、分數或機率輸出分類、路由與風險判斷。官方測試指長輸入速度較上一代最高快 2.7 倍，典型請求約 100 毫秒；Workers AI 價格維持每百萬 input token US$0.24、output 不收費，Apache 2.0 權重亦已公開。對香港商戶與開發者，實際用途包括商品相片核對、客服分流、詐騙／釣魚偵測及 Agent guardrail；但基準由 Cloudflare 公布，正式採用前仍要以廣東話、繁體中文及自家錯判成本重測，並為高風險決策保留人工覆核。",
@@ -1257,18 +1283,6 @@
         "url": "https://www.thomsonreuters.com/en-us/posts/innovation/thomson-three-months-in-what-weve-learned-and-whats-next/"
       }
     ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-26-us-chip-curbs-china-model-delays-live",
-    "title": "Reuters：美國新遙距算力規則與反蒸餾措施拖慢中國 AI 模型開發，Z.AI 新模型或延至 2027 年首季",
-    "summary": "Reuters 於 11 月 26 日 07:19 UTC 引述多名消息人士報道，美國 11 月 19 日生效的遙距算力規則，加上 OpenAI、Anthropic 收緊防止模型蒸餾的措施，正拖慢部分中國 AI 公司訓練新模型。美國商務部 BIS 的正式規則證實，向中國或澳門總部企業提供大量美國先進晶片算力的海外數據中心須取得牌照；但 Z.AI 原擬年底推出的新模型或押後至 2027 年首季或更遲，以及 Moonshot 改用 Google、Meta 模型作蒸餾來源，仍屬 Reuters 消息人士說法，相關公司未有正式確認。對香港開發者、企業採購及區內數據中心而言，內地模型推出節奏、API 供應與跨境算力合規可能受壓，但不應把推算中的延期當成已公布產品時間表。",
-    "category": "AI 模型與出口管制",
-    "publishedAt": "2026-11-26T07:19:35Z",
-    "sourceLabel": "Reuters／美國商務部 BIS",
-    "sourceUrl": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
     "level": "update",
     "verified": true,
     "active": false
