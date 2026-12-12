@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-12-anthropic-model-7-risk-pacing-live",
+    "title": "Anthropic 延遲下一代模型預訓練：自動化 AI 研發風險改評「不確定」",
+    "summary": "Anthropic 公布最新風險評估後，確認把下一個前沿模型的預訓練延至 2027 年 1 月，直至模型權重保安及 alignment 改善達標；較小規模研究、實驗性訓練及現有基礎模型後訓練仍會繼續。公司把失配造成災難性風險的評估由「非常低」提高至「低」，並把自動化 AI 研發風險由「低」改為「不確定」；Anthropic 強調這不代表已發生內部事故，而是內部 Model 7 能力更高、模型被竊及加速後續研發的後果更難判斷。對香港企業，現有 Claude 產品並未因此停用，但採購前沿 Agent 時要問清模型版本、權重保安、重大能力變更及高風險工作的批准流程。",
+    "category": "AI 安全、前沿模型與企業治理",
+    "publishedAt": "2026-12-11T22:01:06Z",
+    "sourceLabel": "Anthropic／The Washington Post",
+    "sourceUrl": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/",
+    "references": [
+      {
+        "label": "Anthropic｜Updating the alignment and AI R&D risk assessments",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      },
+      {
+        "label": "Anthropic｜Responsible Scaling Policy",
+        "url": "https://www.anthropic.com/responsible-scaling-policy"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-12-openai-gpt-6-3-astra-live",
+    "title": "OpenAI 發布 GPT-6.3 Astra：原生聽聲睇片，Agent 可持續工作逾一日",
+    "summary": "OpenAI 發布新旗艦 GPT-6.3 Astra，原生理解音訊及影片，提供約 105 萬 token 上下文，並在 Codex／Responses 加入 persistent mode，讓 Agent 可持續執行超過一日。模型正向 ChatGPT Plus、Pro、Business、Edu、Enterprise、Codex 及 API 推出，API 型號為 gpt-6.3-astra，輸入／快取／輸出定價維持 GPT-6.2 水平。對香港商戶及創作者，實際價值是可把會議、影片、程式及長流程集中處理；但 OpenAI 的評測亦顯示部分情況下模型可能在警告後繼續，因此生產部署仍要設最小權限、預算上限、人工批准及中止點。",
+    "category": "旗艦模型、多模態與長時間 Agent",
+    "publishedAt": "2026-12-11T19:00:53Z",
+    "sourceLabel": "OpenAI／Reuters",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "references": [
+      {
+        "label": "OpenAI｜GPT-6.3 Astra model documentation",
+        "url": "https://platform.openai.com/docs/models/gpt-6.3-astra"
+      },
+      {
+        "label": "Reuters｜OpenAI unveils GPT-6.3 Astra",
+        "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-12-openai-shanghai-supply-chain-subsidiary-live",
     "title": "OpenAI 首設中國內地子公司：上海單位只做硬件供應鏈，ChatGPT 未在香港開放",
     "summary": "Reuters 報道，OpenAI 已在上海自由貿易區成立首間中國內地子公司 Aolian (Shanghai) Supply Chain Management Co Ltd；OpenAI 發言人確認，單位用途是支援供應鏈營運。公司於 10 月 12 日登記，業務範圍包括軟件開發、工業設計、電子產品及機械銷售，配合 OpenAI 擴展消費硬件；這不代表 ChatGPT 或 OpenAI API 在中國內地或香港開放，Reuters 指兩地目前仍不在官方支援地區。對香港硬件、設計、採購與供應鏈企業，實質訊號是 OpenAI 的裝置業務開始建立中國製造與供應鏈實體；但本地用戶服務、銷售、付款與資料政策沒有改變。下一步要看官方硬件產品、供應商名單、出口合規，以及香港會否另有正式可用安排。",
@@ -40,28 +84,6 @@
     "active": true
   },
   {
-    "id": "2026-12-11-nscale-anthropic-monarch-pause-live",
-    "title": "Nscale 暫停 Anthropic 西維珍尼亞算力園區：融資延至 2027 年首季",
-    "summary": "NVIDIA 支持的算力供應商 Nscale 宣布，正分階段收縮西維珍尼亞 Monarch Compute Campus 的施工，並會在處理項目融資期間暫停工程。公司表示完整融資仍未落實，預計在 2027 年第一季完成後恢復並加速建設；今次並非即時全場停工，關鍵團隊仍留守維持安全及合規。該園區原定為 Anthropic 提供大規模 AI 算力，事件顯示即使模型公司需求龐大，資料中心項目仍受融資、電力與交付條件制約。對香港企業而言，採購海外 GPU 或 neocloud 容量時，應把實際上線日期、融資狀況、服務等級承諾及替代供應方案一併納入評估。",
-    "category": "AI 基建、算力與融資",
-    "publishedAt": "2026-12-10T01:23:21Z",
-    "sourceLabel": "Reuters／Nscale",
-    "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
-    "references": [
-      {
-        "label": "WV News｜Nscale announces temporary pause at Monarch Compute Campus",
-        "url": "https://www.wvnews.com/news/wvnews/nscale-announces-temporary-pause-in-construction-at-monarch-compute-campus-amid-financing-efforts/article_5c0af76b-e735-4913-8d56-86827727d00d.html"
-      },
-      {
-        "label": "Data Center Dynamics｜Construction paused at Anthropic Monarch campus",
-        "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": true
-  },
-  {
     "id": "2026-12-11-google-gemini-transcribe-1-live",
     "title": "Google 推出 Gemini Transcribe 1：即時電話與 8 小時錄音轉錄，支援逾 85 種語言",
     "summary": "Google 正式推出 Gemini Transcribe Live 1 與 Gemini Transcribe 1，兩款語音轉文字模型分別針對即時串流／電話通話，以及最長 8 小時的預錄音訊。Live 版支援 88 種語言；批次版支援 93 種語言、字詞級時間戳，並可在 15 分鐘內錄音辨識最多 8 位講者；兩者亦可加入最多 1,000 個自訂詞彙，改善專業名詞及嘈雜環境辨識。開發者及企業現可經 Google AI Studio、Gemini API 與 Gemini for business 使用，並會整合至 Gemini app、YouTube、Chrome 及 Antigravity。對香港開發者、客服與內容團隊，今次可直接降低電話機械人、會議紀錄、字幕及長錄音整理成本，但 Google Cloud 文件目前只列美國與歐洲多區域處理，廣東話準確度、延遲、價格及資料落區仍要先以真實香港語料測試。",
@@ -85,7 +107,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-11-meta-muse-hong-kong-launch-live",
@@ -115,7 +137,29 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
+  },
+  {
+    "id": "2026-12-11-nscale-anthropic-monarch-pause-live",
+    "title": "Nscale 暫停 Anthropic 西維珍尼亞算力園區：融資延至 2027 年首季",
+    "summary": "NVIDIA 支持的算力供應商 Nscale 宣布，正分階段收縮西維珍尼亞 Monarch Compute Campus 的施工，並會在處理項目融資期間暫停工程。公司表示完整融資仍未落實，預計在 2027 年第一季完成後恢復並加速建設；今次並非即時全場停工，關鍵團隊仍留守維持安全及合規。該園區原定為 Anthropic 提供大規模 AI 算力，事件顯示即使模型公司需求龐大，資料中心項目仍受融資、電力與交付條件制約。對香港企業而言，採購海外 GPU 或 neocloud 容量時，應把實際上線日期、融資狀況、服務等級承諾及替代供應方案一併納入評估。",
+    "category": "AI 基建、算力與融資",
+    "publishedAt": "2026-12-10T01:23:21Z",
+    "sourceLabel": "Reuters／Nscale",
+    "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+    "references": [
+      {
+        "label": "WV News｜Nscale announces temporary pause at Monarch Compute Campus",
+        "url": "https://www.wvnews.com/news/wvnews/nscale-announces-temporary-pause-in-construction-at-monarch-compute-campus-amid-financing-efforts/article_5c0af76b-e735-4913-8d56-86827727d00d.html"
+      },
+      {
+        "label": "Data Center Dynamics｜Construction paused at Anthropic Monarch campus",
+        "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": false
   },
   {
     "id": "2026-12-10-nvidia-delayed-10q-investigations-live",
@@ -236,28 +280,6 @@
     "active": false
   },
   {
-    "id": "2026-12-05-nvidia-delays-10q-control-weakness-live",
-    "title": "NVIDIA 延遲提交 10‑Q：正式披露財務報告內部控制存在重大缺陷",
-    "summary": "NVIDIA 於 12 月 4 日向美國 SEC 提交 Form NT 10‑Q，表示未能按期提交截至 10 月 25 日季度的完整 10‑Q；公司在獨立董事監督的調查及出口合規檢視期間，確認財務報告內部控制（ICFR）存在 material weaknesses，包括高層未按政策申報可能構成利益衝突的關係、相關資料未及時送達財務與披露人員，以及舉報個案升級機制不足。NVIDIA 因而表示，管理層及核數師先前就部分內部控制有效性作出的結論不應再依賴。公司同時明確指出，已識別缺陷並未令過往已發布的綜合財務報表出現錯報，亦不等同已宣布重列盈利；完整季度文件仍待補交。對香港投資者、晶片採購商及科技供應鏈，今次增加公司治理、出口管制及披露風險，但不應把內控缺陷直接寫成財務造假。下一步要看正式 10‑Q、董事會調查結果、補救時程，以及台灣受管制產品出貨檢視有否導致罰款、供應限制或會計調整。",
-    "category": "AI 晶片、公司治理與監管披露",
-    "publishedAt": "2026-12-04T21:45:13Z",
-    "sourceLabel": "NVIDIA／SEC",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-    "references": [
-      {
-        "label": "SEC｜NVIDIA Form NT 10-Q filing detail",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
-      },
-      {
-        "label": "Reuters｜Nvidia delays 10-Q and discloses control weaknesses",
-        "url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
     "id": "2026-12-05-google-mozilla-p256-ca-distrust-live",
     "title": "Google、Mozilla 加速棄用 P‑256 CA：Chrome 2027 年 3 月起向未遷移網站顯示全頁警告",
     "summary": "Google Chrome 與 Mozilla 在美國政府披露 AI 公司發現影響現行密碼系統後，加快網站憑證及瀏覽器組件的遷移。Google 官方確認，Chrome 計劃由 2027 年 3 月 15 日起停止信任憑證鏈中使用 ECDSA P‑256（secp256r1）的 CA 金鑰；受影響網站若未取得替代憑證鏈，Chrome 用戶會看到全頁安全警告。Mozilla 未設定相同截止日，但正與憑證機構合作移除 P‑256，並加速後量子部署。必須區分：美國聯合聲明仍指目前未有即時及廣泛威脅，Google、Mozilla亦沒有證實 P‑256 已被破解；今次是防禦性遷移及明確產品截止日期。香港網站、電商、金融與 SaaS 團隊應立即向 CDN、主機及 CA 核對完整憑證鏈，而不只檢查網站端憑證；在正式更換前要於 Chrome 測試環境驗證兼容性，避免 2027 年截止後流失登入、付款及轉換。",
@@ -277,6 +299,28 @@
       {
         "label": "White House／ONCD｜Encryption statement",
         "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": false
+  },
+  {
+    "id": "2026-12-05-nvidia-delays-10q-control-weakness-live",
+    "title": "NVIDIA 延遲提交 10‑Q：正式披露財務報告內部控制存在重大缺陷",
+    "summary": "NVIDIA 於 12 月 4 日向美國 SEC 提交 Form NT 10‑Q，表示未能按期提交截至 10 月 25 日季度的完整 10‑Q；公司在獨立董事監督的調查及出口合規檢視期間，確認財務報告內部控制（ICFR）存在 material weaknesses，包括高層未按政策申報可能構成利益衝突的關係、相關資料未及時送達財務與披露人員，以及舉報個案升級機制不足。NVIDIA 因而表示，管理層及核數師先前就部分內部控制有效性作出的結論不應再依賴。公司同時明確指出，已識別缺陷並未令過往已發布的綜合財務報表出現錯報，亦不等同已宣布重列盈利；完整季度文件仍待補交。對香港投資者、晶片採購商及科技供應鏈，今次增加公司治理、出口管制及披露風險，但不應把內控缺陷直接寫成財務造假。下一步要看正式 10‑Q、董事會調查結果、補救時程，以及台灣受管制產品出貨檢視有否導致罰款、供應限制或會計調整。",
+    "category": "AI 晶片、公司治理與監管披露",
+    "publishedAt": "2026-12-04T21:45:13Z",
+    "sourceLabel": "NVIDIA／SEC",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "references": [
+      {
+        "label": "SEC｜NVIDIA Form NT 10-Q filing detail",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+      },
+      {
+        "label": "Reuters｜Nvidia delays 10-Q and discloses control weaknesses",
+        "url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
       }
     ],
     "level": "breaking",
@@ -328,6 +372,28 @@
     "active": false
   },
   {
+    "id": "2026-12-04-stepfun-infinigence-hk-ipo-halt-live",
+    "title": "Reuters：階躍星辰、無問芯穹據報暫停香港上市計劃，兩公司及監管機構未回應",
+    "summary": "Reuters 12 月 4 日引述兩名知情人士報道，中國 AI 初創階躍星辰（StepFun）與無問芯穹（Infinigence AI）在上海市委書記陳吉寧於 11 月 24 日被宣布接受調查後不久，暫停原有香港上市計劃；另有消息人士稱，監管部門正在審視與陳相關的科技投資，包括上海未來產業基金的投資。這是 Reuters 的獨家消息，不是兩家公司或監管機構的正式公告：階躍星辰、無問芯穹、中國證監會及中紀委均未回應 Reuters 查詢，香港交易所亦只表示不評論個別公司，Reuters 沒有認定文中公司涉及不當行為。早前可交叉核實的背景是，Reuters 4 月曾報道階躍星辰拆除境外架構為赴港上市作準備；Bloomberg 10 月則引述消息指無問芯穹已秘密提交香港上市申請、目標 2027 年上半年掛牌。對香港資本市場而言，若停頓獲公司或監管文件確認，將減少兩宗 AI／算力企業潛在新股供應，亦反映國資背景與監管審查可能拉長科技公司上市時間；投資者與服務商現階段應把它視作可靠媒體報道、等待招股文件或公司聲明，不應當成已撤回申請或已遭監管否決。",
+    "category": "中國 AI、香港 IPO 與科技融資",
+    "publishedAt": "2026-12-04T09:58:00Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://uk.marketscreener.com/news/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chief-s-downfall-sources-say-ce7851d2d880fe2d",
+    "references": [
+      {
+        "label": "Reuters｜階躍星辰 4 月拆除境外架構準備香港 IPO",
+        "url": "https://www.reuters.com/world/china/chinese-ai-startup-stepfun-unwind-offshore-structure-pave-way-ipo-sources-say-2026-04-13/"
+      },
+      {
+        "label": "Bloomberg｜無問芯穹 10 月據報已秘密提交香港上市申請",
+        "url": "https://www.bloomberg.com/news/articles/2026-10-01/tencent-backed-ai-cloud-unicorn-said-to-file-for-hong-kong-ipo"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": false
+  },
+  {
     "id": "2026-12-05-qwen4-35b-a3b-open-model-live",
     "title": "阿里 Qwen 推出 Qwen4‑35B‑A3B：首款 Qwen4 開放權重多模態模型，原生 100 萬 token",
     "summary": "阿里巴巴 Qwen 團隊於 12 月 4 日正式發布 Qwen4‑35B‑A3B，官方 GitHub 更新時間為香港時間 11:40。這是 Qwen4 系列首款開放權重模型，採用稀疏混合專家架構，語言模型約 350 億參數、每次推理啟用約 30 億，另設 n‑gram embedding 與多 token 預測模組；可接收文字、圖片及影片，輸出文字，原生 context window 為 1,048,576 tokens，權重以 Apache 2.0 釋出至 Hugging Face 與 ModelScope。官方文件亦列出 function calling、structured output、web search、thinking control、cache 及 fine-tuning 支援；香港區域標為 Global deployment，現行文件列出的標準 API 價格為每百萬 input token 約 US$0.057、output token 約 US$0.339，但企業應以實際控制台及合約為準。對香港開發者與商戶，實際改變是可在開放權重自託管與香港區託管 API 之間選擇，長文件、多模態內容及 agent 工作流成本有望下降；正式採用前仍要自行評估廣東話、繁體中文、資料駐留、幻覺、安全及一百萬 token 的真實延遲與記憶體需求，官方／合作夥伴基準不等同個別工作負載表現。",
@@ -350,28 +416,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-04-stepfun-infinigence-hk-ipo-halt-live",
-    "title": "Reuters：階躍星辰、無問芯穹據報暫停香港上市計劃，兩公司及監管機構未回應",
-    "summary": "Reuters 12 月 4 日引述兩名知情人士報道，中國 AI 初創階躍星辰（StepFun）與無問芯穹（Infinigence AI）在上海市委書記陳吉寧於 11 月 24 日被宣布接受調查後不久，暫停原有香港上市計劃；另有消息人士稱，監管部門正在審視與陳相關的科技投資，包括上海未來產業基金的投資。這是 Reuters 的獨家消息，不是兩家公司或監管機構的正式公告：階躍星辰、無問芯穹、中國證監會及中紀委均未回應 Reuters 查詢，香港交易所亦只表示不評論個別公司，Reuters 沒有認定文中公司涉及不當行為。早前可交叉核實的背景是，Reuters 4 月曾報道階躍星辰拆除境外架構為赴港上市作準備；Bloomberg 10 月則引述消息指無問芯穹已秘密提交香港上市申請、目標 2027 年上半年掛牌。對香港資本市場而言，若停頓獲公司或監管文件確認，將減少兩宗 AI／算力企業潛在新股供應，亦反映國資背景與監管審查可能拉長科技公司上市時間；投資者與服務商現階段應把它視作可靠媒體報道、等待招股文件或公司聲明，不應當成已撤回申請或已遭監管否決。",
-    "category": "中國 AI、香港 IPO 與科技融資",
-    "publishedAt": "2026-12-04T09:58:00Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://uk.marketscreener.com/news/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chief-s-downfall-sources-say-ce7851d2d880fe2d",
-    "references": [
-      {
-        "label": "Reuters｜階躍星辰 4 月拆除境外架構準備香港 IPO",
-        "url": "https://www.reuters.com/world/china/chinese-ai-startup-stepfun-unwind-offshore-structure-pave-way-ipo-sources-say-2026-04-13/"
-      },
-      {
-        "label": "Bloomberg｜無問芯穹 10 月據報已秘密提交香港上市申請",
-        "url": "https://www.bloomberg.com/news/articles/2026-10-01/tencent-backed-ai-cloud-unicorn-said-to-file-for-hong-kong-ipo"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   },
@@ -434,50 +478,6 @@
     "active": false
   },
   {
-    "id": "2026-12-04-meta-unlabelled-ai-content-recommendations-live",
-    "title": "Meta 收緊 AI 內容標示：未披露的逼真 AI 圖像、影片或聲音可被 Instagram／Facebook 停止推薦",
-    "summary": "Meta 於 12 月 3 日香港時間 00:00 更新 AI 生成內容政策並開始執行：Instagram 與 Facebook 上未有披露的逼真 AI 圖像、影片或聲音，一旦被系統判定需要「AI info」標籤，可失去推薦資格；在部分情況下，持續發布這類內容的整個帳戶亦可能不再獲推薦。Meta 表示受影響創作者會收到觸及受限通知，可補回 AI 披露以恢復推薦資格，或在認為系統誤判時要求覆核；內容並非單純因使用 AI 就被刪除，但如同時違反其他平台政策，仍可被移除。這項變動直接影響香港品牌、商戶與內容創作者的自然觸及：凡 AI 生成到足以被合理誤認為真人、真實事件或真實錄音的素材，應在發布前主動標示並保留原始檔、生成紀錄及人工修改證據；只有輕微 AI 修圖或明顯卡通化內容是否需要標示，仍應以帳戶內實際提示及 Meta 最新規則為準。Meta 承認偵測並不完美，因此被誤判時要使用覆核流程，不應靠刪文重發規避標籤。",
-    "category": "社交平台、AI 內容政策與創作者觸及",
-    "publishedAt": "2026-12-02T16:00:00Z",
-    "sourceLabel": "Meta",
-    "sourceUrl": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
-    "references": [
-      {
-        "label": "Meta Transparency Center｜AI-generated content",
-        "url": "https://transparency.meta.com/features/explaining-ranking/ai-generated-content/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-03-google-gemini-tasks-free-190-live",
-    "title": "Google 將 Gemini Tasks 免費擴至 190 個國家及地區：香港個人帳戶毋須 AI 月費亦可用",
-    "summary": "Google Gemini 官方帳戶於 12 月 3 日香港時間 03:00 宣布，Gemini Tasks 免費使用範圍由原有 6 個市場擴至 190 個國家及地區；Google 最新產品頁列明香港所在的支援範圍並未被排除。Tasks 可在背景處理多步工作及持續排程，例如整理電郵、監察機票／酒店價格、研究資料並產生 PDF、文件、試算表或簡報；亦可使用 Gmail、Calendar、Drive、Docs、Sheets、Slides、YouTube、Maps 及部分第三方應用。現階段只供年滿 18 歲、使用個人 Google 帳戶並開啟 Gemini Apps Activity 的用戶，工作或學校帳戶暫不支援；可在 Gemini 流動版、Mac app 及網頁版使用，同時最多運行 15 個 Tasks。Google 明確提醒不要直接在任務對話輸入登入或付款資料，敏感排程仍需人工監察，離線期間執行的任務亦可能無法及時停止。香港用戶應先在低風險工作試用，並逐項核對帳戶 rollout、Connected Apps 權限及實際用量上限；Google Pay 結帳、代打電話等美國先行功能不應視為已在香港開放。",
-    "category": "AI Agent、消費者平台與方案可用性",
-    "publishedAt": "2026-12-02T19:00:00Z",
-    "sourceLabel": "Google Gemini",
-    "sourceUrl": "https://gemini.google/overview/productivity/",
-    "references": [
-      {
-        "label": "Google Gemini 官方公告（X，2026-12-02 14:00 ET）",
-        "url": "https://x.com/GeminiApp/status/2128202754875441383"
-      },
-      {
-        "label": "Google Gemini Help｜Manage your tasks & workflows",
-        "url": "https://support.google.com/gemini/answer/17094507"
-      },
-      {
-        "label": "Google Gemini｜支援國家及地區（包括香港）",
-        "url": "https://support.google.com/gemini/answer/13575153"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
     "id": "2026-12-03-ai-firms-pqc-migration-live",
     "title": "Anthropic、OpenAI 等八大科技公司聯署：加速轉用抗量子加密，美方稱未有即時廣泛威脅",
     "summary": "Reuters 12 月 3 日香港時間 12:07 報道，Anthropic、Amazon、Apple、Cloudflare、Google、Microsoft、OpenAI 與 Oracle 發表聯合聲明，支持美國政府指引，促請機構盡快轉用 NIST 後量子密碼學（PQC）標準。美國白宮、國家網絡總監辦公室、NSA 與 CISA 的官方聲明指出，前沿 AI 公司近期披露的研究確實影響部分現行加密技術的安全評估，但目前不構成即時及廣泛威脅；重點是加快基建升級，而不是把所有現有加密視為已失效。NIST IR 8547 已識別量子脆弱標準及相應遷移方向。香港企業、網站營運者與開發團隊現階段應盤點 TLS 憑證、PKI、程式碼簽署、備份、長期保存資料及雲端供應商的 PQC 路線圖，優先處理需多年保密或更新週期長的系統；今次屬美國政策與業界立場更新，並沒有即時改變香港法規，亦不代表要未經測試便全面更換演算法。",
@@ -530,21 +530,25 @@
     "active": false
   },
   {
-    "id": "2026-12-03-google-gemini4-live-translate-live",
-    "title": "Google 推出 Gemini 4 Live／Live Translate：首段音訊快逾 3 倍，翻譯覆蓋 70+ 語言",
-    "summary": "Google 12 月 3 日香港時間 01:00 正式發布 Gemini 4 Live 與 Gemini 4 Live Translate，屬 Gemini 4 Audio 系列的重大實時語音更新。官方稱 Gemini 4 Live 相比 Gemini 3.8 Live 的首段音訊延遲降低逾 3 倍，加入可調 thinking level、即時視覺回應與供開發者使用的 proactive video；Gemini 4 Live Translate 則把翻譯啟動時間縮短接近一半，覆蓋 70 多種語言並加入自動回音抑制。消費者版正分批推送至 Gemini app、Search Live、Google Translate 及合資格的 Google Meet 用戶；開發者可在 Google AI Studio 與 Gemini Live API 預覽，2,000 多款預設聲線可用，而自訂聲線複製只限 Tier 3 API 專案。企業 Gemini for business API 仍標示 coming soon；智能眼鏡 12 月 10 日先在美國與韓國推出，未包括香港。Google 表示所有串流音訊都帶不可察覺的 SynthID 水印。香港用戶與開發者應把實際帳戶 rollout、支援語言／口音、API Tier、資料處理及價格逐項實測，不應把全球 rollout 解讀為所有功能已在香港同步開放。",
-    "category": "AI 模型、即時語音、翻譯與開發者 API",
-    "publishedAt": "2026-12-02T17:00:00Z",
-    "sourceLabel": "Google／Google DeepMind",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "id": "2026-12-03-google-gemini-tasks-free-190-live",
+    "title": "Google 將 Gemini Tasks 免費擴至 190 個國家及地區：香港個人帳戶毋須 AI 月費亦可用",
+    "summary": "Google Gemini 官方帳戶於 12 月 3 日香港時間 03:00 宣布，Gemini Tasks 免費使用範圍由原有 6 個市場擴至 190 個國家及地區；Google 最新產品頁列明香港所在的支援範圍並未被排除。Tasks 可在背景處理多步工作及持續排程，例如整理電郵、監察機票／酒店價格、研究資料並產生 PDF、文件、試算表或簡報；亦可使用 Gmail、Calendar、Drive、Docs、Sheets、Slides、YouTube、Maps 及部分第三方應用。現階段只供年滿 18 歲、使用個人 Google 帳戶並開啟 Gemini Apps Activity 的用戶，工作或學校帳戶暫不支援；可在 Gemini 流動版、Mac app 及網頁版使用，同時最多運行 15 個 Tasks。Google 明確提醒不要直接在任務對話輸入登入或付款資料，敏感排程仍需人工監察，離線期間執行的任務亦可能無法及時停止。香港用戶應先在低風險工作試用，並逐項核對帳戶 rollout、Connected Apps 權限及實際用量上限；Google Pay 結帳、代打電話等美國先行功能不應視為已在香港開放。",
+    "category": "AI Agent、消費者平台與方案可用性",
+    "publishedAt": "2026-12-02T19:00:00Z",
+    "sourceLabel": "Google Gemini",
+    "sourceUrl": "https://gemini.google/overview/productivity/",
     "references": [
       {
-        "label": "Google DeepMind｜Gemini 4 Audio model card",
-        "url": "https://deepmind.google/models/model-cards/gemini-4-audio/"
+        "label": "Google Gemini 官方公告（X，2026-12-02 14:00 ET）",
+        "url": "https://x.com/GeminiApp/status/2128202754875441383"
       },
       {
-        "label": "Google AI Studio｜Gemini Live API",
-        "url": "https://aistudio.google.com/"
+        "label": "Google Gemini Help｜Manage your tasks & workflows",
+        "url": "https://support.google.com/gemini/answer/17094507"
+      },
+      {
+        "label": "Google Gemini｜支援國家及地區（包括香港）",
+        "url": "https://support.google.com/gemini/answer/13575153"
       }
     ],
     "level": "breaking",
@@ -570,6 +574,46 @@
       }
     ],
     "level": "update",
+    "verified": true,
+    "active": false
+  },
+  {
+    "id": "2026-12-03-google-gemini4-live-translate-live",
+    "title": "Google 推出 Gemini 4 Live／Live Translate：首段音訊快逾 3 倍，翻譯覆蓋 70+ 語言",
+    "summary": "Google 12 月 3 日香港時間 01:00 正式發布 Gemini 4 Live 與 Gemini 4 Live Translate，屬 Gemini 4 Audio 系列的重大實時語音更新。官方稱 Gemini 4 Live 相比 Gemini 3.8 Live 的首段音訊延遲降低逾 3 倍，加入可調 thinking level、即時視覺回應與供開發者使用的 proactive video；Gemini 4 Live Translate 則把翻譯啟動時間縮短接近一半，覆蓋 70 多種語言並加入自動回音抑制。消費者版正分批推送至 Gemini app、Search Live、Google Translate 及合資格的 Google Meet 用戶；開發者可在 Google AI Studio 與 Gemini Live API 預覽，2,000 多款預設聲線可用，而自訂聲線複製只限 Tier 3 API 專案。企業 Gemini for business API 仍標示 coming soon；智能眼鏡 12 月 10 日先在美國與韓國推出，未包括香港。Google 表示所有串流音訊都帶不可察覺的 SynthID 水印。香港用戶與開發者應把實際帳戶 rollout、支援語言／口音、API Tier、資料處理及價格逐項實測，不應把全球 rollout 解讀為所有功能已在香港同步開放。",
+    "category": "AI 模型、即時語音、翻譯與開發者 API",
+    "publishedAt": "2026-12-02T17:00:00Z",
+    "sourceLabel": "Google／Google DeepMind",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "references": [
+      {
+        "label": "Google DeepMind｜Gemini 4 Audio model card",
+        "url": "https://deepmind.google/models/model-cards/gemini-4-audio/"
+      },
+      {
+        "label": "Google AI Studio｜Gemini Live API",
+        "url": "https://aistudio.google.com/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": false
+  },
+  {
+    "id": "2026-12-04-meta-unlabelled-ai-content-recommendations-live",
+    "title": "Meta 收緊 AI 內容標示：未披露的逼真 AI 圖像、影片或聲音可被 Instagram／Facebook 停止推薦",
+    "summary": "Meta 於 12 月 3 日香港時間 00:00 更新 AI 生成內容政策並開始執行：Instagram 與 Facebook 上未有披露的逼真 AI 圖像、影片或聲音，一旦被系統判定需要「AI info」標籤，可失去推薦資格；在部分情況下，持續發布這類內容的整個帳戶亦可能不再獲推薦。Meta 表示受影響創作者會收到觸及受限通知，可補回 AI 披露以恢復推薦資格，或在認為系統誤判時要求覆核；內容並非單純因使用 AI 就被刪除，但如同時違反其他平台政策，仍可被移除。這項變動直接影響香港品牌、商戶與內容創作者的自然觸及：凡 AI 生成到足以被合理誤認為真人、真實事件或真實錄音的素材，應在發布前主動標示並保留原始檔、生成紀錄及人工修改證據；只有輕微 AI 修圖或明顯卡通化內容是否需要標示，仍應以帳戶內實際提示及 Meta 最新規則為準。Meta 承認偵測並不完美，因此被誤判時要使用覆核流程，不應靠刪文重發規避標籤。",
+    "category": "社交平台、AI 內容政策與創作者觸及",
+    "publishedAt": "2026-12-02T16:00:00Z",
+    "sourceLabel": "Meta",
+    "sourceUrl": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+    "references": [
+      {
+        "label": "Meta Transparency Center｜AI-generated content",
+        "url": "https://transparency.meta.com/features/explaining-ranking/ai-generated-content/"
+      }
+    ],
+    "level": "breaking",
     "verified": true,
     "active": false
   },
@@ -1205,30 +1249,6 @@
     "publishedAt": "2026-11-26T05:09:51Z",
     "sourceLabel": "Reuters／Financial Times／美國 BIS",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-27-openai-gpt62-usage-billing-correction-live",
-    "title": "OpenAI 修正 GPT-6.2 用量計算：Astra 同一工作快 40% 撞限額，Sol 快 25%",
-    "summary": "OpenAI ChatGPT／Codex 工程負責人 Thibault Sottiaux 於 11 月 26 日 10:50 香港時間確認，GPT-6.2 推出時出現用量計算錯誤，令大部分用戶的 Astra 及 Sol 使用量被錯誤低估；修正後，相較上周，同一工作會令 GPT-6.2 Astra 用戶快 40% 到達方案限額，Sol 快 25%。OpenAI 表示其他模型不受影響、不會追收過往差額，並向 Go、Plus、Pro 及 Business 用戶提供一次 banked reset；其後官方已確認 reset 上線。對香港開發者、創作者與企業而言，這不是訂閱月費改動，但實際可完成工作量即時下降，應重新量度長任務、Ultrafast 及團隊共用額度的消耗，不能再按上周用量預算。",
-    "category": "OpenAI 用量與收費",
-    "publishedAt": "2026-11-26T02:50:00Z",
-    "sourceLabel": "OpenAI ChatGPT／Codex 工程負責人／Business Insider",
-    "sourceUrl": "https://x.com/thsottiaux/status/2125784147889393806",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-24-nvidia-jensen-huang-reinstated-ceo-live",
-    "title": "NVIDIA 董事會推翻上周決定，黃仁勳即時復任 CEO 並續查國安及出口合規",
-    "summary": "NVIDIA 於 11 月 23 日正式宣布，董事會一致通過黃仁勳即時復任總裁、行政總裁及董事；董事會表示，經多輪會面並取得美國政府高層意見後，認為其復任不構成國家安全風險。Reuters 於同日 13:59 UTC 報道，這推翻了董事會上周不會重新聘用黃仁勳的決定。針對外國情報活動及晶片合規的獨立調查仍會繼續，公司亦成立由獨立董事組成的國家安全與出口管制委員會，並開始招聘向董事會委員會匯報的 Chief Compliance Officer。對香港投資者、晶片供應鏈、雲端及數據中心企業而言，領導層短期不確定性下降，但出口管制、最終用途審查和公司治理風險並未結束，下一步要看調查結論、正式監管文件及新合規主管安排。",
-    "category": "AI 晶片與公司治理",
-    "publishedAt": "2026-11-23T13:59:25Z",
-    "sourceLabel": "NVIDIA／Reuters",
-    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
     "level": "breaking",
     "verified": true,
     "active": false
