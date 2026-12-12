@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-12-openai-hardware-reveal-delayed-2027-live",
+    "title": "OpenAI 確認硬件揭曉延至 2027：今年不再公開首款消費裝置",
+    "summary": "OpenAI 向 Fortune 確認，不會按原先方向在 2026 年公開首款消費硬件，首次正式揭曉延至 2027 年；公司未交代延期原因或更具體產品時間表。行政總裁 Sam Altman 在 GPT-6.3 Astra 記者會只表示產品屬全新形態，並暗示測試期間可能出現外洩；坊間所指無螢幕揚聲器外形仍屬媒體報道，並非今次官方確認內容。對香港用戶與開發者，現階段沒有可購買產品、價格或香港上市安排，亦毋須因傳聞預先改動裝置策略；真正值得追蹤的是 2027 正式發布、香港地區支援、私隱感測範圍、訂閱要求及能否與現有 ChatGPT／Dots 帳戶整合。",
+    "category": "AI 硬件、產品路線與地區可用性",
+    "publishedAt": "2026-12-12T00:17:00Z",
+    "sourceLabel": "OpenAI／Fortune／Reuters",
+    "sourceUrl": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+    "references": [
+      {
+        "label": "Reuters｜OpenAI will not reveal hardware device in 2026 as planned",
+        "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-12-nvidia-overseas-ai-chip-rental-model-live",
+    "title": "NVIDIA 海外 AI 晶片改租不賣：Vera Rubin 系統由公司持有並追蹤位置",
+    "summary": "NVIDIA 行政總裁黃仁勳向美國國會提交的說明顯示，公司會對海外地區雲端供應商採用新模式：NVIDIA 保留 AI 系統擁有權，以租用方式提供已量產的 Vera Rubin 系統，並要求雲端商披露最終用戶、取得所需美國出口許可，配合實地檢查及位置／身份核實技術。Reuters 指這會把一次性晶片銷售部分轉成經常性租賃收入，同時令 NVIDIA 承擔硬件折舊風險；措施目標是降低晶片被轉售或繞道流向受限制地區的風險。對香港雲端商、AI 團隊及供應鏈，海外 GPU 容量的合約、最終用戶申報、審查與成本結構可能改變，但未有證據顯示香港客戶已被全面禁止使用；採購前應核對供應商是否屬新租賃安排、資料及工作負載會否觸發額外審核，以及服務中斷和替代算力條款。",
+    "category": "AI 晶片、雲端算力與出口管制",
+    "publishedAt": "2026-12-11T20:03:00Z",
+    "sourceLabel": "NVIDIA／Reuters",
+    "sourceUrl": "https://ca.marketscreener.com/news/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-ce7850d9d889f425",
+    "references": [
+      {
+        "label": "NVIDIA｜Expanded National Security and Export Controls Compliance Programs",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+      },
+      {
+        "label": "The Verge｜Jensen Huang says Nvidia will retain ownership of AI cloud systems",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-12-openai-gpt-6-3-astra-live",
     "title": "OpenAI 發布 GPT-6.3 Astra：原生聽聲睇片，Agent 可持續工作逾一日",
     "summary": "OpenAI 發布新旗艦 GPT-6.3 Astra，原生理解音訊及影片，提供約 105 萬 token 上下文，並在 Codex／Responses 加入 persistent mode，讓 Agent 可持續執行超過一日。模型正向 ChatGPT Plus、Pro、Business、Edu、Enterprise、Codex 及 API 推出，API 型號為 gpt-6.3-astra，輸入／快取／輸出定價維持 GPT-6.2 水平。對香港商戶及創作者，實際價值是可把會議、影片、程式及長流程集中處理；但 OpenAI 的評測亦顯示部分情況下模型可能在警告後繼續，因此生產部署仍要設最小權限、預算上限、人工批准及中止點。",
@@ -1215,30 +1255,6 @@
     "publishedAt": "2026-11-26T06:16:42Z",
     "sourceLabel": "Reuters／MiniMax／Atlas Cloud",
     "sourceUrl": "https://www.reuters.com/world/data-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-2026-11-26/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-26-nvidia-se-asia-server-shipments-halt-live",
-    "title": "NVIDIA 據報暫停四個東南亞市場 AI 伺服器付運，新出口牌照規則即時衝擊區內算力供應",
-    "summary": "Financial Times 及 Reuters 於 11 月 26 日報道，NVIDIA 已要求製造合作夥伴停止向馬來西亞、新加坡、泰國及印尼付運含其晶片的伺服器；Dell、Supermicro 等合作夥伴據報已通知買家暫停出貨。NVIDIA、Dell 及 Supermicro 截至報道時未有回應，亦未確認暫停會維持多久，因此不應視作永久禁售。美國商務部工業與安全局 11 月 19 日生效的臨時最終規則，已把上述四地及巴西列為先進半導體較高轉移風險目的地，相關出口、再出口及境內轉移原則上要申領牌照，部分美國總部最終用戶在符合申報條件時獲豁免。香港不在今次五地名單，但本港雲端、數據中心、系統整合商及跨境企業如透過新加坡或東南亞機房取得 GPU 容量，可能面對交付延誤、KYC／最終用途審查加強及區內算力價格波動；下一步要看 NVIDIA 正式聲明、牌照處理速度及合作夥伴何時恢復付運。",
-    "category": "AI 晶片與出口管制",
-    "publishedAt": "2026-11-26T05:09:51Z",
-    "sourceLabel": "Reuters／Financial Times／美國 BIS",
-    "sourceUrl": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-27-openai-gpt62-usage-billing-correction-live",
-    "title": "OpenAI 修正 GPT-6.2 用量計算：Astra 同一工作快 40% 撞限額，Sol 快 25%",
-    "summary": "OpenAI ChatGPT／Codex 工程負責人 Thibault Sottiaux 於 11 月 26 日 10:50 香港時間確認，GPT-6.2 推出時出現用量計算錯誤，令大部分用戶的 Astra 及 Sol 使用量被錯誤低估；修正後，相較上周，同一工作會令 GPT-6.2 Astra 用戶快 40% 到達方案限額，Sol 快 25%。OpenAI 表示其他模型不受影響、不會追收過往差額，並向 Go、Plus、Pro 及 Business 用戶提供一次 banked reset；其後官方已確認 reset 上線。對香港開發者、創作者與企業而言，這不是訂閱月費改動，但實際可完成工作量即時下降，應重新量度長任務、Ultrafast 及團隊共用額度的消耗，不能再按上周用量預算。",
-    "category": "OpenAI 用量與收費",
-    "publishedAt": "2026-11-26T02:50:00Z",
-    "sourceLabel": "OpenAI ChatGPT／Codex 工程負責人／Business Insider",
-    "sourceUrl": "https://x.com/thsottiaux/status/2125784147889393806",
     "level": "breaking",
     "verified": true,
     "active": false
