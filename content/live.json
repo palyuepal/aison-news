@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-12-cloudflare-clef-2-workers-ai-live",
+    "title": "Cloudflare 推出 Clef 2：開放權重決策模型最高快 2.7 倍，一次可判讀 32 張圖",
+    "summary": "Cloudflare 正式在 Workers AI 推出第二代開放權重決策模型 Clef 2，採用 Qwen4 混合專家骨幹，可同時讀取文字、JSON 與最多 32 張圖片，並以固定選項、分數或機率輸出分類、路由與風險判斷。官方測試指長輸入速度較上一代最高快 2.7 倍，典型請求約 100 毫秒；Workers AI 價格維持每百萬 input token US$0.24、output 不收費，Apache 2.0 權重亦已公開。對香港商戶與開發者，實際用途包括商品相片核對、客服分流、詐騙／釣魚偵測及 Agent guardrail；但基準由 Cloudflare 公布，正式採用前仍要以廣東話、繁體中文及自家錯判成本重測，並為高風險決策保留人工覆核。",
+    "category": "AI 模型、開放權重與開發者平台",
+    "publishedAt": "2026-12-11T18:25:18Z",
+    "sourceLabel": "Cloudflare",
+    "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "references": [
+      {
+        "label": "Cloudflare Docs｜Clef 2 model and decision models",
+        "url": "https://developers.cloudflare.com/workers-ai/concepts/decision-models/"
+      },
+      {
+        "label": "Cloudflare Docs GitHub｜Add Clef 2 model and changelog",
+        "url": "https://github.com/cloudflare/cloudflare-docs/commit/fbbebfc545631c9873da2e26a8e5f3edc904ee9b"
+      },
+      {
+        "label": "Hugging Face｜Cloudflare Clef 2 open weights",
+        "url": "https://huggingface.co/cloudflare/clef-2"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-12-openai-hardware-reveal-delayed-2027-live",
     "title": "OpenAI 確認硬件揭曉延至 2027：今年不再公開首款消費裝置",
     "summary": "OpenAI 向 Fortune 確認，不會按原先方向在 2026 年公開首款消費硬件，首次正式揭曉延至 2027 年；公司未交代延期原因或更具體產品時間表。行政總裁 Sam Altman 在 GPT-6.3 Astra 記者會只表示產品屬全新形態，並暗示測試期間可能出現外洩；坊間所指無螢幕揚聲器外形仍屬媒體報道，並非今次官方確認內容。對香港用戶與開發者，現階段沒有可購買產品、價格或香港上市安排，亦毋須因傳聞預先改動裝置策略；真正值得追蹤的是 2027 正式發布、香港地區支援、私隱感測範圍、訂閱要求及能否與現有 ChatGPT／Dots 帳戶整合。",
@@ -1244,18 +1270,6 @@
     "sourceLabel": "Reuters／美國商務部 BIS",
     "sourceUrl": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-26-minimax-zdr-url-access-live",
-    "title": "MiniMax 承認「零資料保留」請求中的 URL 仍被記錄及自動開啟，研究員另指私密連結遭不明存取",
-    "summary": "Reuters 於 11 月 26 日 06:16 UTC 報道，Dragos 研究員把早前發現的資料暴露問題指向香港上市的 MiniMax：測試中嵌入推理請求的私密連結，其後曾由不明來源開啟，部分請求已標示 Zero Data Retention；研究員亦稱一條連結之後出現在飛書頻道，但未能確定由誰取得或使用。MiniMax 的 11 月 24 日正式說明確認，其預設安全監察會從經第三方轉送的請求抽取並記錄 URL，再由自動化安全程式主動開啟，當中包括 ZDR 請求；公司已停用相關機制及刪除記錄，並稱未發現完整對話、模型回覆或其他提示內容向第三方披露。Atlas Cloud 已停止把請求轉往 MiniMax 官方 API，並建議使用過 M3、M2.7 或 M3.1 Flash 的客戶，把曾提交的密碼、API key、token 及私密連結視作可能外洩並撤換。對香港企業與開發者而言，ZDR 標籤不能取代供應鏈核查，應即時盤點透過聚合平台送往 MiniMax 的敏感資料、輪換憑證，並要求供應商交代實際路由與保留政策。",
-    "category": "AI 資料安全與供應鏈",
-    "publishedAt": "2026-11-26T06:16:42Z",
-    "sourceLabel": "Reuters／MiniMax／Atlas Cloud",
-    "sourceUrl": "https://www.reuters.com/world/data-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-2026-11-26/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
