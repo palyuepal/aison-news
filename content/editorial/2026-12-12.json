@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "source": "AIson editorial desk",
+  "dailyOneLiner": "GPT-6.3 Astra 把 AI 推向原生影音與長時間 Agent，平台競爭同步轉向連接器、權限與監管。",
+  "top3Ids": [
+    "2026-12-12-openai-gpt-6-3-astra",
+    "2026-12-12-openai-shanghai-subsidiary",
+    "2026-12-12-meta-muse-business-connectors"
+  ],
+  "threeThemes": [
+    {
+      "title": "旗艦模型變成長時間執行者",
+      "summary": "GPT-6.3 Astra 將影音理解、超長上下文與持續工作合流，能力提升亦令權限及停止機制更重要。",
+      "watch": "香港推出節奏、企業資料處理與長任務審批。"
+    },
+    {
+      "title": "Agent 價值轉到連接器與工作流",
+      "summary": "Muse、Claude Duet 與車載 AI 都在爭奪真實工作入口，地區支援及治理比示範片更關鍵。",
+      "watch": "香港帳戶可用性、定價、審計與最小權限。"
+    },
+    {
+      "title": "AI 治理與科學驗證升溫",
+      "summary": "澳洲推進安全與立法討論；AlphaFold Kinome、CryoAnalysisBench 則提醒預測與基準仍要獨立驗證。",
+      "watch": "法案草案、同行驗證與商業授權。"
+    }
+  ],
+  "biggestChange": "GPT-6.3 Astra 將原生音訊、影片及可持續逾一日的 Agent 工作整合到同一旗艦模型，令 AI 由回答問題更進一步走向長流程執行。",
+  "watchTomorrow": "觀察 GPT-6.3 Astra 在香港帳戶及 API 的實際推出、長任務權限控制，以及 Muse／Claude Duet 的本地可用性。"
+}
