@@ -274,14 +274,10 @@
     "excerpt": "Apple 更新 HomeView，讓已在 iPhone 連結的支援語音對話 App 自動出現；第三方報道列出多個主流 AI 助手。",
     "category": "平台與工具",
     "readTime": "3 分鐘",
-    "sourceUrl": "https://support.apple.com/de-de/guide/apple-homeview/jw6jkn91crwz/homeview",
-    "sourceLabel": "Apple Support",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261210a/",
+    "sourceLabel": "Apple Developer",
     "sourceType": "官方產品文件",
     "references": [
-      {
-        "label": "Apple Support｜Use apps from your iPhone on Apple HomeView",
-        "url": "https://support.apple.com/de-de/guide/apple-homeview/jw6jkn91crwz/homeview"
-      },
       {
         "label": "Apple Developer｜HomeView 27.3 release",
         "url": "https://developer.apple.com/news/releases/release-20261210a/"
