@@ -1,0 +1,515 @@
+[
+  {
+    "id": "2026-12-13-california-ai-emergency-shutoff",
+    "rank": 1,
+    "featured": true,
+    "title": "加州先行準備 AI 緊急停機：要求訂自我改進披露指標、加密升級與獨立監督",
+    "excerpt": "加州州長 Newsom 簽署行政命令 N‑16‑26，要求州政府預先建立前沿 AI 緊急停機、遞歸式自我改進披露及加密升級能力，為仍在立法程序中的新規則作準備。",
+    "category": "政策與安全",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+    "sourceLabel": "California Governor’s Office",
+    "sourceType": "政府行政命令",
+    "references": [
+      {
+        "label": "California Governor｜Executive Order N-16-26",
+        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+      },
+      {
+        "label": "Executive Order N-16-26 PDF",
+        "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+      }
+    ],
+    "quickTake": "加州未等新法完成，已要求機關準備停機、披露與加密能力；真正改變是 AI 安全開始由原則討論走向可執行的政府程序。",
+    "summary": "行政命令要求州機關制定前沿模型風險圍堵與緊急停機指引、界定開發者應披露的遞歸式自我改進（RSI）指標，並淘汰過時加密方法。命令本身不是立即對所有公司生效的新法，而是為待審議法案及後續執法建立能力。",
+    "whatHappened": "Newsom 於 12 月 11 日簽署 N‑16‑26。州政府要諮詢技術專家、盤點實施障礙、強化獨立測試與監督準備，並提升招聘及薪酬分類以建立 AI 風險評估人才。",
+    "reportingContext": "已確認的是州行政部門的準備要求；RSI 上限、對企業的強制披露與州政府直接下令關閉模型的完整權力，仍取決於後續立法及具體規則，不能當成已全面生效。",
+    "deepDive": "焦點不只是一個「關機掣」，而是誰有權觸發、用甚麼證據、如何保存審計紀錄，以及停止服務時怎樣避免連帶損害。命令亦把 AI 與量子威脅下的加密遷移放在同一治理框架。",
+    "whyImportant": "大型模型供應商多在加州經營，州級要求可影響全球產品的安全測試、事件通報與企業合約。若後續法案落地，模型推出速度、合規成本及高風險部署方式都會改變。",
+    "whatToWatch": "留意加州議會如何把命令建議寫入法案、RSI 指標如何定義、緊急停機門檻，以及獨立驗證是否覆蓋封閉模型。",
+    "take": "AIson 分析：這不是即時禁令，但已把「可停止、可審計、可獨立驗證」變成採購前要問的實務問題。香港企業毋須等本地法例先開始準備退出方案。",
+    "hkImpact": [
+      "香港企業採購海外 AI 服務時，可要求供應商交代事件通報、停機權限、資料匯出及替代流程，避免單一模型中斷令業務停擺。",
+      "金融、醫療及公共服務團隊應把模型失控或供應商緊急停用納入業務連續性演練，並保留人工接管路徑。",
+      "開發者要盤點舊加密協議及金鑰管理；行政命令未直接適用香港，但客戶及跨境合約可能把相關要求帶入供應鏈。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "屬政策準備而非全面生效的新法；應先更新供應商盡職審查與停機方案，等待法案及技術標準落實。",
+    "aisonScore": 9.4,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "California",
+      "AI安全",
+      "RSI",
+      "緊急停機"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-perplexity-agent-api-browser",
+    "rank": 2,
+    "featured": true,
+    "title": "Perplexity Agent API 加入瀏覽器工具：Agent 可點擊、填表、下載，收費按 20 分鐘區段計",
+    "excerpt": "Perplexity 為 Agent API 新增沙盒 Chromium 瀏覽器，提供 23 項讀取及操作功能，讓 Agent 在搜尋之後直接與網站互動。",
+    "category": "Agent 與開發",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "sourceLabel": "Perplexity",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "Perplexity｜官方原文",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+      }
+    ],
+    "quickTake": "Agent API 由「搵到資料」跨到「在網站完成動作」；能力更實用，同時把誤按、越權及成本控制推到產品核心。",
+    "summary": "新 browser tool 以 accessibility tree 提供結構化頁面內容，亦支援截圖、JavaScript、分頁、表單、下載及 Chrome DevTools Protocol。官方示例可循環讀取多個 GitHub 頁面；瀏覽器在 Agent 的隔離沙盒內執行。",
+    "whatHappened": "開發者可讓模型開頁、點擊、輸入、選擇選項、下載檔案及讀取動態變化。官方列出 23 個函式，瀏覽器收費為每個開始的 20 分鐘區段 0.03 美元，另計模型及其他工具費用。",
+    "reportingContext": "官方展示的是受控範例與工具介面，並非保證任何網站都可穩定自動化。登入、CAPTCHA、網站條款、版面變動及高風險操作仍需由部署方處理。",
+    "deepDive": "以結構化樹配合程式迴圈，可減少每次點擊都重新看截圖的模型往返；但速度提升亦意味着錯誤可被批量放大。最小權限、允許網域、預覽步驟與不可逆操作確認應成為預設。",
+    "whyImportant": "瀏覽器是 Agent 接通大量未提供 API 的舊系統與網站的通用介面。這可降低整合成本，但企業要同時承擔網站條款、帳戶權限、資料外洩及自動化失敗風險。",
+    "whatToWatch": "觀察香港帳戶可用性、身份驗證及企業資料條款、網站變更下的成功率，以及是否提供細粒度政策與審計紀錄。",
+    "take": "AIson 分析：適合先做讀取、比較、下載公開資料等可回復流程；付款、發佈、刪除或提交正式表格必須保留逐步確認。",
+    "hkImpact": [
+      "香港中小企可把公開價目、供應商資料及報表下載自動化，先由唯讀網站試行並限制允許網域。",
+      "開發團隊要計入每 20 分鐘區段及模型費用，避免長時間瀏覽器工作因重試累積成本。",
+      "涉及客戶登入、個人資料或政府表格時，必須先核對網站條款、私隱責任及人工批准點。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "功能已在 Agent API 提供，適合以唯讀、沙盒及低風險流程測試；不可逆操作需人工批准。",
+    "aisonScore": 9.1,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "Perplexity",
+      "Agent API",
+      "Browser",
+      "自動化"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-deepmind-canos-power-grid",
+    "rank": 3,
+    "featured": true,
+    "title": "Google DeepMind 用 AI 毫秒級疏導電網：CANOS 模擬減少過載 31%，仍未進控制室",
+    "excerpt": "DeepMind 公布 CANOS‑PST 與 CANOS‑Switch，在仿真電網中以毫秒級找出變壓器及開關設定，分別減少 31% 與 21% 線路過載。",
+    "category": "AI 科學與基建",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "sourceLabel": "Google DeepMind",
+    "sourceType": "官方研究公告",
+    "references": [
+      {
+        "label": "Google DeepMind｜Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      },
+      {
+        "label": "CANOS-PST paper",
+        "url": "https://arxiv.org/abs/2612.05734"
+      }
+    ],
+    "quickTake": "AI 不只優化內容與辦公，而是開始挑戰電網實時決策；速度有突破，但目前仍是仿真結果，距離控制室部署有明確驗證缺口。",
+    "summary": "兩個物理約束模型把圖神經網絡與可微分潮流求解器結合，輸出相移變壓器設定或變電站開關組合。在逾千個變電站的合成網絡中，CANOS‑PST 減少總線路過載 31%，速度比傳統優化器快 2–3 個數量級；CANOS‑Switch 減少 21%。",
+    "whatHappened": "研究使用仿照美國輸電網的合成資料及 ARPA‑E Grid Optimization Competition 資料測試。目標是在不靠昂貴發電調度的情況下，把電力繞過瓶頸，讓既有線路釋放更多容量。",
+    "reportingContext": "DeepMind 明確表示模型仍須由電力專家進行嚴格離線測試及與實際運行比較，兩個模型目前亦分開控制不同設備；未有真實控制室上線證據。",
+    "deepDive": "電網擁塞常不是總發電不足，而是電力無法沿有限線路送到需要的地方。若毫秒級方案在現場成立，營運商可評估更多情景，減少棄電及昂貴的臨時發電調度。",
+    "whyImportant": "數據中心與 AI 本身推高用電需求，電網瓶頸正成為 AI 擴張限制。用 AI 改善輸電調度，有機會降低系統成本及讓更多可再生能源接入。",
+    "whatToWatch": "下一步看輸電營運商的離線及現場測試、不同設備聯合控制、故障情景安全證明，以及模型在非合成網絡的泛化。",
+    "take": "AIson 分析：這是高潛力基建研究，不是可即時採購的產品；最值得追蹤的是能否跨過由仿真到受監管實時系統的驗證門檻。",
+    "hkImpact": [
+      "香港能源及數據中心規劃可關注類似工具如何評估線路瓶頸，但現階段不可把仿真百分比直接套用本地電網。",
+      "大型用電企業可把電網接入與可再生能源限制納入 AI 擴容成本，而非只比較 GPU 價格。",
+      "本地大學及工程團隊可研究具物理約束的 AI，重點放在安全驗證、可解釋性及故障復原。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "研究結果具影響力但尚未在控制室部署；等待營運商驗證及真實網絡數據。",
+    "aisonScore": 8.9,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 1,
+      "developer": 4
+    },
+    "tags": [
+      "Google DeepMind",
+      "CANOS",
+      "電網",
+      "Graph Neural Network"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-meta-psival-agent-benchmark",
+    "rank": 4,
+    "featured": false,
+    "title": "Meta 推 PSIVal 長期 Agent 基準：最強模型平均通過率僅 27.6%",
+    "excerpt": "Meta 發布 37 個跨周月情景的個人 Agent 基準；最強 Muse Wonder Full 平均通過率只有 27.6%，揭示長期記憶、成本與權限邊界仍未可靠。",
+    "category": "研究與評測",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://research.meta.ai/blog/psival",
+    "sourceLabel": "Meta AI Research",
+    "sourceType": "官方研究公告",
+    "references": [
+      {
+        "label": "Meta AI Research｜官方原文",
+        "url": "https://research.meta.ai/blog/psival"
+      }
+    ],
+    "quickTake": "短測試高分不代表 Agent 可在數星期真實混亂中可靠工作；PSIVal 把結果、注意力成本、運算預算與信任邊界一併計分。",
+    "summary": "PSIVal v0.2.5 讓 Agent 在 37 個動態模擬情景中處理買樓、照顧家人、家居維修等長期任務，情景含獨立角色、不可完全觀察資訊及每周運算預算。",
+    "whatHappened": "最強模型平均通過率 27.6%，Pass^5 只有 5.4%；即使 256K 上下文，最長情景可出現 38 次內容壓縮。Meta 稱完整情景與評分器保持封閉，避免訓練污染。",
+    "reportingContext": "這是 Meta 為自家 Muse 模型設計的內部北極星基準；結果有啟示性，但未提供外部模型同條件排名，亦不是現實世界成功率。",
+    "deepDive": "長期 Agent 失敗常來自忘記跟進、錯誤透露私隱、過早用盡預算或未能適應變化，而非單次推理錯誤。",
+    "whyImportant": "企業選購 Agent 若只看短 benchmark，容易低估長流程失敗。評測需要加入持續跟進、預算、權限及多次重跑一致性。",
+    "whatToWatch": "留意 Meta 是否提供第三方可審計方法、擴展到更多模型，以及長期可靠性是否隨成本上升而真正改善。",
+    "take": "AIson 分析：Agent 上線前要用自己最長、最亂的工作流測試，並量度五次重跑一致性，而非只看最好一次。",
+    "hkImpact": [
+      "香港企業試 Agent 時應加入跨日任務、交接及例外情況，避免用一次 demo 當生產證據。",
+      "涉及家居、醫療或財務的個人 Agent 要把授權範圍與私隱洩漏列為硬性失敗。",
+      "開發者可建立每周預算、持續狀態及失敗重試指標，量度 Agent 是否會耗盡資源。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "基準揭示可靠性缺口，適合用來改進企業測試方法；不代表 Muse 或其他模型可直接投入長期自治。",
+    "aisonScore": 8.7,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "Meta",
+      "PSIVal",
+      "AI Agent",
+      "Benchmark"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-oecd-global-ai-survey",
+    "rank": 5,
+    "featured": false,
+    "title": "OECD 62 國調查：AI 使用已普及，但每日用於工作的成年人僅約 6%",
+    "excerpt": "OECD 與 Google、Ipsos 的全球調查涵蓋逾 7 萬人；多數 OECD 國家有 60%–75% 成年人用過生成式 AI，但每日工作使用平均約 6%。",
+    "category": "產業與工作",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://www.oecd.org/en/topics/policy-issues/productivity-and-long-term-growth/the-global-survey-on-ai-understanding-ai-adoption-and-use.html",
+    "sourceLabel": "OECD",
+    "sourceType": "國際組織研究",
+    "references": [
+      {
+        "label": "OECD｜官方原文",
+        "url": "https://www.oecd.org/en/topics/policy-issues/productivity-and-long-term-growth/the-global-survey-on-ai-understanding-ai-adoption-and-use.html"
+      }
+    ],
+    "quickTake": "AI 的觸及率高，但深入核心工作的程度仍淺；企業真正缺的可能不是帳戶，而是流程重設、技能與可信使用規則。",
+    "summary": "調查收集 62 個國家逾 70,000 名受訪者資料，覆蓋全球逾九成 GDP。OECD 指每日工作使用平均約 6%，只有約 20% 在職受訪者把 AI 用於核心任務。",
+    "whatHappened": "研究亦估算，2023 年後的採用速度已為 OECD 平均國家創造每年約 0.2–0.6 個百分點多因素生產力增長的潛在空間；年輕、高教育及 AI 暴露較高職業使用率較高。",
+    "reportingContext": "這是跨國自報式調查及模型估算，不能直接視為已實現的生產力增幅；不同國家樣本、工作定義及使用強度亦有差異。",
+    "deepDive": "高曝光、低日用顯示「試過」與「改變流程」之間仍有巨大落差。阻力可能來自準確度、資料安全、技能、管理流程及缺乏可量度回報。",
+    "whyImportant": "企業 AI 投資回報取決於能否嵌入核心工作，而非購買多少席位。數據提醒管理層要量度任務級使用和成果。",
+    "whatToWatch": "觀察香港或亞洲細分數據、核心任務使用率、培訓與治理措施，以及估算生產力能否在實際統計中出現。",
+    "take": "AIson 分析：下一階段 KPI 應由登入人數轉為完成時間、錯誤率、返工及客戶結果。",
+    "hkImpact": [
+      "香港僱主可按職能選 2–3 個核心任務做前後比較，避免只派帳戶不改流程。",
+      "打工仔要累積可驗證的 AI 工作成果，而非只寫『熟悉 ChatGPT』。",
+      "中小企應先解決資料及審批邊界，再擴大日常使用，否則採用會停留在偶爾試用。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "研究支持由席位數轉向任務成效；企業可立即建立基線及小規模量度。",
+    "aisonScore": 8.6,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 5,
+      "creator": 3,
+      "developer": 2
+    },
+    "tags": [
+      "OECD",
+      "AI採用",
+      "生產力",
+      "工作"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-thinking-machines-inkling-base",
+    "rank": 6,
+    "featured": false,
+    "title": "Thinking Machines 開放 Inkling 2 Mini Base：Apache 2.0 權重供角色與對齊研究",
+    "excerpt": "Thinking Machines Lab 釋出未經助手後訓練的 Inkling 2 Mini Base 開放權重，主打角色、對齊、可解釋性及自訂後訓練研究。",
+    "category": "開源模型",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+    "sourceLabel": "Thinking Machines Lab",
+    "sourceType": "官方模型公告",
+    "references": [
+      {
+        "label": "Thinking Machines｜Inkling 2 Mini Base",
+        "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/"
+      },
+      {
+        "label": "Model card",
+        "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/"
+      }
+    ],
+    "quickTake": "釋出的是原始 base checkpoint，不是即開即用助手；價值在研究與自訂後訓練，風險亦由使用者承擔更多。",
+    "summary": "模型支援文字及圖片輸入、文字輸出，以 Apache 2.0 授權提供 Hugging Face 權重及 Tinker 微調。官方稱它是 Inkling 2 Mini 後訓練前的基礎檢查點。",
+    "whatHappened": "官方鼓勵研究 persona、非助手角色、midtraining、post-training 及可解釋性，並明確不建議直接當聊天助手或生產部署。",
+    "reportingContext": "官方未公布獨立的完整 benchmark 套件；不能因開放權重就推斷其生產能力或安全性。",
+    "deepDive": "Base model 保留較多原始分布與多樣反應，適合研究後訓練如何塑造人格與行為，但亦缺少助手規範及安全調校。",
+    "whyImportant": "開放乾淨起點可降低對齊及角色研究成本，亦讓團隊更清楚分離預訓練與後訓練影響。",
+    "whatToWatch": "留意第三方重現、硬件需求、資料來源與衍生模型安全評估。",
+    "take": "AIson 分析：研究團隊可試，普通企業不應把 base model 當較便宜聊天機械人直接上線。",
+    "hkImpact": [
+      "香港大學及研發團隊可用於 persona、對齊及粵語後訓練研究。",
+      "中小企若沒有模型安全及部署能力，應選已後訓練產品而非直接採用 base checkpoint。",
+      "開發者使用衍生模型時要保留授權通知、資料治理及完整評測。"
+    ],
+    "actionVerdict": "wait",
+    "actionReason": "適合研究而非即用生產；等待第三方評測及本地語言實驗。",
+    "aisonScore": 8.2,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 2,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "Thinking Machines",
+      "Inkling",
+      "Open Weights",
+      "Alignment"
+    ],
+    "freshness": "48h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-google-gemini-connected-apps",
+    "rank": 7,
+    "featured": false,
+    "title": "Gemini 新增多類 Connected Apps：可在對話內叫日程、商戶與健康工具做事",
+    "excerpt": "Google 為 Gemini 推出新一批 connected apps，涵蓋 any.do、ReadAI、GoDaddy、Hublocal、Realtor.com、Calm 及藥價比較服務。",
+    "category": "平台與工具",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "sourceLabel": "Google",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "Google｜官方原文",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+      }
+    ],
+    "quickTake": "Gemini 繼續由答案介面變成服務入口；實際價值取決於香港支援、帳戶權限及每個合作服務的資料政策。",
+    "summary": "用戶可在 Gemini 設定連接服務，或在提示中以 @ mention 呼叫。Google 亦預告 Apple Health 等健康資料連接將稍後加入 Gemini 與 Search。",
+    "whatHappened": "新增服務涵蓋工作、創意、家居及健康；Google 表示 Gemini 累計已推出逾 70 個 connected apps。",
+    "reportingContext": "官方沒有承諾每項服務在香港同步可用；部分服務本身以美國市場為主，健康連接亦仍是預告。",
+    "deepDive": "連接器把多個應用的權限集中到 AI 對話，減少切換成本，同時增加授權範圍、錯誤操作及跨服務資料拼接風險。",
+    "whyImportant": "平台競爭正由模型分數轉向可調用的服務網絡；誰控制入口，可能影響商戶被發現及交易完成方式。",
+    "whatToWatch": "逐項檢查香港地區支援、OAuth 權限、交易確認及資料保留。",
+    "take": "AIson 分析：只連接真正需要的服務，定期撤銷不用權限；未在港支援的功能不要納入正式流程。",
+    "hkImpact": [
+      "香港用戶要逐項查看服務是否可用，Realtor.com 與藥價工具等未必對本地有直接價值。",
+      "商戶應關注未來是否有本地預約、電商或 CRM 連接入口。",
+      "涉及日曆、會議及健康資料時，應使用最小權限並分開個人與公司帳戶。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "功能正式推出但香港可用性不一；先核對帳戶內實際支援再連接。",
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 3,
+      "creator": 3,
+      "developer": 2
+    },
+    "tags": [
+      "Google",
+      "Gemini",
+      "Connected Apps",
+      "權限"
+    ],
+    "freshness": "72h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-llamaindex-ocria-nano-1-5",
+    "rank": 8,
+    "featured": false,
+    "title": "LlamaIndex 推 OCRia‑nano‑1.5：32M 參數 CPU OCR，16 核達每秒 26 頁",
+    "excerpt": "LlamaIndex 更新 LiteParse 的開放 OCR pipeline，以 32M 參數在 16 核 CPU 跑到每秒約 26.4 頁，並改善多語文字、表格與細字辨識。",
+    "category": "開發工具",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5",
+    "sourceLabel": "LlamaIndex",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "LlamaIndex｜官方原文",
+        "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5"
+      }
+    ],
+    "quickTake": "文件 AI 未必一定要 GPU 或雲端大模型；小型 CPU pipeline 可為私隱、速度及成本提供另一條路。",
+    "summary": "OCRia‑nano‑1.5 重建版面、文字檢測及識別架構，加入表格軸向注意力，官方稱相對 1.0 在多個文字與表格測試提升 5–8 分。",
+    "whatHappened": "官方基準在 16c/32GiB、32 workers 下錄得 26.40 pages/s，估算每百萬頁約 10.63 美元運算成本；結果視硬件、文件類型與設定而異。",
+    "reportingContext": "數字來自供應商基準，舊掃描、數學及複雜版面仍有差異，部署前要用本地中英文件實測。",
+    "deepDive": "CPU 路線可把文件留在內網或瀏覽器附近處理，降低傳輸與 GPU 依賴，但 OCR 錯誤仍會污染下游檢索及自動決策。",
+    "whyImportant": "大量發票、表格及掃描檔的企業可在成本、私隱與速度之間有更多選擇。",
+    "whatToWatch": "關注繁體中文、手寫字、舊掃描及跨頁表格的第三方測試。",
+    "take": "AIson 分析：值得用真實文件做盲測，並把欄位級準確率與人工覆核時間一併計算。",
+    "hkImpact": [
+      "香港中小企可測試在 CPU 本地處理發票、保單及表格，減少敏感文件上雲。",
+      "繁體中文及中英混排表現未有足夠本地證據，不能只看英文 benchmark。",
+      "開發者應標記 OCR 信心及保留原頁定位，方便人工覆核。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "已提供可用 pipeline，適合以非關鍵文件及本地樣本評測。",
+    "aisonScore": 8,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "LlamaIndex",
+      "OCRia",
+      "OCR",
+      "CPU"
+    ],
+    "freshness": "72h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-midjourney-v9-default",
+    "rank": 9,
+    "featured": false,
+    "title": "Midjourney V9 成為預設模型：支援更長 prompt、較可靠文字與 4K 放大",
+    "excerpt": "Midjourney V9 已成預設版本，官方稱 prompt 長度可達 V8.2 四倍，改善文字、細節及指令跟從，並加入 Thinking 模式與 4K upscaler。",
+    "category": "AI 圖像",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+    "sourceLabel": "Midjourney",
+    "sourceType": "官方產品文件",
+    "references": [
+      {
+        "label": "Midjourney｜官方原文",
+        "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+      }
+    ],
+    "quickTake": "V9 強化可控性與交付解像度，但品牌一致性、文字準確度及商業權利仍要逐張檢查。",
+    "summary": "V9 於 12 月 9 日成為預設模型，可用 --v 9 切換；4K upscaler 把 SD 放大四倍、HD 放大兩倍至 4096px。",
+    "whatHappened": "Thinking 模式可投入更多推理生成；官方亦指出版本之間提示理解及風格不同，舊工作流需重新測試。",
+    "reportingContext": "「較可靠」不等於文字零錯誤；官方文件未提供可取代人工校對的保證。",
+    "deepDive": "更長 prompt 與 4K 輸出有利商業圖像，但模型版本轉換可能令既有品牌 prompt 的構圖與風格漂移。",
+    "whyImportant": "預設模型改變會直接影響創作者日常輸出及客戶交付，一致性測試比單張靚圖更重要。",
+    "whatToWatch": "比較 V8.2/V9 的品牌一致性、中文文字、成本與生成時間。",
+    "take": "AIson 分析：建立固定測試組再遷移，含人物、產品、中文字及品牌色，避免整批素材才發現漂移。",
+    "hkImpact": [
+      "香港創作者可先以既有 10–20 條 prompt 做版本回歸測試。",
+      "含繁體中文字的海報仍應在設計工具重排文字，避免生成錯字直接出街。",
+      "商戶交付 4K 圖前要檢查人物、產品細節、商標及授權條款。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "已成預設版本，可立即測試；正式交付前需版本回歸與人工校對。",
+    "aisonScore": 7.8,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 5,
+      "developer": 2
+    },
+    "tags": [
+      "Midjourney",
+      "V9",
+      "AI圖像",
+      "4K"
+    ],
+    "freshness": "72h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-13-google-gemini-business-agent",
+    "rank": 10,
+    "featured": false,
+    "title": "Google Gemini business agent 全球擴展：Workspace 內做多步工作，並接入 Claude 與 OpenAI 模型",
+    "excerpt": "Google 把 Gemini business agent 擴展到全球企業，嵌入 Gmail、Sheets 等 Workspace，加入可重用的 minis，並讓管理員選擇 Anthropic 及即將預覽的 OpenAI 模型。",
+    "category": "企業 AI",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "sourceLabel": "Google",
+    "sourceType": "官方企業公告",
+    "references": [
+      {
+        "label": "Google｜官方原文",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      }
+    ],
+    "quickTake": "企業 Agent 平台競爭開始由單一模型轉向多模型、資料連接與治理；「全球」仍要逐方案核對香港供應。",
+    "summary": "Gemini agent 可在 Workspace 內起動多步工作，連接 BigQuery、Microsoft 365、Salesforce、ServiceNow、Slack 等；personal/team minis 處理重複協調工作。",
+    "whatHappened": "Google 表示管理員可加入 Claude Opus 5.5、Sonnet 5.5，OpenAI 模型預計在公告後一周進入預覽；部分資料查詢及 minis 功能仍標示 preview。",
+    "reportingContext": "公告包含正式擴展與預覽項目；未有逐地區、方案及價格的完整清單，不能假設香港每項功能已即時啟用。",
+    "deepDive": "多模型平台可減少鎖定，但真正治理難題轉為每個模型可見哪些資料、誰批准動作，以及如何追蹤跨系統結果。",
+    "whyImportant": "企業 AI 採購可能由買模型 API 變成買工作入口及控制層，影響成本、資料架構與供應商議價。",
+    "whatToWatch": "香港 Workspace 方案可用性、OpenAI 預覽是否如期、minis 權限與審計，以及跨雲資料不搬移的實際限制。",
+    "take": "AIson 分析：先用一個低風險部門流程驗證資料權限與審計，再評估是否值得把多模型集中到同一平台。",
+    "hkImpact": [
+      "香港企業可比較單一模型工具與 Workspace 內嵌 Agent 的總成本，不只看 token 價格。",
+      "IT 管理員要為 minis 設獨立身份、最小權限及定期權限覆核。",
+      "員工使用跨 Jira、Slack、Microsoft 365 的工作流前，要確認公司資料分類與跨境政策。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "全球擴展具意義，但多項能力仍在 preview，需先核對香港方案、價格與治理。",
+    "aisonScore": 8.1,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "tags": [
+      "Google",
+      "Gemini",
+      "Workspace",
+      "Enterprise Agent"
+    ],
+    "freshness": "72h",
+    "date": "2026-12-13",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  }
+]
+
