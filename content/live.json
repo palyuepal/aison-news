@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-13-openai-math-12-manuscripts-live",
+    "title": "OpenAI 公開 12 篇數學稿件：聲稱證明 abc、Schanuel 與擴展黎曼猜想，仍待獨立核實",
+    "summary": "OpenAI 於 12 月 12 日更新官方 openai/math 倉庫，加入 12 篇數學稿件：8 篇屬超越數論，包括 Schanuel 猜想；3 篇屬丟番圖幾何，包括 abc 猜想；另有 1 篇處理 Dedekind zeta 函數的擴展黎曼假設。官方同時為部分結果提供 Lean 形式化檔案，但並非所有主張都已形式化驗證；這批內容仍是公司公開的研究稿件，尚未經獨立同行評審，所用內部模型亦未公開。若核心證明經專家審核成立，會是 AI 輔助數學研究的重要躍進；香港大學、科研及量化團隊現階段應把它們當作待核實預印本，先檢查證明與形式化檔案，不宜把有關猜想描述成已獲學界定論。",
+    "category": "AI 科學、數學研究與模型能力",
+    "publishedAt": "2026-12-12T16:59:06Z",
+    "sourceLabel": "OpenAI Math／Business Insider",
+    "sourceUrl": "https://github.com/openai/math/blob/main/history.md",
+    "references": [
+      {
+        "label": "OpenAI Math｜December 12 manuscripts",
+        "url": "https://github.com/openai/math/blob/main/history.md"
+      },
+      {
+        "label": "OpenAI Math｜Official commit",
+        "url": "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c"
+      },
+      {
+        "label": "OpenAI Math｜abc conjecture manuscript",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md"
+      },
+      {
+        "label": "Business Insider｜OpenAI publishes major math claims",
+        "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-13-us-nspm19-ai-cybersecurity-live",
     "title": "白宮簽 NSPM‑19：聯邦機構 30 日內盤點外露系統，AI 網攻推動全面加固",
     "summary": "美國白宮簽發國家安全總統備忘錄 NSPM‑19，要求聯邦文職機構在 30 日內建立並持續更新所有對外聯網 IT／OT 系統清單，90 日內按風險完成評估及修補，並在最遲 12 個月內淘汰或更換過時系統；機構可在合適及獲授權情況下使用先進 AI 工具協助防禦。備忘錄亦要求 60 日內檢視把部分聯邦資助與最低網絡安全標準掛鈎、更新事故通報及回應流程，並鼓勵企業善意分享漏洞與事故資訊。措施公布之際，美國多州政府系統遭 AI 輔助網攻，馬里蘭州更因失業保險平台停機宣布緊急狀態。對香港企業，規則不會自動適用於一般本地公司，但向美國政府、關鍵基建或其供應鏈提供軟件、雲端及網安服務的團隊，可能面對更嚴格的資產盤點、Zero Trust、漏洞披露及供應商證明要求；現時應先核對客戶合約與聯邦資助條件，不要把美國備忘錄誤當成香港本地法例。",
@@ -23,7 +53,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-12-cloudflare-clef-2-workers-ai-live",
@@ -49,7 +79,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-12-openai-hardware-reveal-delayed-2027-live",
@@ -67,7 +97,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-12-nvidia-overseas-ai-chip-rental-model-live",
@@ -89,7 +119,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-12-openai-gpt-6-3-astra-live",
@@ -111,7 +141,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-12-openai-shanghai-supply-chain-subsidiary-live",
@@ -133,7 +163,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-11-anthropic-ai-rd-risk-update-live",
@@ -151,7 +181,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-11-google-gemini-transcribe-1-live",
@@ -1266,24 +1296,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-27-thomson-reuters-thomson11-live",
-    "title": "Thomson Reuters 年內推 Thomson 1.1：轉用 Z.ai GLM＋Google Gemma",
-    "summary": "Thomson Reuters 11 月 26 日確認，年內推出的 Thomson 1.1 會由原本 Qwen 基礎轉向採用 Z.ai GLM 和 Google Gemma 的不同變體；公司稱早期預覽在相若或更好表現下縮短推理痕跡，Agent 任務亦減少工具呼叫。官方表示其 model-agnostic training pipeline 可讓公司按工作負載更換基礎模型；Business Insider 訪問另引述公司指已投入約 4,000 萬美元、內部模型佔 AI token 用量少於 5%。產品尚未正式發布，客戶可用性和精確模型版本未公布。",
-    "category": "AI 模型與企業應用",
-    "publishedAt": "2026-11-26T10:00:01Z",
-    "sourceLabel": "Business Insider／Thomson Reuters 官方博客",
-    "sourceUrl": "https://www.businessinsider.com/thomson-reuters-us-china-ai-cut-model-costs-2026-11",
-    "references": [
-      {
-        "label": "Thomson Reuters｜Thomson, Three Months In: What We’ve Learned, and What’s Next",
-        "url": "https://www.thomsonreuters.com/en-us/posts/innovation/thomson-three-months-in-what-weve-learned-and-whats-next/"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   }
