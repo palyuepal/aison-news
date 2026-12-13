@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "source": "AIson editorial desk",
+  "dailyOneLiner": "AI 由模型能力競賽進入「可停止、可操作、可驗證」階段：監管準備緊急停機，Agent 接管瀏覽器，但長期可靠性仍遠未過關。",
+  "top3Ids": [
+    "2026-12-13-california-ai-emergency-shutoff",
+    "2026-12-13-perplexity-agent-api-browser",
+    "2026-12-13-deepmind-canos-power-grid"
+  ],
+  "threeThemes": [
+    {
+      "title": "AI 安全走向可執行程序",
+      "summary": "加州預先建立緊急停機、RSI 披露及加密升級能力，政策焦點由原則轉向誰可觸發與如何審計。",
+      "watch": "後續法案、技術門檻及獨立驗證安排。"
+    },
+    {
+      "title": "Agent 能做更多，但可靠性仍低",
+      "summary": "Perplexity 把瀏覽器操作接入 API；Meta PSIVal 顯示最強模型長期任務平均通過率仍只有 27.6%。",
+      "watch": "最小權限、人工批准、跨日狀態與多次重跑一致性。"
+    },
+    {
+      "title": "AI 落到基建與文件流程",
+      "summary": "DeepMind CANOS 嘗試毫秒級疏導電網，OCRia 以 CPU 處理大量文件，價值開始取決於真實部署驗證。",
+      "watch": "現場測試、繁體中文準確度及成本回報。"
+    }
+  ],
+  "biggestChange": "加州把前沿 AI 緊急停機、遞歸式自我改進披露及獨立監督由政策建議推進到政府機關的實施準備。",
+  "watchTomorrow": "觀察加州後續法案與停機技術指引、Perplexity Browser 在企業帳戶的治理細節，以及 CANOS 是否公布電網營運商合作或真實測試。"
+}
+
