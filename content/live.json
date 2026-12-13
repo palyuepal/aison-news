@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-13-ai-memory-chip-computer-price-inflation-live",
+    "title": "AI 數據中心搶記憶體產能：美國電腦價格按年升 10.5%，消費電子或續加價",
+    "summary": "英國《金融時報》分析美國、歐元區、加拿大及英國官方物價數據，指 AI 數據中心對高頻寬記憶體和一般 DRAM 的需求，促使晶片商把產能轉向伺服器，壓縮電腦、手機及其他消費電子所用記憶體供應。美國勞工統計局 11 月 CPI 顯示，電腦、周邊及智能家居助理價格按年升 10.5%；FT 指歐元區電腦價格升逾 13%、加拿大升 10.8%、英國接近 8%，均是相關統計系列約十年來最快。這不代表 AI 是全部加價原因，但供應鏈競爭已由數據中心傳到終端設備；香港企業若計劃 2027 年更換電腦、儲存及手機，應提早鎖定配置與預算，避免把過往自然跌價假設沿用到新採購周期。",
+    "category": "AI 晶片、供應鏈與消費科技",
+    "publishedAt": "2026-12-13T05:00:09Z",
+    "sourceLabel": "Financial Times／U.S. Bureau of Labor Statistics",
+    "sourceUrl": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+    "references": [
+      {
+        "label": "Financial Times｜AI boom drives record rise in computer prices",
+        "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06"
+      },
+      {
+        "label": "U.S. Bureau of Labor Statistics｜November 2026 CPI",
+        "url": "https://www.bls.gov/news.release/cpi.htm"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-13-openai-math-12-manuscripts-live",
     "title": "OpenAI 公開 12 篇數學稿件：聲稱證明 abc、Schanuel 與擴展黎曼猜想，仍待獨立核實",
     "summary": "OpenAI 於 12 月 12 日更新官方 openai/math 倉庫，加入 12 篇數學稿件：8 篇屬超越數論，包括 Schanuel 猜想；3 篇屬丟番圖幾何，包括 abc 猜想；另有 1 篇處理 Dedekind zeta 函數的擴展黎曼假設。官方同時為部分結果提供 Lean 形式化檔案，但並非所有主張都已形式化驗證；這批內容仍是公司公開的研究稿件，尚未經獨立同行評審，所用內部模型亦未公開。若核心證明經專家審核成立，會是 AI 輔助數學研究的重要躍進；香港大學、科研及量化團隊現階段應把它們當作待核實預印本，先檢查證明與形式化檔案，不宜把有關猜想描述成已獲學界定論。",
@@ -1273,28 +1295,6 @@
     "publishedAt": "2026-11-26T12:25:17Z",
     "sourceLabel": "Reuters／瑞士 BACS",
     "sourceUrl": "https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-28-gigachat4-open-model-live",
-    "title": "Sber 開放 GigaChat 4：708B MoE 模型採 MIT 授權，原生 100 萬 token context",
-    "summary": "Sber 11 月 26 日在 AI Journey 發布 GigaChat 4，並把 708B、每次啟用 41B 參數的模型權重放上 Hugging Face，以 MIT 授權供開發者下載。官方技術報告指模型原生支援 100 萬 token context、Instant／Reasoning 模式、工具調用及 MCP；在其自家測試中，Reasoning 模式於 Terminal-Bench 2.0 得 71.26%，較上一代 30.30% 提升，但成績仍屬廠商評測，未有獨立覆核。對香港開發者而言，權重可直接取得，但 708B 部署所需硬件與成本極高，實際採用仍要評估語言表現、合規及供應鏈。",
-    "category": "AI 模型與開源",
-    "publishedAt": "2026-11-26T10:15:00Z",
-    "sourceLabel": "Sber／GigaChat 官方技術報告",
-    "sourceUrl": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=64476fc5-50de-4287-b772-bc5e9276a1b5&regionID=77&type=NEWS",
-    "references": [
-      {
-        "label": "GigaChat 4 Technical Report",
-        "url": "https://giga.chat/blog/en/posts/gigachat-4-tech-report"
-      },
-      {
-        "label": "Hugging Face｜GigaChat4-708B-A41B（MIT）",
-        "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
-      }
-    ],
     "level": "breaking",
     "verified": true,
     "active": false
