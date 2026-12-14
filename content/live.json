@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-14-south-korea-ai-for-all-public-trial-live",
+    "title": "韓國推免費「AI for All」：國產 Agent 12 月 15 日開放，可訂火車票及查政府福利",
+    "summary": "韓國科學技術資訊通訊部公布政府支援的「AI for All」服務，首批由 SK Telecom、KT 及 Kakao 團隊以韓國本土模型開發，12 月 15 日上午 10 時（韓國時間）起透過 App、網站、電話、短訊、通訊軟件及電視等渠道開放。功能包括日常簡報、打電話與預約、查找政府福利，以及在取得用戶批准及完成身份核實後申請公共證明或預訂火車票；12 月 15 至 30 日會進行 16 日公眾測試，收集準確度、偏誤與安全意見。政府 2027 年預算預留約 2,500 億韓圜支援計劃，當局聲稱效能接近部分付費海外服務，但未公開完整比較標準，獨立基準亦顯示底層模型與全球前沿仍有明顯差距。服務目前面向韓國民眾，未有香港開放安排；對香港企業與政策制定者，值得留意的是政府以免費入口、公共服務整合與本土模型推動 AI 普及的模式，以及身份、授權、偏誤和公共系統責任如何在試用後落地。",
+    "category": "AI Agent、公共服務與國家 AI 平台",
+    "publishedAt": "2026-12-14T05:10:46Z",
+    "sourceLabel": "Reuters／Yonhap",
+    "sourceUrl": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
+    "references": [
+      {
+        "label": "Reuters｜South Korea to launch free homegrown AI service taking on foreign rivals",
+        "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+      },
+      {
+        "label": "Yonhap｜AI agents developed under government-led project unveiled ahead of official release",
+        "url": "https://en.yna.co.kr/view/AEN20261214006700320"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-14-australia-ai-human-control-cyber-live",
     "title": "澳洲總理晤 OpenAI、Anthropic、Google：要求人類保留 AI 控制，聯手應對網攻潮",
     "summary": "澳洲總理 Anthony Albanese 在佛羅里達 G20 峰會場邊會晤 OpenAI、Anthropic 與 Google 行政總裁，提出 AI 公司與澳洲情報及網絡安全機構加強合作，並強調高風險 AI 決策必須由人類保留最終控制。澳洲零售、銀行、醫療、郵政及政府部門近期接連受網絡攻擊；Woolworths 系統中斷近一周，已錄得約 1.8 億澳元銷售損失。OpenAI 表示其審查未發現旗下模型與所檢視的澳洲事件有關，願意協助加強防禦。今次屬政策與合作方向，尚未公布強制規則、採購額或具體前沿模型存取安排；對香港企業，最實際是把網安 Agent 分成只讀分析、提出建議與執行動作三級，任何封鎖帳戶、切斷系統、付款或刪除資料等不可逆操作，保留具名人工批准及完整審計紀錄。",
@@ -1298,18 +1320,6 @@
       }
     ],
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-27-boe-ai-financing-risk-live",
-    "title": "英倫銀行把 AI 融資列入金融穩定風險：超大規模雲端企業潛在曝險逾 4 萬億美元",
-    "summary": "英倫銀行 11 月 26 日的《金融穩定報告》警告，AI 投資的融資正由股權、投資級債券擴展至槓桿融資、私募信貸及更複雜的結構，令全球金融體系的互相依賴加深。銀行內部估算，超大規模雲端企業的債務及表外合約承諾等總潛在曝險略高於 4 萬億美元；2026 年相關企業債券發行預計超過 3,050 億美元。這不是已發生的損失或爆煲預測，而是央行首次把 AI 融資、共同雲端依賴、agent 安全與營運韌性放入同一套系統風險框架。對香港金融機構、資產管理公司及依賴單一雲端的企業而言，需穿透檢視 AI／數據中心資產的最終借款人、長約與擔保安排，並準備供應商退出和備援方案。",
-    "category": "AI 融資與金融穩定",
-    "publishedAt": "2026-11-26T15:30:08Z",
-    "sourceLabel": "英倫銀行／Reuters",
-    "sourceUrl": "https://www.reuters.com/business/finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges-2026-11-26/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
