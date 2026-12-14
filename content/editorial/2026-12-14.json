@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "source": "AIson editorial desk",
+  "dailyOneLiner": "AI 已由『模型有幾叻』進入『出事時由誰控制、如何復原、供應鏈能否撐住』的落地考試。",
+  "top3Ids": [
+    "2026-12-14-australia-ai-human-control-cyber",
+    "2026-12-14-maryland-ai-cyber-emergency",
+    "2026-12-14-huawei-ascend-one-million"
+  ],
+  "threeThemes": [
+    {"title": "AI 網絡風險變成營運事故", "summary": "澳洲企業攻擊潮與馬里蘭公共服務停運，迫使政府要求前沿模型協助防禦，同時保留人工控制。", "watch": "技術鑑證、事故通報、人工接管及供應商責任。"},
+    {"title": "政府把 AI 防禦寫進期限", "summary": "白宮要求 30 日盤點外露系統、90 日完成風險評估；G20 則開始討論跨境人類控制框架。", "watch": "可量度門檻、獨立核查及共同文本。"},
+    {"title": "算力競爭由晶片延伸到回報", "summary": "華為稱 Ascend 出貨破百萬，但亞洲 AI 交易回調提醒市場追問供應、融資與實際利用率。", "watch": "產品口徑、客戶部署、資本開支及記憶體供應。"}
+  ],
+  "biggestChange": "政府不再只談 AI 原則：網絡攻擊已觸發緊急狀態、前沿模型合作與有期限的聯邦資產盤點。",
+  "watchTomorrow": "留意 G20 會否形成具體 AI 人類控制措辭、馬里蘭事故鑑證與 17 州影響範圍，以及華為會否補充 Ascend 出貨口徑。"
+}
