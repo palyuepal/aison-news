@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-15-us-no-ai-chips-to-china-act-live",
+    "title": "美參議員提出最嚴 AI 對華禁令：擬禁晶片、數據中心支援及對華 AI 投資",
+    "summary": "美國共和黨參議員 Josh Hawley 12 月 14 日正式提出《No AI Chips to China Act》，擬禁止向中國出口或轉移 AI 知識產權與技術（包括晶片），禁止美國企業向中國 AI 提供直接或間接支援（包括數據中心服務）、與中國企業合作進行 AI 研究，以及禁止美國人士投資中國 AI 發展。這是國會法案提案，尚未通過參眾兩院或簽署成法，現時不會即時改變出口、雲端或投資規則；具體定義、豁免、執法及香港相關業務會否被涵蓋，仍要視正式文本與後續審議。對香港晶片、雲端、投資及跨境研發團隊，實際訊號是美國政策討論正由限制高階晶片擴大至數據中心服務、AI 知識產權、共同研究與資本，應先盤點美國技術、人員及資金依賴，並等候法案進度而非當成已生效禁令。",
+    "category": "AI 晶片、出口管制與跨境投資",
+    "publishedAt": "2026-12-14T15:41:17Z",
+    "sourceLabel": "美國參議員 Josh Hawley／CBS News／Bloomberg Government",
+    "sourceUrl": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+    "references": [
+      {
+        "label": "No AI Chips to China Act｜法案全文（PDF）",
+        "url": "https://www.hawley.senate.gov/wp-content/uploads/2026/12/ALL26718.pdf"
+      },
+      {
+        "label": "CBS News｜Senator Hawley moves to stop American AI tech from being exported, diverted to China",
+        "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-14-un-ai-children-risks-live",
     "title": "聯合國 AI 科學小組列兒童十大風險：指現有證據已足以推動政策及監管",
     "summary": "聯合國獨立國際 AI 科學小組發布《AI 對兒童權利與安全的影響》專題報告，歸納十類風險，包括兒童性剝削與虐待、有害內容、對擬人 AI 的情感依賴、資料抽取與私隱侵害、成癮式使用、學習損害、不平等及不適齡產品。小組指，雖然長期研究仍不足，而且現有證據偏重全球北方與青少年，但近期證據已足以支持及時的政策和治理決定；風險亦可能在設計、開發、部署與使用各階段出現，不能只把責任推給家長和兒童。報告不是新法例，亦沒有直接改變香港平台規則，但對學校、教育科技、兒童內容及 AI 玩具供應商的實際訊號清楚：採購或推出前要做兒童權利與私隱風險評估、測試年齡保障及危機轉介，並保留人工介入與申訴機制。香港家長與學校亦應留意，報告提到部分所謂安全功能缺乏獨立驗證，不能只依賴平台自稱的護欄。",
@@ -1295,28 +1317,6 @@
       {
         "label": "FCA｜Supercharged Sandbox（參與測試背景；非對交易作認證）",
         "url": "https://www.fca.org.uk/firms/innovation/supercharged-sandbox"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-28-singapore-high-end-chip-access-live",
-    "title": "星加坡與美國磋商保留高階 AI 晶片存取：政府稱 NVIDIA 停運傳聞未獲確認",
-    "summary": "星加坡副總理兼能源及貿工部長（貿易）顏金勇 11 月 27 日在 Asia Future Summit 表示，政府正接觸企業評估美國新晶片規則的實際影響，並會與美國處理安全疑慮，爭取星加坡企業繼續安全取得高階晶片及算力。他同時明言，政府尚未確認 NVIDIA 已停止向包括星加坡在內的東南亞市場付運，並正檢視監察及執法流程，避免當地成為非法晶片交易渠道。這是政府磋商及影響評估的實質進展，不代表出貨已恢復或豁免已獲批；香港及區內企業應向雲端和硬件供應商核對實際區域、許可狀態與替代容量。",
-    "category": "AI 晶片與供應鏈",
-    "publishedAt": "2026-11-27T01:51:00Z",
-    "sourceLabel": "星加坡能源及貿工部／CNA",
-    "sourceUrl": "https://www.meti.gov.sg/newsroom/transcript-of-dialogue-by-dpm-gan-at-the-sph-asia-future-summit-2026/",
-    "references": [
-      {
-        "label": "CNA｜No confirmation Nvidia halted shipments",
-        "url": "https://www.channelnewsasia.com/singapore/economic-nationalism-asean-partnership-nvidia-chips-dpm-gan-6585321"
-      },
-      {
-        "label": "Reuters｜NVIDIA 據報暫停四個東南亞市場伺服器付運",
-        "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/"
       }
     ],
     "level": "update",
