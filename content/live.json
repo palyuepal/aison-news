@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-14-un-ai-children-risks-live",
+    "title": "聯合國 AI 科學小組列兒童十大風險：指現有證據已足以推動政策及監管",
+    "summary": "聯合國獨立國際 AI 科學小組發布《AI 對兒童權利與安全的影響》專題報告，歸納十類風險，包括兒童性剝削與虐待、有害內容、對擬人 AI 的情感依賴、資料抽取與私隱侵害、成癮式使用、學習損害、不平等及不適齡產品。小組指，雖然長期研究仍不足，而且現有證據偏重全球北方與青少年，但近期證據已足以支持及時的政策和治理決定；風險亦可能在設計、開發、部署與使用各階段出現，不能只把責任推給家長和兒童。報告不是新法例，亦沒有直接改變香港平台規則，但對學校、教育科技、兒童內容及 AI 玩具供應商的實際訊號清楚：採購或推出前要做兒童權利與私隱風險評估、測試年齡保障及危機轉介，並保留人工介入與申訴機制。香港家長與學校亦應留意，報告提到部分所謂安全功能缺乏獨立驗證，不能只依賴平台自稱的護欄。",
+    "category": "AI 安全、兒童權利與平台治理",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "sourceLabel": "聯合國獨立國際 AI 科學小組",
+    "sourceUrl": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+    "references": [
+      {
+        "label": "UN Independent International Scientific Panel on AI｜The Impact of AI on Children’s Rights and Safety (PDF)",
+        "url": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/Thematic%20Brief_The%20Impact%20of%20AI%20on%20Children%27s%20Rights%20and%20Safety_Independent%20International%20Scientific%20Panel%20on%20AI_13%20Dec%202026.pdf"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-14-south-korea-ai-for-all-public-trial-live",
     "title": "韓國推免費「AI for All」：國產 Agent 12 月 15 日開放，可訂火車票及查政府福利",
     "summary": "韓國科學技術資訊通訊部公布政府支援的「AI for All」服務，首批由 SK Telecom、KT 及 Kakao 團隊以韓國本土模型開發，12 月 15 日上午 10 時（韓國時間）起透過 App、網站、電話、短訊、通訊軟件及電視等渠道開放。功能包括日常簡報、打電話與預約、查找政府福利，以及在取得用戶批准及完成身份核實後申請公共證明或預訂火車票；12 月 15 至 30 日會進行 16 日公眾測試，收集準確度、偏誤與安全意見。政府 2027 年預算預留約 2,500 億韓圜支援計劃，當局聲稱效能接近部分付費海外服務，但未公開完整比較標準，獨立基準亦顯示底層模型與全球前沿仍有明顯差距。服務目前面向韓國民眾，未有香港開放安排；對香港企業與政策制定者，值得留意的是政府以免費入口、公共服務整合與本土模型推動 AI 普及的模式，以及身份、授權、偏誤和公共系統責任如何在試用後落地。",
@@ -1299,24 +1317,6 @@
       {
         "label": "Reuters｜NVIDIA 據報暫停四個東南亞市場伺服器付運",
         "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-27-boj-ai-financial-cybersecurity-live",
-    "title": "日本央行警告 AI 加速漏洞發現與利用：金融支付基建要從設計起加固",
-    "summary": "日本銀行執行董事神山和重 11 月 27 日在 IMF MCM-OAP 東京研討會演講，指出穩定幣、代幣化存款與 AI Agent 正推動金融基建轉型；Agent 將可能代表家庭、企業與金融機構發起及執行交易，與可程式化貨幣結合後，安全、互通和韌性更重要。他亦警告 AI 發現和利用漏洞的能力上升，金融機構須強化防禦。這是政策方向提醒，並非新監管規則或即時措施。",
-    "category": "AI 金融安全與 Agent",
-    "publishedAt": "2026-11-27T01:47:00Z",
-    "sourceLabel": "Reuters／日本銀行官方演說",
-    "sourceUrl": "https://www.reuters.com/technology/boj-calls-safeguards-against-digital-money-ai-risks-2026-11-27/",
-    "references": [
-      {
-        "label": "Bank of Japan｜Digital Money and Payments: Transitioning Toward a New Paradigm",
-        "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm"
       }
     ],
     "level": "update",
