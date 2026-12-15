@@ -316,3 +316,77 @@ body[data-page="article"] main{background:var(--d-paper)}
   .article-header h1{font-size:28px}
   .d-tldr{padding:16px}
 }
+
+/* ---------- Homepage 04-10 rows + subscribe: de-card + unify (2026-12-16) ----------
+   The D layer already says "hairlines, not cards", but home-v6.css re-cards the
+   #newsGrid rows with !important (.b2-mid-story / .b2-mini-story: white rounded
+   card + shadow inside the paper #today section), and the subscribe panel still
+   comes out gold (home-foundation-v6.css --signature-yellow) with a navy action
+   box. These overrides use only the D tokens above -- no new colours -- to finish
+   the job: rows become flat hairline rows, the score becomes quiet plain text,
+   and the subscribe panel matches the rest of the page. The Beehiiv form inside
+   the iframe keeps its own styling (set in the Beehiiv dashboard, not by site
+   CSS); only its frame is unified here. */
+body[data-page="home"] #today #newsGrid .home-rank-row,
+body[data-page="home"] #today #newsGrid .home-rank-row.b2-mid-story,
+body[data-page="home"] #today #newsGrid .home-rank-row.b2-mini-story{
+  display:grid!important;
+  grid-template-columns:64px minmax(0,1fr)!important;
+  gap:18px!important;
+  align-items:start!important;
+  min-height:0!important;
+  padding:18px 0!important;
+  border:0!important;
+  border-bottom:1px solid var(--d-line-soft)!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+body[data-page="home"] #today #newsGrid .home-rank-row:last-child{border-bottom:0!important}
+/* Quiet overline: category + plain score together on the left, so the headline
+   gets the full row width. The score keeps its number, loses the bold. */
+body[data-page="home"] #today #newsGrid .home-rank-row .card-overline{justify-content:flex-start;gap:10px}
+body[data-page="home"] #today #newsGrid .home-rank-row .aison-score-text{font-weight:400;color:var(--d-muted);margin-right:0}
+/* Dark theme: the navy rank square from home-v6.css must not come back. */
+html[data-theme="dark"] body[data-page="home"] #today #newsGrid .home-rank-row .rank{background:none!important;color:var(--d-red)!important}
+@media(max-width:620px){
+  body[data-page="home"] #today #newsGrid .home-rank-row,
+  body[data-page="home"] #today #newsGrid .home-rank-row.b2-mid-story,
+  body[data-page="home"] #today #newsGrid .home-rank-row.b2-mini-story{
+    grid-template-columns:42px minmax(0,1fr)!important;
+    gap:12px!important;
+    padding:14px 0!important;
+  }
+}
+
+/* The list itself sits inside one more card: home-foundation-v6.css gives
+   .content-layout>div:first-child a cream fill, 18px radius and shadow, so
+   the rows were cards inside a card. Flatten that wrapper too -- the rows
+   below are separated by hairlines, which is the grouping now. */
+body[data-page="home"] #today .content-layout>div:first-child{
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+
+/* Subscribe panel: same paper / ink / red as the D front page. */
+body[data-page="home"] .subscribe-band .newsletter.newsroom-newsletter{
+  background:var(--d-paper-2)!important;
+  border:2px solid var(--d-ink)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+body[data-page="home"] .subscribe-band .newsletter.newsroom-newsletter::before{display:none}
+body[data-page="home"] .subscribe-band .newsletter .morning-brief-kicker{color:var(--d-red)}
+body[data-page="home"] .subscribe-band .newsletter .morning-brief-title{color:var(--d-ink)}
+body[data-page="home"] .subscribe-band .newsletter .morning-brief-note{color:var(--d-deck)}
+body[data-page="home"] .subscribe-band .newsletter .newsletter-terms{color:var(--d-muted)}
+body[data-page="home"] .subscribe-band .newsletter-embed a{color:var(--d-red)}
+body[data-page="home"] .subscribe-band .newsletter-embed iframe{
+  border:1px solid var(--d-line)!important;
+  border-radius:0!important;
+  background:var(--d-paper)!important;
+}
