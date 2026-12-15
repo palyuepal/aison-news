@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-15-openai-skydive-live",
+    "title": "OpenAI 推 Skydive：Mac 可用語音即時操控，香港 Pro 用戶屬首輪推出地區",
+    "summary": "OpenAI 12 月 14 日推出 Skydive，讓用戶在 macOS ChatGPT App 以語音或文字要求 AI 即時查看畫面、點擊、輸入及操作桌面程式。系統以持續桌面影片與語音串流取代逐張截圖流程；OpenAI 稱反應時間較既有 computer use 快逾 10 倍，而 OSWorld 2.1 測試中每項任務約由 11 分鐘縮至 2 分鐘，但準確率與相同模型大致相若，相關數據屬公司測試。Skydive 正向 EEA、英國及瑞士以外的所有 Pro 用戶，以及全球 Business Premium 用戶逐步推出，因此香港 Pro 用戶屬官方首輪地區，但實際帳戶可能分批到達；現階段只支援 macOS。OpenAI 表示正常使用時桌面影像、影片及音訊不會儲存，並提供即時停止及安全攔截。香港企業應先用測試帳戶與非敏感檔案試行，付款、刪檔、發信及生產系統操作仍保留人工確認。",
+    "category": "AI Agent、電腦操作與工作流程",
+    "publishedAt": "2026-12-14T19:00:00Z",
+    "sourceLabel": "OpenAI／TechCrunch／The Verge",
+    "sourceUrl": "https://openai.com/index/meet-skydive/",
+    "references": [
+      {
+        "label": "TechCrunch｜OpenAI’s Skydive offers high-speed, voice-controlled computer use",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      },
+      {
+        "label": "The Verge｜OpenAI launches Skydive for real-time Mac control",
+        "url": "https://www.theverge.com/news/1055704/openai-skydive-computer-use-mac"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-15-google-gemini-agent-live",
+    "title": "Google 推免費 Gemini Agent：跨 Gmail、日曆及網頁代辦，香港未列完整 Agent 首批地區",
+    "summary": "Google 12 月 14 日在 Gemini App 推出新的 Agent 分頁，可在一條持續對話內主動整理 Gmail 與 Calendar、起草回覆、比較網頁資料及在背景完成多步差事；發送訊息或完成購買等重要動作仍要求用戶確認。完整 Gemini Agent 先向美國、加拿大、澳洲及南韓合資格用戶免費逐步推出，香港未列入首批，Google 只表示明年初擴展更多國家。另一項升級版 Gemini Live 則在支援地區以 70 多種語言全球推出，可分享鏡頭或畫面並交代背景任務；兩者的地區範圍不同，不能把 Live 升級當成香港已有完整 Agent。對香港商戶與創作者，實際下一步是先整理 Google Workspace 最小權限、分開個人及工作帳戶，並等待官方香港可用性，而不是預先假設 Google Pay、致電或自動購買功能可用。",
+    "category": "AI Agent、Google Workspace 與消費產品",
+    "publishedAt": "2026-12-14T17:00:00Z",
+    "sourceLabel": "Google／Reuters／TechCrunch",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "references": [
+      {
+        "label": "Reuters｜Google launches Gemini AI assistant to handle emails and errands",
+        "url": "https://www.investing.com/news/stock-market-news/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-5085732"
+      },
+      {
+        "label": "TechCrunch｜Google introduces the new proactive Gemini agent",
+        "url": "https://techcrunch.com/2026/12/14/google-introduces-the-new-proactive-gemini-agent/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-15-us-no-ai-chips-to-china-act-live",
     "title": "美參議員提出最嚴 AI 對華禁令：擬禁晶片、數據中心支援及對華 AI 投資",
     "summary": "美國共和黨參議員 Josh Hawley 12 月 14 日正式提出《No AI Chips to China Act》，擬禁止向中國出口或轉移 AI 知識產權與技術（包括晶片），禁止美國企業向中國 AI 提供直接或間接支援（包括數據中心服務）、與中國企業合作進行 AI 研究，以及禁止美國人士投資中國 AI 發展。這是國會法案提案，尚未通過參眾兩院或簽署成法，現時不會即時改變出口、雲端或投資規則；具體定義、豁免、執法及香港相關業務會否被涵蓋，仍要視正式文本與後續審議。對香港晶片、雲端、投資及跨境研發團隊，實際訊號是美國政策討論正由限制高階晶片擴大至數據中心服務、AI 知識產權、共同研究與資本，應先盤點美國技術、人員及資金依賴，並等候法案進度而非當成已生效禁令。",
@@ -37,7 +81,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-14-south-korea-ai-for-all-public-trial-live",
@@ -85,7 +129,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-13-ai-memory-chip-computer-price-inflation-live",
@@ -107,7 +151,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-13-openai-math-12-manuscripts-live",
@@ -137,7 +181,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-13-us-nspm19-ai-cybersecurity-live",
@@ -1280,46 +1324,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-28-nvidia-blackwell-shanghai-live",
-    "title": "Bloomberg：受限制 NVIDIA GB300 機架現身上海數據中心，貸款文件揭露硬件序號",
-    "summary": "Bloomberg 查閱 11 月提交中國監管機構的文件及上海創新銀行貸款資料，指上海兩間公司在與 Alice Huang 有關的「長三角項目」數據中心安裝 NVIDIA GB300 NVL72 機架；上海 Shuoyao 更以該硬件為抵押，取得 9,600 萬元人民幣貸款。文件列出的序號經公開保養資料辨認為由 Gigabyte 組裝的 GB300 機架，而 Blackwell 產品出口中國一向需要美國許可。現有文件證明硬件在場，但未證明由誰安排付運、是否取得許可，亦未裁定 NVIDIA、Megaspeed 或相關人士違規；美國調查仍在進行。",
-    "category": "AI 晶片與出口管制",
-    "publishedAt": "2026-11-27T11:45:00Z",
-    "sourceLabel": "Bloomberg News",
-    "sourceUrl": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-    "references": [
-      {
-        "label": "Yahoo Finance｜Bloomberg 報道轉載",
-        "url": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-27-uk-agentic-pay-by-bank-live",
-    "title": "英國試驗 AI Agent 直接由銀行戶口付款：九個 Pizza、先批後付",
-    "summary": "《衛報》及《泰晤士報》報道，Papa John’s AI Agent 在 FCA Supercharged Sandbox 測試中，透過 TrueLayer Pay by Bank 與 Lloyds 銀行戶口完成九個迷你 Margherita Pizza 訂單的付款。TrueLayer CEO 稱這是英國首次 AI Agent 為真實客戶向零售商付款；客戶先確認訂單，銀行設定每宗及每月支出上限，沒有把帳戶安全資料交給 Agent。FCA 公開資料確認 TrueLayer 參與 agent-led payments 測試，但參與 Sandbox 不等於 FCA 認可產品；實際交易日期及上限金額未披露。",
-    "category": "AI Agent 與支付",
-    "publishedAt": "2026-11-27T09:53:00Z",
-    "sourceLabel": "The Guardian（引述 TrueLayer CEO）／The Times",
-    "sourceUrl": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-    "references": [
-      {
-        "label": "The Times｜How AI made UK shopping history",
-        "url": "https://www.thetimes.com/business/entrepreneurs/article/first-ai-agent-cardless-transaction-papa-johns-fbjg25l8x"
-      },
-      {
-        "label": "FCA｜Supercharged Sandbox（參與測試背景；非對交易作認證）",
-        "url": "https://www.fca.org.uk/firms/innovation/supercharged-sandbox"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   }
