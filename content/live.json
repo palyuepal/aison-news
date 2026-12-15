@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-16-openai-federal-global-ai-agencies-live",
+    "title": "OpenAI 倡設美國聯邦 AI 監管機構：可檢查開發、設安全關卡，仍未成為法例",
+    "summary": "OpenAI 行政總裁 Sam Altman 與總裁 Greg Brockman 12 月 15 日到華盛頓，向國會及特朗普政府推動設立專門監管最先進 AI 系統的聯邦機構，並建議與一個配套國際機構協調共同標準。公司向美聯社提供的政策備忘錄提出，新機構可為最強模型設定能力界線、直接或透過獨立專家檢查開發流程，並要求開發商通過安全關卡後才繼續提升能力；若未達標，可暫停進一步開發直至風險獲處理。這仍是 OpenAI 的政策倡議，未見國會提出或通過相應法案，白宮亦未承諾採納；特朗普同日在 G20 表示會與中國及其他國家討論 AI guardrails，但同時反對過度規管。對香港企業與開發者，現階段不會改變 API、訂閱或產品可用性；真正要留意的是美國其後會否把模型測試、事故通報、第三方評估或跨境標準變成法定要求，從而影響全球供應商的合規文件、採購審查與推出時間。",
+    "category": "AI 政策、監管與模型安全",
+    "publishedAt": "2026-12-15T15:25:27Z",
+    "sourceLabel": "Associated Press／Axios／Politico",
+    "sourceUrl": "https://apnews.com/article/14e2ef3f802a02e266c9feddda746e7a",
+    "references": [
+      {
+        "label": "Axios｜OpenAI pitches new federal, global AI agencies",
+        "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+      },
+      {
+        "label": "Politico｜Sam Altman says federal AI safety plan should target model development",
+        "url": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-16-hygon-dcu-4g-ai-accelerator-live",
     "title": "海光正式發布 DCU‑4G AI 加速器：開始工程送樣，未有獨立效能或量產時間",
     "summary": "海光信息 12 月 15 日在北京正式發布第四代深度計算處理器「深算四號」DCU‑4G 及配套超節點方案。上海證券交易所公告確認，產品採多芯粒架構，面向大模型訓練、高吞吐推理與多智能體協作，並透過 Hygon System Link 與海光 CPU 一致性互連，配合第二代 Scale‑up 互連晶片支援 Prefill／Decode 分離部署。公司表示已完成內部功能測試與初步性能摸底，正向部分重點客戶及生態伙伴提供工程樣片；現階段仍屬客戶驗證與生態適配，未形成規模銷售收入。財新及《南華早報》確認正式發布活動與超節點方向，但部分效能、顯存與對標 NVIDIA B300 的數字來自公司或管理層披露，尚未有第三方 benchmark、具名客戶、量產日期或正式售價。對香港雲端、硬件渠道及服務內地客戶的 AI 團隊，今次顯示中國加快以國產晶片和高速互連補足單卡差距；採購前仍應要求實機兼容性、功耗、軟件遷移成本、交付量與售後證據，不能把工程送樣當成已可大規模供貨。",
@@ -1309,28 +1331,6 @@
       {
         "label": "APRA｜System Risk Outlook – November 2026",
         "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-30-gigabyte-gb300-malaysia-followup-live",
-    "title": "技嘉追查上海 GB300：序號源自合法出口馬來西亞樣品機，實際流向仍未證實",
-    "summary": "技嘉 11 月 30 日就受限制 NVIDIA GB300 NVL72 機架被指現身上海作出新澄清：公司把相關序號追溯至 2025 年底一部出口到馬來西亞客戶的樣品機，並稱出貨前已取得所需出口許可。技嘉表示仍未能確認該設備是否確實位於上海，亦不知道其後轉運路徑；公司已要求客戶交代，若證實違反合約，會停止出貨及追究責任。Reuters 報道技嘉相信其後亦曾向該客戶小量出貨，但公司拒絕確認客戶是否為已被美國列入黑名單的 Megaspeed，現時亦未接獲美國或台灣主管機關聯絡。今次更新證實的是原始合法出貨及調查啟動，不等於已證明客戶違規、技嘉知情轉運，或涉事機架最終位置；對香港及區內 AI 伺服器採購商而言，重點是加強最終用戶、轉售限制、序號追蹤及跨境算力租用審查。",
-    "category": "AI 晶片與出口管制",
-    "publishedAt": "2026-11-30T00:32:22Z",
-    "sourceLabel": "Reuters／技嘉記者會",
-    "sourceUrl": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
-    "references": [
-      {
-        "label": "中央社｜技嘉：GB300 樣品機合法出口馬來西亞",
-        "url": "https://www.cna.com.tw/news/afe/202611290171.aspx"
-      },
-      {
-        "label": "MoneyDJ｜技嘉澄清 GB300 疑雲並啟動調查",
-        "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=917ba3c0-f890-4815-819e-a4aec20aa4f1&c=MB06"
       }
     ],
     "level": "update",
