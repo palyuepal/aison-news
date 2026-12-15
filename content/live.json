@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-15-deepseek-v41-flash-1214-live",
+    "title": "DeepSeek 更新 V4.1‑Flash：Web、App、API 同步換版，定價不變",
+    "summary": "DeepSeek 12 月 14 日把 V4.1‑Flash 更新至 V4.1‑Flash‑1214，Web、App 及 API 已同步上線，現有 deepseek-flash API 名稱與價格不變。官方表示模型由 NVIDIA 與華為昇騰 950DT GPU 共同訓練，並公布 Terminal Bench 4.1、OSWorld V2.1、研究數學等測試的改進；相關分數屬公司評測，部分使用指定 harness、離線子集或私人測試集，不應直接當成獨立排名。WSJ 於香港時間 12 月 15 日 16:03 刊出獨立報道，確認今次更新重點包括較長時間電腦操作、編程、工具並行及 3D 場景處理。對香港開發者，既有 API 整合毋須改模型名稱或價格，可先用繁體中文、廣東話、電商與電腦操作任務做回歸測試；涉及自動落單、求職申請、檔案修改或其他外部動作仍要保留逐步確認、權限限制與審計紀錄。",
+    "category": "AI 模型、Agent 與開發者 API",
+    "publishedAt": "2026-12-15T08:03:00Z",
+    "sourceLabel": "DeepSeek／Wall Street Journal",
+    "sourceUrl": "https://api-docs.deepseek.com/updates/",
+    "references": [
+      {
+        "label": "Wall Street Journal｜China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-15-cloudflare-8-6b-ai-compute-deal-live",
     "title": "Cloudflare 簽逾 86 億美元 AI 算力合約：CPU Agent 基建成七年長約",
     "summary": "Cloudflare 12 月 14 日公布與一家未具名的美國 AI 公司簽訂七年、總值逾 86 億美元的協議，包括 79 億美元 CPU 運算基建合約，以及逾 7.5 億美元雲端服務資金池。公司預計在 2027 財政年度第二季末交付約 45% CPU 容量，年底前完成全部部署，並為此投入約 23 億美元新增資本開支。交易顯示大規模 AI Agent 除 GPU 訓練外，日常執行、路由、狀態及安全工作亦會消耗大量通用 CPU；但 Cloudflare 未披露客戶身份，外界不應自行猜測。協議不代表 Workers 或其他香港客戶價格、配額或地區可用性已改變；香港開發者現階段應留意其 Containers、Durable Objects 與 Workers 容量及定價後續，而企業採購則要把供應商集中度、服務等級及跨區資料處理納入評估。",
@@ -1320,18 +1338,6 @@
       }
     ],
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-29-google-spacex-compute-interest-live",
-    "title": "Musk 稱 Google 有意向 SpaceX 增租算力：未有合約細節或 Google 確認",
-    "summary": "Elon Musk 11 月 28 日在 X 表示，Google 有興趣向 SpaceX 租用更多運算容量，但沒有交代新需求的規模、用途、價格或時間表。Reuters 向 Musk、SpaceX 及 Google 查詢時，三方未即時回應，因此目前只可確認 Musk 的公開說法，不能寫成 Google 已簽署新合約。消息反映大型平台仍積極鎖定 GPU、電力與數據中心容量；對香港企業而言，應保留跨區域與跨模型備援，並以正式合約及實際交付而非管理層貼文評估供應。",
-    "category": "AI 算力與基建",
-    "publishedAt": "2026-11-28T09:18:15Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
-    "level": "breaking",
     "verified": true,
     "active": false
   }
