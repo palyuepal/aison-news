@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "source": "AIson editorial desk",
+  "dailyOneLiner": "AI Agent 由聊天走向真正操作電郵、日曆與電腦，同一時間，晶片出口、兒童安全、能源與訓練資料規則都開始追上。",
+  "top3Ids": [
+    "2026-12-15-google-gemini-agent",
+    "2026-12-15-openai-skydive",
+    "2026-12-15-us-no-ai-chips-to-china-act"
+  ],
+  "threeThemes": [
+    {
+      "title": "Agent 由回答走向代辦",
+      "summary": "Gemini Agent 與 Skydive 把主流 AI 推進持續對話、跨 App 任務及即時桌面操作。",
+      "watch": "香港推出時間、權限邊界、敏感動作確認與企業管理員控制。"
+    },
+    {
+      "title": "能力供應鏈全面受政策約束",
+      "summary": "美國新提案擬把晶片、AI 技術、數據中心支援與投資一併納入對華限制；能源亦成大型算力項目的硬條件。",
+      "watch": "法案正式文本、香港適用範圍、雲端豁免及數據中心接網條件。"
+    },
+    {
+      "title": "安全與資料權利進入實務",
+      "summary": "聯合國兒童風險框架、密碼研究聯署及 Meta 訓練資料文件，都要求可驗證的測試、授權與獨立覆核。",
+      "watch": "兒童權利評估、受控研究存取、法院後續及資料來源審計。"
+    }
+  ],
+  "biggestChange": "Gemini Agent 與 Skydive 同日把主流 AI 由『回答』推到『持續代辦與即時操控』，香港用戶要同時處理可用性、權限與人工確認。",
+  "watchTomorrow": "Google 會否公布 Gemini Agent 香港推出時間、Skydive 香港帳戶 rollout，以及 G20 會否形成可核查的 AI 共同文本。"
+}

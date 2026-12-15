@@ -1,0 +1,523 @@
+[
+  {
+    "id": "2026-12-15-google-gemini-agent",
+    "rank": 1,
+    "featured": true,
+    "title": "Google 推免費 Gemini Agent：可跨 Gmail、Calendar 同網頁辦事，香港暫未開放完整 Agent",
+    "excerpt": "Google 將 Gemini 由問答工具推向可持續處理日程、電郵與網頁任務的個人 Agent；完整 Agent 先在美加澳韓推出，Gemini Live 新能力則在支援地區全球擴展。",
+    "category": "AI Agent 與消費產品",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "sourceLabel": "Google／Reuters",
+    "sourceType": "官方產品公告／可靠媒體",
+    "references": [
+      {
+        "label": "Google｜Meet the new Gemini agent",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      {
+        "label": "Reuters｜Google adds autonomous agent to Gemini app",
+        "url": "https://www.reuters.com/technology/artificial-intelligence/google-adds-autonomous-agent-gemini-app-2026-12-14/"
+      }
+    ],
+    "quickTake": "Google 在 Gemini App 新增 Agent 分頁，讓用戶用一條持續對話處理 Gmail、Calendar、網頁比較及背景差事，執行敏感動作前仍需確認。完整 Agent 目前只在美國、加拿大、澳洲及南韓免費逐步推出；香港未列入首批，不能寫成已可用。",
+    "summary": "新 Agent 可主動提示重要電郵、協調行程、起草回覆、比較價格及在背景完成多步任務。Google 同時把升級版 Gemini Live 在支援地區以 70 多種語言推出，讓用戶分享鏡頭或畫面並以語音交代工作；Google Pay 功能現階段只限美國。",
+    "whatHappened": "官方於 12 月 14 日公布並開始分批推出，完整 Agent 覆蓋 Android、iOS、Web、macOS 與 Windows，預告明年初擴展更多國家。Google 表示跨服務動作會要求用戶批准，並提供活動記錄及控制；實際帳戶到達時間仍可能不同。",
+    "reportingContext": "Google 已在 190 多個國家提供部分日常任務能力，但今次的『Agent 分頁』是較完整、持續及主動的工作模式。全球 Gemini Live 升級與完整 Agent 地區名單不同，香港用戶可能先收到 Live 功能，未必同時見到 Agent 分頁。",
+    "deepDive": "真正變化是工作由一次一問，走向持續上下文、跨 App 權限及背景執行。便利性上升同時放大誤操作、過度授權與個人資料集中風險；企業使用時要分開個人帳戶、工作帳戶與可執行權限。",
+    "whyImportant": "這令免費消費級 AI Agent 直接進入 Google 的電郵、日曆和流動裝置入口，競爭焦點由模型答案質素轉向誰能安全完成跨服務任務。",
+    "whatToWatch": "留意香港何時加入完整 Agent 地區、Workspace 管理員控制、第三方服務範圍、確認步驟能否有效阻止誤操作，以及更多國家推出時的私隱條款。",
+    "take": "AIson 分析：最值得試的是低風險、可撤回的行程與資料整理；付款、發信、改預約等動作應保留逐項確認。香港現階段不要為未開放功能重設整套流程。",
+    "hkImpact": [
+      "香港普通用戶可先檢查 Gemini Live 是否已更新，但完整 Agent 分頁暫未獲官方確認在港推出。",
+      "本地中小企如用 Google Workspace，應先訂出電郵、日曆及外部網站的最小權限，避免個人帳戶代辦公司工作。",
+      "創作者可先準備可重複的資料搜集與排程流程，待香港開放後以小範圍測試，不要預先假設付款或致電功能可用。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "香港未在完整 Agent 首批地區；先整理權限及流程，等待官方地區開放。",
+    "aisonScore": 9.7,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 5,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI Agent",
+      "Hong Kong"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-openai-skydive",
+    "rank": 2,
+    "featured": true,
+    "title": "OpenAI 推 Skydive：Mac 上用語音即時操控電腦，香港 Pro 用戶按排除名單屬推出範圍",
+    "excerpt": "Skydive 以持續桌面影像及語音串流取代逐張截圖的電腦操作迴圈，主打更快的人機協作；先向 Pro 及指定商業方案推出。",
+    "category": "電腦操作 Agent",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://openai.com/index/meet-skydive/",
+    "sourceLabel": "OpenAI／TechCrunch",
+    "sourceType": "官方產品公告／可靠媒體",
+    "references": [
+      {
+        "label": "OpenAI｜Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+        "label": "TechCrunch｜OpenAI launches Skydive",
+        "url": "https://techcrunch.com/2026/12/14/openai-launches-skydive-a-faster-way-to-control-your-computer-with-ai/"
+      }
+    ],
+    "quickTake": "OpenAI 在 macOS ChatGPT App 推出 Skydive，讓用戶一邊講、一邊讓模型看見整個桌面並即時操作。官方稱相對既有 computer use 可快逾 10 倍；這是官方性能說法，仍需在真實工作測試準確率與安全。",
+    "summary": "Skydive 會持續串流桌面影像及語音 token，減少模型每次截圖、等待再判斷的延遲，適合協助設計、表格、瀏覽器及跨 App 任務。OpenAI 表示影像、影片及音訊不會儲存或保留，並設即時安全檢查，在動作前攔截高風險行為。",
+    "whatHappened": "12 月 14 日開始向 EEA、瑞士及英國以外的 Pro 用戶，以及全球 Business Premium 用戶逐步推出。香港不在官方排除名單，因此符合推出地區，但實際帳戶仍可能分批開放；目前重點是 macOS。",
+    "reportingContext": "『可用地區』不等於所有帳戶即時可見，也不代表企業可無條件處理敏感資料。桌面 Agent 能接觸瀏覽器登入、文件及其他 App，權限面比一般聊天更廣。",
+    "deepDive": "持續視覺串流令模型理解畫面變化與時間，比逐步截圖更流暢，但錯誤也可能更快連鎖。安全設計要包括可見操作、隨時停止、敏感動作確認、限定資料夾與獨立測試帳戶。",
+    "whyImportant": "電腦 Agent 由慢速示範走向接近即時協作，可能真正改變知識工作流程；同時亦把身份、資料及不可逆操作的治理推到前線。",
+    "whatToWatch": "留意香港帳戶實際 rollout、Windows 版本、企業管理員控制、應用程式相容性、速度在低頻寬環境的表現，以及是否公開更多安全評測。",
+    "take": "AIson 分析：Skydive 值得先用在可回復任務，例如整理版面或轉錄資料；不要一開始就交出付款、刪檔、發信或生產系統權限。",
+    "hkImpact": [
+      "香港 Pro 用戶可在 macOS ChatGPT App 檢查功能是否到達；未見到不代表地區被排除。",
+      "公司測試時應用獨立帳戶、測試檔案及最小權限，並禁用自動付款、發送及刪除。",
+      "創作者可用它處理跨 App 重複操作，但客戶素材與未公開檔案要先確認內部資料政策。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "香港符合官方推出地區，適合用低風險測試帳戶小規模實測。",
+    "aisonScore": 9.6,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 5,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "OpenAI",
+      "Skydive",
+      "Computer Use",
+      "macOS"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-us-no-ai-chips-to-china-act",
+    "rank": 3,
+    "featured": true,
+    "title": "美國參議員提出《No AI Chips to China Act》：擬把晶片、AI 技術、數據中心支援同投資一併納入禁令",
+    "excerpt": "Josh Hawley 提案要求禁止向中國出口或轉移 AI 智識產權、技術與晶片，亦限制間接數據中心支援、共同研究及美國人投資；目前仍只是法案。",
+    "category": "AI 晶片與地緣政策",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+    "sourceLabel": "U.S. Senator Josh Hawley／CBS News",
+    "sourceType": "政府原始文件／可靠媒體",
+    "references": [
+      {
+        "label": "Senator Hawley｜No AI Chips to China Act",
+        "url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/"
+      },
+      {
+        "label": "CBS News｜Hawley proposes sweeping AI export restrictions",
+        "url": "https://www.cbsnews.com/news/josh-hawley-no-ai-chips-to-china-act/"
+      }
+    ],
+    "quickTake": "法案擬禁止 AI 晶片、技術及知識產權出口或轉移到中國，並把第三國數據中心等『直接或間接支援』納入，範圍遠闊於單一晶片型號。它只屬參議員提出的草案，尚未通過國會或生效，香港適用範圍亦未獲正式釐清。",
+    "summary": "草案亦擬禁止美國公司在中國進行 AI 研究或與中國公司合作，以及禁止美國人士投資中國 AI 發展。提案背景包括美方對經第三地取得先進運算能力的擔憂；法案全文與後續審議將決定定義、豁免、執法及域外範圍。",
+    "whatHappened": "Hawley 於 12 月 14 日正式提出法案並公開四項核心限制。現時沒有證據顯示法案已獲兩院通過或總統簽署，企業不能把它當成現行禁令；但可視為美國政策辯論向服務、研究與資本延伸的強訊號。",
+    "reportingContext": "官方新聞稿的政治指控及動機陳述屬提案者立場；已確認的是草案文本方向。香港企業涉及中國內地客戶、海外雲端、再出口及美國人員時，實際責任要等法案定義及現行出口管制法律意見。",
+    "deepDive": "如果『間接支援』維持寬闊字眼，影響可能由 GPU 交易擴至雲端租用、託管、研究合作、投資基金及供應商盡職審查。即使法案最終縮窄，企業仍可能先面對銀行、雲商與合作夥伴的風險審查。",
+    "whyImportant": "AI 地緣管制正由硬件出口走向整條能力供應鏈。香港作為跨境金融、雲端與專業服務樞紐，合約及客戶審查可能先於法律生效而收緊。",
+    "whatToWatch": "留意法案編號及正式文本、委員會審議、兩黨支持、白宮立場、香港是否被明文處理，以及雲端、研究與投資的豁免或安全港。",
+    "take": "AIson 分析：暫時最合理是建立暴露清單，而不是停止業務。把美國技術、人員、資金、雲端與內地最終用途畫清楚，等文本穩定後再作法律決策。",
+    "hkImpact": [
+      "香港晶片、雲端與數據中心相關企業應盤點美國來源技術及內地最終用途，但毋須把提案當成已生效禁令。",
+      "基金、銀行及專業服務可能要擴大對中國 AI 投資與間接支援的盡職審查。",
+      "大學與研發團隊應保存合作方、算力來源及研究成果流向紀錄，等待法案定義與豁免。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "影響潛力極高，但仍是未通過法案；先盤點暴露，不宜自行停止合規業務。",
+    "aisonScore": 9.4,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "US Congress",
+      "AI Chips",
+      "China",
+      "Export Controls"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-deepseek-v41-flash",
+    "rank": 4,
+    "featured": false,
+    "title": "DeepSeek 更新 V4.1‑Flash：Web、App、API 同步換版，官方稱兼顧 NVIDIA 與昇騰訓練",
+    "excerpt": "DeepSeek 把 12 月 14 日版本推上 Web、App 與 API，維持既有調用方式，並披露以 NVIDIA 及 Ascend 950DT 聯合訓練。",
+    "category": "模型與 API",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://api-docs.deepseek.com/updates/",
+    "sourceLabel": "DeepSeek API Docs",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "DeepSeek API Change Log",
+        "url": "https://api-docs.deepseek.com/updates/"
+      }
+    ],
+    "quickTake": "DeepSeek‑V4.1‑Flash‑1214 已取代相關線上版本，API 用法保持不變。官方公布多項 agent、推理與編程 benchmark，但部分屬內部或離線測試，應視為廠商數據，不能直接當成獨立結論。",
+    "summary": "今次更新的重要訊號不只是分數，而是 DeepSeek 披露模型以 NVIDIA 與華為 Ascend 950DT GPU 聯合訓練，反映模型訓練開始更明確面向異質硬件。開發者毋須更改模型名稱即可接收新版，因此生產輸出可能在無程式改動下改變。",
+    "whatHappened": "12 月 14 日官方 changelog 公布並上線 Web、App 及 API。調用方式維持不變；實際價格、配額及各區可用性應以帳戶顯示為準。",
+    "reportingContext": "同一 endpoint 靜默換版可減少遷移成本，也會產生可重現性風險。官方 benchmark 測試框架、努力級別及私有資料集可能與企業工作負載不同。",
+    "deepDive": "跨硬件訓練若能穩定，會降低單一加速器生態鎖定；但開發者真正要測的是繁體中文、工具調用、JSON 穩定性及既有安全規則有否回歸。",
+    "whyImportant": "模型供應商正在把硬件多元化與 API 連續性變成競爭力，對受出口限制及成本波動影響的市場尤其重要。",
+    "whatToWatch": "留意獨立評測、香港 API 延遲及價格、舊 prompt 回歸、工具調用錯誤率，以及 Ascend 聯合訓練的更多技術細節。",
+    "take": "AIson 分析：任何自動接收新版的生產系統都應立即跑固定回歸集；不要只看官方榜單就切換高風險流程。",
+    "hkImpact": [
+      "香港開發者應重跑繁體中文、廣東話及 JSON／tool-calling 測試，確認新版沒有輸出漂移。",
+      "中小企可維持原 API 整合，但應鎖定測試紀錄與回退方案。",
+      "服務內地客戶的團隊可留意異質硬件生態，但未有足夠資料證明成本或供應已全面改善。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "API 已換版，現有用戶應立即回歸測試；高風險場景先勿直接放量。",
+    "aisonScore": 8.9,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "DeepSeek",
+      "V4.1 Flash",
+      "API",
+      "Ascend"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-un-ai-children-rights",
+    "rank": 5,
+    "featured": false,
+    "title": "聯合國 AI 科學小組列出 10 類兒童風險：指現有證據已足以支持即時政策行動",
+    "excerpt": "聯合國獨立 AI 科學小組發布專題簡報，涵蓋性剝削、有害內容、情感依賴、私隱、成癮與教育等風險，並要求兒童權利影響評估及安全測試。",
+    "category": "AI 安全與兒童權利",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/press-release-the-impact-of-ai-on-childrens-rights-and-safety.pdf",
+    "sourceLabel": "United Nations Independent Scientific Panel on AI",
+    "sourceType": "國際組織原始文件",
+    "references": [
+      {
+        "label": "UN｜The Impact of AI on Children’s Rights and Safety",
+        "url": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/press-release-the-impact-of-ai-on-childrens-rights-and-safety.pdf"
+      }
+    ],
+    "quickTake": "聯合國專題簡報列出 10 類 AI 對兒童的風險，並指雖然資料仍有缺口，現有證據已足以支援政策與治理。文件同時承認 AI 可帶來教育與輔助科技利益，並非主張全面禁止兒童使用。",
+    "summary": "簡報引用調查指歐洲 9 至 16 歲兒童有 72% 使用過生成式 AI，並指出風險來自整個 AI 生命週期，不能把責任只推給家長或兒童。建議包括兒童權利影響評估、針對兒童的安全測試、獨立評估及更好數據。",
+    "whatHappened": "文件於 12 月 14 日正式發布。10 類風險包括性剝削、有害內容、情感依賴、資料抽取、成癮式設計、教育傷害、不平等及環境影響等。",
+    "reportingContext": "72% 是文件引用的歐洲調查，不可直接當成香港使用率；小組亦明言現有研究較集中全球北方及青少年。",
+    "deepDive": "核心轉變是把兒童安全由家長控制功能，提升為產品設計、模型測試、學校採購、監管及事後救濟的共同責任。",
+    "whyImportant": "兒童是高頻使用者但通常無法真正理解資料、依賴與商業設計風險；國際標準可能影響教育科技與消費產品採購。",
+    "whatToWatch": "留意香港教育及私隱機構會否採用兒童權利評估、平台年齡設計、學校採購要求與獨立安全測試。",
+    "take": "AIson 分析：學校與平台應由『可否用 AI』轉向『哪些任務、哪些資料、何時要成人覆核』，並提供清晰退出與申訴。",
+    "hkImpact": [
+      "香港學校可把兒童權利、私隱與情感依賴納入 AI 使用政策，而不只處理抄襲。",
+      "家長應與子女約定不可輸入身份、醫療、學校及私密資料，並定期檢查依賴情況。",
+      "教育科技供應商應準備兒童安全測試、資料保留及事故處理證據。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "風險分類及評估框架可立即納入學校和產品政策。",
+    "aisonScore": 8.7,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 4,
+      "developer": 4
+    },
+    "tags": [
+      "United Nations",
+      "Child Safety",
+      "AI Governance",
+      "Education"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-g20-ai-guardrails",
+    "rank": 6,
+    "featured": false,
+    "title": "G20 領袖把 AI 失控風險推上核心議程，但芬蘭總統「六個月災難」警告未附具體證據",
+    "excerpt": "多國領袖在 G20 首日要求為前沿 AI 設護欄；芬蘭總統提出六個月內可能出現 AI 災難，但未交代預測依據。",
+    "category": "全球 AI 治理",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4",
+    "sourceLabel": "Associated Press",
+    "sourceType": "可靠媒體",
+    "references": [
+      {
+        "label": "AP｜G20 leaders raise alarm over AI",
+        "url": "https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4"
+      }
+    ],
+    "quickTake": "G20 首日由芬蘭、英國到俄羅斯領袖都提出需要控制快速發展的 AI，顯示國際治理議題升溫。芬蘭總統 Alexander Stubb 所講『六個月內可能有 AI 災難』沒有引用具體證據，不能當成已證實風險時間表。",
+    "summary": "今次峰會把 rogue agents、前沿模型及人類控制放到領袖層面討論；截至報道時間，尚未形成具法律約束力協議。這是昨日英國提出 2027 協議路線的實質新進展：更多領袖在正式峰會公開表態，但共識仍未落到文本。",
+    "whatHappened": "AP 於 12 月 14 日報道峰會第一場會議。各國同意關注風險的程度增加，對監管力度、核查與創新平衡仍可能分歧。",
+    "reportingContext": "政治警告可推動議程，但沒有技術證據的期限不應被重複成預測。真正政策價值要看共同聲明、測試門檻與事故通報。",
+    "deepDive": "跨國護欄若要有效，至少要界定前沿模型、重大事故、獨立評測及部署責任；否則『人類控制』只會停留口號。",
+    "whyImportant": "領袖層面的共同關注可加速企業合規與國際標準，但誇張期限亦可能削弱公眾信任。",
+    "whatToWatch": "等待峰會共同聲明、英國 2027 工作計劃、美中參與程度及是否建立獨立核查。",
+    "take": "AIson 分析：應把注意力放在可驗證措施，而非六個月倒數；企業現在能做的是建立人工接管、事故門檻與版本紀錄。",
+    "hkImpact": [
+      "香港跨國企業可先用最高共同標準整理模型清單、人工覆核與事故通報。",
+      "金融與關鍵服務應測試 rogue agent 停止機制，但毋須按未證實期限恐慌停用 AI。",
+      "管理層閱讀峰會新聞時要分開政治警告、正式承諾與已生效規則。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "國際共識正在形成，但未有具約束力文本；先完善內部控制。",
+    "aisonScore": 8.4,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "G20",
+      "AI Safety",
+      "Human Control",
+      "Policy"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment",
+    "followUpOf": "2026-12-14-g20-ai-human-control-framework"
+  },
+  {
+    "id": "2026-12-15-amazon-comanche-peak-nuclear",
+    "rank": 7,
+    "featured": false,
+    "title": "德州批准 Amazon 約 1.2GW 核電站旁數據中心負載：緊急時 30 分鐘內要全面削減",
+    "excerpt": "德州公用事業委員會批准 Amazon 在 Comanche Peak 核電站旁以淨計量方式建立約 1,200MW 負載，並附加 ERCOT 緊急削減條件。",
+    "category": "AI 基建與能源",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://datacenterfactcheck.org/articles/puct-comanche-peak-amazon-net-metering-order",
+    "sourceLabel": "Texas PUCT record summary／Data Center Fact Check",
+    "sourceType": "監管文件整理",
+    "references": [
+      {
+        "label": "PUCT Docket 59399 record summary",
+        "url": "https://datacenterfactcheck.org/articles/puct-comanche-peak-amazon-net-metering-order"
+      }
+    ],
+    "quickTake": "12 月 11 日監管命令批准約 1,200MW 數據中心負載，預計到 2031 年秋才達滿載；這不是即時新增 1.2GW 用電。條件包括 ERCOT 發出緊急指令後 30 分鐘內全面削減，保障區域電網。",
+    "summary": "項目會在 Comanche Peak 約 2.4GW 核電站附近設多幢 Amazon 數據中心，由場內設施供電並以現有電表淨額結算。Amazon 亦需自備後備發電，安排不能令緊急時可向電網提供的容量低於項目前。",
+    "whatHappened": "德州 PUCT 在 Docket 59399 批准淨計量安排並採納六項 ERCOT 條件。公開摘要指項目規模約 18 幢建築、最高約 1,200MW。",
+    "reportingContext": "獲批不等於所有建設已完成，也不代表電力只服務 AI。數據中心負載與核電直接連接仍需處理電網、公平分攤及緊急調度。",
+    "deepDive": "大型 AI 基建開始把電力安排變成產品供應的一部分；可削減負載可換取接入，但要求雲商設計工作負載排程、備援與服務承諾。",
+    "whyImportant": "能源已成 AI 擴張的硬限制，監管者開始用明確削減與容量條件交換超大型項目接入。",
+    "whatToWatch": "留意正式建設進度、成本分攤、ERCOT 緊急演練、Amazon 工作負載安排及其他核電站旁項目。",
+    "take": "AIson 分析：AI 數據中心不再只比 GPU，亦要比能否在電網壓力時安全降載而不破壞客戶服務。",
+    "hkImpact": [
+      "香港雲端客戶應詢問供應商能源中斷、區域切換及可削減負載對 SLA 的影響。",
+      "數據中心投資者要把接網條件、後備發電與緊急調度計入成本。",
+      "企業可把非即時 AI 工作排到低峰時段，降低能源與算力價格風險。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "監管批准重要但項目分階段至 2031 年；觀察建設與實際運作。",
+    "aisonScore": 8.2,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "Amazon",
+      "Nuclear Energy",
+      "Data Centers",
+      "ERCOT"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-meta-project-vellum",
+    "rank": 8,
+    "featured": false,
+    "title": "解封文件揭 Meta 曾研究買入再掃描銷毀數百萬本書訓練 AI，實際執行規模仍未完全確認",
+    "excerpt": "法院文件顯示 Meta 的 Project Vellum 曾考慮收購書店或私人藏書、聘大量承辦商掃描並銷毀書籍，以建立合法取得的訓練資料。",
+    "category": "AI 版權與訓練資料",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.404media.co/meta-project-vellum/",
+    "sourceLabel": "404 Media／court documents",
+    "sourceType": "法院文件報道",
+    "references": [
+      {
+        "label": "404 Media｜Meta Project Vellum documents",
+        "url": "https://www.404media.co/meta-project-vellum/"
+      },
+      {
+        "label": "Politico｜Meta book scanning plans",
+        "url": "https://www.politico.com/news/2026/12/14/meta-ai-books-training-data-00702242"
+      }
+    ],
+    "quickTake": "新解封文件顯示 Meta 曾計劃以大型掃描場處理至少數百萬本書，並考慮收購書店或私人圖書館。文件證明公司內部曾規劃與討論，但目前公開資料不足以證明所有目標均已執行完成。",
+    "summary": "Project Vellum 的構想是在盜版訓練資料法律風險增加後，轉向購買實體書、掃描並銷毀。報道引述內部簡報，包括大量承辦商與急速擴充產能的方案。",
+    "whatHappened": "12 月 14 日媒體根據新解封法院文件披露內部計劃。已確認的是文件內容；未確認部分包括最終買入、掃描及銷毀的完整數量與現時狀態。",
+    "reportingContext": "購買一本書是否自動賦予大量模型訓練權利仍有法律爭議，各司法區判例亦不同。不能因實體書合法購買就推定所有後續用途合法。",
+    "deepDive": "如果大型模型公司轉向實體採購，版權風險會由來源合法性延伸到複製、轉換用途、保存與市場影響，也會改變出版社及二手書市場。",
+    "whyImportant": "訓練資料供應鏈正變成可審計的營運與法律問題，而不是模型背後看不見的技術細節。",
+    "whatToWatch": "留意法院後續、Meta 回應、實際執行規模、出版社索償及合法資料授權市場。",
+    "take": "AIson 分析：企業建立自家訓練庫時，要保存取得方式與權利範圍；『買到檔案或書』不等於『可任意訓練及商用』。",
+    "hkImpact": [
+      "香港出版社與作者可檢查合約有否涵蓋 AI 訓練、掃描及衍生用途。",
+      "本地企業建立 RAG 或微調資料庫時應保留授權、來源與刪除紀錄。",
+      "創作者不要只靠平台口頭保證，應要求可追溯資料政策與退出機制。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "文件揭示重大內部計劃，但實際執行規模與法律結果仍待確認。",
+    "aisonScore": 8,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 5,
+      "developer": 3
+    },
+    "tags": [
+      "Meta",
+      "Copyright",
+      "Training Data",
+      "Books"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-perplexity-35b-valuation",
+    "rank": 9,
+    "featured": false,
+    "title": "Perplexity 稱新一輪融資估值 350 億美元、NVIDIA 大額參與，但融資金額未披露",
+    "excerpt": "行政總裁 Aravind Srinivas 表示公司完成新融資，估值由 2025 年約 200 億美元升至 350 億美元；企業收入及 Agent 任務佔比同步上升。",
+    "category": "AI 商業與融資",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "sourceLabel": "TechCrunch／Perplexity CEO statement",
+    "sourceType": "公司高層發言／可靠媒體",
+    "references": [
+      {
+        "label": "TechCrunch｜Perplexity raises at $35B valuation",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+      }
+    ],
+    "quickTake": "Perplexity CEO 表示公司以 350 億美元估值完成融資，NVIDIA 有『substantial backing』，但沒有披露融資額、條款或持股。營收、消耗率及毛利等數字亦屬公司自報，尚非完整審計披露。",
+    "summary": "Srinivas 稱企業業務佔收入 48%，覆蓋 52 間 Fortune 100 公司；年內處理逾一千萬億 token，74% 來自 Computer 或 Teammates 的 Agent 任務。這反映公司定位由搜尋走向企業 Agent。",
+    "whatHappened": "12 月 14 日 CEO 在 LinkedIn 公布年終數據與融資訊息，TechCrunch 隨後報道。融資額未公布，因此不能單靠估值判斷現金跑道或稀釋。",
+    "reportingContext": "私人公司估值由最近一輪條款決定，可能含優先權，不能直接等同公開市場價值。NVIDIA 既是投資者亦是算力供應商，存在策略協同。",
+    "deepDive": "企業收入與 Agent token 佔比上升，顯示 Perplexity 的增長故事正由消費搜尋轉向付費工作流；真正質素要看續約、毛利與單位經濟。",
+    "whyImportant": "高估值與晶片商支持可加強 Perplexity 競爭力，但亦提高市場對增長、成本及企業可靠性的要求。",
+    "whatToWatch": "等待融資額、投資者條款、審計收入、企業續約、Agent 成本與香港方案可用性。",
+    "take": "AIson 分析：企業客戶應以資料治理、引用準確率及總成本評估產品，不應把融資估值當成採購保證。",
+    "hkImpact": [
+      "香港企業採購 Perplexity 時應要求企業數據、留存、引用及管理員控制文件。",
+      "投資者要分清估值、融資額與收入，避免把公司自報增長當成審計數字。",
+      "內容團隊可測 Agent 搜集效率，但高風險資料仍要回到原始來源核實。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "融資已由 CEO 確認，但金額及完整財務未披露。",
+    "aisonScore": 7.8,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 4,
+      "developer": 3
+    },
+    "tags": [
+      "Perplexity",
+      "NVIDIA",
+      "Funding",
+      "Enterprise AI"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  },
+  {
+    "id": "2026-12-15-cryptographers-open-letter",
+    "rank": 10,
+    "featured": false,
+    "title": "逾 200 名密碼學與安全研究員聯署：要求 OpenAI、Anthropic 放寬受控研究存取",
+    "excerpt": "研究員指近期對密碼分析能力的限制妨礙獨立同行評審，倡議在明確安全措施下提供狹窄研究存取，而非全面公開敏感成果。",
+    "category": "AI 安全與密碼學",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+    "sourceLabel": "Axios／Open Letter",
+    "sourceType": "公開信／可靠媒體",
+    "references": [
+      {
+        "label": "Cryptographers' Open Letter",
+        "url": "https://cryptography-letter.ai/"
+      },
+      {
+        "label": "Axios｜Cryptographers challenge AI lab restrictions",
+        "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+      }
+    ],
+    "quickTake": "截至 12 月 14 日，逾 200 名研究員聯署，要求 OpenAI 與 Anthropic 讓合資格研究員在安全護欄下檢驗密碼弱點。訴求不是公開所有危險細節，而是避免關鍵結論只由公司與政府內部掌握、缺乏獨立同行評審。",
+    "summary": "爭議源於 AI 實驗室發現可能影響私訊、銀行交易及網頁流量保護的密碼弱點後，限制模型相關用途並與美國政府協調披露。研究員擔心過度封鎖會阻礙防禦及標準改善。",
+    "whatHappened": "公開信於 12 月 11 日發布，聯署數在 12 月 14 日已超過 200。OpenAI 與 Anthropic 先前確認正與政府及業界協調安全披露，但尚未公布滿足公開信要求的新存取機制。",
+    "reportingContext": "密碼漏洞披露一向要平衡修補時間與公開驗證。完全公開可能增加濫用，完全封閉亦可能令錯誤結論無法被糾正。",
+    "deepDive": "可行中間路徑包括資格審查、隔離環境、審計日誌、分階段披露及對受影響標準維護者提供資訊。",
+    "whyImportant": "前沿模型若能推進密碼分析，研究存取規則會直接影響全球金融與通訊基礎設施的修補速度。",
+    "whatToWatch": "留意兩間實驗室回應、研究者存取方案、標準機構參與及是否披露可操作修補指引。",
+    "take": "AIson 分析：安全不能只靠保密或全面開放；關鍵是建立可審計、分層及有修補期限的研究機制。",
+    "hkImpact": [
+      "香港銀行、支付及通訊機構應追蹤受影響標準的正式安全通告，而非根據傳聞自行更換加密。",
+      "本地研究機構可爭取加入有資格審查的安全研究合作。",
+      "企業應盤點密碼庫、版本與供應商依賴，確保正式修補發布時能迅速更新。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "聯署重要但未形成新存取政策；先盤點加密依賴並等待正式通告。",
+    "aisonScore": 7.6,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "Cryptography",
+      "OpenAI",
+      "Anthropic",
+      "AI Safety"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-15",
+    "verified": true,
+    "actionVerdictSource": "AIson editorial assessment"
+  }
+]
