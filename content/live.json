@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-16-hygon-dcu-4g-ai-accelerator-live",
+    "title": "海光正式發布 DCU‑4G AI 加速器：開始工程送樣，未有獨立效能或量產時間",
+    "summary": "海光信息 12 月 15 日在北京正式發布第四代深度計算處理器「深算四號」DCU‑4G 及配套超節點方案。上海證券交易所公告確認，產品採多芯粒架構，面向大模型訓練、高吞吐推理與多智能體協作，並透過 Hygon System Link 與海光 CPU 一致性互連，配合第二代 Scale‑up 互連晶片支援 Prefill／Decode 分離部署。公司表示已完成內部功能測試與初步性能摸底，正向部分重點客戶及生態伙伴提供工程樣片；現階段仍屬客戶驗證與生態適配，未形成規模銷售收入。財新及《南華早報》確認正式發布活動與超節點方向，但部分效能、顯存與對標 NVIDIA B300 的數字來自公司或管理層披露，尚未有第三方 benchmark、具名客戶、量產日期或正式售價。對香港雲端、硬件渠道及服務內地客戶的 AI 團隊，今次顯示中國加快以國產晶片和高速互連補足單卡差距；採購前仍應要求實機兼容性、功耗、軟件遷移成本、交付量與售後證據，不能把工程送樣當成已可大規模供貨。",
+    "category": "AI 晶片、中國算力與供應鏈",
+    "publishedAt": "2026-12-15T05:01:02Z",
+    "sourceLabel": "海光信息／財新／South China Morning Post",
+    "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688041",
+    "references": [
+      {
+        "label": "財新｜海光信息發布 AI 晶片深算四號，欲對標英偉達 B300",
+        "url": "https://companies.caixin.com/2026-12-15/102515556.html"
+      },
+      {
+        "label": "South China Morning Post｜Hygon rolls out new AI chip and supernode design",
+        "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-15-nvidia-halts-compliant-ai-chip-china-shipments-live",
     "title": "路透：NVIDIA 暫停多款合規 AI 晶片對華付運，RTX Pro 5500 十二月小批次亦取消",
     "summary": "路透 12 月 15 日引述兩名知情人士報道，NVIDIA 已通知中國客戶暫停付運多款符合美國出口規則的 AI 晶片，包括 L20、RTX Pro 5000 與 RTX Pro 6000D，並取消原定 12 月小批量付運的新 RTX Pro 5500。今次屬路透獨家消息，NVIDIA 未有公開確認，亦未見美國政府宣布新的出口禁令；因此只能確認路透所報的客戶通知，不能把原因或持續時間寫成定案。路透早前指字節跳動、阿里巴巴及騰訊等中國企業合計訂購逾 300 萬張 RTX Pro 5500，標價總值逾 350 億美元，若暫停持續，會直接影響中國 AI 算力部署及相關供應鏈。對香港雲端商、硬件渠道與跨境 AI 團隊，現階段應向供應商核實實際型號、交期與替代容量，並把取消、出口審批及服務中斷條款寫入合約；在 NVIDIA 或監管機構正式公告前，不應假設所有對華合規晶片已永久禁售。",
@@ -1309,28 +1331,6 @@
       {
         "label": "MoneyDJ｜技嘉澄清 GB300 疑雲並啟動調查",
         "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=917ba3c0-f890-4815-819e-a4aec20aa4f1&c=MB06"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-29-ubtech-walker-s3-live",
-    "title": "優必選推出 Walker S3 工業人形機械人：主打零代碼部署與 30 秒熱換電",
-    "summary": "港交所上市的優必選（09880.HK）11 月 29 日正式推出新一代工業人形機械人 Walker S3。公司稱新機高 1.74 米、重 59.3 公斤、具 51 個自由度與 2,070 TOPS 端側算力，採用 VLA 模型、Thinker-RSI 自進化機制及 Co-Agent 群腦網絡 3.0，可零代碼適配新任務，單次作業最長 8 小時，雙電池可在 30 秒內熱插拔補能。以上性能、效率與精度提升均屬廠商披露，尚未有獨立測試；公司亦未公布售價、首批客戶、訂單或交付日期。對香港製造、物流與投資者而言，下一步應看實際產線持續運行時間、故障率、維護成本及具名交付，而非只以示範或峰值算力判斷商用成熟度。",
-    "category": "AI 機械人與智能製造",
-    "publishedAt": "2026-11-29T10:09:00Z",
-    "sourceLabel": "澎湃新聞／優必選",
-    "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34587961",
-    "references": [
-      {
-        "label": "IT之家｜Walker S3 規格與供應鏈資料",
-        "url": "https://www.ithome.com/1/034/100.htm"
-      },
-      {
-        "label": "UBTECH｜Walker S 工業人形機械人產品線",
-        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
       }
     ],
     "level": "update",
