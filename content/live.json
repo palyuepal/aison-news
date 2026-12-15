@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-15-cloudflare-8-6b-ai-compute-deal-live",
+    "title": "Cloudflare 簽逾 86 億美元 AI 算力合約：CPU Agent 基建成七年長約",
+    "summary": "Cloudflare 12 月 14 日公布與一家未具名的美國 AI 公司簽訂七年、總值逾 86 億美元的協議，包括 79 億美元 CPU 運算基建合約，以及逾 7.5 億美元雲端服務資金池。公司預計在 2027 財政年度第二季末交付約 45% CPU 容量，年底前完成全部部署，並為此投入約 23 億美元新增資本開支。交易顯示大規模 AI Agent 除 GPU 訓練外，日常執行、路由、狀態及安全工作亦會消耗大量通用 CPU；但 Cloudflare 未披露客戶身份，外界不應自行猜測。協議不代表 Workers 或其他香港客戶價格、配額或地區可用性已改變；香港開發者現階段應留意其 Containers、Durable Objects 與 Workers 容量及定價後續，而企業採購則要把供應商集中度、服務等級及跨區資料處理納入評估。",
+    "category": "AI 基建、雲端算力與 Agent",
+    "publishedAt": "2026-12-14T22:17:44Z",
+    "sourceLabel": "Cloudflare／Reuters",
+    "sourceUrl": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+    "references": [
+      {
+        "label": "Reuters｜Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+        "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-15-openai-skydive-live",
     "title": "OpenAI 推 Skydive：Mac 可用語音即時操控，香港 Pro 用戶屬首輪推出地區",
     "summary": "OpenAI 12 月 14 日推出 Skydive，讓用戶在 macOS ChatGPT App 以語音或文字要求 AI 即時查看畫面、點擊、輸入及操作桌面程式。系統以持續桌面影片與語音串流取代逐張截圖流程；OpenAI 稱反應時間較既有 computer use 快逾 10 倍，而 OSWorld 2.1 測試中每項任務約由 11 分鐘縮至 2 分鐘，但準確率與相同模型大致相若，相關數據屬公司測試。Skydive 正向 EEA、英國及瑞士以外的所有 Pro 用戶，以及全球 Business Premium 用戶逐步推出，因此香港 Pro 用戶屬官方首輪地區，但實際帳戶可能分批到達；現階段只支援 macOS。OpenAI 表示正常使用時桌面影像、影片及音訊不會儲存，並提供即時停止及安全攔截。香港企業應先用測試帳戶與非敏感檔案試行，付款、刪檔、發信及生產系統操作仍保留人工確認。",
@@ -15,6 +33,36 @@
       {
         "label": "The Verge｜OpenAI launches Skydive for real-time Mac control",
         "url": "https://www.theverge.com/news/1055704/openai-skydive-computer-use-mac"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-15-apple-siri-ai-traditional-chinese-live",
+    "title": "Apple 27.3 正式推出：Siri AI 支援繁體中文，香港合資格裝置可直接啟用",
+    "summary": "Apple 隨 iOS、iPadOS、macOS、watchOS 及 visionOS 27.3 正式擴展 Siri AI，加入繁體中文、挪威文、土耳其文及越南文，並加強跨 Calendar、Messages、Mail、Safari、Photos、Notes、Maps、Health 等 App 的複雜任務。Apple 香港已另行確認 Siri AI 即日起支援繁體中文；香港用戶需使用支援 Apple Intelligence 的裝置，並把 Siri 與裝置語言設為支援語言，功能仍屬 beta，而且部分能力會因裝置、地區與語言而異。更新亦把 Siri 視覺智能擴至 iPad、Mac 及 Vision Pro；部分依賴伺服器模型的功能設每日用量限制，而 Siri Recap 與 Live Rewind 仍只在測試版，未隨今次正式更新推出。對香港商戶、創作者及打工仔，繁體中文支援降低日常整理電郵、相片及行程的門檻，但在正式交付文件、發訊息、處理健康資料或跨 App 動作前，仍應逐項核對結果與私隱設定。",
+    "category": "Apple、Siri AI 與繁體中文",
+    "publishedAt": "2026-12-14T18:17:00Z",
+    "sourceLabel": "Apple 香港／Apple／The Verge／TechCrunch",
+    "sourceUrl": "https://www.apple.com/hk/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+    "references": [
+      {
+        "label": "Apple 香港｜Siri AI 即日起支援繁體中文",
+        "url": "https://www.apple.com/hk/newsroom/2026/12/siri-ai-is-available-today/"
+      },
+      {
+        "label": "Apple Support 香港｜如何啟用 Siri AI",
+        "url": "https://support.apple.com/zh-hk/127893"
+      },
+      {
+        "label": "The Verge｜Apple's iOS 27.3 update expands Siri AI",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      },
+      {
+        "label": "TechCrunch｜Apple says Siri Recap and Live Rewind won't ship with its latest software update",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
       }
     ],
     "level": "breaking",
@@ -66,24 +114,6 @@
     "active": true
   },
   {
-    "id": "2026-12-14-un-ai-children-risks-live",
-    "title": "聯合國 AI 科學小組列兒童十大風險：指現有證據已足以推動政策及監管",
-    "summary": "聯合國獨立國際 AI 科學小組發布《AI 對兒童權利與安全的影響》專題報告，歸納十類風險，包括兒童性剝削與虐待、有害內容、對擬人 AI 的情感依賴、資料抽取與私隱侵害、成癮式使用、學習損害、不平等及不適齡產品。小組指，雖然長期研究仍不足，而且現有證據偏重全球北方與青少年，但近期證據已足以支持及時的政策和治理決定；風險亦可能在設計、開發、部署與使用各階段出現，不能只把責任推給家長和兒童。報告不是新法例，亦沒有直接改變香港平台規則，但對學校、教育科技、兒童內容及 AI 玩具供應商的實際訊號清楚：採購或推出前要做兒童權利與私隱風險評估、測試年齡保障及危機轉介，並保留人工介入與申訴機制。香港家長與學校亦應留意，報告提到部分所謂安全功能缺乏獨立驗證，不能只依賴平台自稱的護欄。",
-    "category": "AI 安全、兒童權利與平台治理",
-    "publishedAt": "2026-12-14T00:00:00Z",
-    "sourceLabel": "聯合國獨立國際 AI 科學小組",
-    "sourceUrl": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
-    "references": [
-      {
-        "label": "UN Independent International Scientific Panel on AI｜The Impact of AI on Children’s Rights and Safety (PDF)",
-        "url": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/Thematic%20Brief_The%20Impact%20of%20AI%20on%20Children%27s%20Rights%20and%20Safety_Independent%20International%20Scientific%20Panel%20on%20AI_13%20Dec%202026.pdf"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
     "id": "2026-12-14-south-korea-ai-for-all-public-trial-live",
     "title": "韓國推免費「AI for All」：國產 Agent 12 月 15 日開放，可訂火車票及查政府福利",
     "summary": "韓國科學技術資訊通訊部公布政府支援的「AI for All」服務，首批由 SK Telecom、KT 及 Kakao 團隊以韓國本土模型開發，12 月 15 日上午 10 時（韓國時間）起透過 App、網站、電話、短訊、通訊軟件及電視等渠道開放。功能包括日常簡報、打電話與預約、查找政府福利，以及在取得用戶批准及完成身份核實後申請公共證明或預訂火車票；12 月 15 至 30 日會進行 16 日公眾測試，收集準確度、偏誤與安全意見。政府 2027 年預算預留約 2,500 億韓圜支援計劃，當局聲稱效能接近部分付費海外服務，但未公開完整比較標準，獨立基準亦顯示底層模型與全球前沿仍有明顯差距。服務目前面向韓國民眾，未有香港開放安排；對香港企業與政策制定者，值得留意的是政府以免費入口、公共服務整合與本土模型推動 AI 普及的模式，以及身份、授權、偏誤和公共系統責任如何在試用後落地。",
@@ -103,7 +133,25 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
+  },
+  {
+    "id": "2026-12-14-un-ai-children-risks-live",
+    "title": "聯合國 AI 科學小組列兒童十大風險：指現有證據已足以推動政策及監管",
+    "summary": "聯合國獨立國際 AI 科學小組發布《AI 對兒童權利與安全的影響》專題報告，歸納十類風險，包括兒童性剝削與虐待、有害內容、對擬人 AI 的情感依賴、資料抽取與私隱侵害、成癮式使用、學習損害、不平等及不適齡產品。小組指，雖然長期研究仍不足，而且現有證據偏重全球北方與青少年，但近期證據已足以支持及時的政策和治理決定；風險亦可能在設計、開發、部署與使用各階段出現，不能只把責任推給家長和兒童。報告不是新法例，亦沒有直接改變香港平台規則，但對學校、教育科技、兒童內容及 AI 玩具供應商的實際訊號清楚：採購或推出前要做兒童權利與私隱風險評估、測試年齡保障及危機轉介，並保留人工介入與申訴機制。香港家長與學校亦應留意，報告提到部分所謂安全功能缺乏獨立驗證，不能只依賴平台自稱的護欄。",
+    "category": "AI 安全、兒童權利與平台治理",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "sourceLabel": "聯合國獨立國際 AI 科學小組",
+    "sourceUrl": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+    "references": [
+      {
+        "label": "UN Independent International Scientific Panel on AI｜The Impact of AI on Children’s Rights and Safety (PDF)",
+        "url": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/Thematic%20Brief_The%20Impact%20of%20AI%20on%20Children%27s%20Rights%20and%20Safety_Independent%20International%20Scientific%20Panel%20on%20AI_13%20Dec%202026.pdf"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": false
   },
   {
     "id": "2026-12-14-australia-ai-human-control-cyber-live",
@@ -184,6 +232,24 @@
     "active": false
   },
   {
+    "id": "2026-12-12-openai-hardware-reveal-delayed-2027-live",
+    "title": "OpenAI 確認硬件揭曉延至 2027：今年不再公開首款消費裝置",
+    "summary": "OpenAI 向 Fortune 確認，不會按原先方向在 2026 年公開首款消費硬件，首次正式揭曉延至 2027 年；公司未交代延期原因或更具體產品時間表。行政總裁 Sam Altman 在 GPT-6.3 Astra 記者會只表示產品屬全新形態，並暗示測試期間可能出現外洩；坊間所指無螢幕揚聲器外形仍屬媒體報道，並非今次官方確認內容。對香港用戶與開發者，現階段沒有可購買產品、價格或香港上市安排，亦毋須因傳聞預先改動裝置策略；真正值得追蹤的是 2027 正式發布、香港地區支援、私隱感測範圍、訂閱要求及能否與現有 ChatGPT／Dots 帳戶整合。",
+    "category": "AI 硬件、產品路線與地區可用性",
+    "publishedAt": "2026-12-12T00:17:00Z",
+    "sourceLabel": "OpenAI／Fortune／Reuters",
+    "sourceUrl": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+    "references": [
+      {
+        "label": "Reuters｜OpenAI will not reveal hardware device in 2026 as planned",
+        "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": false
+  },
+  {
     "id": "2026-12-13-us-nspm19-ai-cybersecurity-live",
     "title": "白宮簽 NSPM‑19：聯邦機構 30 日內盤點外露系統，AI 網攻推動全面加固",
     "summary": "美國白宮簽發國家安全總統備忘錄 NSPM‑19，要求聯邦文職機構在 30 日內建立並持續更新所有對外聯網 IT／OT 系統清單，90 日內按風險完成評估及修補，並在最遲 12 個月內淘汰或更換過時系統；機構可在合適及獲授權情況下使用先進 AI 工具協助防禦。備忘錄亦要求 60 日內檢視把部分聯邦資助與最低網絡安全標準掛鈎、更新事故通報及回應流程，並鼓勵企業善意分享漏洞與事故資訊。措施公布之際，美國多州政府系統遭 AI 輔助網攻，馬里蘭州更因失業保險平台停機宣布緊急狀態。對香港企業，規則不會自動適用於一般本地公司，但向美國政府、關鍵基建或其供應鏈提供軟件、雲端及網安服務的團隊，可能面對更嚴格的資產盤點、Zero Trust、漏洞披露及供應商證明要求；現時應先核對客戶合約與聯邦資助條件，不要把美國備忘錄誤當成香港本地法例。",
@@ -206,50 +272,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-12-cloudflare-clef-2-workers-ai-live",
-    "title": "Cloudflare 推出 Clef 2：開放權重決策模型最高快 2.7 倍，一次可判讀 32 張圖",
-    "summary": "Cloudflare 正式在 Workers AI 推出第二代開放權重決策模型 Clef 2，採用 Qwen4 混合專家骨幹，可同時讀取文字、JSON 與最多 32 張圖片，並以固定選項、分數或機率輸出分類、路由與風險判斷。官方測試指長輸入速度較上一代最高快 2.7 倍，典型請求約 100 毫秒；Workers AI 價格維持每百萬 input token US$0.24、output 不收費，Apache 2.0 權重亦已公開。對香港商戶與開發者，實際用途包括商品相片核對、客服分流、詐騙／釣魚偵測及 Agent guardrail；但基準由 Cloudflare 公布，正式採用前仍要以廣東話、繁體中文及自家錯判成本重測，並為高風險決策保留人工覆核。",
-    "category": "AI 模型、開放權重與開發者平台",
-    "publishedAt": "2026-12-11T18:25:18Z",
-    "sourceLabel": "Cloudflare",
-    "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-    "references": [
-      {
-        "label": "Cloudflare Docs｜Clef 2 model and decision models",
-        "url": "https://developers.cloudflare.com/workers-ai/concepts/decision-models/"
-      },
-      {
-        "label": "Cloudflare Docs GitHub｜Add Clef 2 model and changelog",
-        "url": "https://github.com/cloudflare/cloudflare-docs/commit/fbbebfc545631c9873da2e26a8e5f3edc904ee9b"
-      },
-      {
-        "label": "Hugging Face｜Cloudflare Clef 2 open weights",
-        "url": "https://huggingface.co/cloudflare/clef-2"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-12-openai-hardware-reveal-delayed-2027-live",
-    "title": "OpenAI 確認硬件揭曉延至 2027：今年不再公開首款消費裝置",
-    "summary": "OpenAI 向 Fortune 確認，不會按原先方向在 2026 年公開首款消費硬件，首次正式揭曉延至 2027 年；公司未交代延期原因或更具體產品時間表。行政總裁 Sam Altman 在 GPT-6.3 Astra 記者會只表示產品屬全新形態，並暗示測試期間可能出現外洩；坊間所指無螢幕揚聲器外形仍屬媒體報道，並非今次官方確認內容。對香港用戶與開發者，現階段沒有可購買產品、價格或香港上市安排，亦毋須因傳聞預先改動裝置策略；真正值得追蹤的是 2027 正式發布、香港地區支援、私隱感測範圍、訂閱要求及能否與現有 ChatGPT／Dots 帳戶整合。",
-    "category": "AI 硬件、產品路線與地區可用性",
-    "publishedAt": "2026-12-12T00:17:00Z",
-    "sourceLabel": "OpenAI／Fortune／Reuters",
-    "sourceUrl": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
-    "references": [
-      {
-        "label": "Reuters｜OpenAI will not reveal hardware device in 2026 as planned",
-        "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   },
@@ -294,6 +316,32 @@
       }
     ],
     "level": "breaking",
+    "verified": true,
+    "active": false
+  },
+  {
+    "id": "2026-12-12-cloudflare-clef-2-workers-ai-live",
+    "title": "Cloudflare 推出 Clef 2：開放權重決策模型最高快 2.7 倍，一次可判讀 32 張圖",
+    "summary": "Cloudflare 正式在 Workers AI 推出第二代開放權重決策模型 Clef 2，採用 Qwen4 混合專家骨幹，可同時讀取文字、JSON 與最多 32 張圖片，並以固定選項、分數或機率輸出分類、路由與風險判斷。官方測試指長輸入速度較上一代最高快 2.7 倍，典型請求約 100 毫秒；Workers AI 價格維持每百萬 input token US$0.24、output 不收費，Apache 2.0 權重亦已公開。對香港商戶與開發者，實際用途包括商品相片核對、客服分流、詐騙／釣魚偵測及 Agent guardrail；但基準由 Cloudflare 公布，正式採用前仍要以廣東話、繁體中文及自家錯判成本重測，並為高風險決策保留人工覆核。",
+    "category": "AI 模型、開放權重與開發者平台",
+    "publishedAt": "2026-12-11T18:25:18Z",
+    "sourceLabel": "Cloudflare",
+    "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "references": [
+      {
+        "label": "Cloudflare Docs｜Clef 2 model and decision models",
+        "url": "https://developers.cloudflare.com/workers-ai/concepts/decision-models/"
+      },
+      {
+        "label": "Cloudflare Docs GitHub｜Add Clef 2 model and changelog",
+        "url": "https://github.com/cloudflare/cloudflare-docs/commit/fbbebfc545631c9873da2e26a8e5f3edc904ee9b"
+      },
+      {
+        "label": "Hugging Face｜Cloudflare Clef 2 open weights",
+        "url": "https://huggingface.co/cloudflare/clef-2"
+      }
+    ],
+    "level": "update",
     "verified": true,
     "active": false
   },
@@ -1283,46 +1331,6 @@
     "publishedAt": "2026-11-28T09:18:15Z",
     "sourceLabel": "Reuters",
     "sourceUrl": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-28-openai-apple-trade-secrets-counterclaim-live",
-    "title": "OpenAI 反告 Apple 竊取商業機密兼阻撓硬件供應：雙方爭奪未來 AI 裝置控制權",
-    "summary": "OpenAI 11 月 27 日向加州聯邦法院提出反申索，指控 Apple 透過重新聘用一名前 OpenAI 員工取得新裝置及產品路線圖的機密資料，並向硬件供應商施壓，阻止其與 OpenAI 合作。Apple 否認利用該員工取得 OpenAI 機密，也否認壓制 AI 裝置競爭，並稱反申索是轉移其原先控告 OpenAI 挖角及盜用 Apple 商業機密的焦點。現階段兩邊說法均屬訴訟主張，法院尚未裁定任何一方違法；事件顯示 OpenAI 的消費硬件計劃正與 Apple 形成直接競爭，但未有新產品日期或香港上市安排。",
-    "category": "AI 硬件與商業訴訟",
-    "publishedAt": "2026-11-27T18:28:36Z",
-    "sourceLabel": "Reuters／OpenAI 訴訟文件",
-    "sourceUrl": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
-    "references": [
-      {
-        "label": "OpenAI｜Apple is getting this wrong（案件文件與公司立場）",
-        "url": "https://openai.com/index/apple-is-getting-this-wrong/"
-      },
-      {
-        "label": "CBS News｜OpenAI countersues Apple",
-        "url": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-28-japan-ai-law-penalties-live",
-    "title": "日本擬修訂 AI 法：高階模型供應商須防網攻，違規可被調查及處罰",
-    "summary": "日本政府 AI 戰略小組 11 月 27 日提出修法綱要，擬要求高階 AI 服務供應商採取防止網絡攻擊的措施，並加強政府調查、指導及處罰權力；政府希望盡快定稿並提交國會。現行 AI 法以促進應用為主，執行力被指有限。現時尚未公布正式法案全文、適用門檻、罰款金額、域外效力或生效日期，因此不能把綱要當作已通過法律。對在日本提供服務或處理日本客戶資料的香港企業而言，下一步應留意事故通報、安全證據及第三方審計要求。",
-    "category": "AI 政策與監管",
-    "publishedAt": "2026-11-27T14:14:00Z",
-    "sourceLabel": "Jiji Press／Nippon.com",
-    "sourceUrl": "https://www.nippon.com/en/articles/-/58131",
-    "references": [
-      {
-        "label": "AI4Japan｜修法綱要與仍待確認細節",
-        "url": "https://ai4japan.com/en/news/japan-drafts-ai-act-amendment-requiring-frontier-ai-providers-to-take-safety-measures-and-report-incidents-with-penalties/"
-      }
-    ],
     "level": "breaking",
     "verified": true,
     "active": false
