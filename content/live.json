@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-15-nvidia-halts-compliant-ai-chip-china-shipments-live",
+    "title": "路透：NVIDIA 暫停多款合規 AI 晶片對華付運，RTX Pro 5500 十二月小批次亦取消",
+    "summary": "路透 12 月 15 日引述兩名知情人士報道，NVIDIA 已通知中國客戶暫停付運多款符合美國出口規則的 AI 晶片，包括 L20、RTX Pro 5000 與 RTX Pro 6000D，並取消原定 12 月小批量付運的新 RTX Pro 5500。今次屬路透獨家消息，NVIDIA 未有公開確認，亦未見美國政府宣布新的出口禁令；因此只能確認路透所報的客戶通知，不能把原因或持續時間寫成定案。路透早前指字節跳動、阿里巴巴及騰訊等中國企業合計訂購逾 300 萬張 RTX Pro 5500，標價總值逾 350 億美元，若暫停持續，會直接影響中國 AI 算力部署及相關供應鏈。對香港雲端商、硬件渠道與跨境 AI 團隊，現階段應向供應商核實實際型號、交期與替代容量，並把取消、出口審批及服務中斷條款寫入合約；在 NVIDIA 或監管機構正式公告前，不應假設所有對華合規晶片已永久禁售。",
+    "category": "AI 晶片、出口管制與中國供應鏈",
+    "publishedAt": "2026-12-15T05:09:29Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+    "references": [
+      {
+        "label": "CNBC｜Nvidia halts China shipments of AI chips that comply with U.S. rules, sources say",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-15-deepseek-v41-flash-1214-live",
     "title": "DeepSeek 更新 V4.1‑Flash：Web、App、API 同步換版，定價不變",
     "summary": "DeepSeek 12 月 14 日把 V4.1‑Flash 更新至 V4.1‑Flash‑1214，Web、App 及 API 已同步上線，現有 deepseek-flash API 名稱與價格不變。官方表示模型由 NVIDIA 與華為昇騰 950DT GPU 共同訓練，並公布 Terminal Bench 4.1、OSWorld V2.1、研究數學等測試的改進；相關分數屬公司評測，部分使用指定 harness、離線子集或私人測試集，不應直接當成獨立排名。WSJ 於香港時間 12 月 15 日 16:03 刊出獨立報道，確認今次更新重點包括較長時間電腦操作、編程、工具並行及 3D 場景處理。對香港開發者，既有 API 整合毋須改模型名稱或價格，可先用繁體中文、廣東話、電商與電腦操作任務做回歸測試；涉及自動落單、求職申請、檔案修改或其他外部動作仍要保留逐步確認、權限限制與審計紀錄。",
@@ -1313,28 +1331,6 @@
       {
         "label": "UBTECH｜Walker S 工業人形機械人產品線",
         "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-29-samsung-humanoid-ces-2027-live",
-    "title": "Samsung 擬於 CES 2027 展示首款自研人形機械人：公司未正式公布規格",
-    "summary": "Reuters 11 月 29 日引述知情人士稱，Samsung Electronics 上周向董事會展示自研人形機械人原型，計劃明年 1 月在拉斯維加斯 CES 2027 公開亮相；韓聯社亦引述業界人士報道相同安排。展示重點包括全身控制，以及利用手臂和手部拾取、操控物件。Samsung 拒絕向 Reuters 置評，現時未有公司正式公布的產品名稱、完整規格、售價或落地時間，因此只能視為有多個可靠消息來源支持的預定展示計劃，不能寫成產品已發布。若最終以工廠作首個商用場景，香港製造、物流及自動化服務商應重點觀察手部操作成功率、安全認證、維護成本與系統整合要求，而非只看舞台示範。",
-    "category": "AI 機械人與智能製造",
-    "publishedAt": "2026-11-29T03:31:52Z",
-    "sourceLabel": "Reuters／韓聯社",
-    "sourceUrl": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
-    "references": [
-      {
-        "label": "Yonhap｜Samsung to debut its 1st humanoid robot at CES 2027",
-        "url": "https://en.yna.co.kr/view/AEN20261129001300320"
-      },
-      {
-        "label": "Samsung Newsroom｜AI-Driven Factories by 2030",
-        "url": "https://news.samsung.com/sg/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030"
       }
     ],
     "level": "update",
