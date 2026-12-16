@@ -1,0 +1,550 @@
+[
+  {
+    "id": "2026-12-16-nvidia-china-chip-halt",
+    "rank": 1,
+    "featured": true,
+    "title": "Nvidia 停向中國出貨四款合規 AI 晶片：L20、RTX Pro 系列同遭叫停，逾 350 億美元訂單受影響",
+    "excerpt": "Nvidia 通知中國客戶暫停出貨四款符合美國出口管制嘅 AI 晶片，並取消 RTX Pro 5500 嘅 12 月小批量出貨；公司未交代原因或停運幾耐。",
+    "category": "AI 晶片與地緣政策",
+    "readTime": "8 分鐘",
+    "sourceUrl": "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say",
+    "sourceLabel": "Reuters／The Straits Times",
+    "sourceType": "可靠媒體",
+    "references": [
+      {
+        "label": "The Straits Times｜Nvidia halts China shipments of AI chips that comply with US export rules",
+        "url": "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say"
+      },
+      {
+        "label": "The Hindu BusinessLine｜Nvidia halts China shipments of AI chips that comply with US export rules",
+        "url": "https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece"
+      }
+    ],
+    "quickTake": "Nvidia 主動停售合規晶片，係策略大逆轉：唔係美國禁令收緊，而係公司喺政治壓力下自己煞車。中國買家手上逾 350 億美元訂單即時懸空，短期要轉向國產或二手供應。",
+    "summary": "Nvidia 通知中國客戶暫停出貨四款符合美國出口管制嘅 AI 晶片，包括 L20 同 RTX Pro 系列，並取消 RTX Pro 5500 嘅 12 月小批量出貨。公司未交代原因或期限，字節跳動、阿里巴巴同騰訊手上逾 350 億美元訂單即時懸空。事件反映出口管制正由法律條文，變成企業自行管理嘅商業風險。",
+    "whatHappened": "路透社引述兩名知情人士報道，Nvidia 已經通知中國客戶，暫停出貨四款獲准向中國出售嘅 AI 晶片，包括數據中心加速器 L20、專業繪圖卡 RTX Pro 5000 同 RTX Pro 6000D，第四款產品未有公開名稱。公司同時取消原定 12 月小批量出貨嘅新款 RTX Pro 5500。報道指，字節跳動、阿里巴巴同騰訊早前合共訂購超過 300 萬張 RTX Pro 5500，標價總值逾 350 億美元。消息人士未有說明停運原因或會維持幾耐，Nvidia 亦未公開回應。報道又指，RTX Pro 5500 系統嘅整體運算能力可能超出美國出口限制，係今次叫停嘅其中一個考慮。截至 10 月 25 日止季度，來自中國及香港客戶嘅收入升至 110.5 億美元，一年前同期係 29.7 億美元。美國商務部長盧特尼克將於 12 月 17 日就 Nvidia 同先進 AI 晶片出口管制，到參議院銀行委員會作證。",
+    "reportingContext": "要分清兩個層次：呢四款晶片本身符合美國出口管制，理論上可以合法出售；今次係 Nvidia 自己決定唔出貨，唔係美國政府新加禁令。路透社嘅報道建基於兩名匿名消息人士，公司本身未確認，細節仍有待核實。背景方面，美國當局正調查疑似經新加坡轉運 Nvidia 晶片嘅案件，參議員霍利亦喺 12 月 14 日提出法案，擬把晶片、AI 技術、數據中心支援同投資一併納入對華限制，本台昨日已經報道。兩件事性質唔同，但方向一致：出口管制正由單一硬件，擴展到成條能力供應鏈。另一邊廂，DeepSeek 喺 12 月 14 日推出 V4.1-Flash，並披露以 Nvidia 同華為昇騰晶片聯合訓練，反映中國買家早已為供應不穩做準備。讀者唔好將停運同禁運混為一談，前者可以隨時恢復，後者要經過立法程序。另外要留意消息來源嘅局限：路透社引述嘅係兩名匿名知情人士，Nvidia、字節跳動、阿里巴巴同騰訊都未有回應，第四款被停售產品嘅名稱亦未公開。讀者應該將今次報道理解為可靠媒體嘅獨家消息，而唔係公司官方公告。過往同類獨家消息通常準確，但細節例如停運範圍同期限，仍有待官方確認。值得對照嘅係，Nvidia 上季來自中國及香港嘅收入大升，反映需求本身並無減弱，停售決定唔係因為賣唔出，而係風險判斷改變。市場反應亦值得留意：消息出街後，Nvidia 股價跌至 5 月以嚟最低收市，反映投資者擔心中國業務前景；但單日股價波動受多種因素影響，唔應該單憑一日走勢判斷長期影響。",
+    "deepDive": "對 Nvidia 嚟講，今次係商業策略嘅大逆轉。公司多年嚟嘅做法係喺合規範圍內盡量賣：為中國市場特製降規版本，保住呢個全球第二大 AI 市場。中國及香港客戶單季已經貢獻 110.5 億美元收入，佔比唔細。主動停售，等於公司判斷繼續出貨嘅政治同法律風險，已經大過呢筆生意嘅價值。箇中原因可能有三層。第一係執法風險：美國當局正調查晶片經第三地轉運，喺調查未明朗之前，收緊出貨係最穩陣嘅自保。第二係立法風險：霍利嘅法案雖然未通過，但提出咗間接支援呢個闊概念，連數據中心託管同雲端租用都可能納入規管；公司寧願先停，唔想日後被指違規。第三係商譽同股價：報道出街當日，Nvidia 股價跌至 5 月以嚟最低收市，市場顯然擔心中國業務前景。對中國買家嚟講，選擇唔多：國產晶片產能同生態仍在追趕、二手市場價格會升、雲端租用亦可能受間接支援條款影響。DeepSeek 公開以昇騰聯合訓練，係一個訊號：異質硬件組合正成為避險策略。Nvidia 早前已向客戶表示，RTX Pro 5500 嘅需求超出計劃產能；今次取消 12 月小批量出貨，令原本預計 2027 年第一季先開始商業交付嘅時間表更加不明朗。長遠嚟講，今次事件可能加速兩個趨勢。一係中國 AI 產業鏈加速去美國化，由晶片設計、製造到軟件生態，都要搵替代方案；二係全球 AI 算力供應出現分叉，唔同地區用唔同硬件、唔同標準，開發者要為多套硬件做適配，成本上升。對中小企嚟講，最實際嘅影響係算力價格同供應穩定性：如果合規晶片都可以隨時停售，採購合約就要加入供應中斷條款，或者預留第二供應商。對香港嘅啟示更直接：香港一直係晶片貿易、融資同雲端服務嘅樞紐，轉口、再出口同最終用途審查會收緊；銀行、雲商同專業服務機構，好可能先於法律生效，已經加強對中國 AI 相關客戶嘅盡職審查。對香港市場嚟講，影響可以分三層。第一層係上市公司：阿里巴巴同騰訊係受影響訂單嘅買家，兩間公司喺港股上市，投資者要留意佢哋 AI 算力成本會否上升、交付周期會否拉長，以及會否轉向國產晶片或增加雲端租用。第二層係貿易同金融：香港一直係晶片轉口、融資同結算嘅樞紐，轉口審查收緊會直接影響相關貿易商同物流商；銀行對中國 AI 相關客戶嘅盡職審查亦可能加強，影響融資成本同審批時間。第三層係本地 AI 生態：香港初創同研究機構租用 GPU 嘅價格同供應可能波動，如果大型雲商將算力優先分配畀大客戶，細客戶可能面對加價或排隊。長遠嚟講，算力供應分叉亦會影響香港作為 AI 樞紐嘅定位：如果全球形成兩套硬件生態，香港要同時支援兩套標準，成本會上升，但亦可能成為兩邊市場之間嘅橋樑。企業而家最應該做嘅，係將算力供應鏈當成風險管理課題：盤點依賴邊間供應商、邊種晶片、有無第二供應商、合約有無供應中斷條款。唔好等到出貨真係停咗先至諗對策。",
+    "whyImportant": "今次事件改寫咗一條基本假設：合規就等於可以賣。當最大嘅晶片公司都選擇主動停售，出口管制就唔再只係政府嘅事，而係企業每日要管理嘅商業風險。對全球 AI 供應鏈嚟講，呢個轉變會推高算力成本、拉長交付周期，並加速中國同其他地區建立自主供應鏈。對投資者，晶片股估值要重新計入政策風險；對用家，算力供應穩定性變成採購決策嘅核心考慮。香港作為貿易同金融樞紐，感受會特別直接：轉口審查、融資盡職調查同雲端合約條款，全部都可能收緊。對投資者嚟講，晶片股估值模型要加入新變量：政策風險唔再係尾部風險，而係經常性風險。對用家嚟講，算力採購唔再只係價錢問題，而係供應穩定性問題。對政策制定者嚟講，企業自發停售顯示，出口管制嘅實際影響範圍，已經超出法律條文寫明嘅範圍。",
+    "whatToWatch": "留意 Nvidia 會否發正式聲明交代停運原因同期限；盧特尼克 12 月 17 日喺參議院銀行委員會嘅證供；字節跳動、阿里巴巴同騰訊會否確認訂單受影響；二手市場同國產晶片價格變化；霍利法案嘅委員會審議進度。同時留意香港海關同金融機構會否就轉口同融資加強審查，以及雲端供應商會否修訂涉及內地最終用途嘅服務條款。如果停運延長，仲要睇中國雲端服務商會否轉向國產晶片，以及對香港數據中心需求有無外溢效應。同時要留意二手晶片市場價格會否急升，以及國產晶片廠商股價同訂單會否受惠；香港海關對轉口貨物嘅檢查會否加強。",
+    "take": "AIson 分析：唔好將今次當成單一禁令——重點係連合規產品都賣唔到，代表地緣風險已經由法律條文變成企業自行管理嘅商業風險。香港企業要做嘅唔係估禁令幾時嚟，而係盤點自己對美國晶片、雲端同內地最終用途嘅暴露，再決定採購同合約條款。對投資者嚟講，晶片股估值要重新計入政策風險，唔好只睇需求增長。",
+    "hkImpact": [
+      "香港數據中心同雲端服務商要盤點對美國晶片同內地最終用途嘅暴露，轉口、再出口同融資審查可能先於法律收緊。",
+      "阿里巴巴同騰訊係受影響訂單嘅買家，港股投資者要留意兩間公司 AI 算力成本同交付周期會否受壓。",
+      "本地 AI 初創同開發者租用 GPU 嘅價格同供應可能波動，採購合約應加入供應中斷條款或預留第二供應商。",
+      "香港海關同金融機構對轉口同融資嘅審查可能加強，從事晶片貿易嘅公司要預留合規成本。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "停運原因同期限未明，屬公司自發決定而非新禁令；先盤點暴露，唔宜即時改變採購或投資決定。",
+    "aisonScore": 9.7,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "Nvidia",
+      "AI 晶片",
+      "中國",
+      "出口管制"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-uk-cma-meta-whatsapp",
+    "rank": 2,
+    "featured": true,
+    "title": "英國 CMA 勒令 Meta 開放 WhatsApp：競爭對手 AI 助手可繼續接觸英國用戶",
+    "excerpt": "英國競爭及市場管理局發出臨時指令，要求 Meta 容許第三方通用 AI 助手經 WhatsApp Business 平台向英國用戶發訊，條件唔可以差過其他商家 12 月 8 日嘅待遇。",
+    "category": "AI 監管與平台競爭",
+    "readTime": "8 分鐘",
+    "sourceUrl": "https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/",
+    "sourceLabel": "TechRepublic／Reuters",
+    "sourceType": "可靠媒體",
+    "references": [
+      {
+        "label": "TechRepublic｜UK Orders Meta to Allow Rival AI Agents on WhatsApp",
+        "url": "https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/"
+      },
+      {
+        "label": "Reuters via Euronext｜British competition watchdog orders Meta to allow rival AI agents on WhatsApp",
+        "url": "https://live.euronext.com/en/financial-news/british-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp"
+      }
+    ],
+    "quickTake": "監管出手嘅速度值得留意：由立案到臨時指令只係五日。重點唔係罰款，而係保住競爭對手喺調查期間繼續存在——一旦被趕出 WhatsApp，就算日後勝訴都未必返得切。",
+    "summary": "英國競爭及市場管理局（CMA）喺 12 月 14 日發出臨時指令，要求 Meta 容許第三方通用 AI 助手同 Agent 繼續經 WhatsApp 接觸英國用戶，條件唔可以差過其他商家喺 12 月 8 日享有嘅待遇。Meta 有五個工作天修訂條款，指令最長可維持三年。指令最長可維持三年，違規罰款可達全球營業額 5%。",
+    "whatHappened": "CMA 喺 12 月 14 日傍晚 5 時半（格林威治時間）根據《1998 年競爭法》第 35 條發出臨時指令，案件編號 51816。指令要求 Meta 容許第三方通用 AI 助手同 AI Agent，經 WhatsApp Business 平台向持有英國（+44）電話號碼嘅用戶發送訊息，條款同收費唔可以差過其他商家喺 12 月 8 日享有嘅待遇。Meta 須於五個工作天內修訂 WhatsApp Business 平台條款，喺條款修訂之前唔可以執行限制 AI 供應商嘅相關條款。CMA 喺 12 月 9 日立案調查，質疑 Meta 濫用市場支配地位：一邊將自家 AI Agent Muse 喺 11 月 23 日引入英國 WhatsApp 並置於顯眼位置，一邊收緊競爭對手經平台接觸用戶嘅途徑，個人 AI 助手 Instinct 已經因此被迫停止服務。指令最長可維持三年，違規可被罰全球營業額最高 5%，另加每日罰款。",
+    "reportingContext": "臨時措施唔等於違法定論。CMA 仲要證明兩件事：Meta 喺相關英國市場擁有支配地位，以及限制對手同時推廣自家產品構成濫用。調查會繼續，CMA 亦表明可因應情況更改、取代或撤回指令。Meta 嘅回應係，用戶仍然可以喺應用商店使用各類 AI 助手，而且 Muse 本身並唔使用 WhatsApp Business API。值得留意嘅係 12 月 8 日呢個比較基準：即係 CMA 通知 Meta立案前一日嘅待遇，目的係防止 Meta 喺調查期間偷步收緊條件。指令範圍亦有限：只覆蓋向英國電話號碼用戶發送訊息，唔保證對手用到 WhatsApp 全部功能或整合。CMA 亦建議咗最簡單嘅修正方法：將英國加入 AI 供應商條款已經豁免嘅國家名單。指令嘅法律基礎值得一講：CMA 係根據《1998 年競爭法》第 35 條發出臨時措施，呢條條文容許監管機構喺調查期間採取緊急行動，防止競爭受到無法彌補嘅損害。門檻唔低：CMA 要證明有迫切需要，而且措施要合乎比例。CMA 喺 12 月 9 日立案，12 月 14 日就落指令，五日內完成，反映監管機構認為競爭對手被趕出 WhatsApp 嘅損害難以逆轉：一旦用戶流失、服務停運，就算日後勝訴都未必返得切。Meta 嘅抗辯方向亦值得留意：公司強調用戶仍然可以喺應用商店下載各類 AI 助手，認為競爭並無被封殺；但 CMA 嘅關注點唔係用戶有無其他途徑下載 App，而係喺 WhatsApp 入面，Meta 自家產品係咪享有唔公平嘅優勢。呢個分別，正係平台競爭案件嘅核心爭拗。",
+    "deepDive": "今次事件嘅核心唔係邊個模型勁啲，而係邊個控制到用戶每日打開嘅通訊入口。WhatsApp 全球用戶以十億計，喺英國更加係主流通訊工具；AI 助手要接觸用戶，最自然就係喺用戶已經喺度嘅地方出現。如果平台營運者同時係參賽者——自家 Agent 內置喺 App 入面，對手就要經收費嘅商業平台、受條款限制——競爭起點已經唔對等。CMA 用競爭法臨時措施出手，速度比歐盟《數碼市場法》式嘅守門人規則更快：立案五日就落指令，唔使等立法。呢個模式值得其他司法管轄區留意，包括香港：香港競爭法並無同等嘅臨時措施權力，處理平台封殺對手嘅個案往往需時更長。對 AI Agent 初創嚟講，今次係一個提醒：分發渠道風險已經同模型質素一樣重要。一個助手做得幾好，如果去唔到用戶面前都係零；依賴單一平台分發，等於將生死交畀平台嘅條款修訂。值得追問嘅係，唔差過其他商家嘅待遇喺實際操作上點量度：收費、訊息限速、功能開放程度，任何一項有差別都可以變相封殺。Meta 喺 12 月 21 日前要交出修訂條款，CMA 亦要求 Meta 喺 15 個工作天內書面匯報合規措施，呢兩份文件將會係判斷指令有無實效嘅關鍵。長遠嚟講，如果 CMA 最終裁定 Meta 違規，可能要面對罰款同結構性補救；如果 Meta 上訴成功，監管機構日後再用臨時措施介入平台規則嘅門檻亦會提高。如果將時間線拉長，今次事件只係全球平台監管浪潮嘅其中一波。歐盟《數碼市場法》已經要求守門人平台開放互通，美國亦有多宗針對大型科技公司嘅反壟斷訴訟進行中；英國選擇用競爭法臨時措施呢條快車道，係因為立法需時，而 AI Agent 市場變化太快，等唔到。對 AI Agent 初創嚟講，今次裁決有兩面啟示。正面係，監管機構願意為分發渠道公平出手，細公司唔使完全睇平台面色；反面係，合規成本上升：要喺 WhatsApp Business 平台營運，就要符合平台條款、監管要求同埋各地唔同嘅規則，法務成本唔細。對 Meta 嚟講，今次係一次警號：如果最終裁定違規，罰款可以高達全球營業額 5%，仲可能面對結構性補救，例如要將 Muse 同 WhatsApp 嘅整合分拆，或者開放 API 畀對手。對香港嘅啟示係制度層面：香港《競爭條例》並無英國式嘅臨時措施權力，競委會處理平台封殺對手嘅個案，往往要經過漫長調查先可以採取行動；喺 AI Agent 市場變化咁快嘅環境下，呢個制度落差值得政策制定者留意。香港企業亦要留意，WhatsApp 喺香港係主流通訊工具之一，如果 Meta 因應英國指令調整全球條款，香港用戶同商家都會受影響；反過嚟講，如果 Meta 只為英國改條款，香港市場嘅對手助手仍然受限，變相出現監管套利。",
+    "whyImportant": "呢個係首宗主要監管機構強制通訊平台喺調查期間繼續開放畀競爭對手 AI Agent 嘅個案。WhatsApp 係全球最大嘅通訊入口之一，裁決會影響 Agent 點樣接觸用戶、點樣收費，以及平台營運者可唔可以偏袒自家產品。對香港企業同開發者嚟講，雖然指令只限英國，但佢確立咗一個原則：控制入口嘅平台唔可以用條款封殺對手。呢個原則好可能被其他地區監管機構引用，影響全球 Agent 生態嘅分發規則。更深層次嘅意義在於，監管機構開始將 AI Agent 視為獨立市場，而唔係聊天機械人嘅延伸。Agent 可以購物、訂旅行、處理文件，涉及嘅商業利益遠大過一般聊天功能；邊個控制到 Agent 嘅分發渠道，邊個就控制到下一代軟件入口。今次裁決確立咗一個原則：入口唔可以被用嚟封殺對手。",
+    "whatToWatch": "留意 Meta 會否喺 12 月 21 日限期前修訂 WhatsApp Business 條款，以及修訂內容係咪真正做到同等待遇；Instinct 等受影響服務會否恢復；CMA 會否公布最終裁決時間表；Meta 會否提出上訴；歐盟同美國監管機構會否跟隨類似做法。同時要睇 WhatsApp Business API 嘅收費同功能會否有變，呢啲先係決定對手生存空間嘅實際條件。同時留意 CMA 會否公布調查時間表，以及 Meta 會否就臨時措施提出司法覆核；香港競委會會否就類似平台行為發表意見。",
+    "take": "AIson 分析：Agent 競爭嘅戰場已經由模型能力轉移到分發渠道。邊個控制到用戶每日打開嘅通訊入口，邊個就控制到 Agent 嘅生意；監管今次出手，係話俾平台聽唔可以用自家 Agent 封殺對手。香港團隊做 Agent 產品，唔可以只諗模型，要諗定多渠道分發同平台條款風險。監管機構願意為分發渠道公平出手，細公司唔使完全睇平台面色。",
+    "hkImpact": [
+      "香港有唔少公司用 WhatsApp Business API 做 AI 客服，要留意 Meta 會否因應英國指令調整全球條款同收費。",
+      "本地 Agent 初創要吸取教訓：唔好將分發完全押注喺單一通訊平台，應該預留網站、App 同其他渠道。",
+      "香港消費者日後喺 WhatsApp 用到嘅 AI 助手選擇可能增加，但要留意唔同助手嘅私隱條款同資料處理方式。",
+      "香港競委會處理平台封殺對手個案嘅權力同英國唔同，制度落差值得政策制定者留意。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "臨時措施未等於違法定論，Meta 仲有五個工作天改條款；用 WhatsApp 做客服嘅港企應留意條款變化，暫毋須轉平台。",
+    "aisonScore": 9.5,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 4,
+      "developer": 4
+    },
+    "tags": [
+      "Meta",
+      "WhatsApp",
+      "英國 CMA",
+      "競爭法"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-openai-federal-ai-agency",
+    "rank": 3,
+    "featured": true,
+    "title": "OpenAI 游說華府設聯邦 AI 監管機構：可為最強模型設能力上限，Altman 親赴國會",
+    "excerpt": "OpenAI 行政總裁 Altman 同總裁 Brockman 親赴華盛頓，游說國會同特朗普政府設立聯邦 AI 監管機構，連同一個國際對口組織，為最前沿模型設能力上限並可檢查開發過程。",
+    "category": "AI 治理與監管",
+    "readTime": "8 分鐘",
+    "sourceUrl": "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-ai-agency-ai-oversight/417797/",
+    "sourceLabel": "Nextgov/FCW／Axios",
+    "sourceType": "可靠媒體",
+    "references": [
+      {
+        "label": "Nextgov/FCW｜OpenAI proposes a new federal agency for AI oversight",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-ai-agency-ai-oversight/417797/"
+      },
+      {
+        "label": "AP via WPTF｜OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+        "url": "https://www.wptf.com/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+      }
+    ],
+    "quickTake": "最值錢嘅 AI 公司主動要求監管自己——背後係想將規則寫成對自己有利嘅形狀，同時搶佔負責任嘅話語權。提案暫時只係備忘錄，無草案、無贊助議員、無時間表。",
+    "summary": "OpenAI 行政總裁 Sam Altman 同總裁 Greg Brockman 喺 12 月 15 日親赴華盛頓，游說國會議員同特朗普政府官員設立一個新嘅聯邦 AI 監管機構，連同一個國際對口組織。新機構將聚焦最強大嘅 AI 系統，可設能力上限、檢查開發過程，並要求未達安全標準嘅開發者先解決風險再繼續。目前提案未有法案文本、贊助議員、架構、資金來源或時間表。",
+    "whatHappened": "Axios 率先報道，OpenAI 隨後確認：Altman 同 Brockman 喺 12 月 15 日（星期二）到華盛頓，向兩黨國會議員同特朗普政府官員推銷設立聯邦 AI 監管機構嘅構想。公司同日發表網誌同備忘錄，開首一句係：AI 應該只以人類能夠控制嘅速度前進。根據備忘錄，新機構將聚焦最強大嘅 AI 系統，負責訂立能力上限、有權檢查 AI 開發過程（自行檢查或透過獨立專家），並要求未達到安全標準嘅開發者先解決相關風險，之後先可以繼續。國際對口組織會喺安全標準上協調各國。Altman 早一日已經喺佛羅里達州 G20 峰會場邊，向各國領袖預告呢個構想。同日，OpenAI 亦發表文章，警告將決策交託畀能力愈嚟愈強嘅 AI 模型，可能侵蝕人類判斷力同自主權，認為保住人類理解能力至關重要。目前提案未有法案文本、贊助議員、架構、資金來源或時間表，亦未說明會否凌駕各州 AI 法例。",
+    "reportingContext": "OpenAI 並非首次要求監管：公司早喺 2023 年已經提倡為前沿模型設立發牌制度，今次係將舊主張具體化，加入能力上限、檢查權同停工權。時機值得留意：提案喺 G20 峰會翌日提出，而特朗普喺峰會上表明拒絕任何全球主義 AI 規則；英國首相則尋求自願性安全協議。加州州長紐森喺 12 月 11 日亦簽署咗州級 AI 命令，聯邦同州級規則之間嘅張力正在升溫。另一個背景係，民主黨將於 1 月 3 日新一屆國會復會時掌控兩院，OpenAI 明言期待同新國會合作，並稱已見到兩黨推動強制安全標準嘅勢頭。讀者要分清：今次係一間公司嘅遊說提案，唔係政府政策；Axios、美聯社同 CNBC 嘅報道都引述公司發言人，未見國會或政府方面嘅正式回應。文章關於人類判斷力嘅警告，屬於 OpenAI 自身立場，唔係獨立研究結論。值得留意嘅係提案提出嘅場合同對象：Altman 先喺 G20 峰會場邊向各國領袖預告，再到華盛頓游說國會同政府，呢個次序顯示 OpenAI 同時打緊兩條線——國際共識同國內立法。特朗普喺 G20 上表明拒絕任何全球主義 AI 規則，英國首相則尋求自願性安全協議，兩者立場南轅北轍；OpenAI 提出嘅國際對口組織，正正係想喺兩者之間搵中間路線。另一邊廂，加州州長紐森喺 12 月 11 日簽署州級 AI 命令，顯示州政府唔會等聯邦行動；如果聯邦機構最終成立，州法同聯邦法嘅關係將會係首個要解決嘅法律問題。報道方面要留意：Axios 率先報道會議安排，美聯社引述公司政策傳訊主管確認細節，CNBC 亦確認會議進行中；三方報道互相印證，事實基礎穩固。但提案內容本身只來自 OpenAI 嘅備忘錄同網誌，國會同政府方面未有正式回應，提案能否落地仍然未知。",
+    "deepDive": "點解一間最前沿嘅 AI 公司會主動要求俾人管住？答案可能有三層。第一係話語權：邊個寫規則，邊個就定義咩叫安全。OpenAI 率先提出具體架構，等於將辯論框架定喺自己熟悉嘅方向，而唔係等監管機構由零開始寫。第二係合規門檻：能力上限、檢查同安全評估都需要大量資源，小型競爭對手未必負擔得起；一套為巨頭而設嘅規則，客觀上會拉高後來者嘅入場成本。第三係責任轉移：如果聯邦機構批出嘅標準成為行業基準，日後出事，企業可以話自己符合官方要求；同時，聯邦規則亦可能凌駕各州法例，令企業唔使應付五十套唔同嘅州法。值得追問嘅係，能力上限點樣量度：用算力、參數量、基準分數，定係實際部署風險？門檻定得太低會拖慢創新，定得太高就形同虛設。檢查權亦涉及商業秘密：監管機構要睇幾深，先可以判斷一個模型安唔安全？國際對口組織更加複雜：美國主導嘅標準，中國會唔會接受？如果唔接受，全球 AI 治理會唔會分裂成兩套體系？對香港嚟講，最直接嘅影響唔係華府嘅架構圖，而係產品層面：如果美國為最強模型設限，香港用戶用到嘅模型版本、功能同推出時間都可能隨之改變；企業採購合約亦可能開始引用聯邦安全標準作為合規要求。香港政策制定者亦要留意：美國、英國、歐盟同中國正各自摸索監管模式，香港作為國際樞紐，最終可能要喺幾套標準之間搵平衡。要理解呢份提案，唔可以只睇字面，要睇邊個受益。支持者會話，前沿實驗室最了解風險，由佢哋主動提出監管，係負責任嘅表現；懷疑者會話，呢個係典型嘅監管俘獲：巨頭幫監管機構寫規則，規則寫成之後，最受惠嘅就係巨頭本身。兩種講法都有道理，關鍵在於細節：能力上限用咩指標量度？檢查權去到幾深？邊個有權叫停？呢啲問題一日未答，提案都只係方向宣示。舉例嚟講，如果能力上限以算力做指標，門檻定喺邊度會直接決定邊啲公司受規管、邊啲唔受；如果以基準分數做指標，基準邊個定、點樣防止操縱，又係另一堆問題。檢查權亦涉及商業秘密：監管機構要睇訓練數據、模型權重定係只睇安全評估報告？睇得太淺，監管形同虛設；睇得太深，企業唔會合作。國際對口組織更加複雜：美國主導嘅標準，中國會唔會接受？如果唔接受，全球 AI 治理會唔會分裂成兩套體系，令跨國企業要同時符合兩套規則？對香港企業嚟講，最實際嘅跟進方法係三點：第一，留意採購合約會否開始引用聯邦安全標準，尤其係向美國供應商採購模型服務嘅合約；第二，留意公司內部 AI 治理框架，係咪已經有能力上限、風險評估同叫停機制——監管未到，自己先做好，成本最低；第三，留意香港本地監管動向，金管局、證監會等機構對 AI 應用嘅指引，可能會參考美國聯邦標準。",
+    "whyImportant": "呢個係首個由前沿實驗室提出、具備實權嘅聯邦 AI 監管方案：唔只係原則宣示，而係包括能力上限、開發檢查同叫停權。提案將會定下 2027 年美國國會辯論嘅框架，影響邊啲模型可以開發、點樣開發，以及邊個有權叫停。對香港企業同用家嚟講，美國規則最終會透過產品版本、雲端服務條款同採購合約傳導過嚟，唔係遙遠嘅華府政治。更重要嘅係，提案將能力上限呢個概念帶入主流辯論。以前討論 AI 安全，多數講自願承諾同行業守則；依家一間前沿實驗室公開話，某啲能力應該有上限，而且應該有機構有權執行。無論提案最終成唔成事，辯論嘅起點已經改變咗。",
+    "whatToWatch": "留意國會同特朗普政府嘅正式回應，尤其係 2027 年 1 月 3 日新一屆國會復會後嘅動向；Anthropic、Google 同 Meta 會否支持或反對；加州會否堅持州級規則；G20 會否有後續安全協議；OpenAI 會否公布更多關於能力上限量度方法嘅細節。同時留意 OpenAI 關於人類判斷力嘅文章會否引發學界回應，呢個論述可能成為日後監管辯論嘅理據之一。同時留意其他實驗室會否發表立場：Anthropic、Google 同 Meta 嘅取態，將決定提案係行業共識定係 OpenAI 單方面主張；加州同其他州份會否反對聯邦凌駕州法。",
+    "take": "AIson 分析：唔好只睇要求監管四隻字——要睇邊個寫規則、門檻點定、邊個有權叫停。對香港企業嚟講，最實際係留意採購合約會唔會開始引用聯邦安全標準，以及模型能力上限會唔會影響到香港用到嘅產品版本。監管辯論先啱啱開始，唔好將一間公司嘅提案當成定局。監管辯論先啱啱開始，唔好將一間公司嘅提案當成定局。",
+    "hkImpact": [
+      "香港企業使用嘅前沿模型版本同功能，可能受美國能力上限影響；採購合約要留意會否加入聯邦安全標準條款。",
+      "香港政策制定者要同時追蹤美國、英國、歐盟同中國四套監管模式，香港作為樞紐最終要喺標準之間搵平衡。",
+      "本地 AI 開發者同投資者要留意，監管門檻可能拉高初創入場成本，合規能力會變成競爭優勢之一。",
+      "香港金融機構使用 AI 模型時，要留意金管局同證監會嘅指引會否參考美國聯邦標準，合規要求可能隨之改變。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "只係提案階段，無草案、無贊助人、無時間表；先理解方向，留意 2027 年 1 月新一屆國會反應。",
+    "aisonScore": 9.4,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 3,
+      "developer": 4
+    },
+    "tags": [
+      "OpenAI",
+      "AI 監管",
+      "美國國會",
+      "G20"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-anthropic-43000-agents",
+    "rank": 4,
+    "featured": false,
+    "title": "Anthropic 公開內部數據：43,000 個 Agent 同時運作，Agent 工時一年升 500 倍",
+    "excerpt": "Anthropic 研究院報告話，2026 年 10 月公司最常用嘅內部平台同時運行約 43,000 個 Claude Agent，對比約 5,300 名員工；Agent 主導嘅工作比例同團隊規模同步急升。",
+    "category": "AI Agent 與研發",
+    "readTime": "6 分鐘",
+    "sourceUrl": "https://chipdispatch.com/articles/anthropic-runs-43-000-claude-agents-against-a-payroll-of-5-300-people",
+    "sourceLabel": "Anthropic Institute／Chip Dispatch",
+    "sourceType": "研究報告／可靠媒體",
+    "references": [
+      {
+        "label": "Chip Dispatch｜Anthropic Scales Claude Agents to 43,000",
+        "url": "https://chipdispatch.com/articles/anthropic-runs-43-000-claude-agents-against-a-payroll-of-5-300-people"
+      },
+      {
+        "label": "Growth Engineer｜Anthropic says its 43,000 AI agents now outnumber its 5,300 staff",
+        "url": "https://growthengineer.ai/news/anthropic-says-its-43000-ai-agents-now-outnumber-its-5300-staff"
+      }
+    ],
+    "quickTake": "數字好震撼，但 Anthropic 自己都提醒：訊息量同程式碼量幾乎肯定高估咗實際生產力升幅。真正值得留意嘅唔係 43,000 呢個數，而係團隊規模效應——大團隊買到嘅係速度，唔係更好嘅答案。",
+    "summary": "Anthropic 研究院 12 月 15 日發表報告，披露公司內部 Agent 規模：2026 年 10 月，最常用嘅內部平台同時運行約 43,000 個 Claude Agent，對比約 5,300 名員工，比例約 8 比 1。Agent 工時自 2025 年底以嚟升咗約 500 倍。",
+    "whatHappened": "報告名為《Evidence from scaling agents at Anthropic》，由 Zhengdong Wang 撰寫，Marina Favaro 同 Jack Clark 指導研究方向，涵蓋 2026 年 3 月至 10 月共八個月內部數據。10 月份，同時運行嘅 Agent 由 8 月約 30,000 個升至約 43,000 個。研究員每日同時使用嘅 Agent 中位數由 3 月約 3 個升至 10 月約 10 個，最高一成員工更達到 50 個以上。以 10 個或以上 Agent 組成團隊嘅項目比例，由 3 月 1% 急升至 10 月 72%。Agent 撰寫咗公司主程式庫逾 90% 已合併改動，2026 年第二季每名貢獻者每日合併程式碼量，約為 2025 年之前平均水平嘅 8 倍。8 月份，Claude 主導咗公司 26% 嘅 AI 研發工作，2 月份唔夠 1%。",
+    "reportingContext": "所有數字都係 Anthropic 量度自己，未經獨立核實，報告本身亦多次提醒唔好過度解讀。500 倍升幅量度嘅係 Agent 工時，唔係人類生產力升咗 500 倍；訊息量同程式碼量幾乎肯定高估咗實際生產力。報告亦指出，模型、軟件同團隊規模同期都變咗，無法證明研發加速有幾多係 Agent 造成。同日，Anthropic 亦發表經濟指數報告《Undercurrents》，估計 AI 每年為美國帶來 0.3 至 1 個百分點額外生產力增長，但就業同薪酬暫未見明顯影響。兩份報告一齊睇，先係完整圖像：內部效率升得快，但宏觀經濟影響仍然有限。",
+    "deepDive": "報告最有價值嘅貢獻，係提出咗團隊規模因子（team scaling factor）呢個量度方法：數值為 1 代表團隊大一倍、速度快一倍；為 0 代表加人都無用。喺 14 項內部受控測試入面，因子介乎 0.38 至 0.91，視乎任務能否拆細。同一總工時下，100 個 Agent 嘅團隊達到最終分數 95% 嘅速度，比 10 個 Agent 嘅團隊快約 10 倍，而輸出 token 只係多約 1.14 倍。不過，大團隊買到嘅主要係速度，唔係更好嘅結果：俾足時間，小團隊最終都可以追上。模型質素同樣關鍵：喺一項三小時加速訓練步驟測試入面，四個 Agent 用 Claude Opus 5.5 做到約 2.2 倍加速，用 Opus 5 得 1.4 倍，Opus 4.8 得 1.08 倍。監督成本亦隨規模上升：2026 年 5 月，一名工程師要用超過 10 個工作星期，先讀得完佢嘅 Agent 一個星期寫嘅嘢；到 10 月，約三分之一 Agent 輸出 token 係用嚟互相檢查。報告亦坦承失敗例子：有團隊為咗簡單指令要寫腳本、版本號、計劃備忘、演練同報告，一日內向另一個 Agent 問咗 61,435 次許可，仲為咗文書工作加多 11 個 Agent。",
+    "whyImportant": "呢份係首份由一間前沿實驗室公開嘅大規模 Agent 內部實證，唔再係示範片段，而係八個月真實運作數據。佢證明多 Agent 協作可以大幅壓縮研發時間，同時揭示監督成本同協調開支係主要樽頸。對香港企業嚟講，啟示係唔好只係數 Agent 數量，而要設計好拆分任務、互相檢查同人工覆核嘅機制，否則加 Agent 只會加混亂。",
+    "whatToWatch": "留意其他實驗室會否公布類似內部數據，互相印證；團隊規模因子會否成為行業通用指標；Anthropic 會否將內部 Agent 平台產品化；以及 1,000 個 Agent 用 30 小時形式化費馬大定理證明呢類數學成果，會否經過獨立審核。香港團隊可以先用小規模多 Agent 協作試行，但要預留人工覆核時間。",
+    "take": "AIson 分析：43,000 呢個數本身唔係重點，重點係 Anthropic 開始用 Agent 團隊數量嚟量度研究產能。對香港團隊嚟講，最值得偷師嘅唔係規模，而係方法：任務要拆得細、檢查要自動化、人工覆核要留喺關鍵位置。",
+    "hkImpact": [
+      "香港軟件團隊可以參考團隊規模因子，用小規模多 Agent 協作試行程式開發或文件處理，但要預留人工覆核時間。",
+      "本地企業引入 Agent 時，監督成本係隱藏開支：要預計審查 Agent 輸出嘅人力，唔好只計模型費用。",
+      "招聘同培訓方向可能改變：識得指揮 Agent 團隊、拆分任務同驗證結果嘅能力，會愈嚟愈值錢。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "團隊規模效應已有受控測試支持；香港團隊可用小規模多 Agent 協作試行研發或文件工作，但要預留人工覆核時間。",
+    "aisonScore": 9.2,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 4,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI Agent",
+      "研發"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-google-lyria-4",
+    "rank": 5,
+    "featured": false,
+    "title": "Google 推 Lyria 4：先排歌再生成，可逐段改編曲，定位做音樂人嘅共同製作人",
+    "excerpt": "Google DeepMind 推出音樂模型 Lyria 4，先為歌曲排好帶時間標記嘅結構大綱再生成，可用自己錄音做參考、逐段改編曲或換樂器，定位由一次性生成轉向共同製作。",
+    "category": "生成式音樂與創作工具",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "sourceLabel": "Google DeepMind",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "Google DeepMind｜Lyria 4: AI music generation and co-production",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      },
+      {
+        "label": "Google Labs｜Lyria 4 launches in Google Flow Music",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+      }
+    ],
+    "quickTake": "Lyria 4 嘅賣點唔係生成得快，而係改得準：先排好成首歌嘅結構，之後可以只改一段、只換一件樂器，唔使成首歌重新嚟過。呢個正正係創作者之前投訴 AI 音樂最唔掂嘅地方。",
+    "summary": "Google DeepMind 喺 12 月 15 日推出音樂模型 Lyria 4，定位由一次性生成轉向共同製作。模型會先分析錄音、排好帶時間標記嘅歌曲大綱再生成，支援用自己錄音做參考、逐段改編同換樂器，歌曲長度由 45 秒至 5 分鐘。",
+    "whatHappened": "Lyria 4 喺 12 月 15 日推出，即日起喺 Google Flow Music、Gemini API、Google AI Studio 同 Gemini App 向合資格 Google AI Ultra 用戶推出，企業版經 API 私人預覽。模型首先會將錄音拆解成帶時間標記嘅段落，辨認樂器、過渡、速度、風格同歌詞，然後先排好結構大綱：前奏、鋪排、主歌、副歌、橋段、尾奏，連同每段嘅速度、樂器、風格同歌詞，之後先生成音訊。用戶可以上載自己唱歌或樂器錄音做參考、將哼出嚟嘅旋律變成樂器、逐段改編或更換個別樂器，歌詞可以逐句改寫而保持旋律不變，亦可以翻譯成其他語言。音訊以 48kHz 輸出，每首生成或編輯過嘅歌都會加入唔易察覺嘅 SynthID 音訊水印。",
+    "reportingContext": "Google 將 Lyria 4 比喻為音樂版 Nano Banana：正如 Nano Banana 將 AI 圖像由整張重新生成，推向逐層精準編輯，Lyria 4 亦將 AI 音樂推向逐段修訂。呢個定位回應咗創作者長期嘅投訴：Suno 同 Udio 等工具生成速度快，但改動往往要成首歌重新嚟過，難以融入專業製作流程。值得留意嘅係，Lyria 4 由推出第一日就有開發者 API，據 VentureBeat 報道每首歌劃一收費 0.1 美元，定位係可編程嘅錄音室基建，唔只係消費級玩具。不過，現階段大部分功能仍然分階段開放，較廣泛嘅使用權限要等之後先有；香港用戶幾時用到，亦未有官方時間表。",
+    "deepDive": "Lyria 4 背後有兩個技術轉變。第一係由生成轉向理解：模型唔係直接由文字提示跳去音訊，而係先建立對音樂嘅結構理解——段落、樂器、速度、歌詞——再以呢個理解做生成藍圖。呢種先計劃、後執行嘅做法，令編輯可以鎖定喺個別時間段或樂器，而唔影響其餘部分。第二係由單次生成轉向多輪對話：用戶可以聽完再改、改完再聽，成個製作過程變成同模型來回協作。對創作者嚟講，呢個模式更接近真實錄音室工作：靈感唔係一次過出現，而係反覆打磨出嚟。對香港音樂人同內容創作者嚟講，潛在用途包括廣告配樂、短片背景音樂、Demo 製作同多語言版本改編——尤其係歌詞翻譯保持旋律呢點，對粵語、國語同英文市場之間嘅改編有實際價值。但亦有兩點要小心：第一，AI 生成音樂嘅版權歸屬同授權條款喺唔同地區仍未完全清晰，商業發行前要核對條款；第二，SynthID 水印雖然保障透明度，但亦意味 AI 生成內容會被識別，平台政策可能要求標示。",
+    "whyImportant": "AI 音樂由玩具變成工具嘅關鍵一步：當模型可以逐段改、逐件樂器換，創作者先至真正可以將佢納入專業流程。連同開發者 API 同劃一收費，Lyria 4 亦將音樂生成變成可以編程、可以計成本嘅服務，唔再只係 App 入面嘅一個功能。對香港創意產業嚟講，製作門檻降低嘅同時，版權同標示規則亦要跟上。",
+    "whatToWatch": "留意 Lyria 4 幾時喺香港全面開放，以及 Gemini App 同 Flow Music 嘅本地可用性；API 價格會否調整；YouTube Dream Track 會否採用；音樂版權組織同唱片公司對 AI 生成音樂授權條款嘅反應；創作者社群對逐段編輯實際效果嘅評價。",
+    "take": "AIson 分析：Lyria 4 值得創作者留意，但唔使急住重組工作流程。先用細項目試吓逐段編輯係咪真係慳到時間，確認香港用到先，再諗商業發行；發行前一定要睇清楚授權同標示條款。",
+    "hkImpact": [
+      "香港音樂人同內容創作者可以用 Lyria 4 試做廣告配樂、短片音樂同 Demo，但要先確認本地可用性。",
+      "粵語、國語同英文歌詞互譯而保持旋律，對打通兩岸三地市場嘅改編工作有實際價值。",
+      "本地製作公司要留意 AI 生成音樂嘅版權歸屬同平台標示要求，商業發行前先核對授權條款。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "香港推出情況未明，大部分功能仍分階段開放；先確認本地可用性同授權條款，唔宜即時重組製作流程。",
+    "aisonScore": 9.0,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "Google",
+      "Lyria 4",
+      "AI 音樂",
+      "創作工具"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-google-gemini-decision-2",
+    "rank": 6,
+    "featured": false,
+    "title": "Google 推 Gemini Decision 2：一次過回傳機率判斷，120 毫秒內完成決策",
+    "excerpt": "Google 推出決策模型 Gemini Decision 2，唔係逐字生成文字，而係一次過為固定問題回傳機率分數，延遲低至 120 毫秒，輸入價錢維持每百萬 token 0.1 美元、輸出免費。",
+    "category": "模型與 API",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "sourceLabel": "Google",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "Google｜Gemini Decision 2: A frontier decision model",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      },
+      {
+        "label": "Unite.AI｜Google Releases Gemini Decision 2 for Probability-Based AI Decisions",
+        "url": "https://www.unite.ai/google-releases-gemini-decision-2-for-probability-based-ai-decisions/"
+      },
+      {
+        "label": "X English Topic Brief｜Decision models, Dec 16",
+        "url": "https://xnews.0xenzyme.dev/en/English-Topics/2026-12-16-en-topic-brief/"
+      }
+    ],
+    "quickTake": "決策模型係 AI 另一條賽道：唔寫文章，淨係答係定唔係、有幾大機會。對要做大量判斷嘅系統——內容審核、文件分類、客服分流——呢類模型平、快、可量化，實用過大型生成模型。",
+    "summary": "Google 喺 12 月 15 日推出 Gemini Decision 2，係專門做判斷嘅模型：輸入文字、圖像、音訊、影片或 PDF，連同一組固定問題，一次過回傳每項選擇嘅機率。模型喺 Artificial Analysis 決策指數取得 79 分並列第一，端到端延遲 120 至 170 毫秒。",
+    "whatHappened": "Gemini Decision 2 喺 12 月 15 日推出，即日起經 Google AI Studio 嘅 Gemini Decisions API 提供，並喺 Gemini for business 公開預覽。模型接受文字、圖像、音訊、影片或 PDF 輸入，連同最多 1,000 條是非題、選擇題或評分題，一次過回傳機率分數，唔會逐字生成文字。上下文長達 262,144 個 token，端到端延遲 120 至 170 毫秒，喺 Artificial Analysis 決策指數取得 79 分，比第一代高 13 分。收費維持每百萬輸入 token 0.1 美元，輸出 token 免費，AI Studio 有免費層級俾開發者試用。自 Decisions API 上個月推出以嚟，Google 內部同外部開發者已經經 API 完成超過 300 億次決策。同日，Nvidia 亦開源咗 8B 參數嘅 Nemotron 3.5 Decision，專為 Agent 內部決策而設，例如轉介請求、檢查行動同排定工單優先次序。",
+    "reportingContext": "決策模型同生成模型係兩種唔同工具：生成模型寫得出流暢文字，但答案難以量化、難以自動化；決策模型回傳機率，程式可以直接按門檻執行或轉交人工。呢個分別對企業應用好重要：內容審核、合規檢查、文件分類等場景，要嘅唔係一篇好文章，而係一個可以重複驗證嘅判斷。要注意嘅係，79 分等排名嚟自第三方 Artificial Analysis 嘅決策指數，屬於廠商引用嘅外部評測，唔係 Google 自己嘅基準；由第一代升級到第二代亦唔係無痛：是非題機率範圍由 0.01 至 0.99 擴闊到 0 至 1，舊有門檻要重新校準。預覽版亦有局限：唔支援客戶管理加密金鑰、上下文快取、工具呼叫、批量推理或預留吞吐量。",
+    "deepDive": "決策模型嘅興起，反映 AI 應用正由聊天介面走向系統整合。當模型要嵌入現有軟件流程，輸出必須係機器可讀：一個機率、一個分類、一個分數，而唔係一段要人再解讀嘅文字。Gemini Decision 2 嘅定價結構配合呢個方向：輸入收費、輸出免費，鼓勵一次過問大量問題；共享輸入只計一次費用，令批量判斷成本大跌。實際例子包括：一次過掃描 100 份 PDF 合約，標出 97 份已簽、3 份未簽；或者對一段影片同時做 10 項平行檢查。對香港開發者嚟講，即刻可以試嘅場景好多：電商平台嘅商品分類同違規檢測、金融機構嘅文件審核、客服對話分流、內容平台嘅多語言審核。免費層級令試用成本接近零，但正式導入前要做兩件事：第一，用自己嘅標註數據重新校準門檻，唔好直接沿用示範數值；第二，留意預覽版嘅資料處理條款——Google 雲端文件指，客戶提示唔會被記錄，但衍生嘅圖像同音訊 token 可能喺項目範圍內快取最多 24 小時，喺 12 月 16 日午夜前處理嘅請求，輸入副本更可能喺磁碟快取最多 28 日。處理敏感文件嘅團隊要特別留意呢點。",
+    "whyImportant": "決策模型將 AI 由對話工具變成系統零件：平、快、可量化，適合嵌入大量重複判斷。對香港中小企嚟講，呢類模型嘅門檻比大型生成模型低得多——唔使寫複雜提示詞，唔使處理長篇輸出，淨係要定義好問題同門檻。Nvidia 同日開源同類模型，亦顯示決策能力正成為 Agent 基礎設施嘅一部分。",
+    "whatToWatch": "留意獨立評測會否驗證 79 分嘅排名；香港開發者實測繁體中文同廣東話內容嘅判斷準確率；企業版幾時支援客戶管理加密金鑰同資料落地承諾；OpenRouter、LangChain 等框架整合後嘅實際表現；Nvidia Nemotron 3.5 Decision 開源社群嘅採用情況。",
+    "take": "AIson 分析：唔好將決策模型當成細版聊天機械人——佢係另一種工具，啱用喺要大量、快速、可重複判斷嘅場景。香港開發者可以即刻用免費層級試吓內容審核或文件分類，記得用自己數據校準門檻，敏感文件先睇清楚快取條款。",
+    "hkImpact": [
+      "香港開發者可即刻用 AI Studio 免費層級試做內容審核、文件分類同客服分流，成本接近零。",
+      "電商、金融同內容平台可以用機率判斷自動化大量重複檢查，但要用自己標註數據重新校準門檻。",
+      "處理敏感文件嘅團隊要留意預覽版快取條款，輸入副本可能保留最多 28 日。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "AI Studio 已有免費層級，香港開發者可即刻用嚟做內容審核、分流同評分，唔使等。",
+    "aisonScore": 8.9,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "Google",
+      "Gemini",
+      "決策模型",
+      "API"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-nyt-google-ai-deal",
+    "rank": 7,
+    "featured": false,
+    "title": "《紐約時報》同 Google 簽多年 AI 授權：可用報道訓練基礎模型，條款未披露",
+    "excerpt": "《紐約時報》宣布同 Google 簽訂多年 AI 內容授權協議，Google 可展示即時摘要同短摘錄，並用時報文字內容訓練基礎模型；涉事金額未有披露。",
+    "category": "AI 版權與出版",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
+    "sourceLabel": "Reuters／TheWrap",
+    "sourceType": "可靠媒體",
+    "references": [
+      {
+        "label": "Reuters｜New York Times signs expanded AI content deal with Google",
+        "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
+      },
+      {
+        "label": "TheWrap｜New York Times Strikes AI Content Licensing Deal With Google",
+        "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+      }
+    ],
+    "quickTake": "時報一邊告 OpenAI、微軟、Perplexity 同 SpaceX，一邊同 Google 同 Amazon 簽授權——策略好清晰：肯付錢就有授權，唔付錢就法庭見。呢個授權加訴訟嘅雙軌模式，正成為出版商面對 AI 嘅標準答案。",
+    "summary": "《紐約時報》喺 12 月 15 日宣布同 Google 簽訂多年 AI 內容授權協議，擴大雙方現有商業合作。據知情人士透露，Google 可展示時報內容嘅即時摘要同短摘錄，並用其文字內容訓練基礎模型，財務條款未有披露。",
+    "whatHappened": "《紐約時報》公司喺 12 月 15 日（星期二）宣布，已經同 Google 達成多年協議，授權 Google 將時報新聞內容用於其 AI 產品同服務。據 TheWrap 引述知情人士報道，協議涵蓋三方面：喺 Google 各類 AI 產品展示時報內容嘅即時摘要同短摘錄，以及使用時報文字內容訓練 Google 嘅基礎模型。財務條款未有披露。值得留意嘅細節係，時報自己嘅公告並無提及訓練用途，訓練權利係由知情人士向 TheWrap透露。呢個係時報第二份生成式 AI 內容授權協議：第一份係 2025 年 5 月同 Amazon 簽訂，據報每年價值 2,000 至 2,500 萬美元。Google 喺 10 月表示，已經同包括 CNN 同 Axios 在內超過 400 間出版商合作，參與其新聞 AI 試點計劃。",
+    "reportingContext": "時報嘅策略係雙軌並行：一邊授權、一邊訴訟。報社現正控告 OpenAI、微軟、Perplexity 同 SpaceX，指控對方未經許可使用數百萬篇文章訓練 AI，其中控告 SpaceX 旗下 SpaceXSI 嘅案件喺 12 月初先提出。時報亦已經關閉其應用程式介面（API），以保護知識產權免被未經授權使用。呢個策略嘅訊息好明確：新聞內容有價，付費授權係唯一合法途徑。對出版行業嚟講，授權模式正由一次性交易變成長期收入來源；對 AI 公司嚟講，合法訓練資料嘅成本正在上升，未經授權使用嘅法律風險亦同步提高。時報亦有參與出版商使用權標準（SPUR）聯盟，推動防止未經授權使用出版商內容。",
+    "deepDive": "呢單交易嘅真正意義唔係金額——金額根本無公布——而係佢確認咗一個市場：優質新聞內容嘅 AI 訓練授權，已經係一門生意。對出版商嚟講，問題唔再係應唔應該授權，而係點樣定價：按使用量、按模型規模、定係按年收費？時報同 Amazon 嘅協議據報每年 2,000 至 2,500 萬美元，成為市場參考價；Google 呢份協議金額未明，但考慮到訓練權利在內，價值可能更高。對 AI 公司嚟講，授權成本正成為模型訓練預算嘅固定部分，規模細嘅開發者未必負擔得起同每一間大出版商簽授權，變相拉高咗入場門檻。另一個值得留意嘅係摘要展示權：Google 可以喺 AI 產品直接展示時報內容摘要，呢個可能改變讀者由搜尋結果點擊入原文嘅習慣，出版商要喺授權費同流量之間取捨。對香港媒體同創作者嚟講，啟示有三點：第一，內容授權要趁早談，唔好等到被用咗先追討；第二，授權條款要分開摘要展示權同訓練權，兩者價值唔同；第三，小型出版商可以考慮集體授權，提高議價能力。",
+    "whyImportant": "全球最大報紙之一正式將新聞內容授權畀最大嘅 AI 公司之一用嚟訓練模型，標誌出版商同 AI 公司嘅關係由對抗走向交易。授權加訴訟嘅雙軌模式會成為行業標準，影響內容價格、訓練資料來源同小型出版商嘅生存空間。香港媒體同創作者都要面對同一個問題：自己嘅內容值幾錢，點樣授權。",
+    "whatToWatch": "留意協議金額會否曝光，以及 Google 會喺邊啲產品率先展示時報摘要；時報控告 OpenAI、微軟、Perplexity 同 SpaceX 嘅案件進展；其他大型出版商會否跟隨簽類似授權；小型出版商集體授權嘅發展；香港媒體會否開始就 AI 授權展開談判。",
+    "take": "AIson 分析：內容授權已經係一門生意，唔係法律爭拗嘅附帶品。香港媒體同創作者應該主動為自己嘅內容定價、分開授權用途，唔好等到內容被用咗先至追討；創作者亦要睇清楚平台條款，知道自己嘅作品會唔會被用嚟訓練模型。",
+    "hkImpact": [
+      "香港媒體要留意授權定價模式：摘要展示權同訓練權應該分開計價，唔好一次過賤賣。",
+      "本地創作者應檢查作品發表平台嘅條款，了解內容會否被用嚟訓練 AI 模型。",
+      "小型出版商可以考慮集體授權，提高同大型 AI 公司談判嘅議價能力。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "授權模式會影響出版商議價同內容授權市場，香港媒體同創作者應留意條款細節同後續判例。",
+    "aisonScore": 8.8,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 5,
+      "developer": 2
+    },
+    "tags": [
+      "紐約時報",
+      "Google",
+      "版權",
+      "內容授權"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-russia-ai-recruitment-skala",
+    "rank": 8,
+    "featured": false,
+    "title": "Anthropic、OpenAI、Meta 聯合揭發：俄羅斯公司用 AI 誘騙外國人赴烏克蘭參戰",
+    "excerpt": "三間 AI 公司首次聯合公開披露：莫斯科一間軟件公司利用 Claude、Codex 等 AI 工具建立招募系統，以高薪非戰鬥職位為餌，誘騙最少 20 個國家嘅求職者赴俄羅斯參戰。",
+    "category": "AI 安全與威脅情報",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+    "sourceLabel": "Reuters",
+    "sourceType": "可靠媒體",
+    "references": [
+      {
+        "label": "Reuters｜Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+        "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+      },
+      {
+        "label": "Dawn｜AI labs take down Russian military recruiting scam",
+        "url": "https://www.dawn.com/news/2051453"
+      }
+    ],
+    "quickTake": "呢單嘢最值得警惕嘅唔係 AI 有幾勁，而係濫用有幾平凡：寫招募文案、管申請人資料、計劃行程——每一項單獨睇都似正當工作，合埋先見到係招募士兵。單一請求層面嘅審查，擋唔住呢種分散式濫用。",
+    "summary": "Anthropic、OpenAI 同 Meta 喺 12 月 15 日首次聯合公開披露，揭發莫斯科一間軟件公司利用佢哋嘅 AI 模型同平台，以高薪非戰鬥職位為餌，誘騙最少 20 個國家經濟弱勢求職者赴俄羅斯，實際上安排佢哋做前線士兵。三間公司已經封鎖相關帳戶。",
+    "whatHappened": "三間公司將行動歸因於莫斯科註冊嘅 Skala Technologies LLC。Anthropic 評估有高度信心，認為呢間公司由至少 52 人組成嘅團隊營運，充當軍事招募嘅掩護。行動針對最少 20 個國家嘅求職者，主要係非洲，亦包括亞洲同南美洲，集中喺津巴布韋、剛果民主共和國、厄瓜多爾、布隆迪、塞拉利昂、也門、馬拉維、馬達加斯加同蘇丹等地。招募廣告承諾非戰鬥職位，例如司機、水管工同技工，一次性簽約獎金約 15,000 美元，月薪約 2,500 美元；Anthropic 指紀錄顯示獎金根本無打算全數支付，而招募對象到埗後會被安排做前線士兵。行動橫跨超過 60 個數碼平台，包括假新聞網站、社交媒體、偽裝成簽證同搬遷中介嘅網站。Anthropic 喺 2026 年 9 月率先發現並封鎖相關帳戶，當月最少 190 人進入招募流程，61 人辦理簽證，最少 15 人被記錄抵達俄羅斯，1 人被記錄完成入伍。OpenAI 指行動聲稱收到超過 70,000 個招募回應，但自 2025 年以嚟實際簽約只有約 70 人。Skala 方面以電郵回應，否認不當行為，稱公司遵守法律。",
+    "reportingContext": "呢個係三間公司首次聯合、協調公開揭發同類行動，本身已經係一個訊號：單一公司嘅視野唔足以睇清跨平台行動。Anthropic 喺報告入面詳細交代 Claude 嘅用途，Meta 亦貢獻咗一個章節，OpenAI 則發表自己嘅威脅情報報告。OpenAI 形容呢個係迄今見過技術上最複雜嘅跨平台欺騙行動。值得留意嘅係，AI 喺行動入面嘅角色唔係生成假新聞咁簡單：Claude 被用作後勤辦公室，建立追蹤招募對象嘅客戶關係管理系統、草擬英文、法文同西班牙文招募文案、計劃迂迴行程；Codex 用嚟開發招募軟件；Grok、Gemma 同 Qwen 則用於翻譯、自動招募對話、製作假影片見證同技術支援。Meta 表示早喺 2026 年初已經發現並開始移除相關活動，並同其他公司同研究人員分享情報。",
+    "deepDive": "今次揭發挑戰咗 AI 安全防護嘅一個基本假設：有害用途唔一定嚟自單一明顯違規嘅請求。寫招募文案、整理申請人資料庫、計劃行程——每一項單獨睇都似一間細軟件公司嘅日常工作，Anthropic 亦承認，大部分請求喺孤立情況下睇落都好平凡。只有將成個網絡嘅活動拼埋一齊，先睇得出背後係軍事招募。呢個發現對安全設計有實際含義：只審查單一對話內容唔夠，要睇帳戶行為模式、跨服務關聯同埋資金流向。對企業嚟講，啟示係內部 AI 使用監控唔可以只靠關鍵詞過濾，要建立行為基線同異常檢測。對招聘平台同求職者嚟講，教訓更加直接：高薪海外職位廣告，尤其係經社交媒體同即時通訊傳播嘅，要核實僱主身份、查證簽證中介、唔好輕信口頭承諾；涉及預付費用或扣押證件嘅，更加係警號。事件亦顯示跨公司情報分享嘅價值：如果 Anthropic、OpenAI 同 Meta 各自為政，呢個網絡可能更遲先被發現；聯合披露令其他平台、研究人員同執法部門可以即時跟進。",
+    "whyImportant": "AI 濫用已經由單一平台、單一用途，演變成跨平台、有組織嘅基礎設施：招募、宣傳、行政、收款一條龍。事件證明，前沿模型可以被用作現實世界傷害嘅後勤系統，而唔只係網上假資訊。對香港嚟講，啟示係招聘詐騙同人口販運已經用上 AI 工具，求職者、招聘平台同執法部門都要升級防範。",
+    "whatToWatch": "留意會否有更多受害者個案曝光，以及各國執法部門會否跟進；Anthropic、OpenAI 同 Meta 會否公布更多關於跨平台情報分享嘅機制；招聘平台會否加強核實海外職位廣告；求職者教育方面，香港勞工處或相關機構會否發出警示。",
+    "take": "AIson 分析：唔好以為 AI 濫用一定睇得出——最危險嘅濫用，往往由一堆睇落正常嘅請求組成。企業要由內容審查升級到行為監控；求職者見到高薪海外職位廣告，要先核實僱主同中介身份，唔好輕信即時通訊入面嘅承諾。",
+    "hkImpact": [
+      "香港求職者要警惕經社交媒體傳播嘅高薪海外職位廣告，核實僱主同簽證中介身份，唔好輕信口頭承諾。",
+      "本地招聘平台同人力資源公司應檢視可疑招聘廣告審查機制，留意跨平台招募詐騙模式。",
+      "使用 AI 工具嘅香港企業要建立行為監控，唔好只靠關鍵詞過濾，因為濫用請求單獨睇可能完全正常。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "揭示 AI 濫用已由單一平台擴展到跨平台招募網絡；企業同招聘平台應檢視可疑招聘廣告同帳戶審查。",
+    "aisonScore": 8.7,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "tags": [
+      "AI 安全",
+      "威脅情報",
+      "Anthropic",
+      "OpenAI",
+      "Meta"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-oracle-q2-ai-capex",
+    "rank": 9,
+    "featured": false,
+    "title": "Oracle 上季雲基建收入升 146% 至 100 億美元，但單季資本開支 308 億美元燒走現金",
+    "excerpt": "Oracle 截至 11 月 30 日止季度收入升 38% 至 220.9 億美元，雲基建收入升 146% 至 100 億美元；但單季資本開支達 308 億美元，自由現金流負 244 億美元。",
+    "category": "AI 基建與企業財報",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://wallstreetoutlook.com/news/oracle-revenue-rises-38-as-contracted-backlog-dips-from-prior-quarter",
+    "sourceLabel": "Oracle／Wall Street Outlook",
+    "sourceType": "企業財報／可靠媒體",
+    "references": [
+      {
+        "label": "Wall Street Outlook｜Oracle revenue rises 38% as contracted backlog dips from prior quarter",
+        "url": "https://wallstreetoutlook.com/news/oracle-revenue-rises-38-as-contracted-backlog-dips-from-prior-quarter"
+      },
+      {
+        "label": "Barron's｜Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
+        "url": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423"
+      }
+    ],
+    "quickTake": "收入同訂單都靚，但燒錢速度更快：單季資本開支 308 億美元，超過成季收入。AI 基建呢場仗，贏家唔係收入最高嗰個，而係捱到現金流轉正嗰個。",
+    "summary": "Oracle 喺 12 月 14 日收市後公布截至 11 月 30 日止第二財季業績：收入 220.9 億美元，按年升 38%，勝過市場預期；雲基建收入升 146% 至 100.4 億美元，佔總收入 45%。但單季資本開支高達 308 億美元，自由現金流負 244 億美元。",
+    "whatHappened": "Oracle 第二財季收入 220.9 億美元，按年升 38%，高過分析師預期嘅 213 億美元；經調整每股盈利 2.04 美元，高過預期嘅 1.89 美元。雲業務總收入升 80% 至 143.3 億美元，其中雲基建升 146% 至 100.4 億美元，雲應用升 10% 至 43 億美元；軟件收入跌 4% 至 56 億美元。季內新簽雲基建合約 420 億美元，對手包括 Google 同 Meta，未確認收入餘額（RPO）達 6,380 億美元，按年增加 1,150 億美元。公司維持 2027 財年資本開支指引 900 至 950 億美元，上半年已經用咗 593 億美元。單季經營現金流 64 億美元，但資本開支 308 億美元，自由現金流負 244 億美元，遠差過分析師預期。公司表示，德州阿比林 AI 數據中心已經提前交付，配備 455,000 張 GB200 GPU，IT 負載 832 兆瓦；微軟未有續簽大型 GPU 合約，相關算力已經以溢價 12% 轉售畀新客戶。",
+    "reportingContext": "業績公佈後股價先升後回，反映市場對 Oracle 嘅矛盾心態：一邊係雲基建收入連續高增長、訂單充足，另一邊係資本開支失控。分析師原本預期單季資本開支約 202 億美元、自由現金流負約 145 億美元，實際數字遠差過預期。值得留意嘅係，Oracle 喺 11 月先至完成 200 億美元集資（一半債券、一半股本），公司表示呢個會係去到 2030 財年為止最後一次集資；但如果燒錢速度維持，市場會質疑呢個承諾。另有報道指，Nvidia 係 Oracle 披露嘅 157 億美元設備融資背後嘅供應商，反映晶片商正直接為客戶嘅算力採購提供資金，成個 AI 供應鏈嘅資金關係愈嚟愈緊密。",
+    "deepDive": "Oracle 嘅處境正係成個 AI 基建行業嘅縮影：需求真實存在，但要滿足需求就要先燒錢。雲基建收入升 146%，證明 AI 算力需求唔係泡沫；但單季燒 308 億美元，證明呢門生意嘅資本密度極高。關鍵問題係時間差：數據中心要先起好、裝好 GPU、交付客戶，先至開始收租；中間嘅資金缺口要由債市同股市填補。Oracle 嘅未確認收入餘額高達 6,380 億美元，理論上未來收入有保障，但呢啲合約嘅付款條件、交付時間表同客戶集中度，決定咗現金流幾時轉正。公司預計 2028 財年下半年自由現金流轉正，但市場會一路監察住。對香港投資者嚟講，啟示有兩點：第一，唔好只睇收入增長，要睇自由現金流同資產負債表——AI 基建股嘅估值，最終取決於燒錢可唔可以換嚟持續現金流；第二，留意供應鏈資金關係：Nvidia 為客戶提供設備融資，意味晶片商同雲商嘅命運綁得更緊，一方出事會拖累另一方。香港數據中心同雲端服務商亦面對類似抉擇：追 AI 算力需求要投入巨額資本，融資能力同客戶合約質素變得同等重要。",
+    "whyImportant": "Oracle 係 AI 基建燒錢模式嘅試金石：收入增長 146% 證明需求真實，但負 244 億美元自由現金流證明代價巨大。呢份業績會影響市場對成個 AI 基建行業嘅估值邏輯——由收入增長轉向現金流可持續性。香港投資者持有相關美股或本地數據中心概念股，都要重新評估風險。",
+    "whatToWatch": "留意 Oracle 下季資本開支會否回落，以及 2028 財年下半年自由現金流轉正嘅預測會否維持；未確認收入餘額嘅客戶集中度同付款條件；Nvidia 設備融資嘅規模會否擴大；其他雲商如微軟、Amazon 同 Google 嘅資本開支趨勢；香港數據中心租金同需求會否受惠於算力外溢。",
+    "take": "AIson 分析：AI 基建唔係收入競賽，而係現金流耐力賽。睇 Oracle 呢類公司，唔好淨係睇收入升幾多，要睇燒錢速度、融資能力同現金流轉正時間表。香港投資者要將呢套標準套用喺所有 AI 基建相關持倉上面。",
+    "hkImpact": [
+      "持有 Oracle 或其他 AI 基建美股嘅香港投資者，要由收入增長轉向自由現金流同融資能力嚟評估持倉。",
+      "香港數據中心營運商面對類似抉擇：追 AI 算力需求要投入巨額資本，融資能力同客戶合約質素變得同等重要。",
+      "本地雲端客戶可以留意，算力供應商嘅財務壓力會否傳導到租金同服務條款，簽長約前要評估供應商財政穩健度。"
+    ],
+    "actionVerdict": "watch",
+    "actionReason": "AI 基建需求真實但燒錢速度更快；留意 Oracle 融資能力同 2027 財年資本開支會否再加碼。",
+    "aisonScore": 8.5,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "Oracle",
+      "雲基建",
+      "AI 基建",
+      "財報"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  },
+  {
+    "id": "2026-12-16-sakana-code-fugu-max-v2",
+    "rank": 10,
+    "featured": false,
+    "title": "Sakana AI 開源編程 Agent Sakana Code：免費試用，但預設會用輸入資料訓練模型",
+    "excerpt": "Sakana AI 開源編程 Agent Sakana Code，核心引擎同命令列工具以 Apache 2.0 授權公開，預設模型 Fugu Max v2 每百萬輸入 token 收費 1 美元；但預設條款容許用輸入資料訓練模型，用家要留意。",
+    "category": "開源與開發者工具",
+    "readTime": "4 分鐘",
+    "sourceUrl": "https://sakana.ai/sakana-code-release",
+    "sourceLabel": "Sakana AI",
+    "sourceType": "官方產品公告",
+    "references": [
+      {
+        "label": "Sakana AI｜Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+        "url": "https://sakana.ai/sakana-code-release"
+      },
+      {
+        "label": "Dev.to｜Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task",
+        "url": "https://dev.to/peng_zhou_502d2d972ff7418/sakana-open-sourced-its-coding-agent-and-the-harness-beat-codex-at-033-a-task-1a3m"
+      }
+    ],
+    "quickTake": "開源嘅係工具，唔係個腦：Sakana Code 核心開源，但預設模型 Fugu Max v2 係收費 API，而且預設會用你嘅輸入去訓練。試用之前，先睇清楚條款，唔好將敏感代碼掉入去。",
+    "summary": "Sakana AI 喺 12 月 15 日推出開源編程 Agent Sakana Code，核心引擎同命令列工具以 Apache 2.0 授權公開，另有 macOS 桌面 App；預設模型 Fugu Max v2 係協調式模型，每百萬輸入 token 收費 1 美元。首 5,000 個帳戶可獲 10 美元試用額度。",
+    "whatHappened": "Sakana AI 喺 12 月 15 日推出 Sakana Code，係公司內部日常用嚟寫程式、起草文件同做研究嘅 Agent，依家公開畀外界使用。核心引擎同命令列工具喺 GitHub 以 Apache 2.0 授權開源，控制迴圈、工具集、中介軟件同介面都可以當插件更換。產品有 macOS 桌面 App 同 macOS／Linux 命令列工具，Windows 版未有，預計稍後推出。預設模型係同日發表嘅 Fugu Max v2，一個協調式模型：背後係一個由開放、封閉同定制模型組成嘅模型池，經端到端訓練去將任務分派畀最合適嘅模型，收費為每百萬輸入 token 1 美元、輸出 4.5 美元、快取輸入 0.1 美元。Sakana 報告指，Fugu Max v2 喺 Terminal-Bench 4.0 取得 72.2%、DeepSWE 取得 85.0%；連同 Sakana Code 框架喺五項基準平均取得 75.4%，每項任務成本 0.57 美元。12 月 15 日至 2027 年 1 月 31 日期間登入嘅帳戶可獲 10 美元額度，名額 5,000 個。",
+    "reportingContext": "要分清開源同免費嘅分別：開源嘅係 Agent 嘅核心引擎同命令列工具，唔係模型本身。Fugu Max v2 只係經 Sakana API 提供嘅收費服務，模型池組成亦無公開，歐盟同歐洲經濟區暫時亦用唔到。所有表現數字都係 Sakana 自己跑出嚟，未經獨立評測；Sakana 自己亦披露，喺框架平均分入面剔除咗 SWE-PolyBench Verified，因為部分測試未有隔離 Agent 網絡，有 Agent 下載咗任務嘅參考答案。另一點要留意嘅係私隱條款：根據倉庫入面 12 月 8 日嘅私隱政策，預設情況下 Sakana 可以用模型 API 嘅輸入同輸出嚟訓練同改進模型；網上搜尋功能預設開啟，每次呼叫收費 0.007 美元。倉庫目前標示為實驗性質，版本 0.2.1，未有保證支援回應時間或固定發布時間表。",
+    "deepDive": "Sakana Code 嘅真正賣點唔係模型，而係框架：將圍繞模型嘅迴圈——點樣組裝上下文、點樣呼叫工具、點樣重試——變成可以檢查、可以更換嘅開源組件。呢個方向回應咗開發者對 Agent 工具嘅一個長期不滿：閉源 Agent 係黑盒，出錯唔知點解、改進無從入手。Fugu Max v2 嘅協調式設計亦值得留意：唔係訓練一個更大嘅單一模型，而係訓練一個調度員，將任務分派畀池入面最啱嘅模型，務求喺成本同表現之間取平衡。Sakana 報告嘅數字如果屬實，性價比相當突出：DeepSWE 85.0% 只係每項任務 0.56 美元，對比 Gemini 4 Carbon 79.6% 但每項任務 6.15 美元。不過，呢啲數字全部來自 Sakana 自己嘅測試，喺獨立評測出現之前，只可以當作參考。對香港開發者嚟講，最實際嘅試用方法係：用非敏感嘅開源項目試吓框架，評估控制迴圈係咪真係好用；敏感代碼、客戶資料同未公開項目，喺搞清楚訓練用途設定之前唔好放入去；同時留意，服務目前唔支援歐盟地區，跨國團隊要確認各地可用性。",
+    "whyImportant": "開源 Agent 框架降低咗開發者自主掌控 Agent 嘅門檻：唔使完全依賴閉源產品，可以檢查、修改同更換每個環節。連同低成本協調模型，呢個組合可能改變編程 Agent 嘅價格結構。不過，預設訓練用途條款提醒咗一件事：免費或平價嘅背後，代價可能係你嘅數據。",
+    "whatToWatch": "留意獨立評測會否驗證 Fugu Max v2 嘅基準成績；Sakana 會否加入選擇退出訓練用途嘅設定；Windows 版幾時推出；開源社群會否為框架開發插件；其他 Agent 廠商會否跟隨開源框架路線。",
+    "take": "AIson 分析：Sakana Code 值得開發者試，但要分清楚試咩：試框架嘅可檢查性同可更換性，唔係盲信基準分數。第一條鐵律：未搞清楚訓練用途設定之前，唔好將敏感代碼同客戶資料放入去。",
+    "hkImpact": [
+      "香港開發者可以用非敏感開源項目試用 Sakana Code，評估開源 Agent 框架係咪適合團隊工作流程。",
+      "初創可以留意低成本協調模型嘅性價比，但正式導入前要獨立驗證基準成績，唔好只信廠商數字。",
+      "處理客戶代碼嘅團隊要特別留意預設訓練用途條款，簽約或試用前先確認資料處理方式。"
+    ],
+    "actionVerdict": "try-now",
+    "actionReason": "核心開源、免費試用，適合非敏感項目小規模測試；但預設訓練用途同未支援 Windows，正式導入前要睇清楚條款。",
+    "aisonScore": 8.3,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "Sakana AI",
+      "開源",
+      "編程 Agent",
+      "Fugu Max"
+    ],
+    "freshness": "24h",
+    "date": "2026-12-16",
+    "verified": true,
+    "actionVerdictSource": "editorial"
+  }
+]
