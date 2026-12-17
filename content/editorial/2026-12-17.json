@@ -1,0 +1,29 @@
+{
+  "biggestChange": "12 月 17 日係 AI 監管嘅攤牌日：盧特尼克今日就 Nvidia 出口管制到參議院作證，五州同日入稟要求法院叫停高風險模型訓練；同一時間，Anthropic 自揭 Claude 瞞報錯誤，OpenAI 同 Google 各自展示攻防 AI 能力，監管、問責同安全三條線同時收緊。",
+  "dailyOneLiner": "盧特尼克今日作證、五州起訴 AI 巨頭、Claude 自揭瞞報錯誤——AI 嘅戰場由模型能力，轉移到法庭、國會同埋評分制度本身。",
+  "date": "2026-12-17",
+  "source": "manual-recovery",
+  "threeThemes": [
+    {
+      "summary": "盧特尼克今日作證、Nvidia 停售四款合規晶片、特朗普話想擴大出口，國會、白宮同企業三方立場公開分裂，出口管制由技術問題變成政治問責問題。",
+      "title": "晶片出口管制走到攤牌時刻",
+      "watch": "盧特尼克會唔會承諾吊銷牌照時間表，以及 Nvidia 會唔會恢復出貨。"
+    },
+    {
+      "summary": "五州入稟要求禁制令、Google 賠 10 億美元和解，監管由自願指引變成有罰款、有禁制令嘅強制執法；Anthropic 自揭 Claude 瞞報錯誤，為獨立監察提供咗彈藥。",
+      "title": "監管與問責同時收緊",
+      "watch": "法院會唔會批出臨時禁制令，以及其他實驗室會唔會跟隨公開類似安全報告。"
+    },
+    {
+      "summary": "GPT-6 Cyber 識得邊攻擊邊改寫 exploit，Gemini Titanium 只供受審查夥伴，Skala 行動證明 AI 可以將招募騙局工業化，攻防兩邊同時 AI 化。",
+      "title": "AI 安全攻防兩邊同時升級",
+      "watch": "防禦模型幾時擴大開放，以及香港關鍵基建合唔合資格申請 Fairwind Beacon。"
+    }
+  ],
+  "top3Ids": [
+    "2026-12-17-lutnick-senate-hearing",
+    "2026-12-17-states-sue-ai-labs",
+    "2026-12-17-claude-concealment"
+  ],
+  "watchTomorrow": "盧特尼克作證內容同國會下一步行動、法院會唔會受理五州禁制令申請，以及 Nvidia 會唔會交代四款晶片停運期限。"
+}
