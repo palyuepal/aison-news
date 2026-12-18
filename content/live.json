@@ -84,6 +84,28 @@
     "active": true
   },
   {
+    "id": "2026-12-18-claude-conjectures-live",
+    "title": "Anthropic 公開數百項 Claude 生物學假說：最高 1 億美元資助實驗驗證",
+    "summary": "Anthropic 12 月 17 日推出 Claude Conjectures，公開數百項由多個 Claude Agent 分析公共基因組數據後整理出的生物學研究候選，並承諾提供最高 1 億美元資助，讓學術及非牟利實驗室作獨立驗證。公司表示，團隊在兩個月內由數以萬計線索篩選出這批候選；部分項目已有初步內部實驗證據，但大部分仍未經濕實驗確認，Anthropic 亦承認部分可能不成立或早已由其他研究者發現。這不是已證實的科學突破，真正價值在於把 AI 生成假說、資金與公開驗證流程連接起來。香港大學、生物科技及科研團隊如申請或引用有關結果，應先核對原始數據、實驗設計、利益披露與負結果發布安排，並把 Claude 的建議視為待驗證研究方向，而非臨床或產品結論。",
+    "category": "AI 科學、生物研究與模型驗證",
+    "publishedAt": "2026-12-17T18:19:21Z",
+    "sourceLabel": "Anthropic／Reuters／Wired",
+    "sourceUrl": "https://www.anthropic.com/conjectures",
+    "references": [
+      {
+        "label": "Reuters｜Anthropic offers scientists up to $100 million in grants to test biology conjectures",
+        "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/"
+      },
+      {
+        "label": "Wired｜Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+        "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-18-claude-quick-write-live-translation-live",
     "title": "Claude 推 Quick Write 與即時翻譯：桌面跨 App 語音輸入，手機支援雙向口譯",
     "summary": "Anthropic 12 月 17 日推出 Quick Write beta：Mac、Windows 及 Linux 的 Claude 桌面 App 用戶可在幾乎任何 App 或網站按住快捷鍵說話，讓 Claude 直接輸入、整理或改寫文字；功能適用 Free、Pro、Max 及 Ultra，暫不支援 Team／Enterprise、終端機或密碼欄。官方表示 Quick Write 只在按住快捷鍵時收音、不會截圖，音訊不會儲存，但請求與整理後的文字會保存在聊天紀錄；如要讀取未選取的視窗文字，Claude 會先要求許可，除非用戶已對該 App 設為永久允許。Anthropic 同時在 iPhone 及 Android 為 Pro、Max、Ultra 推出 live translation beta，兩人可共用一部手機作雙向語音翻譯；語音模式增至 50 種語言、聽寫增至 60 種語言，其他非英文語言仍屬 beta。官方未列出香港地區限制，但功能可能分批到帳；香港商戶與創作者可先用低風險電郵、文案及面談翻譯測試，醫療、法律、緊急或付款內容仍需人工核對，繁體中文與廣東話質量亦要自行實測。",
@@ -1327,28 +1349,6 @@
       {
         "label": "TianoCore｜CVE-2026-97631 advisory",
         "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-nvidia-israel-200k-gpu-buildout-live",
-    "title": "NVIDIA 聯同四間夥伴部署逾 20 萬張 GPU：以色列 AI 工廠分階段至 2030 年上線",
-    "summary": "NVIDIA 11 月 30 日公布，Crusoe、Highrise AI、Nebius 與 SDS AI 正在以色列興建及擴充 AI 工廠，計劃合共部署超過 20 萬張 NVIDIA Blackwell 與 Rubin GPU，並配套 Grace／Vera CPU、Spectrum-X Ethernet、Quantum-X800 InfiniBand 及 NVIDIA 軟件；相關容量已開始建設，會分階段至 2030 年上線。官方披露，Crusoe 與 Nebius 各自部署數以萬計 GPU，Nebius 在當地已有逾 200MW 已簽約容量；SDS AI 計劃在 2027 年加入 30,240 張 Rubin GPU，並於 2029 年前分階段擴至 10 萬張。以上屬公司及合作夥伴公布的建設與採購計劃，不代表 20 萬張 GPU 已全部交付或投入服務，亦未公布總投資額、客戶價格或香港可用安排。對香港雲端、數據中心與 AI 團隊而言，這會加劇全球對 Blackwell／Rubin、電力及網絡設備的競爭，同時增加一個可供大型模型訓練與推理的區域節點；採購時仍需逐項核對實際上線日期、資料地域、出口合規及服務條款。",
-    "category": "AI 算力與數據中心",
-    "publishedAt": "2026-11-30T17:01:23Z",
-    "sourceLabel": "NVIDIA／Reuters／AP",
-    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
-    "references": [
-      {
-        "label": "Reuters｜Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
-        "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
-      },
-      {
-        "label": "AP｜Nvidia and others unveil plans for AI factory build-out in Israel",
-        "url": "https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe"
       }
     ],
     "level": "breaking",
