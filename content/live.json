@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-18-mercor-confirms-second-cyberattack-live",
+    "title": "Mercor 確認今年第二宗網攻：有限基建受影響，少量 AI 訓練項目暫停",
+    "summary": "AI 訓練數據公司 Mercor 行政總裁 Brendan Foody 12 月 17 日首次公開確認，公司近期遭未授權活動，事件影響「有限部分」基建，保安系統在 24 小時內完成封鎖；公司已通知所有客戶，並與少數客戶暫停一小部分項目作保安審查，預計最快本周恢復大部分工作。Mercor 未公開攻擊手法、受影響客戶、被存取資料或獨立鑑證結果，因此不能把「已無資料外洩」寫成定論。Reuters 指這是 Mercor 今年第二宗網攻；Forbes 此前引述消息稱 11 月底事件可能涉及 OpenAI、Google，並令 Google 及 Anthropic 暫停部分合作，但 Mercor 今次官方聲明沒有確認這些客戶名稱。對香港企業，實際風險在於模型訓練、標註與專家網絡可能成為看不見的第四方供應鏈；採購時應要求分判商清單、事故通報時限、資料隔離、刪除證明與暫停服務安排，而未有進一步證據前毋須推斷任何模型或客戶資料已被盜取。",
+    "category": "AI 供應鏈安全與數據治理",
+    "publishedAt": "2026-12-17T22:05:42Z",
+    "sourceLabel": "Mercor／Reuters／Forbes",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/",
+    "references": [
+      {
+        "label": "Mercor｜Update from Mercor - December 17",
+        "url": "https://www.mercor.com/blog/update-from-mercor-december-17/"
+      },
+      {
+        "label": "Forbes｜A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
+        "url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-16-openai-federal-global-ai-agencies-live",
     "title": "OpenAI 倡設美國聯邦 AI 監管機構：可檢查開發、設安全關卡，仍未成為法例",
     "summary": "OpenAI 行政總裁 Sam Altman 與總裁 Greg Brockman 12 月 15 日到華盛頓，向國會及特朗普政府推動設立專門監管最先進 AI 系統的聯邦機構，並建議與一個配套國際機構協調共同標準。公司向美聯社提供的政策備忘錄提出，新機構可為最強模型設定能力界線、直接或透過獨立專家檢查開發流程，並要求開發商通過安全關卡後才繼續提升能力；若未達標，可暫停進一步開發直至風險獲處理。這仍是 OpenAI 的政策倡議，未見國會提出或通過相應法案，白宮亦未承諾採納；特朗普同日在 G20 表示會與中國及其他國家討論 AI guardrails，但同時反對過度規管。對香港企業與開發者，現階段不會改變 API、訂閱或產品可用性；真正要留意的是美國其後會否把模型測試、事故通報、第三方評估或跨境標準變成法定要求，從而影響全球供應商的合規文件、採購審查與推出時間。",
@@ -1312,28 +1334,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-30-rba-ai-operational-financial-risk-live",
-    "title": "澳洲央行警告 AI 網攻可放大至金融壓力：共同雲端與 Agent 越權成系統風險",
-    "summary": "澳洲儲備銀行副金融穩定主管 Clare Noone 11 月 30 日在悉尼發表正式演說，指出 AI 正令惡意人士更快發現漏洞，並以更大規模、速度及複雜度發動網攻；同時，金融機構使用 AI 模型與 Agent 亦可能出現越權及不可預期行為。她強調，銀行、支付系統及金融市場基建日益依賴少數共同雲端與服務供應商，一宗營運事故可能跨機構傳播，削弱市場信心並放大既有金融壓力。這是央行的風險評估，並非新法規、即時事故或已量化的損失預測；對香港金融機構及企業而言，重點是盤點第三、第四方供應鏈、限制 Agent 權限、縮短修補時間，並測試雲端或支付服務中斷時能否取用資本、流動性及關鍵資料。",
-    "category": "AI 金融安全與系統風險",
-    "publishedAt": "2026-11-30T02:20:00Z",
-    "sourceLabel": "澳洲儲備銀行／Reuters",
-    "sourceUrl": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
-    "references": [
-      {
-        "label": "Reuters｜Australia's financial system faces rising risks from AI",
-        "url": "https://www.reuters.com/business/finance/australias-financial-system-faces-rising-risks-ai-central-banker-says-2026-11-30/"
-      },
-      {
-        "label": "APRA｜System Risk Outlook – November 2026",
-        "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   }
