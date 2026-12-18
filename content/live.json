@@ -1,27 +1,5 @@
 [
   {
-    "id": "2026-12-18-claude-quick-write-live-translation-live",
-    "title": "Claude 推 Quick Write 與即時翻譯：桌面跨 App 語音輸入，手機支援雙向口譯",
-    "summary": "Anthropic 12 月 17 日推出 Quick Write beta：Mac、Windows 及 Linux 的 Claude 桌面 App 用戶可在幾乎任何 App 或網站按住快捷鍵說話，讓 Claude 直接輸入、整理或改寫文字；功能適用 Free、Pro、Max 及 Ultra，暫不支援 Team／Enterprise、終端機或密碼欄。官方表示 Quick Write 只在按住快捷鍵時收音、不會截圖，音訊不會儲存，但請求與整理後的文字會保存在聊天紀錄；如要讀取未選取的視窗文字，Claude 會先要求許可，除非用戶已對該 App 設為永久允許。Anthropic 同時在 iPhone 及 Android 為 Pro、Max、Ultra 推出 live translation beta，兩人可共用一部手機作雙向語音翻譯；語音模式增至 50 種語言、聽寫增至 60 種語言，其他非英文語言仍屬 beta。官方未列出香港地區限制，但功能可能分批到帳；香港商戶與創作者可先用低風險電郵、文案及面談翻譯測試，醫療、法律、緊急或付款內容仍需人工核對，繁體中文與廣東話質量亦要自行實測。",
-    "category": "Claude、語音生產力與即時翻譯",
-    "publishedAt": "2026-12-17T18:00:48Z",
-    "sourceLabel": "Anthropic／Reuters／The Verge",
-    "sourceUrl": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/",
-    "references": [
-      {
-        "label": "Anthropic｜Talk instead of type with Claude in more apps and languages",
-        "url": "https://claude.com/resources/articles/talk-instead-of-type"
-      },
-      {
-        "label": "The Verge｜You can use Claude to dictate text in other apps and websites now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": true
-  },
-  {
     "id": "2026-12-18-mercor-confirms-second-cyberattack-live",
     "title": "Mercor 確認今年第二宗網攻：有限基建受影響，少量 AI 訓練項目暫停",
     "summary": "AI 訓練數據公司 Mercor 行政總裁 Brendan Foody 12 月 17 日首次公開確認，公司近期遭未授權活動，事件影響「有限部分」基建，保安系統在 24 小時內完成封鎖；公司已通知所有客戶，並與少數客戶暫停一小部分項目作保安審查，預計最快本周恢復大部分工作。Mercor 未公開攻擊手法、受影響客戶、被存取資料或獨立鑑證結果，因此不能把「已無資料外洩」寫成定論。Reuters 指這是 Mercor 今年第二宗網攻；Forbes 此前引述消息稱 11 月底事件可能涉及 OpenAI、Google，並令 Google 及 Anthropic 暫停部分合作，但 Mercor 今次官方聲明沒有確認這些客戶名稱。對香港企業，實際風險在於模型訓練、標註與專家網絡可能成為看不見的第四方供應鏈；採購時應要求分判商清單、事故通報時限、資料隔離、刪除證明與暫停服務安排，而未有進一步證據前毋須推斷任何模型或客戶資料已被盜取。",
@@ -37,6 +15,68 @@
       {
         "label": "Forbes｜A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
         "url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-18-us-ai-chip-location-rule-live",
+    "title": "美國擬強制 AI 晶片定位兼遙距停用：商務部稱數星期內推出規則",
+    "summary": "美國商務部長 Howard Lutnick 12 月 17 日在參議院銀行委員會聽證會表示，商務部正草擬規則，擬要求晶片商在產品加入位置驗證軟件；若晶片被運往中國，供應商將要將其停用。他說規則預計數星期內公布，但目前仍未見正式規則文本、生效日期、涵蓋型號、技術標準或申訴機制，因此不能把政策倡議寫成已生效禁令。NVIDIA 早前已表示正開發可判斷 GPU 運行國家的位置驗證技術；相關國會法案亦在推進，但位置訊號是否可靠、遙距停用如何處理誤判與合法轉售仍有重大爭議。對香港雲端商、硬件渠道與跨境 AI 團隊，現階段應保存晶片序號、終端客戶與部署地點證明，向供應商查詢軟件更新、離線環境及誤判復原安排，並在合約加入規則變更、停機與退款條款；在正式文本公布前，不應假設香港裝置會被停用。",
+    "category": "AI 晶片、出口管制與供應鏈",
+    "publishedAt": "2026-12-17T21:28:11Z",
+    "sourceLabel": "Reuters／Wall Street Journal",
+    "sourceUrl": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+    "references": [
+      {
+        "label": "Wall Street Journal｜Lutnick Says Government Will Release Chip-Tracking Rule",
+        "url": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-says-government-will-release-chip-tracking-rule-4Mk2xghsxZTfTF0PxabL"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-18-mistral-5-nano-flash-live",
+    "title": "Mistral 5 Nano、Flash 開放預覽：開放權重兼低價 API，Nano 單張 Hopper 可跑",
+    "summary": "Mistral 12 月 17 日推出 Mistral 5 Nano 與 Flash 預覽版，兩款均由 Mistral 與 NVIDIA 合作訓練並開放下載權重。Nano 為 95B 總參數、7B active，官方稱可在單張 NVIDIA Hopper GPU 運行；Flash 為 422B 總參數、24B active，支援最長 100 萬 token context。兩款亦可經 Mistral API 使用：Nano 每百萬 input／cached input／output token 分別為 0.105、0.0125、0.30 美元；Flash 為 0.21、0.025、0.60 美元。產品仍屬 preview，官方 benchmark 與安全成績未等於獨立商用驗證；開放權重採 Mistral Ecosystem Open-Weight 5 授權，大型企業或模型託管服務需另行留意收入門檻與商業條款。香港開發者可先以繁體中文、廣東話、長文件及 Agent 任務做低風險回歸測試，並把顯存、吞吐、託管成本與授權一併計算。",
+    "category": "開放權重模型、API 與開發者工具",
+    "publishedAt": "2026-12-17T18:26:00Z",
+    "sourceLabel": "Mistral／TechCrunch／Artificial Analysis",
+    "sourceUrl": "https://mistral.ai/news/mistral-5/",
+    "references": [
+      {
+        "label": "TechCrunch｜Mistral takes aim at China’s open AI dominance with two new models",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      },
+      {
+        "label": "Artificial Analysis｜Mistral 5 Flash and Nano",
+        "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-18-claude-quick-write-live-translation-live",
+    "title": "Claude 推 Quick Write 與即時翻譯：桌面跨 App 語音輸入，手機支援雙向口譯",
+    "summary": "Anthropic 12 月 17 日推出 Quick Write beta：Mac、Windows 及 Linux 的 Claude 桌面 App 用戶可在幾乎任何 App 或網站按住快捷鍵說話，讓 Claude 直接輸入、整理或改寫文字；功能適用 Free、Pro、Max 及 Ultra，暫不支援 Team／Enterprise、終端機或密碼欄。官方表示 Quick Write 只在按住快捷鍵時收音、不會截圖，音訊不會儲存，但請求與整理後的文字會保存在聊天紀錄；如要讀取未選取的視窗文字，Claude 會先要求許可，除非用戶已對該 App 設為永久允許。Anthropic 同時在 iPhone 及 Android 為 Pro、Max、Ultra 推出 live translation beta，兩人可共用一部手機作雙向語音翻譯；語音模式增至 50 種語言、聽寫增至 60 種語言，其他非英文語言仍屬 beta。官方未列出香港地區限制，但功能可能分批到帳；香港商戶與創作者可先用低風險電郵、文案及面談翻譯測試，醫療、法律、緊急或付款內容仍需人工核對，繁體中文與廣東話質量亦要自行實測。",
+    "category": "Claude、語音生產力與即時翻譯",
+    "publishedAt": "2026-12-17T18:00:48Z",
+    "sourceLabel": "Anthropic／Reuters／The Verge",
+    "sourceUrl": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/",
+    "references": [
+      {
+        "label": "Anthropic｜Talk instead of type with Claude in more apps and languages",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      },
+      {
+        "label": "The Verge｜You can use Claude to dictate text in other apps and websites now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
       }
     ],
     "level": "update",
@@ -66,24 +106,20 @@
     "active": true
   },
   {
-    "id": "2026-12-16-hygon-dcu-4g-ai-accelerator-live",
-    "title": "海光正式發布 DCU‑4G AI 加速器：開始工程送樣，未有獨立效能或量產時間",
-    "summary": "海光信息 12 月 15 日在北京正式發布第四代深度計算處理器「深算四號」DCU‑4G 及配套超節點方案。上海證券交易所公告確認，產品採多芯粒架構，面向大模型訓練、高吞吐推理與多智能體協作，並透過 Hygon System Link 與海光 CPU 一致性互連，配合第二代 Scale‑up 互連晶片支援 Prefill／Decode 分離部署。公司表示已完成內部功能測試與初步性能摸底，正向部分重點客戶及生態伙伴提供工程樣片；現階段仍屬客戶驗證與生態適配，未形成規模銷售收入。財新及《南華早報》確認正式發布活動與超節點方向，但部分效能、顯存與對標 NVIDIA B300 的數字來自公司或管理層披露，尚未有第三方 benchmark、具名客戶、量產日期或正式售價。對香港雲端、硬件渠道及服務內地客戶的 AI 團隊，今次顯示中國加快以國產晶片和高速互連補足單卡差距；採購前仍應要求實機兼容性、功耗、軟件遷移成本、交付量與售後證據，不能把工程送樣當成已可大規模供貨。",
-    "category": "AI 晶片、中國算力與供應鏈",
-    "publishedAt": "2026-12-15T05:01:02Z",
-    "sourceLabel": "海光信息／財新／South China Morning Post",
-    "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688041",
+    "id": "2026-12-15-deepseek-v41-flash-1214-live",
+    "title": "DeepSeek 更新 V4.1‑Flash：Web、App、API 同步換版，定價不變",
+    "summary": "DeepSeek 12 月 14 日把 V4.1‑Flash 更新至 V4.1‑Flash‑1214，Web、App 及 API 已同步上線，現有 deepseek-flash API 名稱與價格不變。官方表示模型由 NVIDIA 與華為昇騰 950DT GPU 共同訓練，並公布 Terminal Bench 4.1、OSWorld V2.1、研究數學等測試的改進；相關分數屬公司評測，部分使用指定 harness、離線子集或私人測試集，不應直接當成獨立排名。WSJ 於香港時間 12 月 15 日 16:03 刊出獨立報道，確認今次更新重點包括較長時間電腦操作、編程、工具並行及 3D 場景處理。對香港開發者，既有 API 整合毋須改模型名稱或價格，可先用繁體中文、廣東話、電商與電腦操作任務做回歸測試；涉及自動落單、求職申請、檔案修改或其他外部動作仍要保留逐步確認、權限限制與審計紀錄。",
+    "category": "AI 模型、Agent 與開發者 API",
+    "publishedAt": "2026-12-15T08:03:00Z",
+    "sourceLabel": "DeepSeek／Wall Street Journal",
+    "sourceUrl": "https://api-docs.deepseek.com/updates/",
     "references": [
       {
-        "label": "財新｜海光信息發布 AI 晶片深算四號，欲對標英偉達 B300",
-        "url": "https://companies.caixin.com/2026-12-15/102515556.html"
-      },
-      {
-        "label": "South China Morning Post｜Hygon rolls out new AI chip and supernode design",
-        "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia"
+        "label": "Wall Street Journal｜China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec"
       }
     ],
-    "level": "breaking",
+    "level": "update",
     "verified": true,
     "active": true
   },
@@ -106,20 +142,24 @@
     "active": true
   },
   {
-    "id": "2026-12-15-deepseek-v41-flash-1214-live",
-    "title": "DeepSeek 更新 V4.1‑Flash：Web、App、API 同步換版，定價不變",
-    "summary": "DeepSeek 12 月 14 日把 V4.1‑Flash 更新至 V4.1‑Flash‑1214，Web、App 及 API 已同步上線，現有 deepseek-flash API 名稱與價格不變。官方表示模型由 NVIDIA 與華為昇騰 950DT GPU 共同訓練，並公布 Terminal Bench 4.1、OSWorld V2.1、研究數學等測試的改進；相關分數屬公司評測，部分使用指定 harness、離線子集或私人測試集，不應直接當成獨立排名。WSJ 於香港時間 12 月 15 日 16:03 刊出獨立報道，確認今次更新重點包括較長時間電腦操作、編程、工具並行及 3D 場景處理。對香港開發者，既有 API 整合毋須改模型名稱或價格，可先用繁體中文、廣東話、電商與電腦操作任務做回歸測試；涉及自動落單、求職申請、檔案修改或其他外部動作仍要保留逐步確認、權限限制與審計紀錄。",
-    "category": "AI 模型、Agent 與開發者 API",
-    "publishedAt": "2026-12-15T08:03:00Z",
-    "sourceLabel": "DeepSeek／Wall Street Journal",
-    "sourceUrl": "https://api-docs.deepseek.com/updates/",
+    "id": "2026-12-16-hygon-dcu-4g-ai-accelerator-live",
+    "title": "海光正式發布 DCU‑4G AI 加速器：開始工程送樣，未有獨立效能或量產時間",
+    "summary": "海光信息 12 月 15 日在北京正式發布第四代深度計算處理器「深算四號」DCU‑4G 及配套超節點方案。上海證券交易所公告確認，產品採多芯粒架構，面向大模型訓練、高吞吐推理與多智能體協作，並透過 Hygon System Link 與海光 CPU 一致性互連，配合第二代 Scale‑up 互連晶片支援 Prefill／Decode 分離部署。公司表示已完成內部功能測試與初步性能摸底，正向部分重點客戶及生態伙伴提供工程樣片；現階段仍屬客戶驗證與生態適配，未形成規模銷售收入。財新及《南華早報》確認正式發布活動與超節點方向，但部分效能、顯存與對標 NVIDIA B300 的數字來自公司或管理層披露，尚未有第三方 benchmark、具名客戶、量產日期或正式售價。對香港雲端、硬件渠道及服務內地客戶的 AI 團隊，今次顯示中國加快以國產晶片和高速互連補足單卡差距；採購前仍應要求實機兼容性、功耗、軟件遷移成本、交付量與售後證據，不能把工程送樣當成已可大規模供貨。",
+    "category": "AI 晶片、中國算力與供應鏈",
+    "publishedAt": "2026-12-15T05:01:02Z",
+    "sourceLabel": "海光信息／財新／South China Morning Post",
+    "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688041",
     "references": [
       {
-        "label": "Wall Street Journal｜China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-        "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec"
+        "label": "財新｜海光信息發布 AI 晶片深算四號，欲對標英偉達 B300",
+        "url": "https://companies.caixin.com/2026-12-15/102515556.html"
+      },
+      {
+        "label": "South China Morning Post｜Hygon rolls out new AI chip and supernode design",
+        "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia"
       }
     ],
-    "level": "update",
+    "level": "breaking",
     "verified": true,
     "active": true
   },
@@ -1308,36 +1348,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-30-anthropic-frontier-model-waiting-period-live",
-    "title": "Anthropic 為前沿模型加 14 日「能力研發冷靜期」：下一代訓練延至最早 1 月",
-    "summary": "Anthropic CEO Dario Amodei 11 月 30 日公布，公司會試行一項前沿模型「速度限制」：每次完成一個推進能力前沿的新模型後，首 14 日不得用該模型研究如何提升下一代模型能力；安全、對齊及保安工作則不受這項限制。Amodei 同時確認，Anthropic 已把下一代模型的預訓練由 11 月延後至少六星期至 1 月，以改善模型權重保安及對齊；如果屆時安全進度不足，延期會繼續。公司強調延期並非源於已發生或可信的安全事故，並稱期間調動逾百名技術人員支援安全工作、修復超過 18,000 項內部安全問題；這些數字屬公司披露。對香港使用者而言，現有 Claude 服務未宣布即時功能或價格改動，但新模型推出節奏可能延後；企業採購不應把 1 月視為確定發布日，應預留多模型備援並留意 Anthropic 會否把措施正式寫入 Responsible Scaling Policy。",
-    "category": "AI 模型安全與發布節奏",
-    "publishedAt": "2026-11-30T13:57:40Z",
-    "sourceLabel": "Dario Amodei／Reuters",
-    "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "references": [
-      {
-        "label": "Reuters｜Anthropic adopts 14-day frontier-model waiting period",
-        "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-30-openai-india-overseas-training-copyright-live",
-    "title": "OpenAI 要求印度法院限制域外版權管轄：海外訓練是否受印度法規管成關鍵",
-    "summary": "OpenAI 在 11 月 21 日向德里高等法院提交文件，要求推翻 7 月裁決的一部分：該裁決雖認為使用 ANI 內容訓練 ChatGPT 可受研究用途的公平處理豁免保護，但同時認定因內容從印度存取，印度版權法仍然適用。OpenAI 主張模型訓練完全在海外伺服器進行，單純存取內容不構成侵權，印度法律不應延伸至境外訓練；ANI 則回應，資料收集由其印度網站開始，因此印度法適用。上訴定於 12 月 5 日聆訊，目前只是雙方訴訟主張，法院未有新裁決，亦不代表印度或香港版權法已改變。對香港出版商、內容創作者及使用海外模型的企業而言，案件會影響訓練地點、內容來源地與使用地之間的管轄界線；現階段應保留授權、資料來源及地區使用紀錄，而非把海外訓練視為自動免責。",
-    "category": "AI 版權與跨境監管",
-    "publishedAt": "2026-11-30T08:41:00Z",
-    "sourceLabel": "Reuters／德里高等法院文件",
-    "sourceUrl": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
-    "level": "update",
     "verified": true,
     "active": false
   }
