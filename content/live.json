@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-19-google-gemini-helium-live",
+    "title": "Google 推出 Gemini Helium：1M context、API 正式 GA，主打高流量 Agent 工作",
+    "summary": "Google 12 月 18 日正式推出 Gemini Helium，定位為高流量編程、文件、多模態分析及平行 subagent 工作的快速模型；官方文件列明型號 gemini-helium 已達 General Availability，支援 1,048,576 token context、五級 thinking（包括 API 專用 MINIMAL），並可在 Gemini API、Google AI Studio、Antigravity、Gemini for business、Gemini App 及部分 Workspace 功能使用。API 定價為每百萬 input／output token 1.50／7.50 美元；Google 稱在預設 thinking 下可用少逾 40% output tokens 匹配 Hydrogen 的最高 intelligence score，並在內部 coding 測試降低 20%–30% 估算成本，但相關效能與安全數字仍主要來自廠商測試。官方稱 Helium 全球 rollout，免費 Gemini 用戶會在 Auto 模式下按任務獲分配，Workspace 部分功能則可能需超過 15 日逐步到帳；企業 API 目前只列 global 或 us endpoint，eu endpoint 不支援。香港開發者與商戶可先用非敏感編程、文件及 Agent 任務比較真實總 token、延遲、廣東話／繁中質量與工具錯誤率，涉及客戶資料前要核對處理地域、Workspace 方案與管理員設定。",
+    "category": "Google Gemini、AI 模型與開發者 API",
+    "publishedAt": "2026-12-18T16:30:00Z",
+    "sourceLabel": "Google／Google Cloud／Google Workspace",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "references": [
+      {
+        "label": "Google Cloud｜Developer's guide to Gemini Helium",
+        "url": "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium"
+      },
+      {
+        "label": "Google Workspace｜Introducing Gemini Helium in Google Workspace",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-18-huawei-2027-ai-chip-target-live",
     "title": "路透：華為向供應商提出 2027 年逾 200 萬枚 AI 晶片目標，HBM 短缺成主要瓶頸",
     "summary": "路透 12 月 18 日引述三名知情人士報道，華為向供應商提出 2027 年 AI 晶片出貨逾 200 萬枚的規劃目標，約為 2026 年逾 100 萬枚的一倍；其中一名消息人士強調，這是供應鏈規劃指引，並非實際交付預測，華為亦未就報道回應。主要不確定因素是高頻寬記憶體（HBM）供應和先進晶片良率：消息指華為曾要求部分客戶自行準備 HBM，而 Morgan Stanley 估算中國 2027 年本土 HBM3E 供應只足以支援約 80 萬枚 AI 加速器。華為仍未能取代 Nvidia 最高階產品，因此不能把目標寫成已落實產能或已確認供貨。對香港企業，若採購或部署面向內地市場的 AI 基建，應逐項確認晶片型號、記憶體代次、交付期、軟件生態與實際可得數量，避免用規劃數字直接推算成本或供應。",
@@ -1334,24 +1356,6 @@
       }
     ],
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-anthropic-edk2-firmware-cve-live",
-    "title": "Anthropic 與 Google 用 AI 揭 18 年伺服器韌體漏洞：PXE 開機前可遭遠端執行程式碼",
-    "summary": "Anthropic 11 月 30 日披露 CVE-2026-97631：一個自 2008 年起存在於 TianoCore EDK II PXE 網絡開機驅動的記憶體越界寫入漏洞，CVSS 4.0 評分 9.5。Anthropic 與 Google 團隊在相近時間分別用 AI 輔助研究找到問題；Anthropic 的內部研究模型亦協助建立測試、修補程式及偵測規則。未授權攻擊者如能在目標以 PXE 開機期間送達特製 ICMP 錯誤訊息，可在作業系統及 Secure Boot 介入前破壞韌體記憶體，甚至執行程式碼；只由本機磁碟開機、沒有走這條網絡路徑的系統不受同一攻擊面影響。TianoCore 已於 10 月 15 日合併參考修正，但修補仍要經晶片商、BIOS 供應商及 OEM 逐層整合，Anthropic 估計可能數月才到終端設備。香港數據中心、企業 IT 與雲端團隊應盤點 PXE、OVMF 及 EDK II 衍生韌體，隔離部署網段；不需要網絡開機的設備可評估停用 PXE，並向 OEM 索取受影響型號及更新時間表。",
-    "category": "AI 安全與伺服器韌體",
-    "publishedAt": "2026-11-30T17:22:00Z",
-    "sourceLabel": "Anthropic Frontier Red Team／TianoCore",
-    "sourceUrl": "https://www.anthropic.com/research/server-firmware-vulnerability",
-    "references": [
-      {
-        "label": "TianoCore｜CVE-2026-97631 advisory",
-        "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
-      }
-    ],
-    "level": "breaking",
     "verified": true,
     "active": false
   }
