@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-18-claude-quick-write-live-translation-live",
+    "title": "Claude 推 Quick Write 與即時翻譯：桌面跨 App 語音輸入，手機支援雙向口譯",
+    "summary": "Anthropic 12 月 17 日推出 Quick Write beta：Mac、Windows 及 Linux 的 Claude 桌面 App 用戶可在幾乎任何 App 或網站按住快捷鍵說話，讓 Claude 直接輸入、整理或改寫文字；功能適用 Free、Pro、Max 及 Ultra，暫不支援 Team／Enterprise、終端機或密碼欄。官方表示 Quick Write 只在按住快捷鍵時收音、不會截圖，音訊不會儲存，但請求與整理後的文字會保存在聊天紀錄；如要讀取未選取的視窗文字，Claude 會先要求許可，除非用戶已對該 App 設為永久允許。Anthropic 同時在 iPhone 及 Android 為 Pro、Max、Ultra 推出 live translation beta，兩人可共用一部手機作雙向語音翻譯；語音模式增至 50 種語言、聽寫增至 60 種語言，其他非英文語言仍屬 beta。官方未列出香港地區限制，但功能可能分批到帳；香港商戶與創作者可先用低風險電郵、文案及面談翻譯測試，醫療、法律、緊急或付款內容仍需人工核對，繁體中文與廣東話質量亦要自行實測。",
+    "category": "Claude、語音生產力與即時翻譯",
+    "publishedAt": "2026-12-17T18:00:48Z",
+    "sourceLabel": "Anthropic／Reuters／The Verge",
+    "sourceUrl": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/",
+    "references": [
+      {
+        "label": "Anthropic｜Talk instead of type with Claude in more apps and languages",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      },
+      {
+        "label": "The Verge｜You can use Claude to dictate text in other apps and websites now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-18-mercor-confirms-second-cyberattack-live",
     "title": "Mercor 確認今年第二宗網攻：有限基建受影響，少量 AI 訓練項目暫停",
     "summary": "AI 訓練數據公司 Mercor 行政總裁 Brendan Foody 12 月 17 日首次公開確認，公司近期遭未授權活動，事件影響「有限部分」基建，保安系統在 24 小時內完成封鎖；公司已通知所有客戶，並與少數客戶暫停一小部分項目作保安審查，預計最快本周恢復大部分工作。Mercor 未公開攻擊手法、受影響客戶、被存取資料或獨立鑑證結果，因此不能把「已無資料外洩」寫成定論。Reuters 指這是 Mercor 今年第二宗網攻；Forbes 此前引述消息稱 11 月底事件可能涉及 OpenAI、Google，並令 Google 及 Anthropic 暫停部分合作，但 Mercor 今次官方聲明沒有確認這些客戶名稱。對香港企業，實際風險在於模型訓練、標註與專家網絡可能成為看不見的第四方供應鏈；採購時應要求分判商清單、事故通報時限、資料隔離、刪除證明與暫停服務安排，而未有進一步證據前毋須推斷任何模型或客戶資料已被盜取。",
@@ -1316,24 +1338,6 @@
     "sourceLabel": "Reuters／德里高等法院文件",
     "sourceUrl": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-30-aws-quick-ai-native-office-live",
-    "title": "AWS Quick 加入 AI 原生 Docs／Sheets／Slides：Agent 可直接協作改文件",
-    "summary": "AWS 11 月 30 日正式公布 Quick Docs、Quick Sheets 及 Quick Slides，把文件、試算表與簡報設計成由員工和 AI Agent 一同工作的原生工具；Agent 可更新連接的即時資料、留下或回應留言、作追蹤修改，並與 Kiro 交接軟件開發任務。AWS 同日開放七個行業的專用 Agent、連接器、技能及插件目錄 preview；Quick Docs 預計 12 月開始 preview，Quick Sheets 與 Quick Slides 則預計 2027 年 1 月開始，部分主動助理、Kiro 整合及語音功能已進入 preview。AWS 另與 HP 合作，計劃 2027 年在指定 AI PC 提供雲端規劃、裝置端執行的混合模式，但未公布香港定價、完整地區名單或正式 GA 日期。對香港企業而言，呢次更新直接挑戰 Microsoft 365 與 Google Workspace；試用前應先核對香港帳戶可用性、資料駐留、連接器權限、審批及修改紀錄，而唔應把 preview 當成已全面商用。",
-    "category": "AI 工作平台與企業軟件",
-    "publishedAt": "2026-11-30T08:01:16Z",
-    "sourceLabel": "AWS／Reuters",
-    "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-    "references": [
-      {
-        "label": "Reuters｜AWS adds tools to Quick productivity software",
-        "url": "https://www.investing.com/news/stock-market-news/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-5055098"
-      }
-    ],
-    "level": "breaking",
     "verified": true,
     "active": false
   }
