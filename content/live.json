@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-19-us-entity-list-megaspeed-indonesia-live",
+    "title": "美國新增 47 個實體入黑名單：Megaspeed 印尼單位涉 AI 算力轉移風險",
+    "summary": "美國商務部工業與安全局（BIS）12 月 18 日公布最終規則，把 47 個實體加入 Entity List，涵蓋巴西、中國、法國、印尼、日本、馬來西亞、新加坡、南韓、台灣、泰國及阿聯酋；規則即日生效。名單包括 PT Megaspeed International Indonesia、Aolani、ZData 及 Novagate 多個地區實體。BIS 指這批雲端公司存在參與或可能參與轉移先進運算商品的重大風險，包括向受關注的遙距最終用戶提供大量算力；被列名實體涉及所有受 EAR 規管項目均須申領牌照，並採推定拒絕。Reuters 報道把今次行動置於美方打擊 AI 晶片經東南亞數據中心繞道流向中國的背景，但官方措辭是風險判斷，並非已裁定每間公司完成非法轉移。香港 GPU 雲端、硬件渠道及跨境 AI 團隊應重新核對供應商、關聯公司、實際算力所在地與遙距最終用戶，並在合約加入出口牌照、服務中斷及替代容量條款。",
+    "category": "AI 晶片、雲端算力與出口管制",
+    "publishedAt": "2026-12-18T17:51:06Z",
+    "sourceLabel": "Reuters／U.S. Bureau of Industry and Security／Federal Register",
+    "sourceUrl": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+    "references": [
+      {
+        "label": "Federal Register｜Additions and Revisions to the Entity List",
+        "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+      },
+      {
+        "label": "BIS｜Entity List",
+        "url": "https://www.bis.gov/node/17028"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-19-google-gemini-helium-live",
     "title": "Google 推出 Gemini Helium：1M context、API 正式 GA，主打高流量 Agent 工作",
     "summary": "Google 12 月 18 日正式推出 Gemini Helium，定位為高流量編程、文件、多模態分析及平行 subagent 工作的快速模型；官方文件列明型號 gemini-helium 已達 General Availability，支援 1,048,576 token context、五級 thinking（包括 API 專用 MINIMAL），並可在 Gemini API、Google AI Studio、Antigravity、Gemini for business、Gemini App 及部分 Workspace 功能使用。API 定價為每百萬 input／output token 1.50／7.50 美元；Google 稱在預設 thinking 下可用少逾 40% output tokens 匹配 Hydrogen 的最高 intelligence score，並在內部 coding 測試降低 20%–30% 估算成本，但相關效能與安全數字仍主要來自廠商測試。官方稱 Helium 全球 rollout，免費 Gemini 用戶會在 Auto 模式下按任務獲分配，Workspace 部分功能則可能需超過 15 日逐步到帳；企業 API 目前只列 global 或 us endpoint，eu endpoint 不支援。香港開發者與商戶可先用非敏感編程、文件及 Agent 任務比較真實總 token、延遲、廣東話／繁中質量與工具錯誤率，涉及客戶資料前要核對處理地域、Workspace 方案與管理員設定。",
@@ -15,6 +37,32 @@
       {
         "label": "Google Workspace｜Introducing Gemini Helium in Google Workspace",
         "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-19-openai-gpt-live-1-2-video-live",
+    "title": "OpenAI 推 GPT‑Live‑1.2：ChatGPT 可邊睇即時影片、邊聽邊講，API 同步開放",
+    "summary": "OpenAI 12 月 18 日正式推出 GPT‑Live‑1.2，首次在 GPT‑Live 系列原生支援 full-duplex video，模型可在說話期間持續處理咪高峰、手機鏡頭或螢幕分享內容，並按畫面變化即時調整回應。GPT‑Live‑1.2 已成為 Plus、Pro、Business 及 Enterprise 用戶在 ChatGPT、Codex 與 Dot 通話的預設語音模型；iOS、Android 的合資格方案正分批取得影片及螢幕分享，Free／Go 則使用只支援音訊的 Quip 版本。開發者亦可透過 API 使用 gpt-live-1.2，官方定價為純音訊 session 每分鐘 0.05 美元、分享影片時每分鐘 0.07 美元，後端模型及工具另行收費。OpenAI 的安全卡把獨立前端模型生物／化學能力評為 High，並表示已加入額外訓練與影片安全措施；這不是證明真實使用完全無風險。香港用戶應核對 App 版本、方案及 workspace 權限，分享鏡頭或畫面前關閉客戶資料、通知、密碼及付款內容；企業開發者則要把影片 session 成本、用戶同意、錄影私隱與後端工具權限一併測試。",
+    "category": "OpenAI、即時語音影片與開發者 API",
+    "publishedAt": "2026-12-18T16:13:00Z",
+    "sourceLabel": "OpenAI／OpenAI Deployment Safety Hub",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "references": [
+      {
+        "label": "OpenAI｜GPT‑Live‑1.2 system card",
+        "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+      },
+      {
+        "label": "OpenAI API｜GPT‑Live‑1.2 model",
+        "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+      },
+      {
+        "label": "OpenAI Help｜ChatGPT release notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
       }
     ],
     "level": "breaking",
@@ -1316,46 +1364,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-anthropic-lattice-cryptography-live",
-    "title": "Anthropic 發布四篇格密碼論文：Claude 找到更快量子攻擊，但現行標準未被破解",
-    "summary": "Anthropic 11 月 30 日發布四篇格密碼研究及 Lean 4 形式化證明，研究結果由未公開的內部 Claude 研究模型發現。最受注目的一篇提出針對部分整數格與 module lattice 問題的準多項式時間量子算法；ML-KEM 與 ML-DSA 等 NIST 後量子標準正建基於相關結構。不過官方研究檔案及獨立 Cryptography Incident Review Group（CIRG）均明確指出，結果屬漸近理論改進，對現行 ML-KEM／ML-DSA 參數仍需要遠超實際可行範圍的量子運算，未能破解今日的 RSA、銀行系統、網站憑證、Bitcoin 或現行 NIST 標準。CIRG 建議繼續遷移至後量子密碼、在可行情況採用最高安全級別、混合不同數學基礎並保留算法切換能力。對香港銀行、電訊、雲端與長期資料保密團隊而言，這不是立即換算法的事故警報，但應加快建立密碼資產清單、crypto-agility 及後量子遷移測試，避免把單一標準寫死在系統內。",
-    "category": "AI 科研與後量子密碼",
-    "publishedAt": "2026-11-30T20:54:18Z",
-    "sourceLabel": "Anthropic／CIRG／AP",
-    "sourceUrl": "https://github.com/anthropics/formal-math/tree/main/lattices",
-    "references": [
-      {
-        "label": "CIRG｜Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
-        "url": "https://cirg.org/statements/1/"
-      },
-      {
-        "label": "AP｜Anthropic says its AI models found a theoretical way to crack encryption",
-        "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-openai-superintelligence-standards-live",
-    "title": "OpenAI 提議為超級智能設共同能力門檻：越界前須先證明安全措施足夠",
-    "summary": "OpenAI 11 月 30 日由 Sam Altman、Greg Brockman 與公司共同提出兩項超級智能原則：第一，應按人類可理解和控制的程度，為超級智能相對人類的能力設可逐步調整上限；第二，每次越過新能力門檻前，開發者都應先證明安全、保安及對齊措施足夠。OpenAI 指現階段可把模型困惑度配合其他評測，作為共同能力尺度的起點，並把「可監察性」視為首個門檻的重要條件。這仍是公司倡議，沒有公布具體數值、獨立審計方法、執行機構或已獲其他實驗室同意，並非已生效監管規則。對香港企業與開發者而言，現有 ChatGPT／API 價格及可用性未改；實際意義在於日後採購前沿模型時，除 benchmark 外亦應要求供應商交代能力門檻、安全證據、事故通報及暫停機制。",
-    "category": "AI 模型安全與超級智能治理",
-    "publishedAt": "2026-11-30T18:48:23Z",
-    "sourceLabel": "OpenAI",
-    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-    "references": [
-      {
-        "label": "OpenAI News｜People must remain in control of the future",
-        "url": "https://openai.com/news/?display=list"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   }
