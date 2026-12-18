@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-18-huawei-2027-ai-chip-target-live",
+    "title": "路透：華為向供應商提出 2027 年逾 200 萬枚 AI 晶片目標，HBM 短缺成主要瓶頸",
+    "summary": "路透 12 月 18 日引述三名知情人士報道，華為向供應商提出 2027 年 AI 晶片出貨逾 200 萬枚的規劃目標，約為 2026 年逾 100 萬枚的一倍；其中一名消息人士強調，這是供應鏈規劃指引，並非實際交付預測，華為亦未就報道回應。主要不確定因素是高頻寬記憶體（HBM）供應和先進晶片良率：消息指華為曾要求部分客戶自行準備 HBM，而 Morgan Stanley 估算中國 2027 年本土 HBM3E 供應只足以支援約 80 萬枚 AI 加速器。華為仍未能取代 Nvidia 最高階產品，因此不能把目標寫成已落實產能或已確認供貨。對香港企業，若採購或部署面向內地市場的 AI 基建，應逐項確認晶片型號、記憶體代次、交付期、軟件生態與實際可得數量，避免用規劃數字直接推算成本或供應。",
+    "category": "AI 晶片與供應鏈",
+    "publishedAt": "2026-12-18T05:34:40Z",
+    "sourceLabel": "Reuters／聯合早報／Channel NewsAsia",
+    "sourceUrl": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+    "references": [
+      {
+        "label": "聯合早報｜Huawei aims to ship over 2 million AI chips next year",
+        "url": "https://www.zaobao.com.sg/en/news/china/huawei-aims-ship-over-2-million-ai-chips-next-year-memory-shortage-could-hamper-plans-sources"
+      },
+      {
+        "label": "Channel NewsAsia｜Huawei targets over 2 million AI chips in 2027",
+        "url": "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-18-mercor-confirms-second-cyberattack-live",
     "title": "Mercor 確認今年第二宗網攻：有限基建受影響，少量 AI 訓練項目暫停",
     "summary": "AI 訓練數據公司 Mercor 行政總裁 Brendan Foody 12 月 17 日首次公開確認，公司近期遭未授權活動，事件影響「有限部分」基建，保安系統在 24 小時內完成封鎖；公司已通知所有客戶，並與少數客戶暫停一小部分項目作保安審查，預計最快本周恢復大部分工作。Mercor 未公開攻擊手法、受影響客戶、被存取資料或獨立鑑證結果，因此不能把「已無資料外洩」寫成定論。Reuters 指這是 Mercor 今年第二宗網攻；Forbes 此前引述消息稱 11 月底事件可能涉及 OpenAI、Google，並令 Google 及 Anthropic 暫停部分合作，但 Mercor 今次官方聲明沒有確認這些客戶名稱。對香港企業，實際風險在於模型訓練、標註與專家網絡可能成為看不見的第四方供應鏈；採購時應要求分判商清單、事故通報時限、資料隔離、刪除證明與暫停服務安排，而未有進一步證據前毋須推斷任何模型或客戶資料已被盜取。",
@@ -1327,24 +1349,6 @@
       {
         "label": "AP｜Nvidia and others unveil plans for AI factory build-out in Israel",
         "url": "https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-11-30-nvidia-fleet-intelligence-export-compliance-live",
-    "title": "NVIDIA 要求海外 Neocloud 啟用 GPU 位置核驗：Fleet Intelligence 納入出口合規",
-    "summary": "NVIDIA 11 月 30 日宣布擴大國家安全與出口管制合規計劃，要求美國以外、出租 NVIDIA GPU 的 Neocloud 供應商使用 Fleet Intelligence，核驗產品身份及所在地，供美國商務部工業與安全局（BIS）審計；公司稱系統目前已覆蓋超過 10 萬張數據中心 GPU，並會繼續進行客戶現場的出貨後核查。NVIDIA 同時表示正全球落實美國最新遙距雲端存取規則，並增設直接向 CEO 及董事會匯報的 Chief Compliance Officer、Chief Security Officer，以及全球情報／國家安全副總裁職位；合規總監仍在物色外部人選。以上是 NVIDIA 的公司政策及執行安排，不等於所有 GPU 都會被遠端停用，亦未公布 Fleet Intelligence 收集資料範圍、香港服務商名單或對現有合約的具體切換期限。對香港及亞洲雲端、GPU 租用與數據中心營運商而言，採購及轉售合約將更重視最終位置、遠端使用者、BIS 審計證據與持續合規，跨境算力部署成本及可用性亦可能受影響。",
-    "category": "AI 晶片與出口合規",
-    "publishedAt": "2026-11-30T14:06:00Z",
-    "sourceLabel": "NVIDIA／Reuters",
-    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-    "references": [
-      {
-        "label": "Reuters｜Nvidia adds AI chip tracking and security chiefs",
-        "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
       }
     ],
     "level": "breaking",
