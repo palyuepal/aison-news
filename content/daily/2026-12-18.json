@@ -1,0 +1,423 @@
+[
+  {
+    "featured": true,
+    "sourceType": "可靠媒體",
+    "freshness": "24h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-us-ai-chip-location-rule",
+    "rank": 1,
+    "title": "美國擬要求 AI 晶片加入定位及遙距停用：盧特尼克稱數星期內出規則",
+    "excerpt": "美國商務部正草擬規則，要求晶片商加入位置驗證；若晶片進入中國，供應商要令產品停止運作。規則尚未公布或生效，適用型號與申訴機制未明。",
+    "category": "AI 晶片與出口管制",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+    "sourceLabel": "Reuters",
+    "quickTake": "美國商務部正草擬規則，要求晶片商加入位置驗證；若晶片進入中國，供應商要令產品停止運作。規則尚未公布或生效，適用型號與申訴機制未明。",
+    "summary": "美國商務部正草擬規則，要求晶片商加入位置驗證；若晶片進入中國，供應商要令產品停止運作。規則尚未公布或生效，適用型號與申訴機制未明。",
+    "whatHappened": "盧特尼克在 12 月 17 日參議院聽證會表示規則可能數星期內推出；亦確認美國曾發牌容許 Nvidia 向中國企業出售 127,000 枚 H200，限非軍事用途。",
+    "reportingContext": "出口管制可能由出貨前審批延伸至運行期間持續監察，但專家提醒定位技術可被規避，不能取代牌照與客戶審查。",
+    "deepDive": "出口管制可能由出貨前審批延伸至運行期間持續監察，但專家提醒定位技術可被規避，不能取代牌照與客戶審查。",
+    "whyImportant": "若落實，晶片商、雲端商與客戶之間的合規及服務中斷責任會被重寫。",
+    "hkImpact": [
+      "香港晶片貿易及數據中心要預留更嚴格最終用途審查。",
+      "海外 GPU 雲端合約要交代誤判、停用及替代容量。",
+      "開發團隊毋須即時轉平台，但應盤點第二供應商。"
+    ],
+    "whatToWatch": "留意正式規則文本、涵蓋型號及第三地部署。",
+    "take": "AIson 分析：合規正由一次審批變成持續運作條件。",
+    "actionVerdict": "watch",
+    "actionReason": "規則未生效，先盤點供應鏈。",
+    "aisonScore": 9.5,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "NVIDIA",
+      "出口管制"
+    ]
+  },
+  {
+    "featured": true,
+    "sourceType": "官方",
+    "freshness": "24h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-mistral-5-nano-flash",
+    "rank": 2,
+    "title": "Mistral 5 Nano、Flash 開放預覽：Nano 單張 Hopper 可跑，Flash 支援 100 萬 token",
+    "excerpt": "Mistral 發布 Mistral 5 Nano 與 Flash 預覽版，兩款均為 open-weight；Nano 為 95B、約 7B active MoE，可在單張 Hopper 運行，Flash 文件列出 100 萬 token context。",
+    "category": "開放模型",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://mistral.ai/news/mistral-5/",
+    "sourceLabel": "Mistral AI",
+    "quickTake": "Mistral 發布 Mistral 5 Nano 與 Flash 預覽版，兩款均為 open-weight；Nano 為 95B、約 7B active MoE，可在單張 Hopper 運行，Flash 文件列出 100 萬 token context。",
+    "summary": "Mistral 發布 Mistral 5 Nano 與 Flash 預覽版，兩款均為 open-weight；Nano 為 95B、約 7B active MoE，可在單張 Hopper 運行，Flash 文件列出 100 萬 token context。",
+    "whatHappened": "兩款模型與 NVIDIA 經 Nemotron Coalition 合作開發，官方提供 API 或權重預覽，主打效率、cyber defense 與企業工作。",
+    "reportingContext": "預覽版 benchmark、廣東話、工具調用與授權限制仍需獨立測試，open-weight 並不等於零成本或零限制。",
+    "deepDive": "預覽版 benchmark、廣東話、工具調用與授權限制仍需獨立測試，open-weight 並不等於零成本或零限制。",
+    "whyImportant": "較強模型繼續壓縮到較少 active parameters，令私有部署與價格替代更實際。",
+    "hkImpact": [
+      "開發者可用非敏感工作負載測試 Nano 單卡成本。",
+      "中小企要比較 API 與自託管總成本。",
+      "繁中團隊要做本地語言與拒答回歸測試。"
+    ],
+    "whatToWatch": "留意正式版、授權、香港 API 及第三方 benchmark。",
+    "take": "AIson 分析：單張卡能否交付可用能力，比參數總量更重要。",
+    "actionVerdict": "try-now",
+    "actionReason": "已有預覽，可在隔離環境小試。",
+    "aisonScore": 9,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "Mistral",
+      "開放模型"
+    ]
+  },
+  {
+    "featured": true,
+    "sourceType": "官方",
+    "freshness": "24h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-claude-conjectures",
+    "rank": 3,
+    "title": "Anthropic 公開數百項 Claude 生物學假說，承諾最高 1 億美元資助實驗驗證",
+    "excerpt": "Anthropic 推出 Claude Conjectures：Agent 分析公開基因組及蛋白資料，整理數百項有證據但未經實驗確認的假說，另設最高 1 億美元資助。",
+    "category": "AI 科學",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://www.anthropic.com/conjectures",
+    "sourceLabel": "Anthropic",
+    "quickTake": "Anthropic 推出 Claude Conjectures：Agent 分析公開基因組及蛋白資料，整理數百項有證據但未經實驗確認的假說，另設最高 1 億美元資助。",
+    "summary": "Anthropic 推出 Claude Conjectures：Agent 分析公開基因組及蛋白資料，整理數百項有證據但未經實驗確認的假說，另設最高 1 億美元資助。",
+    "whatHappened": "每個獲選項目先得 12 萬美元現金及 10 萬美元 Claude credits；申請即日開放，1 月首周開始審批，成果歸實驗室。",
+    "reportingContext": "官方刻意稱為 conjectures 而非 discoveries；濕實驗、同行評審與重現先係真正質量閘門。",
+    "deepDive": "官方刻意稱為 conjectures 而非 discoveries；濕實驗、同行評審與重現先係真正質量閘門。",
+    "whyImportant": "AI 科學價值會由生成假說數量，轉向可否產生可重現的新知識。",
+    "hkImpact": [
+      "香港大學可評估申請資格及地區限制。",
+      "生物科技公司不可把假說當已驗證結論。",
+      "研究團隊要預設負結果公開與重現流程。"
+    ],
+    "whatToWatch": "留意首批獨立實驗、零結果比例與香港機構資格。",
+    "take": "AIson 分析：最值得追蹤係驗證成功率，而唔係假說數量。",
+    "actionVerdict": "watch",
+    "actionReason": "全部仍未經實驗確認。",
+    "aisonScore": 8.8,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "Anthropic",
+      "AI for Science"
+    ]
+  },
+  {
+    "featured": false,
+    "sourceType": "官方",
+    "freshness": "24h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-meta-muse-realtime-voice",
+    "rank": 4,
+    "title": "Meta 開放 Muse Realtime Voice API：每分鐘 0.02 美元、支援 11 種語言",
+    "excerpt": "Meta 把 Muse Realtime Voice 放上 Model API，提供低延遲 speech-to-speech、超過 200 把聲音及 11 種語言；連線每分鐘 0.02 美元，另計推理 token。",
+    "category": "語音 Agent",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+    "sourceLabel": "Meta",
+    "quickTake": "Meta 把 Muse Realtime Voice 放上 Model API，提供低延遲 speech-to-speech、超過 200 把聲音及 11 種語言；連線每分鐘 0.02 美元，另計推理 token。",
+    "summary": "Meta 把 Muse Realtime Voice 放上 Model API，提供低延遲 speech-to-speech、超過 200 把聲音及 11 種語言；連線每分鐘 0.02 美元，另計推理 token。",
+    "whatHappened": "模型可把查資料、推理或動作交畀既有 Agent，亦可由 Muse 經 Responses API 處理；單次 session 最長 60 分鐘。",
+    "reportingContext": "總成本仍包括推理、工具 API、監控與人工接管；官方未證實廣東話品質及香港限制。",
+    "deepDive": "總成本仍包括推理、工具 API、監控與人工接管；官方未證實廣東話品質及香港限制。",
+    "whyImportant": "語音 Agent 由 demo 變成可按分鐘採購的基建。",
+    "hkImpact": [
+      "香港客服可用測試號碼評估延遲與廣東話。",
+      "中小企要計埋推理與工具費。",
+      "付款及個資動作要保留確認和人工轉接。"
+    ],
+    "whatToWatch": "留意廣東話實測、香港可用性及數據保留。",
+    "take": "AIson 分析：關鍵係安全交接工作，而唔只聲音自然。",
+    "actionVerdict": "try-now",
+    "actionReason": "API 與價格已公開，可小試。",
+    "aisonScore": 8.5,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 4,
+      "developer": 5
+    },
+    "tags": [
+      "Meta",
+      "語音 Agent"
+    ]
+  },
+  {
+    "featured": false,
+    "sourceType": "可靠媒體",
+    "freshness": "24h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-newsweek-openai-class-action",
+    "rank": 5,
+    "title": "Newsweek 對 OpenAI 提擬議集體訴訟：首宗由新聞機構發起的 AI 訓練 class action",
+    "excerpt": "Newsweek 在曼哈頓聯邦法院提出擬議集體訴訟，指 OpenAI 未經許可使用文章訓練模型，要求最高每項作品 15 萬美元賠償。",
+    "category": "AI 版權",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/",
+    "sourceLabel": "Reuters",
+    "quickTake": "Newsweek 在曼哈頓聯邦法院提出擬議集體訴訟，指 OpenAI 未經許可使用文章訓練模型，要求最高每項作品 15 萬美元賠償。",
+    "summary": "Newsweek 在曼哈頓聯邦法院提出擬議集體訴訟，指 OpenAI 未經許可使用文章訓練模型，要求最高每項作品 15 萬美元賠償。",
+    "whatHappened": "法院尚未認證集體資格，指控亦未裁決；OpenAI 回應公開資料訓練受 fair use 支持。",
+    "reportingContext": "若獲認證，可集合較小出版商申索，但作品資格、fair use 與合併範圍仍未定。",
+    "deepDive": "若獲認證，可集合較小出版商申索，但作品資格、fair use 與合併範圍仍未定。",
+    "whyImportant": "出版商可能由零散訴訟變成集體議價，重定 AI 內容授權成本。",
+    "hkImpact": [
+      "香港媒體要保存權屬、發布及抓取證據。",
+      "AI 供應商要核對訓練、RAG 與摘要授權。",
+      "創作者毋須把起訴當勝訴。"
+    ],
+    "whatToWatch": "留意 class 認證、OpenAI 答辯及是否合併既有案件。",
+    "take": "AIson 分析：最大變化係集體議價可能成形。",
+    "actionVerdict": "watch",
+    "actionReason": "案件剛提出，先整理權利證據。",
+    "aisonScore": 8.3,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 5,
+      "developer": 3
+    },
+    "tags": [
+      "OpenAI",
+      "版權"
+    ]
+  },
+  {
+    "featured": false,
+    "sourceType": "可靠媒體",
+    "freshness": "24h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-anthropic-mercor-cyberattack",
+    "rank": 6,
+    "title": "Anthropic 暫停與 Mercor 合作：數據供應商遭網攻，未見模型或客戶資料受影響",
+    "excerpt": "Anthropic 在訓練數據公司 Mercor 遭網攻後暫停合作；公司表示無證據顯示其模型或客戶資料被存取。",
+    "category": "AI 供應鏈安全",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/",
+    "sourceLabel": "Reuters",
+    "quickTake": "Anthropic 在訓練數據公司 Mercor 遭網攻後暫停合作；公司表示無證據顯示其模型或客戶資料被存取。",
+    "summary": "Anthropic 在訓練數據公司 Mercor 遭網攻後暫停合作；公司表示無證據顯示其模型或客戶資料被存取。",
+    "whatHappened": "Mercor 為科技公司配對領域專家，支援模型訓練、測試與 Agent 改善；攻擊性質和範圍仍未公開。",
+    "reportingContext": "暫停合作係預防措施，不能寫成已證實資料外洩；風險延伸至標註平台與專家網絡。",
+    "deepDive": "暫停合作係預防措施，不能寫成已證實資料外洩；風險延伸至標註平台與專家網絡。",
+    "whyImportant": "AI 採購需要把第四方供應商、事件通報與資料隔離納入審查。",
+    "hkImpact": [
+      "香港企業要問哪些資料會交畀外判商。",
+      "安全團隊應要求分判商名單與刪除證明。",
+      "未有客戶資料受影響證據，毋須恐慌停用。"
+    ],
+    "whatToWatch": "留意 Mercor 公布攻擊性質、受影響客戶與復工條件。",
+    "take": "AIson 分析：最弱環節可能係看不到的數據分判商。",
+    "actionVerdict": "watch",
+    "actionReason": "先查供應鏈條款。",
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "Anthropic",
+      "網絡安全"
+    ]
+  },
+  {
+    "featured": false,
+    "sourceType": "官方",
+    "freshness": "72h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-google-gemini-live-duplex",
+    "rank": 7,
+    "title": "Google 推 Gemini Live 1 與 Duplex 1：可邊睇邊聽邊講",
+    "excerpt": "Google 推出 Gemini Live 1 及首款 full-duplex Live Duplex 1；Duplex 可同時看影片、聽用戶及說話，兩款即日進入 AI Studio 與 Live Interactions API。",
+    "category": "多模態語音",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "sourceLabel": "Google",
+    "quickTake": "Google 推出 Gemini Live 1 及首款 full-duplex Live Duplex 1；Duplex 可同時看影片、聽用戶及說話，兩款即日進入 AI Studio 與 Live Interactions API。",
+    "summary": "Google 推出 Gemini Live 1 及首款 full-duplex Live Duplex 1；Duplex 可同時看影片、聽用戶及說話，兩款即日進入 AI Studio 與 Live Interactions API。",
+    "whatHappened": "Live 1 支援 70 多種語言及 2,000 多把聲音；Duplex 主要針對英語。",
+    "reportingContext": "Full-duplex 適合即時協作，但增加鏡頭、螢幕與語音同時被處理的私隱風險。",
+    "deepDive": "Full-duplex 適合即時協作，但增加鏡頭、螢幕與語音同時被處理的私隱風險。",
+    "whyImportant": "AI 對話由輪流說話轉為持續共同注意同一畫面。",
+    "hkImpact": [
+      "香港開發者要自測廣東話。",
+      "客服與培訓可先試非敏感流程。",
+      "企業要限制螢幕分享範圍。"
+    ],
+    "whatToWatch": "留意香港可用性、API 價格及資料保留。",
+    "take": "AIson 分析：私隱與打斷控制會決定商用價值。",
+    "actionVerdict": "try-now",
+    "actionReason": "AI Studio 已可試。",
+    "aisonScore": 7.8,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 4,
+      "developer": 5
+    },
+    "tags": [
+      "Google",
+      "Gemini Live"
+    ]
+  },
+  {
+    "featured": false,
+    "sourceType": "官方",
+    "freshness": "72h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-meta-muse-image-video-2",
+    "rank": 8,
+    "title": "Meta 推 Muse Video 2、Image 2：影片最長 30 秒並可同步音訊",
+    "excerpt": "Meta 公布 Muse Video 2 及 Muse Image 2，Muse 可生成、延伸及編輯多場景影片，單段最長 30 秒並同步音訊；模型亦透過 API 開放。",
+    "category": "AI 影片與圖像",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "sourceLabel": "Meta",
+    "quickTake": "Meta 公布 Muse Video 2 及 Muse Image 2，Muse 可生成、延伸及編輯多場景影片，單段最長 30 秒並同步音訊；模型亦透過 API 開放。",
+    "summary": "Meta 公布 Muse Video 2 及 Muse Image 2，Muse 可生成、延伸及編輯多場景影片，單段最長 30 秒並同步音訊；模型亦透過 API 開放。",
+    "whatHappened": "創作者可用圖片或影片維持角色與風格，再分享到 Meta 旗下應用；香港全面可用性未證實。",
+    "reportingContext": "多場景一致性降低製作門檻，但品牌仍要處理人物、音樂、商標與標示授權。",
+    "deepDive": "多場景一致性降低製作門檻，但品牌仍要處理人物、音樂、商標與標示授權。",
+    "whyImportant": "競爭焦點由單段生成轉向可反覆修改的完整工作流。",
+    "hkImpact": [
+      "香港創作者先確認帳戶可用性。",
+      "品牌要保存參考素材授權。",
+      "開發者要比較 API 成本與審核流程。"
+    ],
+    "whatToWatch": "留意香港時間表、定價、浮水印及商業條款。",
+    "take": "AIson 分析：真正價值係一致性同可控性。",
+    "actionVerdict": "wait",
+    "actionReason": "香港可用性未清楚。",
+    "aisonScore": 7.5,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "Meta",
+      "AI Video"
+    ]
+  },
+  {
+    "featured": false,
+    "sourceType": "官方",
+    "freshness": "72h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-anthropic-arm-mhs",
+    "rank": 9,
+    "title": "Anthropic 與 Arm 推進 Model Hardware Standard：Agent 用同一介面控制實體設備",
+    "excerpt": "Anthropic 與 Arm、HHMI Janelia 推進 Model Hardware Standard，讓 Agent 以統一介面操作感應器、機械人與實驗設備，每部裝置可設安全限制。",
+    "category": "Agent 與機械人",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "sourceLabel": "Anthropic",
+    "quickTake": "Anthropic 與 Arm、HHMI Janelia 推進 Model Hardware Standard，讓 Agent 以統一介面操作感應器、機械人與實驗設備，每部裝置可設安全限制。",
+    "summary": "Anthropic 與 Arm、HHMI Janelia 推進 Model Hardware Standard，讓 Agent 以統一介面操作感應器、機械人與實驗設備，每部裝置可設安全限制。",
+    "whatHappened": "Arm 協助網絡功能及伙伴採用；MHS 目前仍屬 research preview。",
+    "reportingContext": "共同介面可減少整合成本，亦可能擴大單一憑證被濫用的影響。",
+    "deepDive": "共同介面可減少整合成本，亦可能擴大單一憑證被濫用的影響。",
+    "whyImportant": "Agent 進入實體世界需要共同標準、最小權限與急停機制。",
+    "hkImpact": [
+      "香港實驗室不宜接生產設備。",
+      "開發者要先用模擬器與急停。",
+      "採購要問裝置認證與審計。"
+    ],
+    "whatToWatch": "留意規格治理、正式版及安全測試。",
+    "take": "AIson 分析：成敗取決於安全邊界。",
+    "actionVerdict": "watch",
+    "actionReason": "仍屬研究預覽。",
+    "aisonScore": 7.2,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "Anthropic",
+      "Arm",
+      "MHS"
+    ]
+  },
+  {
+    "featured": false,
+    "sourceType": "官方",
+    "freshness": "72h",
+    "date": "2026-12-18",
+    "verified": true,
+    "actionVerdictSource": "editorial",
+    "id": "2026-12-18-nvidia-nemotron-decision-8b",
+    "rank": 10,
+    "title": "NVIDIA 推 Nemotron 3.5 Decision 8B：專門做路由、分類及 Agent 決策",
+    "excerpt": "NVIDIA 推出 open 8B Nemotron 3.5 Decision，一次輸出選項機率，用於模型路由、工單分類、yes/no、評分及 Agent 工具選擇。",
+    "category": "專用模型與 Agent",
+    "readTime": "3 分鐘",
+    "sourceUrl": "https://developer.nvidia.com/blog/?p=126405",
+    "sourceLabel": "NVIDIA",
+    "quickTake": "NVIDIA 推出 open 8B Nemotron 3.5 Decision，一次輸出選項機率，用於模型路由、工單分類、yes/no、評分及 Agent 工具選擇。",
+    "summary": "NVIDIA 推出 open 8B Nemotron 3.5 Decision，一次輸出選項機率，用於模型路由、工單分類、yes/no、評分及 Agent 工具選擇。",
+    "whatHappened": "模型已在 NGC、NIM 與 Hugging Face 提供；官方 benchmark 屬特定測試。",
+    "reportingContext": "專用決策模型可降低延遲並固定格式，但仍要校準機率、測偏差及設錯誤升級。",
+    "deepDive": "專用決策模型可降低延遲並固定格式，但仍要校準機率、測偏差及設錯誤升級。",
+    "whyImportant": "Agent 的大量細小選擇可由較小模型更便宜處理。",
+    "hkImpact": [
+      "香港開發者可試客服路由。",
+      "中小企要用自己數據校準。",
+      "高風險決定要人工覆核。"
+    ],
+    "whatToWatch": "留意中文準確度、吞吐與授權。",
+    "take": "AIson 分析：專用模型可能比大聊天模型更可控。",
+    "actionVerdict": "try-now",
+    "actionReason": "模型已可下載，適合低風險原型。",
+    "aisonScore": 7,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "NVIDIA",
+      "Nemotron"
+    ]
+  }
+]

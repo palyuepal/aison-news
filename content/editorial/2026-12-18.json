@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-18",
+  "dailyOneLiner": "AI 今日由『模型更大』轉向『能力點樣落地』：晶片持續監管、單卡開放模型、可驗證科學假說同即時語音 Agent 同時推進。",
+  "top3Ids": [
+    "2026-12-18-us-ai-chip-location-rule",
+    "2026-12-18-mistral-5-nano-flash",
+    "2026-12-18-claude-conjectures"
+  ],
+  "threeThemes": [
+    {
+      "title": "晶片合規變成持續監察",
+      "summary": "美國草擬位置驗證及停用規則，出口管制或延伸至運行期間。",
+      "watch": "正式規則、型號及第三地範圍。"
+    },
+    {
+      "title": "開放與專用模型壓低成本",
+      "summary": "Mistral、Gemini、Muse 與 Nemotron 把能力拆成可部署元件。",
+      "watch": "香港可用性、價格與本地語言實測。"
+    },
+    {
+      "title": "AI 進入科學與實體世界",
+      "summary": "Claude Conjectures 交畀實驗驗證，MHS 為硬件 Agent 建共同介面。",
+      "watch": "獨立重現與安全標準。"
+    }
+  ],
+  "biggestChange": "AI 競爭焦點由單純 benchmark，轉向可執法、可部署、可驗證。",
+  "watchTomorrow": "留意美國晶片規則文本、Mistral 5 實測、Claude Conjectures 資助細節及各模型香港可用性。",
+  "source": "editorial"
+}
