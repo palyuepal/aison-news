@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-20-meta-muse-interests-ads-live",
+    "title": "Meta Muse 對話可影響 Facebook／Instagram 廣告：Interests 新用戶預設開啟",
+    "summary": "Meta 於 12 月 18 日公布 Muse「Interests」connector，並由 12 月 19 日香港時間 08:00 起獲可靠媒體確認。功能開啟後，Muse 會根據用戶過往及其後對話，整理興趣、喜好與購物偏好摘要，分享至同一 Meta Account 內的 Facebook、Instagram 等應用，用於內容、購物建議及日後廣告個人化；Meta 表示分享的是摘要而非整段對話，並稱會排除高度敏感資料。Interests 對現有 Muse 用戶屬選擇加入，但連結其他 Meta profile 的新 Muse 用戶會預設開啟；用戶可在 Settings 查看、編輯、刪除興趣或中斷 connector。關閉後會停止分享新資料，但 Axios 引述 Meta AI 產品主管 Vishal Shah 指，已分享的資料仍可能繼續被使用。Meta 表示 Interests 將於未來數日在大部分地區推出，最快 2027 年 3 月 31 日才用於廣告個人化；官方未逐一列出香港 rollout 日期，因此香港用戶應先在 Muse Settings 核實帳戶是否出現 Interests。香港品牌及廣告營運者應把這項變動視為新的第一方興趣訊號，但不能假設廣告已即時使用 Muse 資料；用戶亦應在分享購買意向、健康、財務或私人計劃前檢查 connector 設定與已生成摘要。",
+    "category": "AI 平台政策、資料私隱與廣告個人化",
+    "publishedAt": "2026-12-19T00:00:06Z",
+    "sourceLabel": "Muse／Axios",
+    "sourceUrl": "https://muse.ai/blog/muse-interests-connector",
+    "references": [
+      {
+        "label": "Axios｜Meta's AI ambitions circle back to advertising",
+        "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+      },
+      {
+        "label": "Engadget｜Meta can use your Muse conversations to personalize ads",
+        "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-instagram/"
+      },
+      {
+        "label": "Meta｜Muse 原有私隱與控制說明",
+        "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-19-meta-muse-glimmer-1-5-live",
     "title": "Meta 推 Muse Glimmer 1.5：30B 開放權重 Agent 模型可在單張消費級 GPU 本地運行",
     "summary": "Meta 12 月 18 日發布 Muse Glimmer 1.5，一款 30B 參數、開放權重的多模態語言模型，主打編程與多步 Agent 工作；官方 X 帳戶於 21:16 UTC 公布，模型已可在 Meta 開發者平台與 Hugging Face 下載，並以 Apache 2.0 授權。新版本支援文字、圖片及影片輸入、1,048,576 token context，以及 low 至 xhigh 的推理強度；Meta 同時推出 INT4、NVFP4 量化版本、DFlash-2 draft models 和開源 muse-inference 本地推理工具。官方指 32GB RAM 可容納量化權重與 1M KV cache，24GB GPU 可處理 512K context，或透過 vision encoder CPU offload 使用 1M context；實際執行仍要預留約 2.5–3.5 GiB runtime 與 activation 空間。Meta 公布的 coding、agent、multimodal 與速度結果屬廠商測試，獨立 benchmark、廣東話表現及不同硬件穩定性仍待驗證。對香港開發者與中小企而言，最大意義是可在本地機器或私有基建測試長 context、多模態 Agent，減少敏感程式碼或客戶資料必須上傳雲端；但上線前仍應核對硬件記憶體、模型安全、商業用途和量化後質量。",
@@ -1315,36 +1341,6 @@
       {
         "label": "ORIENS｜GLM-5.4 API availability and pricing timestamp",
         "url": "https://ai-oriens.com/en/news/glm-5-4-api/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-02-openai-gpt6-cyber-bedrock-live",
-    "title": "OpenAI GPT‑6 Cyber 正式上 Amazon Bedrock：只限核准防守團隊，GPT‑6.2 Cyber 尚未推出",
-    "summary": "OpenAI 與 AWS 12 月 1 日在 re:Invent 確認，合資格客戶現可透過 Daybreak Red 在 Amazon Bedrock 使用 GPT‑6 Cyber，並可透過 Daybreak Blue 使用 GPT‑6 Sol 與 GPT‑6 Luna，處理漏洞發現、程式碼安全審查、惡意程式分析、漏洞可利用性驗證與修補測試。AWS 模型卡列明 GPT‑6 Cyber 是 GPT‑6 Astra 的網絡安全專用版本，context window 為 105 萬 token；官方稱 ExploitGym 得分 48.5%，較 GPT‑5.6 Cyber 的 32.1% 高 51%，但這是廠商評測，未等同所有真實環境表現。存取並非一般公開 API：企業須先加入 OpenAI Trusted Access／Daybreak 並由 AWS 帳戶團隊批准；Private Safety Processing 現處 preview，可把自動安全審查所保留的輸入及輸出放在客戶自己的 S3、以自有 KMS key 加密。OpenAI 另提供總額最高 US$2,500 萬的 AWS credits，合資格必要服務機構每間最高 US$50,000，有效至 2027 年 3 月 31 日。香港 ap-east-1 未列入支援來源區域，團隊或要由新加坡、台北等支援 Global inference 的區域呼叫，須先評估資料地域、延遲、授權與攻防測試管治。OpenAI 同時預告 GPT‑6.2 Cyber 將稍後加入 Bedrock，但目前仍未推出，不可與已上線的 GPT‑6 Cyber 混為一談。",
-    "category": "AI 網絡安全模型與企業雲端",
-    "publishedAt": "2026-12-01T20:23:20Z",
-    "sourceLabel": "OpenAI／AWS",
-    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026/",
-    "references": [
-      {
-        "label": "AWS｜Daybreak Red: GPT-6 Cyber model card",
-        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html"
-      },
-      {
-        "label": "AWS｜GPT-6 Cyber and Daybreak Blue models now available",
-        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/"
-      },
-      {
-        "label": "AWS re:Invent｜OpenAI customer keynote",
-        "url": "https://www.youtube.com/watch?v=EvcQdDjC7-Y"
-      },
-      {
-        "label": "Indian Express｜OpenAI brings GPT-6 Cyber to Amazon Bedrock",
-        "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-brings-gpt-6-cyber-to-amazon-bedrock-sam-altman-10987387/"
       }
     ],
     "level": "breaking",
