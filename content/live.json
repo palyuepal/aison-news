@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-19-anthropic-blocks-llm-pretraining-research-live",
+    "title": "Anthropic 收緊 Claude AI 研發用途：下一代 Opus 將封鎖 LLM 預訓練研究",
+    "summary": "Anthropic 12 月 18 日宣布擴大 AI 研發保障措施：由下一代 Opus 模型開始，Claude 將拒絕協助大型語言模型預訓練研究，涵蓋訓練數據、tokenizer、模型架構、optimizer 及各種規模的 scaling 工作；公司亦會調整公開模型訓練，刻意減慢它們在 LLM 研發方面超越 Claude Opus 5.5 的速度。官方強調限制並非全面封鎖機器學習：一般程式編寫，以及金融模型、推薦系統、詐騙偵測等非 LLM 工作不屬今次針對範圍。Anthropic 的理由是演算法「compute multiplier」一旦以論文、程式碼或人員流動形式外洩便難以收回，但這仍屬公司的風險判斷與自我限制，未有獨立測試證明所有繞過方法已被阻止。香港研究團隊、模型公司及顧問如用 Claude 做 LLM 訓練設計，應預期部分請求會被拒絕並預留替代研究流程；一般商業編程或非 LLM 機器學習用戶則毋須把政策誤讀為 Claude 全面縮減能力。",
+    "category": "Anthropic、AI 研發與模型安全",
+    "publishedAt": "2026-12-19T02:01:15Z",
+    "sourceLabel": "Anthropic／Reuters",
+    "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "references": [
+      {
+        "label": "Reuters｜Anthropic expands Claude safeguards on AI research",
+        "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-19-openai-human-oversight-agent-research-live",
     "title": "OpenAI 內部研究揭 Codex 監督缺口：研究員對最重要代理決定只答啱 51%",
     "summary": "OpenAI 12 月 18 日公布內部研究，分析 4 月至 11 月逾 15 萬個研究工作 context windows，發現排除大型自動流程後，Codex 作出的研究設計決定由 4 月至 11 月增加 16 倍；約 20% 研究人員對話至少包含一項由代理作出的設計決定。94 名研究員回答 540 條關於近期 Codex session 的理解問題，對自己評為最重要的決定，在實際作答題目中只答啱 51%，而隨機基線為 33%；Codex 最終回覆亦只披露不足一半相關決定。研究屬 OpenAI 自家內部樣本，不能直接推論所有公司或所有 Agent，但顯示『人類在環』不等於人類真正理解代理人做過甚麼。香港企業部署編程、數據或研究 Agent 時，應要求代理列出改變假設、刪除資料、修改評估方法及高成本動作，並以差異檢查、審批關卡與可重播紀錄驗證，而非只閱讀最後答案。",
@@ -36,6 +54,24 @@
       }
     ],
     "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-19-microsoft-pqc-2027-live",
+    "title": "Microsoft 提前兩年完成後量子加密遷移：關鍵產品目標改為 2027 年底",
+    "summary": "Microsoft 12 月 18 日宣布，把關鍵產品與服務採用混合加密及後量子加密（PQC）的目標由 2029 年提前至 2027 年底；公司指前沿 AI 正加快發現密碼學數學及實作弱點，因此原本主要為量子電腦準備的遷移需要提速。相關工作涵蓋 Windows、Azure Linux、.NET 等基建，Microsoft 預計 2027 年 1 月下旬公布完整產品路線圖，並透過 Security Exposure Management、Perception 與 GitHub code scanning 等工具協助企業盤點憑證、演算法、程式庫及原始碼風險。這是防禦性期限與工程計劃，不代表現行 RSA、TLS 或銀行系統已被全面破解；hybrid cryptography 亦是傳統與後量子演算法並用，而非要求企業立即關閉舊系統。香港金融、醫療、雲端與中小企應先建立密碼資產清單，向 Microsoft 及其他供應商索取兼容時間表，優先處理長期保存資料、PKI、程式碼簽署與不能輕易升級的舊系統。",
+    "category": "AI 安全與後量子加密",
+    "publishedAt": "2026-12-18T17:01:14Z",
+    "sourceLabel": "Microsoft Security／Reuters",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "references": [
+      {
+        "label": "Reuters｜Microsoft speeds up post-quantum encryption overhaul",
+        "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
+      }
+    ],
+    "level": "update",
     "verified": true,
     "active": true
   },
@@ -1317,46 +1353,6 @@
       {
         "label": "Reuters｜Amazon unveils new open-weight AI model, faster chip",
         "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-nvidia-cerebras-disaggregated-inference-live",
-    "title": "NVIDIA 與 Cerebras 合作分拆 AI 推理：GB300 處理 Prompt、CS-3 負責高速生成",
-    "summary": "NVIDIA 與 Cerebras 12 月 1 日宣布多年策略合作，把 NVIDIA GB300 NVL72、Dynamo 推理軟件與 Cerebras CS-3 Wafer Scale Engine 組成分離式推理架構：NVIDIA GPU 負責 prompt processing／prefill，Cerebras 系統負責 token generation／decode，Dynamo 則協調快取路由、分層及排程。Cerebras Cloud 正在部署首個參考設計，官方稱今年內提供服務，客戶數據中心部署亦已開始；2027 年路線圖計劃延伸至 Vera Rubin NVL72、Cerebras CS-4／CS-5，並研究 NVLink Fusion、MGX 及 attention–FFN 分拆。兩家公司未公布價格、香港區域、獨立效能測試或具名客戶，因此「更低延遲、每瓦更高吞吐」現階段主要屬廠商主張。對香港開發者及企業而言，呢種混合加速器架構可能令長 context、編程及研究 Agent 的推理更快，但實際採用要先核對資料地域、API 可用性、跨系統故障處理、成本及出口合規。",
-    "category": "AI 推理基建與 Agent",
-    "publishedAt": "2026-12-01T10:00:00Z",
-    "sourceLabel": "NVIDIA／Cerebras",
-    "sourceUrl": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-    "references": [
-      {
-        "label": "GlobeNewswire｜Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
-        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
-      },
-      {
-        "label": "Reuters｜Wall Street futures gain as AI stocks extend recovery",
-        "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-nvidia-nemotron-4-open-models-live",
-    "title": "NVIDIA 公布 Nemotron 4 開放模型路線圖：Super 預計 2027 年初推出，多款專用模型率先上線",
-    "summary": "NVIDIA 12 月 1 日在 GTC Washington 公布新一批開放模型與工具。Nemotron 4 將是面向長時間編程及企業知識工作 Agent 的開放多模態模型家族，首款 Nemotron 4 Super 預計 2027 年初推出，之後再有 Ultra 與 Lightning；NVIDIA 聲稱其新架構在編程、數學及多語基準可達最高 5 倍吞吐量，但目前屬廠商測試及未來路線圖，尚未有可供獨立覆核的 Nemotron 4 權重。已確認可用或即將推出的項目包括：CodonFM 5B 與 Alpamayo 2 Edge 已提供、Kumo Transaction 本周推出、8B 參數 Nemotron 3.5 Decision 計劃 12 月中發布、GR00T 2 進入 early access。NVIDIA 同時推出 Model Risk Bench，涵蓋網絡安全、資料保護、內容、人機互動及偏見風險。對香港開發者及企業而言，現階段可評估已上線模型的本地／私有部署與資料處理控制，但不應把 Nemotron 4 的速度數字或 2027 年初時間視為已交付承諾；採用前仍需核對授權、硬件需求、中文／粵語表現及第三方評測。",
-    "category": "AI 開放模型與企業 Agent",
-    "publishedAt": "2026-12-01T10:00:00Z",
-    "sourceLabel": "NVIDIA",
-    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-    "references": [
-      {
-        "label": "GlobeNewswire｜NVIDIA Open Models Advance Frontier for Enterprises and Industries",
-        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
       }
     ],
     "level": "breaking",
