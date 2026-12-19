@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-19-openai-human-oversight-agent-research-live",
+    "title": "OpenAI 內部研究揭 Codex 監督缺口：研究員對最重要代理決定只答啱 51%",
+    "summary": "OpenAI 12 月 18 日公布內部研究，分析 4 月至 11 月逾 15 萬個研究工作 context windows，發現排除大型自動流程後，Codex 作出的研究設計決定由 4 月至 11 月增加 16 倍；約 20% 研究人員對話至少包含一項由代理作出的設計決定。94 名研究員回答 540 條關於近期 Codex session 的理解問題，對自己評為最重要的決定，在實際作答題目中只答啱 51%，而隨機基線為 33%；Codex 最終回覆亦只披露不足一半相關決定。研究屬 OpenAI 自家內部樣本，不能直接推論所有公司或所有 Agent，但顯示『人類在環』不等於人類真正理解代理人做過甚麼。香港企業部署編程、數據或研究 Agent 時，應要求代理列出改變假設、刪除資料、修改評估方法及高成本動作，並以差異檢查、審批關卡與可重播紀錄驗證，而非只閱讀最後答案。",
+    "category": "AI Agent、研究監督與安全",
+    "publishedAt": "2026-12-18T21:11:54Z",
+    "sourceLabel": "Reuters／OpenAI",
+    "sourceUrl": "https://www.reuters.com/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-2026-12-18/",
+    "references": [
+      {
+        "label": "OpenAI｜Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-19-us-entity-list-megaspeed-indonesia-live",
     "title": "美國新增 47 個實體入黑名單：Megaspeed 印尼單位涉 AI 算力轉移風險",
     "summary": "美國商務部工業與安全局（BIS）12 月 18 日公布最終規則，把 47 個實體加入 Entity List，涵蓋巴西、中國、法國、印尼、日本、馬來西亞、新加坡、南韓、台灣、泰國及阿聯酋；規則即日生效。名單包括 PT Megaspeed International Indonesia、Aolani、ZData 及 Novagate 多個地區實體。BIS 指這批雲端公司存在參與或可能參與轉移先進運算商品的重大風險，包括向受關注的遙距最終用戶提供大量算力；被列名實體涉及所有受 EAR 規管項目均須申領牌照，並採推定拒絕。Reuters 報道把今次行動置於美方打擊 AI 晶片經東南亞數據中心繞道流向中國的背景，但官方措辭是風險判斷，並非已裁定每間公司完成非法轉移。香港 GPU 雲端、硬件渠道及跨境 AI 團隊應重新核對供應商、關聯公司、實際算力所在地與遙距最終用戶，並在合約加入出口牌照、服務中斷及替代容量條款。",
@@ -15,6 +33,24 @@
       {
         "label": "BIS｜Entity List",
         "url": "https://www.bis.gov/node/17028"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-19-openai-chatgpt-for-marketing-live",
+    "title": "OpenAI 推 ChatGPT for Marketing：串接品牌資料與工作工具，由研究做到廣告及影片",
+    "summary": "OpenAI 12 月 18 日正式推出 ChatGPT for Marketing，透過新的 Marketing plugin 連接團隊的客戶研究、品牌指引、過往活動及工作工具，協助製作市場研究、campaign brief、電郵、廣告與影片，並可連接 Adobe CX Enterprise Coworker、Asana、Beautiful.ai、Gamma、Hightouch、monday.com 及 Smartsheet 等服務。可靠報道指功能由當日開始全球 rollout，首輪涵蓋 Plus、Pro、Business、Enterprise 及 Edu，Free 與 Go 暫不包括；OpenAI 說明亦提醒個別 integration 會因地區、方案、workspace 設定及權限而異，因此香港用戶不能單憑全球推出字眼假設所有連接器即時可用。香港商戶與內容團隊可先用非敏感品牌素材測試，逐個核對外部工具權限、資料用途、輸出審批與廣告事實，避免插件在未經批准下引用過期活動、客戶資料或受版權限制素材。",
+    "category": "OpenAI、營銷 Agent 與工作流程",
+    "publishedAt": "2026-12-18T17:00:00Z",
+    "sourceLabel": "OpenAI／OpenAI Help Center",
+    "sourceUrl": "https://openai.com/index/market-beyond-your-means/",
+    "references": [
+      {
+        "label": "OpenAI Help｜Getting started with ChatGPT for Marketing",
+        "url": "https://help.openai.com/en/articles/20001758-getting-started-with-chatgpt-for-marketing"
       }
     ],
     "level": "breaking",
@@ -111,7 +147,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-18-us-ai-chip-location-rule-live",
@@ -129,7 +165,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-18-mistral-5-nano-flash-live",
@@ -151,7 +187,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-18-claude-conjectures-live",
@@ -173,7 +209,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-18-claude-quick-write-live-translation-live",
@@ -195,7 +231,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-16-openai-federal-global-ai-agencies-live",
@@ -217,7 +253,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-15-deepseek-v41-flash-1214-live",
@@ -235,7 +271,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-15-nvidia-halts-compliant-ai-chip-china-shipments-live",
@@ -253,7 +289,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-16-hygon-dcu-4g-ai-accelerator-live",
@@ -275,7 +311,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-15-cloudflare-8-6b-ai-compute-deal-live",
@@ -293,7 +329,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-15-openai-skydive-live",
@@ -315,7 +351,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-15-apple-siri-ai-traditional-chinese-live",
@@ -345,7 +381,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-15-google-gemini-agent-live",
@@ -367,7 +403,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-15-us-no-ai-chips-to-china-act-live",
@@ -389,7 +425,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-14-south-korea-ai-for-all-public-trial-live",
@@ -1321,46 +1357,6 @@
       {
         "label": "GlobeNewswire｜NVIDIA Open Models Advance Frontier for Enterprises and Industries",
         "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-megaspeed-13b-nvidia-deals-live",
-    "title": "Reuters：Megaspeed 內部紀錄揭 US$133 億 NVIDIA AI 算力交易安排，未證實晶片流入中國",
-    "summary": "Reuters 12 月 1 日取得並分析新加坡雲端公司 Megaspeed 在 2024 至 2025 年的 110 份內部合約審批及交易紀錄，當中涉及受美國對華出口管制影響的 NVIDIA AI 硬件、客戶按金、數據中心協議及貸款，紀錄金額合計約 133 億美元。部分安排涉及阿里巴巴新加坡子公司 Apex Enterprise Solutions，以及與被美國列入黑名單的浪潮信息有股權關係的美國伺服器商 Aivres。必須注意，133 億美元包括可退還按金、合約修訂、貸款及可能重疊的交易，並非已完成銷售或 Megaspeed 收入；文件亦沒有列明最終算力用戶、未證實中國企業是否遙距使用相關算力，亦沒有顯示硬件實際進入中國。Megaspeed、阿里巴巴及美國商務部未回應 Reuters；Megaspeed過往否認違規，NVIDIA 表示正配合國會調查並遵守制裁及出口管制名單。對香港及區內 GPU 雲端、伺服器採購與融資機構而言，重點是把最終用戶、遙距存取地、轉售、按金與貸款安排納入持續盡職審查，不能只核對首次付運目的地。",
-    "category": "AI 晶片、算力與出口合規",
-    "publishedAt": "2026-12-01T08:11:46Z",
-    "sourceLabel": "Reuters 調查",
-    "sourceUrl": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
-    "references": [
-      {
-        "label": "Reuters｜Megaspeed's $13 billion in AI computing deals: What internal records reveal",
-        "url": "https://www.reuters.com/business/retail-consumer/megaspeeds-13-billion-ai-computing-deals-what-internal-records-reveal-2026-12-01/"
-      },
-      {
-        "label": "美國司法部｜Megaspeed 調查與出口管制案件文件",
-        "url": "https://www.justice.gov/opa/media/1472536/dl?inline="
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-01-canada-ai-enabled-cyber-intrusion-live",
-    "title": "加拿大政府披露 AI 輔助網攻：部分公共網站或暫時下線修補",
-    "summary": "加拿大政府首席資訊官辦公室 11 月 30 日確認，過去數星期在政府網絡偵測到未授權活動，初步看來涉及使用 AI 輔助工具的惡意網絡威脅者；當局仍在調查，尚未公布攻擊者身份、受影響部門、漏洞或資料外洩規模。政府表示會在套用安全修補期間，預防性暫停部分面向公眾的網頁及服務；如最終確認個人或機構資料受影響，相關部門會盡快通知。加拿大網絡安全中心同時指出，AI 正被用來串連、自動化及重複多個攻擊階段，令已知漏洞可更快在多個目標上被利用。對香港政府機構、金融及企業 IT 團隊而言，重點不是假設 AI 發明了新攻擊，而是重新檢視互聯網服務修補時限、身份權限、網絡分段，以及服務要緊急下線時的通訊和備援安排。",
-    "category": "AI 網絡安全與政府服務",
-    "publishedAt": "2026-12-01T01:36:08Z",
-    "sourceLabel": "加拿大政府／Reuters",
-    "sourceUrl": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
-    "references": [
-      {
-        "label": "Reuters｜Canada detects AI-enabled cyber intrusion",
-        "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
       }
     ],
     "level": "breaking",
