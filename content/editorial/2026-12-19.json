@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "dailyOneLiner": "今日 AI 主線由更即時的視覺 Agent、可大規模運行的新模型，同更深入雲端算力及平台責任的監管一齊推進。",
+  "top3Ids": [
+    "2026-12-19-us-entity-list-megaspeed-indonesia",
+    "2026-12-19-google-gemini-helium",
+    "2026-12-19-openai-gpt-live-1-2-video"
+  ],
+  "threeThemes": [
+    {
+      "title": "算力合規由晶片流向延伸至遙距用戶",
+      "summary": "美國把 47 個實體加入黑名單，顯示監管開始追查雲端算力實際由誰使用，而不只是晶片付運地址。",
+      "watch": "留意 BIS 執法、供應商客戶審查與區內 GPU 合約會否改變。"
+    },
+    {
+      "title": "即時 AI 由語音變成持續共同觀看",
+      "summary": "GPT‑Live‑1.2 與 Inkling Interaction 都把影片、語音、工具及背景任務放進同一個持續 session。",
+      "watch": "留意香港 rollout、廣東話表現、影片成本及螢幕私隱控制。"
+    },
+    {
+      "title": "平台責任開始落到預設設定與可驗證控制",
+      "summary": "Google 兒童 AI 和解、Microsoft 後量子期限及雲端商安全協議，都要求平台把承諾轉成設定、時間表與審計證據。",
+      "watch": "留意法院批准、產品落實日期與供應商公開審計資料。"
+    }
+  ],
+  "biggestChange": "AI 產品不再只競爭回答質量：平台要同時證明模型如何觀看、行動、使用算力、保護資料及在高風險情況停止。",
+  "watchTomorrow": "重點留意 BIS 黑名單後續、Gemini Helium 與 GPT‑Live‑1.2 的實際到帳情況，以及 Microsoft 公布更具體的後量子遷移安排。"
+}
