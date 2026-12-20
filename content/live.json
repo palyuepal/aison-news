@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-20-openai-bsd-rank-conjecture-live",
+    "title": "OpenAI 模型主張證明 BSD rank 猜想：公開 896 頁稿件及 Lean 檔案，仍待獨立核實",
+    "summary": "OpenAI 於 12 月 20 日更新官方 math 倉庫，加入由未公開內部模型產生的稿件及 Lean 形式化檔案，主張對所有有理數域上的橢圓曲線證明 Birch–Swinnerton-Dyer（BSD）猜想的 rank equality。必須清楚區分：這是 OpenAI 公開的研究主張，不代表千禧年難題已獲正式解決；OpenAI 自己把倉庫內容形容為不同驗證階段的「原始研究資料」，Clay Mathematics Institute 目前仍把 BSD 列為未解，而其獎項規則亦要求合資格出版、至少兩年審視及全球數學界普遍接受。The Verge 等報道確認主稿接近 900 頁，並指出結果尚未獲獨立學界驗證。對香港大學、研究團隊及金融／密碼學開發者而言，今次值得即時跟進的是 AI 產生長篇數學證明及形式化檔案的能力，但現階段只適合做專家審核、重跑 Lean 與逐項查證，不應在教學、研究或商業決策中當成已成立定理。",
+    "category": "OpenAI、AI 科學與數學研究",
+    "publishedAt": "2026-12-20T01:14:40Z",
+    "sourceLabel": "OpenAI Math／The Verge",
+    "sourceUrl": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
+    "references": [
+      {
+        "label": "OpenAI Math｜BSD manuscript",
+        "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026"
+      },
+      {
+        "label": "OpenAI Math｜Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+      },
+      {
+        "label": "Clay Mathematics Institute｜BSD remains listed as unsolved",
+        "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+      },
+      {
+        "label": "The Verge｜OpenAI claims BSD rank proof",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-20-openai-lenders-stricter-chip-finance-live",
     "title": "FT：OpenAI 晶片融資面對更嚴條款，貸款年期據報由五年縮至三年",
     "summary": "《金融時報》12 月 20 日引述多名知情人士報道，部分貸款機構因關注 OpenAI 的信貸風險，正對以晶片及算力合約支持的融資提出更嚴格條件，包括把一般約五年的貸款合約縮短至三年，並要求租約完結前全數償還債務。FT 指，這可能影響 OpenAI 擴充算力及部署與 Broadcom 合作的 Jalapeño 自研晶片；但相關條款仍屬融資討論，OpenAI 拒絕回應，Reuters 跟進時亦明確表示未能獨立核實，因此不能寫成融資已被拒或公司已出現違約風險。較早的 12 月 16 日，Reuters 另引述兩名知情人士報道，OpenAI 尋求擴大約 52 億美元循環信貸額度時，部分銀行對增加曝險有保留，為今次報道提供較廣泛背景。對香港雲端服務商、AI 基建供應商及投資者而言，重點係大型 AI 部署的資金成本可能上升，令長期算力合約、客戶信貸與硬件折舊假設需要更嚴格壓力測試；一般 ChatGPT 或 API 用戶暫時未見服務、定價或用量即時改變。",
@@ -1311,32 +1341,6 @@
       {
         "label": "Grok Build｜產品頁",
         "url": "https://grok.com/product/build"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-03-google-gemini-tasks-free-190-live",
-    "title": "Google 將 Gemini Tasks 免費擴至 190 個國家及地區：香港個人帳戶毋須 AI 月費亦可用",
-    "summary": "Google Gemini 官方帳戶於 12 月 3 日香港時間 03:00 宣布，Gemini Tasks 免費使用範圍由原有 6 個市場擴至 190 個國家及地區；Google 最新產品頁列明香港所在的支援範圍並未被排除。Tasks 可在背景處理多步工作及持續排程，例如整理電郵、監察機票／酒店價格、研究資料並產生 PDF、文件、試算表或簡報；亦可使用 Gmail、Calendar、Drive、Docs、Sheets、Slides、YouTube、Maps 及部分第三方應用。現階段只供年滿 18 歲、使用個人 Google 帳戶並開啟 Gemini Apps Activity 的用戶，工作或學校帳戶暫不支援；可在 Gemini 流動版、Mac app 及網頁版使用，同時最多運行 15 個 Tasks。Google 明確提醒不要直接在任務對話輸入登入或付款資料，敏感排程仍需人工監察，離線期間執行的任務亦可能無法及時停止。香港用戶應先在低風險工作試用，並逐項核對帳戶 rollout、Connected Apps 權限及實際用量上限；Google Pay 結帳、代打電話等美國先行功能不應視為已在香港開放。",
-    "category": "AI Agent、消費者平台與方案可用性",
-    "publishedAt": "2026-12-02T19:00:00Z",
-    "sourceLabel": "Google Gemini",
-    "sourceUrl": "https://gemini.google/overview/productivity/",
-    "references": [
-      {
-        "label": "Google Gemini 官方公告（X，2026-12-02 14:00 ET）",
-        "url": "https://x.com/GeminiApp/status/2128202754875441383"
-      },
-      {
-        "label": "Google Gemini Help｜Manage your tasks & workflows",
-        "url": "https://support.google.com/gemini/answer/17094507"
-      },
-      {
-        "label": "Google Gemini｜支援國家及地區（包括香港）",
-        "url": "https://support.google.com/gemini/answer/13575153"
       }
     ],
     "level": "breaking",
