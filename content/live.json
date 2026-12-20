@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-20-google-spannercg-coding-agent-live",
+    "title": "Google 開源 SpannerCG：Coding Agent 據稱最多減 50% token、65% 工具呼叫",
+    "summary": "Google Cloud 12 月 19 日發布開源 Spanner code graph（SpannerCG），把程式碼符號、呼叫路徑及跨 repository 依賴建成可查詢圖譜，讓 Coding Agent 透過 MCP 做定向搜尋及影響分析，減少逐檔掃描。官方表示，內部以大型多檔案開源專案做 A/B 測試時，Agent 最多使用少 50% token、少 65% 工具呼叫；這些是 Google 自家測試的最高值，實際節省會受 codebase、語言、模型推理力度及 Agent harness 影響，不能視為一般保證。SpannerCG 已提供 CLI，並列出 Claude Code、Google Antigravity、OpenAI Codex 及其他 MCP 相容 Agent 的連接方式；原始碼可留在企業環境，結構化圖譜 metadata 則存入客戶管理的 Spanner instance。香港開發團隊可把它視為降低大型 codebase Agent 成本的新選項，但正式採用前要連同 Spanner 費用、資料區域、索引維護及實際任務成功率一併測試；個人開發者可先用官方提及的 SpannerOmni 90 日開發版試驗。",
+    "category": "AI Agent 工程、MCP 與成本",
+    "publishedAt": "2026-12-19T16:58:16Z",
+    "sourceLabel": "Google Cloud",
+    "sourceUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "references": [
+      {
+        "label": "GitHub｜cloudspannerecosystem/spannercg",
+        "url": "https://github.com/cloudspannerecosystem/spannercg"
+      },
+      {
+        "label": "Hacker News｜官方文章首次發布紀錄",
+        "url": "https://news.ycombinator.com/item?id=50967147"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-20-taiwan-us-ai-chip-blacklist-investigation-live",
     "title": "台灣跟進美國 AI 晶片黑名單：將查 10 間企業、兩名人士出口紀錄",
     "summary": "台灣經濟部於 12 月 19 日確認，將調查被美國商務部新增至實體清單的 10 間台灣企業及兩名台灣人士，包括分析出口資料、核對報關文件及視需要實地查訪；如發現違反台灣出口管制或非法轉運，將依法處理。美方指相關實體涉嫌把先進晶片與伺服器轉供予受制裁的中國 AI 公司，但相關指控仍屬美方列管理由，並非台灣方面已作出的違法裁定。名單措施已於美國時間星期五生效，正式公告預計 12 月 22 日刊登；中央社報道亦指出，其中 Alprotek 同時以香港地址被列於中國項下，令香港供應鏈、轉口及盡職審查風險更直接。香港晶片、伺服器及雲端運算供應商應重新核對交易對手、最終用戶與轉運路線，避免把『台灣公司』或『香港地址』誤當作低風險標籤。",
@@ -1315,24 +1337,6 @@
       {
         "label": "Google AI Studio｜Gemini Live API",
         "url": "https://aistudio.google.com/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-04-meta-unlabelled-ai-content-recommendations-live",
-    "title": "Meta 收緊 AI 內容標示：未披露的逼真 AI 圖像、影片或聲音可被 Instagram／Facebook 停止推薦",
-    "summary": "Meta 於 12 月 3 日香港時間 00:00 更新 AI 生成內容政策並開始執行：Instagram 與 Facebook 上未有披露的逼真 AI 圖像、影片或聲音，一旦被系統判定需要「AI info」標籤，可失去推薦資格；在部分情況下，持續發布這類內容的整個帳戶亦可能不再獲推薦。Meta 表示受影響創作者會收到觸及受限通知，可補回 AI 披露以恢復推薦資格，或在認為系統誤判時要求覆核；內容並非單純因使用 AI 就被刪除，但如同時違反其他平台政策，仍可被移除。這項變動直接影響香港品牌、商戶與內容創作者的自然觸及：凡 AI 生成到足以被合理誤認為真人、真實事件或真實錄音的素材，應在發布前主動標示並保留原始檔、生成紀錄及人工修改證據；只有輕微 AI 修圖或明顯卡通化內容是否需要標示，仍應以帳戶內實際提示及 Meta 最新規則為準。Meta 承認偵測並不完美，因此被誤判時要使用覆核流程，不應靠刪文重發規避標籤。",
-    "category": "社交平台、AI 內容政策與創作者觸及",
-    "publishedAt": "2026-12-02T16:00:00Z",
-    "sourceLabel": "Meta",
-    "sourceUrl": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
-    "references": [
-      {
-        "label": "Meta Transparency Center｜AI-generated content",
-        "url": "https://transparency.meta.com/features/explaining-ranking/ai-generated-content/"
       }
     ],
     "level": "breaking",
