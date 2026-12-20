@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-20-taiwan-us-ai-chip-blacklist-investigation-live",
+    "title": "台灣跟進美國 AI 晶片黑名單：將查 10 間企業、兩名人士出口紀錄",
+    "summary": "台灣經濟部於 12 月 19 日確認，將調查被美國商務部新增至實體清單的 10 間台灣企業及兩名台灣人士，包括分析出口資料、核對報關文件及視需要實地查訪；如發現違反台灣出口管制或非法轉運，將依法處理。美方指相關實體涉嫌把先進晶片與伺服器轉供予受制裁的中國 AI 公司，但相關指控仍屬美方列管理由，並非台灣方面已作出的違法裁定。名單措施已於美國時間星期五生效，正式公告預計 12 月 22 日刊登；中央社報道亦指出，其中 Alprotek 同時以香港地址被列於中國項下，令香港供應鏈、轉口及盡職審查風險更直接。香港晶片、伺服器及雲端運算供應商應重新核對交易對手、最終用戶與轉運路線，避免把『台灣公司』或『香港地址』誤當作低風險標籤。",
+    "category": "AI 晶片、出口管制與供應鏈",
+    "publishedAt": "2026-12-19T07:27:00Z",
+    "sourceLabel": "台灣經濟部／中央社",
+    "sourceUrl": "https://focustaiwan.tw/business/202612190015",
+    "references": [
+      {
+        "label": "Reuters｜Taiwan to investigate firms added to new U.S. tech blacklist",
+        "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-firms-added-new-us-tech-blacklist-2026-12-19/"
+      },
+      {
+        "label": "Taiwan News｜Taiwan probes companies added to US Entity List",
+        "url": "https://www.taiwannews.com.tw/news/6270381"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-20-meta-muse-interests-ads-live",
     "title": "Meta Muse 對話可影響 Facebook／Instagram 廣告：Interests 新用戶預設開啟",
     "summary": "Meta 於 12 月 18 日公布 Muse「Interests」connector，並由 12 月 19 日香港時間 08:00 起獲可靠媒體確認。功能開啟後，Muse 會根據用戶過往及其後對話，整理興趣、喜好與購物偏好摘要，分享至同一 Meta Account 內的 Facebook、Instagram 等應用，用於內容、購物建議及日後廣告個人化；Meta 表示分享的是摘要而非整段對話，並稱會排除高度敏感資料。Interests 對現有 Muse 用戶屬選擇加入，但連結其他 Meta profile 的新 Muse 用戶會預設開啟；用戶可在 Settings 查看、編輯、刪除興趣或中斷 connector。關閉後會停止分享新資料，但 Axios 引述 Meta AI 產品主管 Vishal Shah 指，已分享的資料仍可能繼續被使用。Meta 表示 Interests 將於未來數日在大部分地區推出，最快 2027 年 3 月 31 日才用於廣告個人化；官方未逐一列出香港 rollout 日期，因此香港用戶應先在 Muse Settings 核實帳戶是否出現 Interests。香港品牌及廣告營運者應把這項變動視為新的第一方興趣訊號，但不能假設廣告已即時使用 Muse 資料；用戶亦應在分享購買意向、健康、財務或私人計劃前檢查 connector 設定與已生成摘要。",
@@ -1311,36 +1333,6 @@
       {
         "label": "Meta Transparency Center｜AI-generated content",
         "url": "https://transparency.meta.com/features/explaining-ranking/ai-generated-content/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-02-zai-glm54-api-live",
-    "title": "Z.ai GLM‑5.4 正式開放按量 API：1M context，輸入／輸出每百萬 token US$1.40／US$4.40",
-    "summary": "Z.ai 12 月 2 日香港時間 12:09 宣布，GLM‑5.4 已在 api.z.ai 及合作夥伴生態正式開放按量 API，屬 11 月 23 日模型先向 Coding Plan 上線、API 當時仍待安全評估之後的實質新進展。GLM‑5.4 是 Z.ai 首款採用 Loop Transformer 的旗艦模型，支援視覺、編程與 Agent 工作；官方文件列出 100 萬 token context，並提供 low／high／max thinking level。按量價格維持 GLM‑5.3 水平：每百萬 token 輸入 US$1.40、cached input US$0.26、輸出 US$4.40；Vercel AI Gateway 亦已提供模型。效能與速度數字主要來自廠商測試，現階段未有足夠獨立評測；官方亦提示模型在部分任務可能長時間思考。模型權重仍未公開，只稱會在完成安全強化後負責任地釋出，未公布日期。香港開發者可經 Z.ai 國際端點或合作夥伴測試，但官方未交代香港專屬區域、資料落地或 SLA；正式處理客戶資料前，應核對帳戶可用性、資料保留、跨境傳輸、延遲與供應商風險。",
-    "category": "AI 模型、開發者 API 與 Agent",
-    "publishedAt": "2026-12-02T04:09:00Z",
-    "sourceLabel": "Z.ai",
-    "sourceUrl": "https://z.ai/blog/glm-5.4?lang=en",
-    "references": [
-      {
-        "label": "Z.ai／ZCode｜GLM-5.4 FAQ",
-        "url": "https://zcode.z.ai/en/docs/qa"
-      },
-      {
-        "label": "Z.ai／ZCode｜Connect models",
-        "url": "https://zcode.z.ai/en/docs/configuration"
-      },
-      {
-        "label": "Vercel AI Gateway｜GLM 5.4 now available",
-        "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway"
-      },
-      {
-        "label": "ORIENS｜GLM-5.4 API availability and pricing timestamp",
-        "url": "https://ai-oriens.com/en/news/glm-5-4-api/"
       }
     ],
     "level": "breaking",
