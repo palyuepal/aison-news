@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-21-us-senate-ai-chip-export-package-live",
+    "title": "美參院通過 AI 晶片出口管制組合：要求追蹤轉運兼加強國會審批，仍待眾院表決",
+    "summary": "美國參議院於當地星期日凌晨以 unanimous consent 快速通過一套 AI 晶片出口管制法案，整合 AI OVERWATCH Act、Chip Security Act 及 MATCH Act 的版本，下一步送交眾議院。Reuters 及其轉載報道指出，方案擬加強國會對向中國出口先進 AI 晶片的監督、要求出口海外的高階晶片具備偵測非法轉運的保障機制，並迫使外國晶片製造設備公司限制對華銷售，否則可能面對美國出口管制。必須清楚區分：法案尚未經眾議院通過或總統簽署，參院通過時完整組合文本亦未公開，因此現階段不是已生效禁令，具體門檻、涵蓋型號、執行期限及盟友豁免仍待核實。對香港晶片、伺服器、雲端算力、轉口及融資企業而言，實際風險是最終用戶、轉運路線、晶片位置驗證與下游客戶紀錄要求可能進一步收緊；現階段應準備合規盤點，但不應把所有現有交易視為已被禁止。",
+    "category": "AI 晶片、出口管制與供應鏈",
+    "publishedAt": "2026-12-20T19:55:36Z",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+    "references": [
+      {
+        "label": "Reuters syndicated report｜Senate package heads to House",
+        "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+      },
+      {
+        "label": "U.S. Government Publishing Office｜AI OVERWATCH Act (S. 4456)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4456is/pdf/BILLS-119s4456is.pdf"
+      },
+      {
+        "label": "Senator Andy Kim｜Advanced AI chip diversion background",
+        "url": "https://www.kim.senate.gov/press_release/ahead-of-public-testimony-senator-kim-and-colleagues-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-20-openai-bsd-rank-conjecture-live",
     "title": "OpenAI 模型主張證明 BSD rank 猜想：公開 896 頁稿件及 Lean 檔案，仍待獨立核實",
     "summary": "OpenAI 於 12 月 20 日更新官方 math 倉庫，加入由未公開內部模型產生的稿件及 Lean 形式化檔案，主張對所有有理數域上的橢圓曲線證明 Birch–Swinnerton-Dyer（BSD）猜想的 rank equality。必須清楚區分：這是 OpenAI 公開的研究主張，不代表千禧年難題已獲正式解決；OpenAI 自己把倉庫內容形容為不同驗證階段的「原始研究資料」，Clay Mathematics Institute 目前仍把 BSD 列為未解，而其獎項規則亦要求合資格出版、至少兩年審視及全球數學界普遍接受。The Verge 等報道確認主稿接近 900 頁，並指出結果尚未獲獨立學界驗證。對香港大學、研究團隊及金融／密碼學開發者而言，今次值得即時跟進的是 AI 產生長篇數學證明及形式化檔案的能力，但現階段只適合做專家審核、重跑 Lean 與逐項查證，不應在教學、研究或商業決策中當成已成立定理。",
@@ -1318,32 +1344,6 @@
       }
     ],
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-03-openai-spacex-grok-build-deal-live",
-    "title": "OpenAI 與 SpaceX 達成新協議：GPT‑6.2 Astra／Sol 留喺 Grok Build，撤回停供計劃",
-    "summary": "Reuters 12 月 3 日香港時間 08:04 報道，OpenAI 與 SpaceX 已達成新協議，OpenAI 模型會繼續在 Grok Build（前身 Cursor）提供，並把 Astra 模型開放予更多開發者及企業。這項安排推翻 OpenAI 8 月提出、原定 11 月 12 日終止供應的計劃；OpenAI 當時以無法確信 SpaceX 會按其服務條款使用技術為理由。新協議加入更嚴格的模型及輸出用途保障，OpenAI 亦表示已改善自身安全措施；Grok Build 確認 GPT‑6 系列，包括 Astra 與 Sol 6.2，會在平台提供，但雙方沒有公開財務條款。Grok Build 官方說明顯示，第三方模型一般只向 Premium 或以上、Teams 及 Enterprise 方案提供，按供應商 API 定價收費，實際型號亦可能受地區限制。香港開發者與企業應在帳戶模型選單核實可用型號、方案、地區及費用，並重新檢查程式碼、提示、輸出及客戶資料的合約與保留政策；今次協議只代表模型供應延續，不等於 SpaceX 或 Grok Build 可不受限制使用 OpenAI 模型及輸出。",
-    "category": "AI 編程平台、模型供應與商業合作",
-    "publishedAt": "2026-12-03T00:04:19Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
-    "references": [
-      {
-        "label": "OpenAI｜8 月公布擬終止 Cursor 模型供應的原決定",
-        "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
-      },
-      {
-        "label": "Grok Build｜官方可用模型與方案說明",
-        "url": "https://grok.com/help/models-and-usage/available-models"
-      },
-      {
-        "label": "Grok Build｜產品頁",
-        "url": "https://grok.com/product/build"
-      }
-    ],
-    "level": "breaking",
     "verified": true,
     "active": false
   }
