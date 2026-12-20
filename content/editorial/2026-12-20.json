@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "dailyOneLiner": "今日 AI 由兒童安全與舊硬件支援期限，推進到行銷工作流、生成式介面及可量度嘅 Agent 成本治理。",
+  "top3Ids": [
+    "2026-12-20-india-child-ai-platform-draft",
+    "2026-12-20-openai-intel-mac-support-end",
+    "2026-12-20-openai-chatgpt-marketing-plugin"
+  ],
+  "threeThemes": [
+    {
+      "title": "平台責任開始落到年齡與硬件生命週期",
+      "summary": "印度草案把兒童 AI 安全變成產品預設；OpenAI 則為 Intel Mac 訂出明確停止支援日期。",
+      "watch": "留意印度最終規則、OpenAI 最後 Intel build 及香港企業實際遷移進度。"
+    },
+    {
+      "title": "ChatGPT 由文字工具變成工作流與介面層",
+      "summary": "Marketing plugin 串連研究到成效分析，Intelligent UI 則讓模型按問題即場組合互動答案。",
+      "watch": "留意香港帳戶 rollout、App 權限、廣東話表現及可否保留人工審批。"
+    },
+    {
+      "title": "AI 基建由追規格轉向量度成本與實際達標",
+      "summary": "Etched、SageMaker、AgentCore、LiteRT 與 Bedrock 更新，都把焦點放在推理效率、部署門檻及每項任務成本。",
+      "watch": "留意第三方 benchmark、區域供應、正式價格與生產工作負載的重現結果。"
+    }
+  ],
+  "biggestChange": "AI 競爭焦點由單一模型分數，轉向產品預設、硬件支援、跨工具脈絡、部署效率及可審計成本能否一齊成立。",
+  "watchTomorrow": "重點留意印度兒童平台草案後續、OpenAI Intel Mac 遷移細節，以及 ChatGPT Marketing plugin 在香港帳戶的實際可用性。"
+}
