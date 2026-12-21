@@ -700,6 +700,9 @@ def build_rss(data,site):
 
 def build_sitemap(data,site,registry):
     base=site['baseUrl']; pages=['','daily.html','live.html','weekly.html','guides.html','topics.html','archive.html','reviews.html','about.html','methodology.html','corrections.html','privacy.html']
+    if (ROOT/'research.html').is_file():
+        pages.append('research.html')
+        pages.extend(p.name for p in sorted(ROOT.glob('research-*.html')) if p.is_file() and re.fullmatch(r'research-[a-z0-9]+(?:-[a-z0-9]+)*\.html', p.name))
     urls=[f'<url><loc>{html.escape(urljoin(base,p))}</loc></url>' for p in pages]
     for hub in registry.get('hubs',[]):
         hub_path=f"topics/{hub['id']}.html"
