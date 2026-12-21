@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-21",
+  "dailyOneLiner": "今日 AI 一邊收緊晶片與前沿研究邊界，一邊把開放模型、語音 Agent、跨模型 coding 同形式化驗證推進到更可用嘅工程層。",
+  "top3Ids": [
+    "2026-12-21-us-senate-ai-chip-export-package",
+    "2026-12-21-openai-bsd-rank-conjecture-claim",
+    "2026-12-21-anthropic-blocks-llm-pretraining-research"
+  ],
+  "threeThemes": [
+    {
+      "title": "AI 邊界由政策寫入晶片與模型用途",
+      "summary": "美國參議院推進晶片追蹤與盟友管制，Anthropic 則把 LLM 預訓練研究列入下一代 Opus 的產品限制。",
+      "watch": "留意美國眾議院與總統程序、實施細則，以及 Anthropic 實際封鎖與申訴範圍。"
+    },
+    {
+      "title": "AI 科學突破要由外部驗證決定",
+      "summary": "OpenAI 公布 BSD rank 證明主張與首份公益影響報告，兩者都需要把公司披露、限制及獨立證據分開閱讀。",
+      "watch": "留意數學專家評審、手稿修訂、Clay 官方狀態，以及 Impact Report 往後能否維持一致口徑與第三方核證。"
+    },
+    {
+      "title": "開放 Agent 生態由模型走到完整工作流",
+      "summary": "Meta、NVIDIA、Prime Intellect、Perplexity 與 Anthropic 分別推進本地模型、語音 API、長任務 Agent、跨模型 coding 及可驗證程式。",
+      "watch": "留意香港可用性、廣東話、授權、獨立 benchmark、沙盒權限與每宗成功任務的真正成本。"
+    }
+  ],
+  "biggestChange": "AI 競爭不再只係模型分數：晶片去向、模型可做咩研究、研究主張點驗證，以及 Agent 點樣跨工具安全執行，開始一齊決定實際價值。",
+  "watchTomorrow": "重點看美國眾議院會否通過晶片出口組合、OpenAI BSD 手稿有否首輪專家回應，以及 Meta Muse 與 Perplexity Engineering 在香港帳戶的實際供應與限制。"
+}
