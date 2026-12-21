@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-21-openai-voyager-gpt-ada-live",
+    "title": "OpenAI 推 Voyager 及 GPT‑Ada：最前沿能力只向少量企業與研究機構開放",
+    "summary": "OpenAI 於 12 月 21 日正式推出 Voyager，讓少量公司與研究機構提早使用新興前沿能力；首個開放模型 GPT‑Ada 可在 Codex、OpenAI API 及合作平台使用，但並非向一般 ChatGPT 或 API 客戶全面推出。官方列出的能力涵蓋晶片設計、GPU kernel 優化、軟件工程、可編輯 3D 世界、機械人、實體工程與預測；OpenAI 自報 GPT‑Ada 在部分晶片及軟件測試顯著超越較早模型，但這些主要仍是公司與合作夥伴結果，需等待更廣泛獨立驗證。安全方面，OpenAI 把 GPT‑Ada 的網絡安全能力評為 Critical，生物／化學及 AI 自我改進能力評為 High，因此按特定用途逐案批出存取，部分合作更會由 OpenAI 研究員代為運行仍在開發的模型。對香港企業及創作者而言，短期重點不是立即購買，而是前沿模型正由全民同步發布轉向受限合作：有晶片、製造、機械人、遊戲或科研難題的機構可登記意向，但官方未公布香港名額、一般申請門檻、價格或全面開放時間。下一步要看首批合作名單、實際商業條款、香港可用性，以及 GPT‑Ada 能力何時下放至廣泛模型。",
+    "category": "OpenAI、前沿模型與企業存取",
+    "publishedAt": "2026-12-21T13:54:36Z",
+    "sourceLabel": "Reuters／OpenAI",
+    "sourceUrl": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+    "references": [
+      {
+        "label": "OpenAI｜Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager/"
+      },
+      {
+        "label": "OpenAI｜GPT‑Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-21-nadella-ai-cyber-defense-cost-live",
     "title": "Nadella 警告 AI 拉低網攻門檻：促前沿模型向防守方提早、低成本開放",
     "summary": "Microsoft 行政總裁 Satya Nadella 於 12 月 20 日發文，警告 AI 模型正加快發現及利用軟件漏洞，令以往需要國家級資源的持續攻擊可由較低技術門檻發動；Reuters 與 AP 於 12 月 21 日跟進。他提出三個方向：限制最具破壞力能力的擴散、讓可信任防守人員提早使用最先進模型，以及以接近運算成本的多模型系統降低防守費用，避免企業每逢前沿模型升級都要支付更高「安全稅」。必須清楚區分：這是 Nadella 對業界政策及商業模式的倡議，不是 Microsoft 已公布的新產品、價格、免費計劃或具約束力政策。背景方面，Microsoft 近期確認攻擊者正利用 Agent 式攻擊框架加速 ASP.NET、IIS 及軟件供應鏈入侵；美國司法部一套舊式緊急通訊系統亦在相關 AI 輔助攻擊潮中受入侵。對香港企業而言，實際訊號是修補窗口可能由日／星期縮短至小時，應立即盤點外露 IIS／ASP.NET、失竊憑證、網絡分段、機器速度偵測與應變流程；但毋須因這次發言誤以為 Microsoft 防守模型已降價或正式開放。下一步要看 Microsoft及其他前沿模型公司會否把提早存取、跨模型防守和成本定價轉化為可核實產品與政策。",
@@ -1322,28 +1344,6 @@
       }
     ],
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-04-eu-meta-scam-ads-dsa-live",
-    "title": "歐盟初步指 Meta 未充分阻止詐騙廣告：Facebook、Instagram 數百萬欺騙廣告累積數十億曝光",
-    "summary": "歐盟委員會 12 月 3 日公布初步結論，認為 Meta 未有充分評估及緩解 Facebook、Instagram 詐騙廣告帶來的系統性風險；調查指數百萬個欺騙廣告在歐盟產生數十億次曝光，令用戶面對嚴重財務損失風險。這仍是 preliminary findings，不是最終裁決或即時罰款；Meta 可查閱案卷及提交回應，委員會之後才決定是否作最終違規裁定及要求補救。對香港商戶與創作者的實際意義，是 Meta 其後可能收緊廣告主身份、付款、落地頁與 AI 素材審查；投放團隊應保存公司資料、域名、授權及原始素材證據，避免使用看似保證回報或未經授權的名人 AI 內容。香港用戶亦不應把付費廣告當作平台背書。",
-    "category": "平台監管、廣告安全與生成式 AI",
-    "publishedAt": "2026-12-03T16:01:04Z",
-    "sourceLabel": "European Commission／AP",
-    "sourceUrl": "https://apnews.com/article/c2a5025bc30bd59fc81495f0a5a05774",
-    "references": [
-      {
-        "label": "European Commission｜Preliminary DSA findings on Meta scam ads",
-        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
-      },
-      {
-        "label": "European Commission｜Official press release PDF",
-        "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2670_en.pdf"
-      }
-    ],
-    "level": "breaking",
     "verified": true,
     "active": false
   }
