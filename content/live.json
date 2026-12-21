@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-21-amazon-instinct-shopping-agent-live",
+    "title": "Amazon 首次向第三方購物 Agent 開門：Instinct 可顯示 Alexa 商品推薦，但不能代客結帳",
+    "summary": "Amazon 於 12 月 21 日宣布與個人 AI 助手 Instinct 合作，讓美國用戶透過 iMessage 或 RCS 向 Instinct 查詢商品時，可取得來自 Alexa for Shopping 的 Amazon 推薦；Instinct 成為首個獲 Amazon 批准購物整合的第三方個人助手。這次開放仍有清晰邊界：Instinct 只負責推薦及導流，用戶必須轉到 Amazon app 或網站完成登入與結帳，外部 Agent 不能直接代購；此前 Amazon 曾封鎖 Meta Muse，亦就 Perplexity Comet 的自動購物功能採取法律行動。這反映 Amazon 並非全面開放商品及結帳系統，而是嘗試以可控制、可歸因的合作方式讓外部 Agent 接入。對香港用戶而言，Instinct 整合目前只限美國，Alexa for Shopping 的官方完整支援市場亦未包括香港，不能假設本地已可使用。對售往美國的香港品牌及跨境商戶，值得開始留意商品資料、價格、評論與配送承諾如何影響 Agent 推薦，但 Amazon 未披露推薦排序、廣告是否會混入或商業分成條款。下一步要看 Amazon 會否批准更多第三方 Agent、是否擴展至香港，以及推薦結果的透明度與商戶歸因方式。",
+    "category": "Amazon、AI Agent 與電商平台",
+    "publishedAt": "2026-12-21T14:48:32Z",
+    "sourceLabel": "Reuters／Amazon",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+    "references": [
+      {
+        "label": "Amazon｜Amazon and Instinct partner to make agentic shopping easier",
+        "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      },
+      {
+        "label": "Amazon｜Alexa for Shopping availability and features",
+        "url": "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-21-openai-voyager-gpt-ada-live",
     "title": "OpenAI 推 Voyager 及 GPT‑Ada：最前沿能力只向少量企業與研究機構開放",
     "summary": "OpenAI 於 12 月 21 日正式推出 Voyager，讓少量公司與研究機構提早使用新興前沿能力；首個開放模型 GPT‑Ada 可在 Codex、OpenAI API 及合作平台使用，但並非向一般 ChatGPT 或 API 客戶全面推出。官方列出的能力涵蓋晶片設計、GPU kernel 優化、軟件工程、可編輯 3D 世界、機械人、實體工程與預測；OpenAI 自報 GPT‑Ada 在部分晶片及軟件測試顯著超越較早模型，但這些主要仍是公司與合作夥伴結果，需等待更廣泛獨立驗證。安全方面，OpenAI 把 GPT‑Ada 的網絡安全能力評為 Critical，生物／化學及 AI 自我改進能力評為 High，因此按特定用途逐案批出存取，部分合作更會由 OpenAI 研究員代為運行仍在開發的模型。對香港企業及創作者而言，短期重點不是立即購買，而是前沿模型正由全民同步發布轉向受限合作：有晶片、製造、機械人、遊戲或科研難題的機構可登記意向，但官方未公布香港名額、一般申請門檻、價格或全面開放時間。下一步要看首批合作名單、實際商業條款、香港可用性，以及 GPT‑Ada 能力何時下放至廣泛模型。",
@@ -1326,24 +1348,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-04-china-ai-encryption-proposals-flaws-live",
-    "title": "Reuters：中國 AI 模型協助找出 63 項加密方案弱點，25 項屬 critical，但未涉及現行廣泛使用標準",
-    "summary": "Reuters 12 月 4 日報道，芬蘭坦佩雷大學與中國西交利物浦大學研究人員在中國新一輪數據安全標準候選方案的公開測試中，記錄 556 項安全發現；其中有 63 項弱點由中國 AI 模型協助找出，25 項被評為 critical，Z.AI 模型獲歸功於當中 56 項。必須清楚區分：研究針對仍在評選的實驗性方案，不是已廣泛部署的銀行、通訊或加密貨幣標準，報道亦沒有證明現行加密已被攻破。今次實質新進展是 AI 已被大規模用於候選密碼方案的數學及軟件審查，與近期美國及科技公司加快抗量子遷移的呼籲互相呼應。對香港金融、電訊、雲端及軟件團隊而言，應把密碼資產盤點、算法可替換性及供應商遷移時間表列入工作，但毋須因標題恐慌式更換現行標準；採購或採用新方案時，亦要要求獨立人手覆核 AI 發現與誤報。",
-    "category": "AI 安全、密碼學與標準測試",
-    "publishedAt": "2026-12-03T16:56:00Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://malaysia.news.yahoo.com/chinese-ai-models-help-encryption-165649299.html",
-    "references": [
-      {
-        "label": "MarketScreener｜Reuters syndicated report",
-        "url": "https://uk.marketscreener.com/news/chinese-ai-models-help-find-encryption-flaws-as-global-security-fears-mount-ce7851dddf81f520"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   }
