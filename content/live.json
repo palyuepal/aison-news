@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-22-anthropic-claude-opus-sonnet-5-6-live",
+    "title": "Anthropic 推 Claude Opus 5.6、Sonnet 5.6：價格不變，前沿能力與限制同步升級",
+    "summary": "Anthropic 於 12 月 21 日正式推出 Claude Opus 5.6 與 Sonnet 5.6，主打 coding、分析、視覺空間推理及專業工作；Sonnet 5.6 已成為 Claude 免費方案預設模型，兩款亦已在 Claude 付費方案、Claude Platform、AWS、Google Cloud 和 Microsoft Foundry 上線。API 價格維持前代水平：Opus 每百萬輸入／輸出 token 分別 4／20 美元，Sonnet 為 2／10 美元；符合資格的付費方案由 12 月 21 日至 1 月 3 日可獲最多雙倍用量。模型能力升級同時帶來更嚴格限制：Opus 5.6 的 LLM 預訓練研究請求會轉交 Opus 5.5；兩款模型的部分高風險生物、網絡安全、密碼分析及進階數學請求亦可能被轉交較早模型或拒絕。這是早前限制公告的實際落地，而不是預告重複。對香港用戶及企業而言，Anthropic 官方支援地區政策仍未把香港列為支援市場，因此不能把全球『available today』理解為香港正式開放；跨國團隊亦要留意香港僱員、API、雲端平台及授權經銷商同受地區規則約束。若在支援市場營運，升級前應測試既有提示、模型路由與成本，因 Sonnet 5.6 在 Claude Code 預設努力程度下雖然單價不變，官方指實際成本可能因使用更多工具而約高 10%。下一步要看香港可用性會否改變、分類器誤判率，以及限制對研究與企業工作流的實際影響。",
+    "category": "Anthropic、Claude 模型與平台政策",
+    "publishedAt": "2026-12-21T19:39:03Z",
+    "sourceLabel": "Reuters／Anthropic",
+    "sourceUrl": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+    "references": [
+      {
+        "label": "Anthropic｜Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "label": "Anthropic｜Supported Regions Policy",
+        "url": "https://www.anthropic.com/legal/supported-regions"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-21-amazon-instinct-shopping-agent-live",
     "title": "Amazon 首次向第三方購物 Agent 開門：Instinct 可顯示 Alexa 商品推薦，但不能代客結帳",
     "summary": "Amazon 於 12 月 21 日宣布與個人 AI 助手 Instinct 合作，讓美國用戶透過 iMessage 或 RCS 向 Instinct 查詢商品時，可取得來自 Alexa for Shopping 的 Amazon 推薦；Instinct 成為首個獲 Amazon 批准購物整合的第三方個人助手。這次開放仍有清晰邊界：Instinct 只負責推薦及導流，用戶必須轉到 Amazon app 或網站完成登入與結帳，外部 Agent 不能直接代購；此前 Amazon 曾封鎖 Meta Muse，亦就 Perplexity Comet 的自動購物功能採取法律行動。這反映 Amazon 並非全面開放商品及結帳系統，而是嘗試以可控制、可歸因的合作方式讓外部 Agent 接入。對香港用戶而言，Instinct 整合目前只限美國，Alexa for Shopping 的官方完整支援市場亦未包括香港，不能假設本地已可使用。對售往美國的香港品牌及跨境商戶，值得開始留意商品資料、價格、評論與配送承諾如何影響 Agent 推薦，但 Amazon 未披露推薦排序、廣告是否會混入或商業分成條款。下一步要看 Amazon 會否批准更多第三方 Agent、是否擴展至香港，以及推薦結果的透明度與商戶歸因方式。",
@@ -1322,32 +1344,6 @@
       }
     ],
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-05-qwen4-35b-a3b-open-model-live",
-    "title": "阿里 Qwen 推出 Qwen4‑35B‑A3B：首款 Qwen4 開放權重多模態模型，原生 100 萬 token",
-    "summary": "阿里巴巴 Qwen 團隊於 12 月 4 日正式發布 Qwen4‑35B‑A3B，官方 GitHub 更新時間為香港時間 11:40。這是 Qwen4 系列首款開放權重模型，採用稀疏混合專家架構，語言模型約 350 億參數、每次推理啟用約 30 億，另設 n‑gram embedding 與多 token 預測模組；可接收文字、圖片及影片，輸出文字，原生 context window 為 1,048,576 tokens，權重以 Apache 2.0 釋出至 Hugging Face 與 ModelScope。官方文件亦列出 function calling、structured output、web search、thinking control、cache 及 fine-tuning 支援；香港區域標為 Global deployment，現行文件列出的標準 API 價格為每百萬 input token 約 US$0.057、output token 約 US$0.339，但企業應以實際控制台及合約為準。對香港開發者與商戶，實際改變是可在開放權重自託管與香港區託管 API 之間選擇，長文件、多模態內容及 agent 工作流成本有望下降；正式採用前仍要自行評估廣東話、繁體中文、資料駐留、幻覺、安全及一百萬 token 的真實延遲與記憶體需求，官方／合作夥伴基準不等同個別工作負載表現。",
-    "category": "AI 模型、開放權重與開發者 API",
-    "publishedAt": "2026-12-04T03:40:15Z",
-    "sourceLabel": "Qwen／Alibaba Cloud",
-    "sourceUrl": "https://github.com/QwenLM/Qwen4",
-    "references": [
-      {
-        "label": "Qwen｜Qwen4‑35B‑A3B 模型卡與開放權重",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-      },
-      {
-        "label": "Qwen Cloud｜模型更新紀錄",
-        "url": "https://docs.qwencloud.com/changelog/models"
-      },
-      {
-        "label": "Alibaba Cloud Model Studio｜Qwen4‑35B‑A3B 能力、區域與價格",
-        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b"
-      }
-    ],
-    "level": "breaking",
     "verified": true,
     "active": false
   }
