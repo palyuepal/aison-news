@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026-12-22-whatsapp-india-ai-agent-antitrust-live",
+    "title": "印度反壟斷機構審視 WhatsApp 封鎖競爭 AI Agent：Meta 自家 Muse 同期進場",
+    "summary": "印度競爭委員會（CCI）將審視一宗針對 Meta 的投訴，指 WhatsApp 在 12 月 14 日開始於大部分市場封鎖 Instinct 等第三方通用 AI 助手，Meta 自家的個人 Agent Muse 則於兩日後在印度透過 iOS 及 WhatsApp推出。投訴由非牟利組織 Together We Fight Society 於 12 月 19 日提交，要求暫時解除封鎖；現階段只是監管機構審視指控，並非已正式裁定 Meta 違反競爭法，CCI、Meta 及投訴方均未回應 Reuters 查詢。事件延續英國、歐盟及巴西對同類政策的反壟斷關注，核心問題是 WhatsApp 能否一方面限制競爭通用 Agent，另一方面讓 Meta 自家 Agent 使用龐大訊息網絡。對香港用戶及商戶而言，應區分通用個人 Agent 與獲准的企業客服／交易機械人：今次爭議不代表所有 WhatsApp Business 自動化被禁，但依賴第三方通用助手接觸客戶、購物或處理工作流程的團隊要準備 Telegram、Signal、獨立 app 或網站等替代渠道。下一步要看 CCI 是否展開正式調查或頒臨時命令，以及 Meta 會否調整全球政策。",
+    "category": "Meta、WhatsApp、AI Agent 與平台競爭",
+    "publishedAt": "2026-12-22T08:40:26Z",
+    "sourceLabel": "Reuters／Meta",
+    "sourceUrl": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+    "references": [
+      {
+        "label": "Meta｜Muse is now available in India",
+        "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-22-intel-china-ai-chip-commitments-live",
+    "title": "路透：Intel 據報獲中國逾 200 萬枚 AI 晶片購買承諾，尚未形成正式訂單",
+    "summary": "Reuters 引述三名知情人士報道，ByteDance、阿里巴巴及騰訊等中國客戶已就 Intel GPU D-Series（代號 Crescent Island）作出合共逾 200 萬枚購買承諾，潛在價值超過 200 億美元；但報道同時明確指出尚未形成正式訂單，相關客戶亦未回應。Intel 拒絕討論未公開客戶，只表示會遵守適用法律；公司較早公布的官方規格顯示，GPU D-Series 主打 AI inference，最多配備 480GB LPDDR5X、1.5TB/s 記憶體頻寬及 1.3 petaflops FP8，惟未公布正式售價或推出日期。機會來自 Nvidia 對華部分 AI 晶片付運受出口管制及合規審查影響，但美國新的晶片出口法案可能同樣改變 Intel 的銷售安排，因此不能把購買承諾寫成已確認收入或已完成交付。對香港晶片、伺服器、數據中心及轉口供應鏈而言，應特別核對最終用戶、產品分類、付運路徑與新法規，避免把『出口合規型號』理解為日後一定可出口。下一步要看正式訂單、量產時間、出口許可與客戶確認。",
+    "category": "AI 晶片、Intel、中國市場與出口管制",
+    "publishedAt": "2026-12-22T06:32:19Z",
+    "sourceLabel": "Reuters／Intel",
+    "sourceUrl": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+    "references": [
+      {
+        "label": "Intel｜GPU D-Series（Crescent Island）官方技術資料",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-accelerates-open-infrastructure-agentic-ai-era.html"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-22-anthropic-claude-opus-sonnet-5-6-live",
     "title": "Anthropic 推 Claude Opus 5.6、Sonnet 5.6：價格不變，前沿能力與限制同步升級",
     "summary": "Anthropic 於 12 月 21 日正式推出 Claude Opus 5.6 與 Sonnet 5.6，主打 coding、分析、視覺空間推理及專業工作；Sonnet 5.6 已成為 Claude 免費方案預設模型，兩款亦已在 Claude 付費方案、Claude Platform、AWS、Google Cloud 和 Microsoft Foundry 上線。API 價格維持前代水平：Opus 每百萬輸入／輸出 token 分別 4／20 美元，Sonnet 為 2／10 美元；符合資格的付費方案由 12 月 21 日至 1 月 3 日可獲最多雙倍用量。模型能力升級同時帶來更嚴格限制：Opus 5.6 的 LLM 預訓練研究請求會轉交 Opus 5.5；兩款模型的部分高風險生物、網絡安全、密碼分析及進階數學請求亦可能被轉交較早模型或拒絕。這是早前限制公告的實際落地，而不是預告重複。對香港用戶及企業而言，Anthropic 官方支援地區政策仍未把香港列為支援市場，因此不能把全球『available today』理解為香港正式開放；跨國團隊亦要留意香港僱員、API、雲端平台及授權經銷商同受地區規則約束。若在支援市場營運，升級前應測試既有提示、模型路由與成本，因 Sonnet 5.6 在 Claude Code 預設努力程度下雖然單價不變，官方指實際成本可能因使用更多工具而約高 10%。下一步要看香港可用性會否改變、分類器誤判率，以及限制對研究與企業工作流的實際影響。",
@@ -143,7 +179,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-21-nadella-ai-cyber-defense-cost-live",
@@ -165,7 +201,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-21-openai-eim1-goal-drift-live",
@@ -1288,54 +1324,6 @@
       }
     ],
     "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-05-binance-post-quantum-support-program-live",
-    "title": "Binance 推 1,000 萬美元後量子支援計劃：加速冷錢包與加密遷移",
-    "summary": "Binance 於 12 月 5 日宣布成立後量子支援計劃，首筆承諾不少於 1,000 萬美元，資助 Bitcoin Core、Ethereum 等開源團隊及密碼學研究者，開發遷移指南、相容性測試、審計方法與實際遷移試點；獲資助項目、金額及年度第三方審計將公開。平台亦會分批把冷錢包資產整合至未曾公開公鑰的新地址，完成後更新儲備證明。Binance 強調目前沒有公開證據顯示 Bitcoin、Ethereum 等主要網絡的簽名演算法已被攻破，用戶毋須搬走資產，亦不應回應任何要求提供助記詞或私鑰的「量子升級」訊息。對香港加密資產用戶與 Web3 團隊，今次重要之處是業界開始把 AI／量子密碼風險轉成具體資金與遷移工程；下一步要看正式路線圖、首批受資助項目，以及各鏈何時採用後量子簽名標準。",
-    "category": "AI 安全、加密資產與後量子遷移",
-    "publishedAt": "2026-12-05T09:32:00Z",
-    "sourceLabel": "Binance／Reuters",
-    "sourceUrl": "https://www.binance.com/en/square/post/395537984563408",
-    "references": [
-      {
-        "label": "Binance｜Post-Quantum Support Program",
-        "url": "https://www.binance.com/en/square/post/395537984563408"
-      },
-      {
-        "label": "Reuters｜Binance launches $10 million program",
-        "url": "https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-05-google-mozilla-p256-ca-distrust-live",
-    "title": "Google、Mozilla 加速棄用 P‑256 CA：Chrome 2027 年 3 月起向未遷移網站顯示全頁警告",
-    "summary": "Google Chrome 與 Mozilla 在美國政府披露 AI 公司發現影響現行密碼系統後，加快網站憑證及瀏覽器組件的遷移。Google 官方確認，Chrome 計劃由 2027 年 3 月 15 日起停止信任憑證鏈中使用 ECDSA P‑256（secp256r1）的 CA 金鑰；受影響網站若未取得替代憑證鏈，Chrome 用戶會看到全頁安全警告。Mozilla 未設定相同截止日，但正與憑證機構合作移除 P‑256，並加速後量子部署。必須區分：美國聯合聲明仍指目前未有即時及廣泛威脅，Google、Mozilla亦沒有證實 P‑256 已被破解；今次是防禦性遷移及明確產品截止日期。香港網站、電商、金融與 SaaS 團隊應立即向 CDN、主機及 CA 核對完整憑證鏈，而不只檢查網站端憑證；在正式更換前要於 Chrome 測試環境驗證兼容性，避免 2027 年截止後流失登入、付款及轉換。",
-    "category": "AI 網絡安全、網站憑證與後量子遷移",
-    "publishedAt": "2026-12-05T00:02:00Z",
-    "sourceLabel": "Reuters／Google／Mozilla",
-    "sourceUrl": "https://new.streetinsider.com/Reuters/Google%2C%2BMozilla%2Bmove%2Bto%2Bditch%2Bwidely%2Bused%2Bcryptographic%2Bstandard%2Bafter%2BNSA%2Bwarning/27440438.html",
-    "references": [
-      {
-        "label": "Google｜Keeping HTTPS Connections Safe in Chrome",
-        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
-      },
-      {
-        "label": "Mozilla｜Accelerating our post-quantum transition",
-        "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
-      },
-      {
-        "label": "White House／ONCD｜Encryption statement",
-        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
-      }
-    ],
-    "level": "breaking",
     "verified": true,
     "active": false
   }
