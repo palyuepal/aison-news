@@ -22,6 +22,24 @@
     "active": true
   },
   {
+    "id": "2026-12-22-anthropic-claude-constitution-agent-safeguards-live",
+    "title": "Anthropic 更新 Claude Constitution：多 Agent 遇可疑指令要確認、拒絕或上報",
+    "summary": "Anthropic 於 12 月 21 日正式更新 Claude Constitution，加入多 Agent 協作與未授權行為的更具體指引。Claude 不應盲從其他 AI 轉交的命令，尤其當指令涉及破壞性行動、聲稱已獲人類批准或要求繞過規則；模型應在必要時尋求人類確認、拒絕不安全工作，並主動上報自己或其他系統的未授權行為。新版同時限制模型未經授權自行公開他人不當行為，優先使用內部上報渠道。這是 Anthropic 公開的訓練與行為目標，不代表所有 Agent 部署已自動具備技術權限隔離、審計或硬性停機制。對香港企業而言，多 Agent 客服、編程和後台自動化應為每個 Agent 設定身份、最小權限、批准門檻與完整 audit log；付款、刪除資料、修改帳戶及向外發布內容仍應保留人手確認。下一步要看新版原則如何反映在實際模型行為、API／Agent SDK 控制和獨立安全評估。",
+    "category": "Anthropic、Claude 與 Agent 安全治理",
+    "publishedAt": "2026-12-21T18:21:46Z",
+    "sourceLabel": "Reuters／Anthropic",
+    "sourceUrl": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/",
+    "references": [
+      {
+        "label": "Anthropic｜Updating Claude’s constitution",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-21-amazon-instinct-shopping-agent-live",
     "title": "Amazon 首次向第三方購物 Agent 開門：Instinct 可顯示 Alexa 商品推薦，但不能代客結帳",
     "summary": "Amazon 於 12 月 21 日宣布與個人 AI 助手 Instinct 合作，讓美國用戶透過 iMessage 或 RCS 向 Instinct 查詢商品時，可取得來自 Alexa for Shopping 的 Amazon 推薦；Instinct 成為首個獲 Amazon 批准購物整合的第三方個人助手。這次開放仍有清晰邊界：Instinct 只負責推薦及導流，用戶必須轉到 Amazon app 或網站完成登入與結帳，外部 Agent 不能直接代購；此前 Amazon 曾封鎖 Meta Muse，亦就 Perplexity Comet 的自動購物功能採取法律行動。這反映 Amazon 並非全面開放商品及結帳系統，而是嘗試以可控制、可歸因的合作方式讓外部 Agent 接入。對香港用戶而言，Instinct 整合目前只限美國，Alexa for Shopping 的官方完整支援市場亦未包括香港，不能假設本地已可使用。對售往美國的香港品牌及跨境商戶，值得開始留意商品資料、價格、評論與配送承諾如何影響 Agent 推薦，但 Amazon 未披露推薦排序、廣告是否會混入或商業分成條款。下一步要看 Amazon 會否批准更多第三方 Agent、是否擴展至香港，以及推薦結果的透明度與商戶歸因方式。",
@@ -59,6 +77,28 @@
       {
         "label": "OpenAI｜GPT‑Ada helps physicists make progress on decades-old problems",
         "url": "https://openai.com/index/gpt-ada-physics/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-21-sfc-cybersecurity-incident-guidance-live",
+    "title": "證監會收緊網安事故處理：未授權交易 12 小時內報告，虛產提款要能事前截停",
+    "summary": "香港證監會於 12 月 21 日就網上交易、網絡安全事故及虛擬資產提款發出新一輪要求。持牌法團一旦識別懷疑未授權交易，應在 12 小時內向證監會報告；近期部分事故初步涉及未及時修補的 Microsoft IIS 漏洞，受影響機構須最遲於 12 月 24 日完成適用修補，否則立即限制或隔離系統。虛擬資產平台及相關持牌機構只可在能證明整個提款流程，包括第三方安排，可於資產離開控制前偵測及截停未授權活動時提供提款服務。證監會亦要求實際或懷疑網安事故即時通報、保存證據及迅速通知受影響客戶，並表明可追究機構與高級管理層責任。對香港券商、基金、虛產平台及其 IT 供應商而言，現時需要立即核對 IIS 修補、12 小時通報鏈、非辦公時間監察、提款攔截和第三方事故通知條款；這不是一般安全建議，而是具體監管期望。下一步要看首批執法個案及機構能否在期限前完成修補與流程演練。",
+    "category": "香港金融監管與網絡安全",
+    "publishedAt": "2026-12-21T12:15:16Z",
+    "sourceLabel": "Reuters／香港證監會",
+    "sourceUrl": "https://www.reuters.com/sustainability/boards-policy-regulation/hong-kong-securities-regulator-warns-action-against-firms-over-cybersecurity-2026-12-21/",
+    "references": [
+      {
+        "label": "SFC｜Safeguarding internet trading systems",
+        "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC89"
+      },
+      {
+        "label": "SFC｜Safeguarding client assets from unauthorised virtual asset withdrawals",
+        "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88"
       }
     ],
     "level": "breaking",
@@ -107,7 +147,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-21-us-senate-ai-chip-export-package-live",
@@ -133,7 +173,29 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
+  },
+  {
+    "id": "2026-12-20-openai-lenders-stricter-chip-finance-live",
+    "title": "FT：OpenAI 晶片融資面對更嚴條款，貸款年期據報由五年縮至三年",
+    "summary": "《金融時報》12 月 20 日引述多名知情人士報道，部分貸款機構因關注 OpenAI 的信貸風險，正對以晶片及算力合約支持的融資提出更嚴格條件，包括把一般約五年的貸款合約縮短至三年，並要求租約完結前全數償還債務。FT 指，這可能影響 OpenAI 擴充算力及部署與 Broadcom 合作的 Jalapeño 自研晶片；但相關條款仍屬融資討論，OpenAI 拒絕回應，Reuters 跟進時亦明確表示未能獨立核實，因此不能寫成融資已被拒或公司已出現違約風險。較早的 12 月 16 日，Reuters 另引述兩名知情人士報道，OpenAI 尋求擴大約 52 億美元循環信貸額度時，部分銀行對增加曝險有保留，為今次報道提供較廣泛背景。對香港雲端服務商、AI 基建供應商及投資者而言，重點係大型 AI 部署的資金成本可能上升，令長期算力合約、客戶信貸與硬件折舊假設需要更嚴格壓力測試；一般 ChatGPT 或 API 用戶暫時未見服務、定價或用量即時改變。",
+    "category": "OpenAI、AI 基建與融資風險",
+    "publishedAt": "2026-12-20T11:00:01Z",
+    "sourceLabel": "Financial Times",
+    "sourceUrl": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+    "references": [
+      {
+        "label": "Reuters｜OpenAI faces harsher demands from lenders, FT reports",
+        "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+      },
+      {
+        "label": "Reuters｜OpenAI faces resistance from banks in bid for additional credit",
+        "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": false
   },
   {
     "id": "2026-12-20-openai-bsd-rank-conjecture-live",
@@ -163,51 +225,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
-  },
-  {
-    "id": "2026-12-20-openai-lenders-stricter-chip-finance-live",
-    "title": "FT：OpenAI 晶片融資面對更嚴條款，貸款年期據報由五年縮至三年",
-    "summary": "《金融時報》12 月 20 日引述多名知情人士報道，部分貸款機構因關注 OpenAI 的信貸風險，正對以晶片及算力合約支持的融資提出更嚴格條件，包括把一般約五年的貸款合約縮短至三年，並要求租約完結前全數償還債務。FT 指，這可能影響 OpenAI 擴充算力及部署與 Broadcom 合作的 Jalapeño 自研晶片；但相關條款仍屬融資討論，OpenAI 拒絕回應，Reuters 跟進時亦明確表示未能獨立核實，因此不能寫成融資已被拒或公司已出現違約風險。較早的 12 月 16 日，Reuters 另引述兩名知情人士報道，OpenAI 尋求擴大約 52 億美元循環信貸額度時，部分銀行對增加曝險有保留，為今次報道提供較廣泛背景。對香港雲端服務商、AI 基建供應商及投資者而言，重點係大型 AI 部署的資金成本可能上升，令長期算力合約、客戶信貸與硬件折舊假設需要更嚴格壓力測試；一般 ChatGPT 或 API 用戶暫時未見服務、定價或用量即時改變。",
-    "category": "OpenAI、AI 基建與融資風險",
-    "publishedAt": "2026-12-20T11:00:01Z",
-    "sourceLabel": "Financial Times",
-    "sourceUrl": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
-    "references": [
-      {
-        "label": "Reuters｜OpenAI faces harsher demands from lenders, FT reports",
-        "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
-      },
-      {
-        "label": "Reuters｜OpenAI faces resistance from banks in bid for additional credit",
-        "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": true
-  },
-  {
-    "id": "2026-12-20-india-child-ai-platform-draft-live",
-    "title": "印度兒童平台草案收緊 AI：13 至 15 歲擬預設停用聊天機械人",
-    "summary": "印度國家保護兒童權利委員會（NCPCR）把《兒童負責任、安全及符合年齡使用社交媒體與遊戲平台指引》草案放入公開諮詢，意見期至 2027 年 1 月 20 日。官方列明，規則涵蓋向印度兒童提供服務的社交媒體、遊戲、訊息、影片分享、AI 及教育平台，不論公司設於何地；13 至 15 歲帳戶擬預設停用 AI chatbot 及 AI companion，16 至 17 歲則只可在額外保障下使用。草案亦要求未成年帳戶預設私密、不能只靠自行申報年齡，並預設關閉 autoplay、無限捲動及演算法動態；AI 生成內容要標示，平台須阻止 AI 與兒童進行情感、性或鼓勵自殘的互動。這仍是諮詢草案，未成為正式法律或最終指引；若落實，平台預計分三個月及六個月兩階段執行。對香港公司而言，只要產品面向印度兒童，即使公司不在印度亦可能要重做年齡驗證、功能開關及兒童安全流程；本地家長、學校及產品團隊亦可把它視為兒童 AI 安全設計的監管風向。",
-    "category": "AI 政策、兒童安全與平台合規",
-    "publishedAt": "2026-12-19T12:58:00Z",
-    "sourceLabel": "印度政府 Press Information Bureau／NCPCR",
-    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48",
-    "references": [
-      {
-        "label": "NCPCR｜指引草案 PDF",
-        "url": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf"
-      },
-      {
-        "label": "Reuters｜India watchdog proposes social media curbs, not ban, for children",
-        "url": "https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-20-google-spannercg-coding-agent-live",
@@ -229,7 +247,29 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
+  },
+  {
+    "id": "2026-12-20-india-child-ai-platform-draft-live",
+    "title": "印度兒童平台草案收緊 AI：13 至 15 歲擬預設停用聊天機械人",
+    "summary": "印度國家保護兒童權利委員會（NCPCR）把《兒童負責任、安全及符合年齡使用社交媒體與遊戲平台指引》草案放入公開諮詢，意見期至 2027 年 1 月 20 日。官方列明，規則涵蓋向印度兒童提供服務的社交媒體、遊戲、訊息、影片分享、AI 及教育平台，不論公司設於何地；13 至 15 歲帳戶擬預設停用 AI chatbot 及 AI companion，16 至 17 歲則只可在額外保障下使用。草案亦要求未成年帳戶預設私密、不能只靠自行申報年齡，並預設關閉 autoplay、無限捲動及演算法動態；AI 生成內容要標示，平台須阻止 AI 與兒童進行情感、性或鼓勵自殘的互動。這仍是諮詢草案，未成為正式法律或最終指引；若落實，平台預計分三個月及六個月兩階段執行。對香港公司而言，只要產品面向印度兒童，即使公司不在印度亦可能要重做年齡驗證、功能開關及兒童安全流程；本地家長、學校及產品團隊亦可把它視為兒童 AI 安全設計的監管風向。",
+    "category": "AI 政策、兒童安全與平台合規",
+    "publishedAt": "2026-12-19T12:58:00Z",
+    "sourceLabel": "印度政府 Press Information Bureau／NCPCR",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48",
+    "references": [
+      {
+        "label": "NCPCR｜指引草案 PDF",
+        "url": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf"
+      },
+      {
+        "label": "Reuters｜India watchdog proposes social media curbs, not ban, for children",
+        "url": "https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": false
   },
   {
     "id": "2026-12-20-taiwan-us-ai-chip-blacklist-investigation-live",
@@ -251,7 +291,25 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
+  },
+  {
+    "id": "2026-12-19-anthropic-blocks-llm-pretraining-research-live",
+    "title": "Anthropic 收緊 Claude AI 研發用途：下一代 Opus 將封鎖 LLM 預訓練研究",
+    "summary": "Anthropic 12 月 18 日宣布擴大 AI 研發保障措施：由下一代 Opus 模型開始，Claude 將拒絕協助大型語言模型預訓練研究，涵蓋訓練數據、tokenizer、模型架構、optimizer 及各種規模的 scaling 工作；公司亦會調整公開模型訓練，刻意減慢它們在 LLM 研發方面超越 Claude Opus 5.5 的速度。官方強調限制並非全面封鎖機器學習：一般程式編寫，以及金融模型、推薦系統、詐騙偵測等非 LLM 工作不屬今次針對範圍。Anthropic 的理由是演算法「compute multiplier」一旦以論文、程式碼或人員流動形式外洩便難以收回，但這仍屬公司的風險判斷與自我限制，未有獨立測試證明所有繞過方法已被阻止。香港研究團隊、模型公司及顧問如用 Claude 做 LLM 訓練設計，應預期部分請求會被拒絕並預留替代研究流程；一般商業編程或非 LLM 機器學習用戶則毋須把政策誤讀為 Claude 全面縮減能力。",
+    "category": "Anthropic、AI 研發與模型安全",
+    "publishedAt": "2026-12-19T02:01:15Z",
+    "sourceLabel": "Anthropic／Reuters",
+    "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "references": [
+      {
+        "label": "Reuters｜Anthropic expands Claude safeguards on AI research",
+        "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": false
   },
   {
     "id": "2026-12-20-meta-muse-interests-ads-live",
@@ -277,7 +335,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-19-meta-muse-glimmer-1-5-live",
@@ -299,25 +357,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
-  },
-  {
-    "id": "2026-12-19-anthropic-blocks-llm-pretraining-research-live",
-    "title": "Anthropic 收緊 Claude AI 研發用途：下一代 Opus 將封鎖 LLM 預訓練研究",
-    "summary": "Anthropic 12 月 18 日宣布擴大 AI 研發保障措施：由下一代 Opus 模型開始，Claude 將拒絕協助大型語言模型預訓練研究，涵蓋訓練數據、tokenizer、模型架構、optimizer 及各種規模的 scaling 工作；公司亦會調整公開模型訓練，刻意減慢它們在 LLM 研發方面超越 Claude Opus 5.5 的速度。官方強調限制並非全面封鎖機器學習：一般程式編寫，以及金融模型、推薦系統、詐騙偵測等非 LLM 工作不屬今次針對範圍。Anthropic 的理由是演算法「compute multiplier」一旦以論文、程式碼或人員流動形式外洩便難以收回，但這仍屬公司的風險判斷與自我限制，未有獨立測試證明所有繞過方法已被阻止。香港研究團隊、模型公司及顧問如用 Claude 做 LLM 訓練設計，應預期部分請求會被拒絕並預留替代研究流程；一般商業編程或非 LLM 機器學習用戶則毋須把政策誤讀為 Claude 全面縮減能力。",
-    "category": "Anthropic、AI 研發與模型安全",
-    "publishedAt": "2026-12-19T02:01:15Z",
-    "sourceLabel": "Anthropic／Reuters",
-    "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "references": [
-      {
-        "label": "Reuters｜Anthropic expands Claude safeguards on AI research",
-        "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-19-openai-human-oversight-agent-research-live",
@@ -335,7 +375,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-19-us-entity-list-megaspeed-indonesia-live",
@@ -357,7 +397,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-19-microsoft-pqc-2027-live",
@@ -375,7 +415,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-19-openai-chatgpt-for-marketing-live",
@@ -393,7 +433,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-19-google-gemini-helium-live",
@@ -415,7 +455,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-19-openai-gpt-live-1-2-video-live",
@@ -441,7 +481,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-18-huawei-2027-ai-chip-target-live",
@@ -463,7 +503,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-18-mercor-confirms-second-cyberattack-live",
@@ -1297,50 +1337,6 @@
       {
         "label": "AI.info｜Google researchers report reasoning training without annotated rationales",
         "url": "https://ai.info/news/google-commitment-tuning-reasoning-without-rationales"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-05-dumfries-house-ai-principles-live",
-    "title": "英王查理斯與主要 AI 公司提出 10 項人本原則：要求高風險系統嚴格測試及獨立監督",
-    "summary": "Ditchley Foundation 於 12 月 4 日在白金漢宮公布 Dumfries House Principles on AI；Google DeepMind、NVIDIA、OpenAI、Anthropic 等公司代表參與形成框架。10 項原則把人類責任、問責、可追溯性、嚴格測試及獨立監督放在核心，並要求對可能造成嚴重傷害的系統在部署前作充分評估。官方與 AP／Reuters 報道均確認，這是一套自願、非規範性的共同原則，不是法律、監管制度或公司已接受具約束力審計的證明。對香港企業與內容創作者，實際意義是採購或部署高風險 AI 時應保留人手決策、測試紀錄、事故處理與供應商問責條款；現階段毋須把它誤讀成新增合規義務，下一步要看參與公司會否公布可量度的落實方法。",
-    "category": "AI 安全、治理與平台政策",
-    "publishedAt": "2026-12-04T12:43:45Z",
-    "sourceLabel": "Ditchley Foundation／Associated Press",
-    "sourceUrl": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
-    "references": [
-      {
-        "label": "Associated Press｜King Charles III and tech leaders unveil principles to head off existential risks of AI",
-        "url": "https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625"
-      },
-      {
-        "label": "Reuters｜King Charles and tech giants set out principles for human-centred AI",
-        "url": "https://theprint.in/world/king-charles-and-tech-giants-set-out-principles-for-human-centred-ai/3118134/"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-04-stepfun-infinigence-hk-ipo-halt-live",
-    "title": "Reuters：階躍星辰、無問芯穹據報暫停香港上市計劃，兩公司及監管機構未回應",
-    "summary": "Reuters 12 月 4 日引述兩名知情人士報道，中國 AI 初創階躍星辰（StepFun）與無問芯穹（Infinigence AI）在上海市委書記陳吉寧於 11 月 24 日被宣布接受調查後不久，暫停原有香港上市計劃；另有消息人士稱，監管部門正在審視與陳相關的科技投資，包括上海未來產業基金的投資。這是 Reuters 的獨家消息，不是兩家公司或監管機構的正式公告：階躍星辰、無問芯穹、中國證監會及中紀委均未回應 Reuters 查詢，香港交易所亦只表示不評論個別公司，Reuters 沒有認定文中公司涉及不當行為。早前可交叉核實的背景是，Reuters 4 月曾報道階躍星辰拆除境外架構為赴港上市作準備；Bloomberg 10 月則引述消息指無問芯穹已秘密提交香港上市申請、目標 2027 年上半年掛牌。對香港資本市場而言，若停頓獲公司或監管文件確認，將減少兩宗 AI／算力企業潛在新股供應，亦反映國資背景與監管審查可能拉長科技公司上市時間；投資者與服務商現階段應把它視作可靠媒體報道、等待招股文件或公司聲明，不應當成已撤回申請或已遭監管否決。",
-    "category": "中國 AI、香港 IPO 與科技融資",
-    "publishedAt": "2026-12-04T09:58:00Z",
-    "sourceLabel": "Reuters",
-    "sourceUrl": "https://uk.marketscreener.com/news/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chief-s-downfall-sources-say-ce7851d2d880fe2d",
-    "references": [
-      {
-        "label": "Reuters｜階躍星辰 4 月拆除境外架構準備香港 IPO",
-        "url": "https://www.reuters.com/world/china/chinese-ai-startup-stepfun-unwind-offshore-structure-pave-way-ipo-sources-say-2026-04-13/"
-      },
-      {
-        "label": "Bloomberg｜無問芯穹 10 月據報已秘密提交香港上市申請",
-        "url": "https://www.bloomberg.com/news/articles/2026-10-01/tencent-backed-ai-cloud-unicorn-said-to-file-for-hong-kong-ipo"
       }
     ],
     "level": "update",
