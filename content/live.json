@@ -84,6 +84,28 @@
     "active": true
   },
   {
+    "id": "2026-12-22-openai-gpt-6-2-cyber-live",
+    "title": "OpenAI 推 GPT‑6.2 Cyber：可無原始碼找漏洞、做 exploit 同直接修補 binary",
+    "summary": "OpenAI 於 12 月 21 日推出 GPT‑6.2 Cyber，定位為目前最強的網絡安全專用模型，可在獲授權範圍內自主找漏洞、開發 exploit、測試修補方案，並分析或直接修補沒有原始碼的 compiled binary 與 firmware。官方測試稱，模型在 ExploitBench Plus 對已知 Chrome 漏洞取得任意程式碼執行的成功率為 82.7%，而在受控 RemoteExploitBench 的最高推理設定完成全部任務；這些數字由 OpenAI 提供，仍需獨立驗證。模型被評為 Cybersecurity Critical、Bio/Chem High 及 AI Self‑Improvement High，因此並非一般 API 客戶全面可用，只向經審批的 Daybreak Red 成員，透過 API、Codex及 Amazon Bedrock 提供有限存取；帳戶須使用 IP allowlisting、workload identity federation 或兩者。對香港軟件公司、裝置製造商、金融機構及關鍵基建營運者而言，價值在於檢查實際出貨的 binary、舊 firmware 和第三方元件，但部署前必須界定測試授權、隔離環境、資料區域、漏洞披露及人手覆核，不能把攻擊能力直接接到生產網絡。下一步要看香港機構能否申請 Daybreak Red、定價與配額，以及真實漏洞修補成效。",
+    "category": "OpenAI、網絡安全模型與受限存取",
+    "publishedAt": "2026-12-21T13:54:36Z",
+    "sourceLabel": "OpenAI／Reuters",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "references": [
+      {
+        "label": "OpenAI Deployment Safety Hub｜GPT‑6.2 Cyber System Card",
+        "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber"
+      },
+      {
+        "label": "Reuters｜OpenAI offers select firms access to internal AI models",
+        "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-21-sfc-cybersecurity-incident-guidance-live",
     "title": "證監會收緊網安事故處理：未授權交易 12 小時內報告，虛產提款要能事前截停",
     "summary": "香港證監會於 12 月 21 日就網上交易、網絡安全事故及虛擬資產提款發出新一輪要求。持牌法團一旦識別懷疑未授權交易，應在 12 小時內向證監會報告；近期部分事故初步涉及未及時修補的 Microsoft IIS 漏洞，受影響機構須最遲於 12 月 24 日完成適用修補，否則立即限制或隔離系統。虛擬資產平台及相關持牌機構只可在能證明整個提款流程，包括第三方安排，可於資產離開控制前偵測及截停未授權活動時提供提款服務。證監會亦要求實際或懷疑網安事故即時通報、保存證據及迅速通知受影響客戶，並表明可追究機構與高級管理層責任。對香港券商、基金、虛產平台及其 IT 供應商而言，現時需要立即核對 IIS 修補、12 小時通報鏈、非辦公時間監察、提款攔截和第三方事故通知條款；這不是一般安全建議，而是具體監管期望。下一步要看首批執法個案及機構能否在期限前完成修補與流程演練。",
@@ -99,6 +121,24 @@
       {
         "label": "SFC｜Safeguarding client assets from unauthorised virtual asset withdrawals",
         "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-21-hkma-quantum-finance-expert-group-live",
+    "title": "金管局成立量子金融專家組：推銀行後量子加密、QKD 試驗及量子風險模型",
+    "summary": "香港金融管理局於 12 月 21 日成立量子金融專家組，成員包括銀行、監管機構、學界、科技企業及公共機構，首階段集中三項工作：測試金融系統逐步採用後量子密碼學（PQC）、試行量子密鑰分發（QKD），以及比較量子與傳統方法在風險建模、投資組合優化等用途的速度、成本和質素。金管局同時把與香港科技大學共同開發的 PQC Toolkit 以免費開放授權擴展至保險公司、券商、非銀行金融機構及其服務供應商，容許使用、修改及再分發。官方明確指出，目前沒有已知量子電腦能破解銀行廣泛使用的公鑰加密，但遷移涉及大量系統、憑證和長期資料，不能等風險成熟後才開始。對香港銀行、券商、保險、支付及 IT 供應商而言，現階段應盤點長壽命憑證、加密資料與依賴舊式公鑰算法的接口，並用 Toolkit 評估 cryptographic agility；這不是要求立即購買量子設備。下一步要看試驗參與名單、評估指標及金管局會否訂出正式遷移里程碑。",
+    "category": "香港金融科技、量子安全與監管",
+    "publishedAt": "2026-12-21T07:50:30Z",
+    "sourceLabel": "香港金融管理局／Reuters",
+    "sourceUrl": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/",
+    "references": [
+      {
+        "label": "Reuters｜Hong Kong banking regulator forms quantum risk group",
+        "url": "https://www.reuters.com/business/media-telecom/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-2026-12-21/"
       }
     ],
     "level": "breaking",
@@ -1296,50 +1336,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-05-nvidia-delays-10q-control-weakness-live",
-    "title": "NVIDIA 延遲提交 10‑Q：正式披露財務報告內部控制存在重大缺陷",
-    "summary": "NVIDIA 於 12 月 4 日向美國 SEC 提交 Form NT 10‑Q，表示未能按期提交截至 10 月 25 日季度的完整 10‑Q；公司在獨立董事監督的調查及出口合規檢視期間，確認財務報告內部控制（ICFR）存在 material weaknesses，包括高層未按政策申報可能構成利益衝突的關係、相關資料未及時送達財務與披露人員，以及舉報個案升級機制不足。NVIDIA 因而表示，管理層及核數師先前就部分內部控制有效性作出的結論不應再依賴。公司同時明確指出，已識別缺陷並未令過往已發布的綜合財務報表出現錯報，亦不等同已宣布重列盈利；完整季度文件仍待補交。對香港投資者、晶片採購商及科技供應鏈，今次增加公司治理、出口管制及披露風險，但不應把內控缺陷直接寫成財務造假。下一步要看正式 10‑Q、董事會調查結果、補救時程，以及台灣受管制產品出貨檢視有否導致罰款、供應限制或會計調整。",
-    "category": "AI 晶片、公司治理與監管披露",
-    "publishedAt": "2026-12-04T21:45:13Z",
-    "sourceLabel": "NVIDIA／SEC",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-    "references": [
-      {
-        "label": "SEC｜NVIDIA Form NT 10-Q filing detail",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
-      },
-      {
-        "label": "Reuters｜Nvidia delays 10-Q and discloses control weaknesses",
-        "url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-05-google-commitment-tuning-reasoning-live",
-    "title": "Google 提出 Commitment Tuning：毋須標註推理鏈，單靠問答配對訓練推理模型",
-    "summary": "Google Research 於 12 月 4 日發表 Commitment Tuning，提出以單一 commitment 參數連接監督微調與可驗證獎勵強化學習，並衍生單階段演算法 GARL。研究者在 Qwen 3 0.6B、8B 及 Gemma 4 E4B 的文字問答實驗中，稱模型毋須人工標註推理步驟，只靠問題與正確答案亦可跨過 cold start；較高 commitment 能放大困難樣本的訓練訊號，但亦較易記住錯誤標籤。已確認的證據只涵蓋 FinQA、HotPotQA、MuSiQue 等文字基準，部分結果只有單次實驗，未證明已適用於機械人、科學或實際產品，也不是 Gemini 新功能。對香港 AI 開發與研究團隊，潛在價值是降低整理 chain-of-thought 訓練資料的成本；正式採用前應以自家任務、噪音標籤及多次種子實驗重現結果。",
-    "category": "AI 研究、模型訓練與推理",
-    "publishedAt": "2026-12-04T16:05:00Z",
-    "sourceLabel": "Google Research",
-    "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-    "references": [
-      {
-        "label": "arXiv｜How Fast Should a Model Commit to Supervision? Training Reasoning Models on the JQ Loss Continuum",
-        "url": "https://arxiv.org/abs/2612.02549"
-      },
-      {
-        "label": "AI.info｜Google researchers report reasoning training without annotated rationales",
-        "url": "https://ai.info/news/google-commitment-tuning-reasoning-without-rationales"
-      }
-    ],
-    "level": "update",
     "verified": true,
     "active": false
   }
