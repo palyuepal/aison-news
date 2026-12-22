@@ -360,48 +360,61 @@
   },
   {
     "featured": false,
-    "sourceType": "可靠媒體轉述／待進一步確認",
+    "sourceType": "監管機構官方通告",
     "freshness": "24h",
     "date": "2026-12-22",
     "verified": true,
     "actionVerdictSource": "editorial",
-    "id": "2026-12-22-nscale-anthropic-data-centre-collapse",
+    "id": "2026-12-22-sfc-cybersecurity-incident-guidance",
     "rank": 8,
-    "title": "Nscale 為 Anthropic 建數據中心據報局部倒塌：停工前基建風險曝光",
-    "excerpt": "FT 引述消息指西弗吉尼亞數據中心 12 月初局部結構倒塌；Nscale 與 Anthropic 未在 Reuters 摘要確認全部細節。",
-    "category": "AI 基建與數據中心",
-    "readTime": "4 分鐘",
-    "sourceUrl": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
-    "sourceLabel": "Reuters／Financial Times",
-    "quickTake": "Financial Times 引述知情人士稱，NVIDIA 支持的 Nscale 為 Anthropic 在美國西弗吉尼亞州興建的數據中心，12 月初曾出現局部結構倒塌，之後項目停工。Reuters 跟進轉述，但公開資料未完整交代傷亡、損壞、責任及復工時間；因此只能按『據報』處理，不能寫成所有細節已獲官方確認。",
-    "summary": "FT 引述消息指西弗吉尼亞數據中心 12 月初局部結構倒塌；Nscale 與 Anthropic 未在 Reuters 摘要確認全部細節。",
-    "whatHappened": "報道指事故發生在工作暫停前數日，涉 Nscale 為 Anthropic 建設的 AI 基建。Nscale 是 NVIDIA 支持的數據中心公司。現有公開報道未提供完整工程報告，亦未顯示 Anthropic 模型服務即時受影響。",
-    "reportingContext": "AI 算力需求推動數據中心以極快速度擴建，項目同時受結構工程、電力、水、供應鏈、工人安全及融資制約。二手來源與匿名消息需要審慎；沒有監管或公司文件前，不應推斷事故原因或責任。",
-    "deepDive": "企業購買算力時通常只看 GPU 數量與上線日期，但物理工程風險可直接影響供應。合約應涵蓋施工里程碑、備援區域、服務延誤、保險及退出權。投資者亦要分開看已簽算力、正在施工與真正可交付容量，避免把未完工 MW 當成現成供應。",
-    "whyImportant": "AI 競賽的瓶頸不只晶片；快速建設的物理基建、工程安全與交付紀律會決定模型公司能否按期取得算力。",
+    "title": "證監會收緊網安事故處理：懷疑事件都要即時報告，虛產提款要能事前截停",
+    "excerpt": "證監會連發三份通告，要求持牌機構即時報告實際或懷疑網安事故、迅速通知受影響客戶，並加強網上交易及虛產提款控制。",
+    "category": "香港金融網絡安全",
+    "readTime": "5 分鐘",
+    "sourceUrl": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR217",
+    "sourceLabel": "香港證券及期貨事務監察委員會",
+    "quickTake": "香港證監會 12 月 21 日發布一套網絡安全指引：持牌或註冊機構一識別到實際或懷疑事故便須即時通知證監會，即使未有財務損失、只影響少量客戶、事件已受控或服務未中斷亦要報告。指引同時涵蓋網上交易系統、可疑交易及虛擬資產提款，後者要求機構能在資產離開控制前偵測並截停未授權活動。",
+    "summary": "證監會連發三份通告，要求持牌機構即時報告實際或懷疑網安事故、迅速通知受影響客戶，並加強網上交易及虛產提款控制。",
+    "whatHappened": "證監會表示近期收到網上交易系統疑似被入侵及客戶帳戶出現未授權交易的報告；初步評估指部分攻擊者可能利用 Microsoft IIS 漏洞。新通告要求機構分階段向證監會報告事故，並在可行情況下盡快以清晰語言通知客戶發生甚麼、受影響範圍、風險及應採取行動。第三方服務商或集團公司事故如可能影響持牌機構或客戶，亦要報告。",
+    "reportingContext": "證監會在 12 月 15 日已因資料外洩急升提醒業界保護客戶資料；12 月 21 日的新文件進一步處理事故通報、網上交易及虛產提款。證監會明確表示，沒有服務中斷不代表事件影響輕微，亦警告會對網安衞生不足、未保障客戶資產或未能識別和報告可疑交易的機構迅速採取監管行動。",
+    "deepDive": "機構需要把通報流程變成可執行機制：24 小時聯絡人、初步資料模板、保留證據、客戶通知、第三方供應商升級及與銀行／警方協作。虛產提款不可只依賴交易後追查，因鏈上轉移通常不可撤回；要在授權、白名單、風險評分、延遲與人工覆核之間建立控制。網上交易系統亦需及時修補 IIS 等外露服務，監察異常登入、帳戶資料改動與集中買賣。",
+    "whyImportant": "這不是一般安全建議，而是證監會對通報時點、客戶溝通、互聯網交易和虛產提款的明確監管期望；持牌機構若程序不足，會同時面對客戶損失和執法風險。",
     "hkImpact": [
-      "香港企業簽長期算力合約時要查實設施是否已建成、備援地點及延誤補救，不能只看宣稱容量。",
-      "數據中心投資者應要求工程進度、保險、事故披露及承建商集中度資料。",
-      "一般 Claude 用戶暫未見服務受影響，毋須把施工事故直接解讀為平台中斷。"
+      "證券行、資產管理公司及虛產平台要即時更新事故分級、報告模板、客戶通知及第三方供應商條款。",
+      "投資者應啟用強認證、定期查交易與提款紀錄；發現異常要立即經官方渠道聯絡中介人。",
+      "金融科技及安全供應商要證明可在提款或資產轉移前偵測和截停風險，而不只是事後產生日誌。"
     ],
-    "whatToWatch": "留意 Nscale、Anthropic或當地監管正式回應、工程報告、復工時間、傷亡情況及算力交付是否延誤。",
-    "take": "AIson 分析：AI 基建的『算力容量』只有在建築、電力與運作都交付後才是真的；未完工承諾不等於可用 GPU。",
-    "actionVerdict": "watch",
-    "actionReason": "關鍵細節仍來自媒體消息；採購與投資團隊應追蹤，不應據此判定責任或服務中斷。",
-    "aisonScore": 7.8,
+    "whatToWatch": "留意證監會後續檢查與執法個案、業界修補 IIS 及第三方風險的進度，以及未授權交易與提款數字有否下降。",
+    "take": "AIson 分析：網安事故最昂貴的幾分鐘往往在資產離開控制之前；新指引把『即時通報、即時截停』由最佳實務推向監管底線。",
+    "actionVerdict": "try-now",
+    "actionReason": "受規管機構應立即核對通報、客戶通知和提款截停流程；一般投資者亦可即時檢查帳戶保安。",
+    "aisonScore": 8.4,
     "audienceImpact": {
-      "worker": 2,
-      "sme": 4,
-      "creator": 1,
-      "developer": 4
+      "worker": 4,
+      "sme": 5,
+      "creator": 2,
+      "developer": 5
     },
     "tags": [
-      "Nscale",
-      "Anthropic",
-      "數據中心",
-      "AI基建"
+      "SFC",
+      "網絡安全",
+      "虛擬資產",
+      "事故通報"
     ],
-    "references": []
+    "references": [
+      {
+        "label": "SFC｜Reporting and notification of cybersecurity incidents",
+        "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC87"
+      },
+      {
+        "label": "SFC｜Safeguarding internet trading systems",
+        "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC89"
+      },
+      {
+        "label": "SFC｜Safeguarding client assets from unauthorised virtual asset withdrawals",
+        "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88"
+      }
+    ]
   },
   {
     "featured": false,
