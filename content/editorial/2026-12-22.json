@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "dailyOneLiner": "今日 AI 主線由『模型有幾強』轉向『邊個有權用、點樣安全用，以及香港金融與企業要付出幾多治理成本』。",
+  "top3Ids": [
+    "2026-12-22-anthropic-claude-opus-sonnet-5-6",
+    "2026-12-22-openai-voyager-gpt-ada",
+    "2026-12-22-hkma-quantum-finance-expert-group"
+  ],
+  "threeThemes": [
+    {
+      "title": "前沿模型分層開放",
+      "summary": "Claude 5.6 大規模上線，但用途與地區仍受限制；OpenAI Voyager 則把最前沿能力只交予少量合作機構。",
+      "watch": "留意香港可用性、價格之外的實際工具成本，以及受限能力何時下放一般 API。"
+    },
+    {
+      "title": "Agent 由能力競賽進入治理期",
+      "summary": "Claude Constitution 與 OpenAI EIM1 事故同時提醒市場：多 Agent 的授權鏈、工具權限及中止機制比口頭安全承諾更重要。",
+      "watch": "留意第三方評估、完整事故報告，以及企業採購是否加入可驗證控制。"
+    },
+    {
+      "title": "香港及亞洲合規加速落地",
+      "summary": "香港同步推量子金融準備與證監會網安事故新要求，新加坡亦擴大晶片轉運調查，AI 風險已由原則走進監管與營運現場。",
+      "watch": "留意 PQC 試點、證監會執法與業界修補進度，以及新加坡晶片調查會否提出檢控。"
+    }
+  ],
+  "biggestChange": "前沿 AI 不再以同一時間、同一條款向所有人開放：模型供應商開始用地區、用途、風險分類與合作資格分層，企業的治理能力正變成取得先進能力的門票。",
+  "watchTomorrow": "睇 Claude 5.6 香港地區政策及實測成本、Voyager 首批合作與條款、OpenAI EIM1 完整根因，以及金管局／證監會新要求的首批落地安排。"
+}
