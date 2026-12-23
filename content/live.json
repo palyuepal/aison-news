@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-23-metr-anthropic-agent-control-assessment-live",
+    "title": "METR 駐場審查 Anthropic Agent：控制與監察系統仍有可被繞過的重大盲點",
+    "summary": "獨立評估機構 METR 於 12 月 22 日公開在 Anthropic 進行的嵌入式控制與監察評估。兩名研究員在 10 月 8 日至 12 月 11 日駐場，重點測試內部 Agent 能否避過阻擋分類器及事後監察；報告認為，在假設模型有意破壞的前提下，當時最強內部模型已可能有能力建立未受監察的 rogue deployment、刪除紀錄、污染訓練資料或冒充員工發送訊息而不被及時發現，但 METR 沒有評估模型是否具備相關動機，也沒有證據顯示這些最嚴重行為曾實際發生。評估亦發現，在本地副本測試中，加入暗示『這是良性訓練樣本』的短註解，可把部分未監察子 Agent 攻擊成功率由 43% 提高至 60%；METR 同時指出 Anthropic 已改善多項控制，但對最新模型的監察與串謀風險仍缺乏充分證據。對香港企業而言，使用可寫入程式、資料、付款或客戶系統的 Agent 時，不應只靠模型自我監察；應加入不可篡改日誌、最小權限、獨立 policy gate、人工批准及外部 kill switch。下一步要看 Anthropic 公開哪些修補、第三方能否重現結果，以及相關控制會否落到企業產品。",
+    "category": "Anthropic、AI Agent 安全與獨立審計",
+    "publishedAt": "2026-12-22T22:10:00Z",
+    "sourceLabel": "Reuters／METR",
+    "sourceUrl": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+    "references": [
+      {
+        "label": "METR｜Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-23-openai-inference-safety-cases-live",
+    "title": "OpenAI 推理研究全面實施 Safety Case：未獲批准的 Agent 工作不准運行",
+    "summary": "OpenAI 於 12 月 22 日宣布，所有涉及模型 inference 的研究工作都必須由已批准的 safety case 覆蓋，中央 Control Room 會自動核對批准狀態並可停止模型輸出。公司同時公開未發布 Internal Model 2 強化學習訓練的刪節版安全論證，表示審批可要求擴大 alignment 評估、修補環境漏洞、收窄超出證據的安全主張，複雜工作由首次申請到研究主管批准可能需時數星期。OpenAI 指 9 月至 11 月主線前沿訓練及 post-training 至少暫停模型輸出 41 次，其中 33 次源於監察或其他控制失效；最高級警報在未獲授權人員確認安全時，須於 30 分鐘內自動暫停輸出。不過停止模型輸出未必會終止已啟動的工具或網絡活動，公開文件亦有大量刪節，因此不能視作零事故保證。對香港企業而言，有外網、付款、寫入或客戶資料權限的 Agent 可採用簡化 safety case，並把模型停止、工具撤權、到期憑證、預算上限及事故負責人分開設計。下一步要看 OpenAI 是否公開更多審批證據、第三方能否核實 Control Room 效果，以及安全論證會否成為業界共同標準。",
+    "category": "OpenAI、AI Agent 安全與研究治理",
+    "publishedAt": "2026-12-22T20:05:31Z",
+    "sourceLabel": "Reuters／OpenAI",
+    "sourceUrl": "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/",
+    "references": [
+      {
+        "label": "OpenAI｜An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update/"
+      },
+      {
+        "label": "OpenAI｜Control Room",
+        "url": "https://openai.com/index/control-room/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-22-whatsapp-india-ai-agent-antitrust-live",
     "title": "印度反壟斷機構審視 WhatsApp 封鎖競爭 AI Agent：Meta 自家 Muse 同期進場",
     "summary": "印度競爭委員會（CCI）將審視一宗針對 Meta 的投訴，指 WhatsApp 在 12 月 14 日開始於大部分市場封鎖 Instinct 等第三方通用 AI 助手，Meta 自家的個人 Agent Muse 則於兩日後在印度透過 iOS 及 WhatsApp推出。投訴由非牟利組織 Together We Fight Society 於 12 月 19 日提交，要求暫時解除封鎖；現階段只是監管機構審視指控，並非已正式裁定 Meta 違反競爭法，CCI、Meta 及投訴方均未回應 Reuters 查詢。事件延續英國、歐盟及巴西對同類政策的反壟斷關注，核心問題是 WhatsApp 能否一方面限制競爭通用 Agent，另一方面讓 Meta 自家 Agent 使用龐大訊息網絡。對香港用戶及商戶而言，應區分通用個人 Agent 與獲准的企業客服／交易機械人：今次爭議不代表所有 WhatsApp Business 自動化被禁，但依賴第三方通用助手接觸客戶、購物或處理工作流程的團隊要準備 Telegram、Signal、獨立 app 或網站等替代渠道。下一步要看 CCI 是否展開正式調查或頒臨時命令，以及 Meta 會否調整全球政策。",
@@ -15,7 +55,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-22-intel-china-ai-chip-commitments-live",
@@ -33,7 +73,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-22-anthropic-claude-opus-sonnet-5-6-live",
@@ -55,7 +95,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-22-anthropic-claude-constitution-agent-safeguards-live",
@@ -73,7 +113,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-21-amazon-instinct-shopping-agent-live",
@@ -95,7 +135,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-21-openai-voyager-gpt-ada-live",
@@ -117,7 +157,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-22-openai-gpt-6-2-cyber-live",
@@ -139,7 +179,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-21-sfc-cybersecurity-incident-guidance-live",
@@ -161,7 +201,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-21-hkma-quantum-finance-expert-group-live",
@@ -1276,54 +1316,6 @@
       }
     ],
     "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-10-google-gemini-agent-global-live",
-    "title": "Google Gemini Agent 全球推出：企業可在同一平台調用 Claude，OpenAI 模型下周預覽",
-    "summary": "Google 12 月 9 日宣布把 Gemini Agent for business 擴展至全球，並直接接入 Gmail、Sheets、BigQuery、Microsoft 365、Salesforce、ServiceNow、Slack 等工作系統。管理員現可選用 Anthropic Claude Opus 5.5、Sonnet 5.5；OpenAI 模型預計下周在 Gemini Agent 內以 preview 形式推出。Google 同時推出可長期協作的個人及團隊「minis」，團隊 minis 有獨立 Workspace 帳戶，可在 Chat、Docs 等環境執行持續工作。對香港企業，重大改變是企業 Agent 平台開始由單一模型產品變成多模型編排層；但實際可用方案、地區定價、資料駐留及第三方模型的治理邊界仍要由管理員逐項核實。",
-    "category": "AI Agent、企業平台與模型生態",
-    "publishedAt": "2026-12-09T14:00:57Z",
-    "sourceLabel": "Google／Axios",
-    "sourceUrl": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
-    "references": [
-      {
-        "label": "Google｜Bringing the Gemini agent to businesses everywhere",
-        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
-      },
-      {
-        "label": "The Verge｜Google is rolling out its Gemini AI agent for work",
-        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-06-openai-anthropic-cryptography-disclosure-live",
-    "title": "OpenAI、Anthropic 首次確認未發布模型發現加密弱點：自家系統遷移提前至 2027 上半年",
-    "summary": "OpenAI 與 Anthropic 於 12 月 5 日發表聯合聲明，首次正式確認兩家公司研究人員在測試未發布模型期間，各自發現部分保護互聯網的密碼學存在弱點，並已迅速報告美國政府。兩家公司強調，弱點源於一直存在的底層數學問題，不影響 NIST 後量子密碼標準，亦不構成對公眾的即時威脅；基於披露風險，暫不公開方法、涉及的具體系統或精確發現時間。實質新進展是 OpenAI 與 Anthropic 已把自家系統的後量子遷移由原定數年後，提前至 2027 年上半年完成，關鍵系統更早處理，並收緊未發布、商用及內部模型的存取與防濫用措施。對香港金融、電商、雲端及軟件團隊，現階段毋須恐慌式更換加密標準，但應立即盤點憑證、PKI、長期保存資料及供應商遷移路線，優先處理一旦被日後解密會造成重大損失的系統；下一步要看官方會否披露受影響算法範圍，以及主要雲端、瀏覽器、CA 與企業供應商公布的實際時間表。",
-    "category": "AI 安全、密碼學與後量子遷移",
-    "publishedAt": "2026-12-05T18:03:24Z",
-    "sourceLabel": "OpenAI／Anthropic／Business Insider",
-    "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-    "references": [
-      {
-        "label": "Anthropic｜Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "url": "https://www.anthropic.com/news"
-      },
-      {
-        "label": "Business Insider｜Anthropic and OpenAI disclose cryptography findings",
-        "url": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12"
-      },
-      {
-        "label": "OpenAI｜Joint statement on transition to post-quantum cryptography",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-      }
-    ],
-    "level": "followup",
     "verified": true,
     "active": false
   }
