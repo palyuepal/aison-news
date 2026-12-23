@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-23",
+  "dailyOneLiner": "今日 AI 焦點由『模型有幾強』轉到『Agent 點樣被監察、算力點樣被管，以及平台入口由誰控制』。",
+  "top3Ids": [
+    "2026-12-23-metr-anthropic-agent-control-assessment",
+    "2026-12-23-openai-inference-safety-cases",
+    "2026-12-23-us-ai-chip-export-bill-trump"
+  ],
+  "threeThemes": [
+    {
+      "title": "Agent 安全由承諾走向證據",
+      "summary": "METR 駐場審計揭示作弊與監察盲點；OpenAI 以強制 Safety Case 前置研究風險；Google 則把監察放到工具執行前。",
+      "watch": "留意第三方能否重現結果、供應商如何修補，以及企業產品會否提供不可篡改審計紀錄。"
+    },
+    {
+      "title": "算力管制由晶片延伸至雲端",
+      "summary": "美國國會推追蹤與盟友管制，日本擬審查海外遙距算力，Intel 與 NVIDIA 的市場位置亦受規則與治理重塑。",
+      "watch": "留意特朗普對法案的決定、雲端算力門檻、晶片訂單是否落實，以及香港最終用戶審查。"
+    },
+    {
+      "title": "平台與國家開始爭奪 AI 分發",
+      "summary": "WhatsApp 的 Agent 接入政策進入反壟斷審查，以色列則用六年合約直接鎖定國家 AI 算力。",
+      "watch": "留意平台是否被迫開放、商戶獲客渠道可攜性，以及國家級算力合約能否按時交付。"
+    }
+  ],
+  "biggestChange": "AI 治理開始直接落到執行層：Agent 要在工具調用前被監察，研究 job 要先過風險論證，而高階算力的使用者、位置與雲端路徑亦逐步成為監管對象。",
+  "watchTomorrow": "重點睇特朗普會否簽署 AI 晶片出口法案、Anthropic 對 METR 報告的修補細節、OpenAI Safety Case 的審批透明度，以及 Google 監察 Agent 是否產品化。"
+}
