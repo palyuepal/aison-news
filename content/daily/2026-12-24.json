@@ -1,0 +1,516 @@
+[
+  {
+    "actionReason": "如果你間公司用 Ivanti 雲端 ITSM 或有類似第三方整合，即刻檢查 Entra ID 服務主體紀錄並輪換憑證，呢個係今日就可以做、唔使等新工具嘅低風險工作。",
+    "actionVerdict": "try-now",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 9.6,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 5,
+      "sme": 5,
+      "worker": 4
+    },
+    "category": "AI 安全與企業事故",
+    "date": "2026-12-24",
+    "deepDive": "今次事件最值得警惕嘅地方，唔係攻擊有幾複雜，而係佢有幾「正常」。攻擊者冇用零日漏洞，冇爆破密碼，冇釣魚電郵；佢只係攞咗客戶自願交畀一個可信平台嘅憑證，再用呢啲憑證以合法身份登入。成個攻擊鏈——由盜用憑證、登入 Entra ID、查 Microsoft Graph、搜郵箱、到為其他應用程式加新密鑰——每一步喺日誌入面睇落都似一個正常整合服務喺度做嘢。呢個正正係 Agentic 攻擊框架可怕之處：佢唔需要每次都等人落指令，可以喺幾小時內對幾十個租戶重複同一套動作，而防守方要喺海量合法活動之中認出邊啲係攻擊。微軟話，單係 12 月 19 日晚至 20 日凌晨嗰一波，就用咗 23 個 IP 地址，每個地址針對十幾個租戶，呢種規模同速度，人手操作根本做唔到。對企業嚟講，教訓有三層。第一，託管服務入面嘅整合憑證本身就係高價值目標：你交畀服務台、自動化平台、備份工具嘅每一組服務帳戶密碼，都等於將你成個租戶嘅鎖匙複製品放喺人哋屋企。第二，服務主體憑證嘅監察長期被忽略：好多公司會嚴格管人用嘅帳戶，但對應用程式密鑰幾時用、喺邊度用、做過乜，幾乎冇監察；Storm-3429 正正利用呢個盲點，先加新密鑰再登入，令自己嘅存取可以長期維持。第三，災難恢復假設要重寫：Ivanti 話因為攻擊性質，連切換去災難恢復基建都唔係選項，成個雲端服務要停晒先可以止血。換句話說，當你嘅 ITSM 供應商出事，你唔單止冇咗服務台，連用嚟應變嘅工具同憑證都可能已經外洩。香港企業要特別留意：今次主要登入潮來自香港 IP 段，雖然 IP 位置唔等於攻擊者位置，但本地公司用緊 Ivanti 雲端 ITSM 嘅話，應該即刻檢查自己 Entra ID 租戶內 Ivanti 相關服務主體嘅登入紀錄、新增密鑰同證書，並且按 Ivanti 嘅輪換清單處理全部 30 類憑證，而唔係淨係改密碼就算。更長遠嚟講，企業要將第三方整合憑證當成特權帳戶咁管：最小權限、短期有效、定期輪換、異常登入即時告警，缺一不可。另一個層面係責任邊界：受影響嘅應用程式本身喺客戶自己嘅 Entra ID 租戶內註冊，Ivanti 冇辦法代客戶停用或輪換，客戶要自己動手。呢個細節好重要，因為佢意味住就算你完全信任供應商，出事嗰陣你仍然要自己收拾殘局。企業買雲端服務時，好少會問「如果供應商嘅憑證庫被盜，我哋要幾耐先可以切斷存取」，但今次事件證明呢條問題應該寫入採購清單第一行。",
+    "excerpt": "Ivanti 12 月 21 日主動暫停全部雲端 ITSM 環境，因為攻擊者盜用咗客戶交畀平台嘅整合憑證，再登入客戶嘅 Microsoft 365 租戶；微軟將呢個活動追蹤為 Storm-3429，評估由一個 Agentic 攻擊框架自動執行。",
+    "featured": true,
+    "freshness": "24h",
+    "hkImpact": [
+      "用緊 Ivanti 雲端 ITSM 嘅香港公司要即刻檢查 Entra ID 租戶內 Ivanti 服務主體嘅登入紀錄、新增密鑰同證書，並按官方清單輪換全部相關憑證，唔好淨係改密碼。",
+      "就算唔用 Ivanti，香港企業都應該將交畀第三方平台嘅整合憑證當成特權帳戶管理：最小權限、短期有效、定期輪換，服務主體登入異常要即時告警。",
+      "採購雲端服務時要問供應商：如果佢哋嘅憑證庫被盜，客戶有咩即時應變方案、幾耐可以恢復，以及災難恢復基建會唔會同樣受影響。"
+    ],
+    "id": "2026-12-24-ivanti-itsm-storm-3429-ai-attack",
+    "quickTake": "Ivanti 話攻擊喺 12 月 17 日開始，最初只限 WAZ 環境；12 月 20 日喺其他環境見到可疑登入後，公司喺 12 月 21 日凌晨 3 點 22 分（UTC）暫停全部雲端 ITSM 及 IT 資產管理環境。攻擊者攞到一個存住客戶整合憑證嘅資料庫，數百名客戶回報有人用呢啲憑證嘗試入侵；微軟話攻擊者用被盜嘅應用程式憑證登入 Entra ID 租戶、查 Microsoft Graph、搜郵箱，並喺 12 月 18 至 21 日期間為其他應用程式加入新嘅客戶密鑰同證書。Ivanti 話攻擊濫用合法功能、相信冇用零日漏洞，至今未公布恢復時間。",
+    "rank": 1,
+    "readTime": "8 分鐘",
+    "references": [
+      {
+        "label": "TSN｜Storm-3429 Ivanti ITSM Credential Theft Hits Tenants",
+        "url": "https://tsnmedia.org/storm-3429-ivanti-itsm-credentials/"
+      },
+      {
+        "label": "Kyberkit｜Ivanti takes cloud ITSM offline over stolen credentials",
+        "url": "https://kyberkit.com/en/articles/ivanti-cloud-itsm-suspended-stolen-integration-credentials"
+      }
+    ],
+    "reportingContext": "根據 Ivanti 嘅時間表，攻擊喺 12 月 17 日星期四開始，最初只限 WAZ 環境，公司當時已經停咗 VPN、BIDS 及匿名用戶服務。12 月 20 日星期日，公司喺其他環境觀察到可疑登入活動，最初源頭來自香港、中國同新加坡，於是決定全線暫停。微軟嘅調查將最早觀察到嘅成功服務主體登入定喺 12 月 18 日早上 8 點 13 分（UTC）；主要登入潮由 12 月 19 日晚開始，持續到 12 月 20 日凌晨，來自同一個香港自治系統內嘅 23 個 IP 地址，每個地址針對 13 至 24 個租戶。Ivanti 話攻擊係自動化進行，利用包括 ARTEX 在內嘅 AI 工具，濫用產品合法功能，並相信冇涉及零日漏洞；公司亦話事件同 12 月嘅嚴重漏洞 CVE-2026-126124 無關。微軟評估攻擊者用咗一個 Agentic 攻擊框架，即係一套可以自行串連攻擊步驟嘅軟件，由人喺旁邊指揮。截至 12 月 23 日，Ivanti 狀態頁仍然顯示服務暫停，獨立嘅 FedRAMP 環境則維持運作；數百名客戶回報有人用被盜憑證嘗試入侵。值得留意嘅係，今次唔係傳統勒索軟件式入侵，而係供應鏈式憑證盜用：受害租戶嘅應用程式本身就係喺客戶自己嘅 Entra ID 租戶內註冊，所以 Ivanti 無法代客戶停用或輪換呢啲憑證，責任落喺客戶自己身上。",
+    "sourceLabel": "InnovationND／Microsoft",
+    "sourceType": "可靠媒體／廠商安全通報",
+    "sourceUrl": "https://www.innovationnd.co/articles/intel/ivanti-cloud-itsm-breach-storm-3429-202612",
+    "summary": "Ivanti 雲端 ITSM 全線停擺，因為 AI 驅動攻擊盜用客戶整合憑證再入侵 Microsoft 租戶；微軟追蹤為 Storm-3429，至今未有恢復時間，全部受影響客戶都要輪換憑證。",
+    "tags": [
+      "Ivanti",
+      "Storm-3429",
+      "Microsoft",
+      "AI 攻擊",
+      "憑證盜用"
+    ],
+    "take": "AIson 分析：今次事件話俾大家聽，AI 攻擊最危險嘅地方唔係佢有幾聰明，而係佢可以將一套正常操作重複幾百次，快到人手監察追唔上。防禦重點唔係買多一個 AI 工具，而係管好每一組交咗出去嘅憑證。編按：如果你用緊 Ivanti 雲端服務，今日就應該檢查 Entra ID 紀錄，唔好等恢復公告先郁手。",
+    "title": "Ivanti 雲端 ITSM 全線停擺：AI 驅動攻擊盜用整合憑證，入侵客戶 Microsoft 租戶",
+    "verified": true,
+    "whatHappened": "Ivanti 喺 12 月 21 日凌晨 3 點 22 分（UTC）主動暫停全部雲端 IT 服務管理（ITSM）及 IT 資產管理環境，至今仍然停用，未有恢復時間表。公司話，攻擊者攞到一個資料庫，入面係客戶為咗接駁電郵、目錄服務及其他系統而交畀 ITSM 平台嘅整合憑證；Ivanti 收到報告，指呢啲憑證正被用嚟登入客戶環境，至少一個客戶環境已經被入侵。微軟將呢個活動追蹤為 Storm-3429，指攻擊者用被盜嘅應用程式憑證，以服務主體身份登入客戶嘅 Microsoft Entra ID 租戶，查詢 Microsoft Graph 做偵察、搜尋郵箱及建立持久存取。微軟話，攻擊者喺 12 月 18 至 21 日期間，為同一租戶內其他應用程式同服務主體加入自己嘅客戶密鑰同證書，之後用呢啲新憑證登入。Ivanti 要求全部商業客戶將所有曾經交畀平台嘅憑證視為已經外洩並輪換，涉及大約 30 類憑證，包括 Exchange 及 Microsoft Graph 客戶密鑰、Gmail 服務帳戶金鑰、LDAP 綁定密碼、Entra ID 應用程式密鑰、GitHub 及 Salesforce 金鑰等。",
+    "whatToWatch": "留意 Ivanti 幾時公布恢復時間表，以及恢復後會唔會強制全部客戶重新設定整合；留意微軟會否公布更多 Storm-3429 嘅入侵指標，以及攻擊者會否將同一手法轉向其他 ITSM 或自動化平台；留意香港本地有冇企業或機構確認受影響，同埋監管機構會否就第三方憑證管理出新指引。亦要留意 Ivanti 恢復之後會唔會強制重新設定整合憑證，以及其他 ITSM、自動化平台會否公布類似嘅憑證審查結果。",
+    "whyImportant": "呢單係至今最清晰嘅 AI 驅動攻擊造成大規模停機案例：一個雲端 ITSM 平台因為憑證盜用而要全線停擺，數百名客戶受影響，而且攻擊速度同規模明顯超出人手操作。佢證明咗 AI 攻擊唔再只係研究論文入面嘅概念，而係可以直接令企業失去服務台、失去憑證控制權嘅現實風險。對香港企業尤其切身，因為今次攻擊流量集中喺香港 IP 段，而本地好多公司都用 Microsoft 365 同第三方整合，同一種攻擊手法隨時可以複製。佢亦改變咗威脅模型嘅假設：以前大家假設攻擊者要逐個目標慢慢滲透，而家一個 Agentic 框架可以喺幾小時內對幾十個租戶重複同一套動作，防守方嘅反應時間被大幅壓縮。"
+  },
+  {
+    "actionReason": "Kimi App 已經可以用，值得試下長文件處理；但要接入自己系統就要等 API 開通，先觀察，唔使急住重構。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.4,
+    "audienceImpact": {
+      "creator": 3,
+      "developer": 5,
+      "sme": 4,
+      "worker": 4
+    },
+    "category": "模型發布",
+    "date": "2026-12-24",
+    "deepDive": "K3.2 Flash 最值得研究嘅唔係佢有幾強，而係 Moonshot 點樣定義「夠用」。一個輕量模型要喺市場立足，唔可以淨係講平，一定要講清楚邊啲任務用佢就夠。Moonshot 嘅答案係：日常編碼、研究、瀏覽器自動化同多模態任務。100 萬 token 上下文係佢最大賣點——長文件、成個代碼庫、長影片片段可以一次過讀晒，呢個規格喺輕量模型入面好少見；快取輸入每百萬 token 只要 0.006 美元，對於要反覆讀同一批文件嘅 Agent 任務嚟講，成本幾乎可以忽略。但係，呢個發布亦有一個好明顯嘅「未完成」標籤：API 未開通、權重未開放、參數同授權未公布。換句話說，今日你只可以用 Moonshot 自家 App 試佢，唔可以將佢接入自己嘅系統，亦唔可以喺本地跑。對於開發者嚟講，呢個時間差好重要：如果你而家就要一個可以接入 API 嘅平價輕量模型，K3.2 Flash 仲未係選項；但如果你願意等，佢嘅定價——輸入 0.3 美元，對比 K3.1 Pro 嘅 2 美元——代表同一類任務嘅成本可以跌接近七倍。另一個值得留意嘅角度係基準成績嘅誠實度：Moonshot 公開承認 K3.2 Flash 喺 Terminal-Bench 輸畀 DeepSeek、GPT 同 Claude，而且列出過度解釋等限制，呢種透明度喺模型發布入面唔常見。對香港用戶嚟講，K3.2 Flash 嘅實際意義要分兩層：第一，Kimi App 本身已經可以直接用，適合要處理長中文文件、睇圖睇片嘅日常工作；第二，API 開通之後，佢可能成為香港中小企同開發者做 Agent 任務嘅平價選擇，特別係要處理大量中文內容、又唔想將數據送去美國模型嘅場景。不過要留意，模型喺中國晶片上優化，唔代表佢喺其他硬件上一樣快；而且開放權重嘅授權未公布，商業使用條款仍然係未知數。另一個要留意嘅係「未完成」本身都係一種策略：先喺自家 App 推出，收集真實使用數據，再開 API 同權重。呢個做法令 Moonshot 可以喺開放之前先觀察模型喺真實任務嘅表現，特別係過度解釋同範圍外探索呢類限制會唔會影響日常使用。對開發者嚟講，呢段等待期正好用嚟評估：喺 Kimi App 試多啲長文件任務，睇下 100 萬上下文喺實際工作有幾大價值，再決定 API 開通之後值唔值得搬。",
+    "excerpt": "Moonshot AI 12 月 22 日推出 Kimi K3.2 Flash，係 Kimi 系列首個 Flash 級別輕量模型，保留 100 萬 token 上下文同原生圖像、影片輸入，目標係日常工作要快要平；API 同開放權重就要再等幾個星期。",
+    "featured": true,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港用戶今日已經可以直接喺 Kimi App 試 K3.2 Flash，適合處理長中文文件、代碼庫同影片內容，唔使等 API。",
+      "中小企同開發者可以開始評估：如果 API 開通後定價維持 0.3 美元輸入，Agent 任務嘅 token 成本可以比用旗艦模型低接近一個數量級。",
+      "要留意開放權重嘅授權條款未公布，商業部署前要確認授權；另外模型針對中國晶片優化，喺其他硬件上嘅速度表現仍有待驗證。"
+    ],
+    "id": "2026-12-24-kimi-k3-2-flash",
+    "quickTake": "Kimi K3.2 Flash 係 Moonshot 嘅首個 Flash 模型，定位係 K3.1 Pro 嘅細佬，唔係取代佢。模型有 100 萬 token 上下文（準確係 1,048,576 個 token），原生支援圖像同影片輸入，12 月 22 日起喺 Kimi Work、Kimi Code、Kimi.ai 同 Kimi App 推出，全面鋪開要大約 12 小時。API 價錢已經公布：每百萬輸入 token 0.3 美元、輸出 1.2 美元、快取輸入 0.006 美元，但 API 同開放權重都要再等幾個星期。模型針對華為 Ascend 950DT 同阿里 T-Head 振武 M890 晶片做過優化。",
+    "rank": 2,
+    "readTime": "8 分鐘",
+    "references": [
+      {
+        "label": "ModelBrief｜Kimi K3.2 Flash Launch: Moonshot's First Flash Tier",
+        "url": "https://modelbrief.app/kimi-k3-2-flash/articles/launch-overview/"
+      },
+      {
+        "label": "ysk.hk｜Moonshot AI Launches Kimi K3.2 Flash",
+        "url": "https://ysk.hk/en/news/2573/moonshot-ai-official-launches-kimi-k3-2-flash-its-first-flash-model-focused-on-speed-and-cost-the-model-has-a-1-million-token-context-window-and-native-image-and-video-input-it-rol"
+      }
+    ],
+    "reportingContext": "K3.2 Flash 推出嘅時機，正值輕量模型成為各大廠必爭之地。喺 Artificial Analysis Intelligence Index，K3.2 Flash 讀數係 43 分，屬於輕量級別；官方基準圖表顯示，喺 Terminal-Bench 4.1 佢攞到 60.6 分，略低於 DeepSeek-V4.1-Flash-1214 嘅 61.1 分、GPT 6.2 Sol 嘅 61.5 分，同 Claude Opus 5.5 嘅 66.4 分。Moonshot 喺官方發布入面亦坦白列出已知限制：模型傾向過度解釋，一句嘢嘅要求可以寫成一篇文；喺最高推理力度下會過度思考，建議日常使用揀 Low 或 High；有時會探索任務範圍以外嘅檔案。值得留意嘅係，K3.2 Flash 嘅發布同 Claude Opus 5.6 同 Sonnet 5.6（12 月 21 日）只係相隔一日，兩邊講嘅係完全唔同嘅故事：Anthropic 講旗艦能力同價格不變，Moonshot 就講平價輕量。市場反應亦顯示輕量模型需求好大：Kimi K3.2 Flash 喺發布日登上 Hacker News 首頁，而 Artificial Analysis 讀數顯示佢喺 LMArena WebDev 排第五。另一個背景係中國模型生態：Kimi 針對華為同阿里晶片優化，配合中國推動國產算力自主，令 K3.2 Flash 唔單止係一個產品發布，亦係中國 AI 供應鏈嘅一塊拼圖。",
+    "sourceLabel": "FreshSynapse／Moonshot AI",
+    "sourceType": "可靠媒體／廠商公告",
+    "sourceUrl": "https://freshsynapse.com/articles/kimi-k3-2-flash-2026-12-23/",
+    "summary": "Moonshot 推出 Kimi K3.2 Flash，首個 Flash 輕量模型：100 萬 token 上下文、原生多模態輸入，API 定價極低，但 API 同開放權重仲未開通，要再等幾個星期。",
+    "tags": [
+      "Kimi",
+      "Moonshot AI",
+      "K3.2 Flash",
+      "輕量模型"
+    ],
+    "take": "AIson 分析：K3.2 Flash 嘅重點唔係佢打贏邊個，而係佢將 100 萬 token 上下文做到 0.3 美元呢個價。輕量模型嘅戰場已經由「平」轉到「平得嚟又夠用」，而 API 未開通就係而家最大嘅問號。補充一點：喺 API 開通之前，開發者可以用 Kimi App 先摸熟模型嘅長處同短處，等 API 一開就可以即刻決定搬唔搬。",
+    "title": "Moonshot 推 Kimi K3.2 Flash：百萬 token 輕量模型，API 價錢低至每百萬輸入 0.3 美元",
+    "verified": true,
+    "whatHappened": "Moonshot AI 喺 12 月 22 日發表 Kimi K3.2 Flash，係 Kimi 系列第一個 Flash 級別模型，定位係速度同成本優先嘅輕量選擇，補足而唔係取代較強嘅 K3.1 Pro。根據 Moonshot 官方發布，K3.2 Flash 保留 K3 系列嘅標誌性規格：100 萬 token 上下文窗口（API 定價文件寫明全部 K3 系列模型支援 1,048,576 個 token），原生圖像同影片輸入，文字輸出。模型喺發布當日開始喺 Kimi Work、Kimi Code、Kimi.ai 同 Kimi App 四個自家產品推出，Moonshot 話全面鋪開要大約 12 小時。API 方面，Moonshot 已經預先公布定價：每百萬輸入 token 0.3 美元、輸出 1.2 美元、快取輸入 0.006 美元；但 API 暫時未開通，開放權重亦未發布，兩者都要等「未來幾個星期」，而且官方至今未公布參數規模、架構細節同授權條款。模型亦針對中國國產晶片做過優化，包括華為 Ascend 950DT 同阿里巴巴 T-Head 振武 M890，話可以喺呢啲晶片上高效生成 token 而唔損失質素。",
+    "whatToWatch": "留意 Kimi API 幾時正式開通 K3.2 Flash，以及開放權重會用咩授權；留意第三方獨立評測會否確認官方基準成績，特別係長上下文任務嘅實際表現；留意其他廠商會否跟手推出更平嘅輕量模型，進一步壓低 Agent 任務成本。亦要留意 Kimi K3.2 旗艦版會否跟住推出，以及開放權重用咩授權——授權條款將決定香港開發者可唔可以放心將佢用喺商業產品。亦要留意 Moonshot 會否公布 K3.2 Flash 嘅實際推理速度同埋長上下文任務嘅獨立評測，呢啲數字先可以確認佢係咪真係夠用。",
+    "whyImportant": "K3.2 Flash 代表輕量模型競爭進入新階段：100 萬 token 上下文加原生多模態，配上每百萬輸入 0.3 美元嘅定價，將「夠用就好」嘅門檻再推低一大截。對香港開發者同中小企嚟講，呢類模型直接影響 Agent 任務嘅成本結構；對成個行業嚟講，佢亦顯示中國模型廠商正用價格同國產晶片優化，喺輕量市場建立自己嘅護城河。同時，佢亦係中國 AI 供應鏈自主嘅一個訊號：針對華為同阿里晶片優化，意味住模型唔再只係為 NVIDIA 硬件而設，本地算力生態正在形成自己嘅標準。更重要嘅係，佢證明輕量模型唔再係「平價替代品」，而係一個獨立賽道：夠快、夠平、上下文夠長，就可以撐起一類以前要旗艦模型先做到嘅 Agent 任務。"
+  },
+  {
+    "actionReason": "Discovery 係長期計劃，短期內唔會有產品可以直接用；值得留意佢承諾公開嘅數據集同方法，嗰啲先係對香港科研最有用嘅部分。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.6,
+    "audienceImpact": {
+      "creator": 3,
+      "developer": 5,
+      "sme": 3,
+      "worker": 3
+    },
+    "category": "開放科學與研究",
+    "date": "2026-12-24",
+    "deepDive": "Mistral Discovery 嘅真正賭注唔係一個研究團隊，而係對「邊個有資格做前沿科學」嘅重新定義。過去幾年，前沿 AI 研究越嚟越集中：最強嘅模型喺少數幾間公司手上，學術界要用就要排隊、要申請、要接受對方嘅使用限制。Mistral 嘅論點係，呢種集中唔單止係商業問題，亦係科學問題——如果只有少數人可以問問題，科學本身就會變窄。Discovery 嘅答案有三層。第一層係硬件門檻：Mistral 話佢哋嘅模型細到可以喺一部手提電腦上做研究級數學推理，Nano 只有 Kimi K3.1 大約七分之一，呢個唔係技術細節，而係准入條件——如果前沿推理唔使 hyperscaler 級數嘅算力，大學實驗室都可以參與。第二層係開放程度：承諾公開方法、數據集同思考過程，仲要同 CNRS、INRIA 合作建立開放數學數據集，呢個係對「可重現性」嘅直接投資；喺 AI 研究入面，好多突破都因為方法唔公開而無法驗證，Mistral 呢個承諾如果兌現，價值可能大過任何一個模型。第三層係合作模式：同 CERN 嘅意向書唔係一般合作，而係計劃用數十億次模擬對撞嚟訓練專用模型，幫手做粒子識別、異常檢測同下一代探測器設計——呢啲係 CERN 自己都做唔晒嘅工作。但係，呢個故事亦有要小心嘅地方。所有成績數字都係 Mistral 自己報嘅：IMO 滿分、Erdős 難題、基準領先，全部由佢哋自己設計測試條件，再由另一個前沿模型評分，唔係由競賽官方或者獨立機構驗證。成本數字（1 美元、3 美元）亦只計推理成本，唔計訓練成本。所以 Discovery 嘅可信度唔會喺公告嗰日決定，而係喺未來幾個月：承諾嘅數據集同思考過程會唔會真係公開、預印本會唔會通過同行評審、同 CERN 嘅模型幾時有實質成果。對香港嚟講，呢個故事有直接意義：香港嘅大學同研究機構長期面對算力不足嘅問題，如果輕量開放模型真係可以喺普通硬件上做到研究級推理，本地科研嘅准入門檻會大大降低；同時，Mistral 正在招聘領域專家、AI 研究員同量子物理學家，香港嘅科研人才亦多咗一個選擇。值得再講深一層嘅係成本數字背後嘅方法論。Mistral 話全部測試喺沙盒進行，冇上網冇工具，由獨立前沿模型評分，仲有措施排除訓練數據污染。呢個做法比起直接報一個分數誠實得多，但始終唔係官方競賽成績：IMO 滿分係 Mistral 自己按競賽題目評分，唔係國際數學奧林匹克官方認可。讀者應該將呢啲數字理解為「喺受控條件下嘅能力訊號」，而唔係「已經打贏旗艦模型」嘅證明。真正嘅考驗喺未來：當 Discovery 公開數據集同思考過程，學界可以獨立重現佢哋嘅結果，嗰陣時先知呢個開放科學賭注係咪成立。",
+    "excerpt": "Mistral AI 12 月 22 日宣布成立 Mistral Discovery，一個大約十幾人嘅開放科學研究團隊，夥拍 CNRS、INRIA、CERN、ASML 同 Samsung，專攻物理、化學、數學等基礎科學問題，並承諾公開方法、數據集同思考過程。",
+    "featured": true,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港大學同研究機構可以留意 Mistral 承諾公開嘅方法、數據集同思考過程——如果輕量模型真係可以喺普通硬件做研究級推理，本地算力不足嘅瓶頸可以紓緩。",
+      "從事數學、物理、化學同材料科學嘅香港研究員，可以留意 Discovery 嘅合作同招聘機會，特別係同 CERN、CNRS 相關嘅項目。",
+      "香港中小企同教育機構可以試用 Mistral 5 Nano 同 Flash 呢類開放權重模型，喺本地硬件上跑推理，減低對雲端 API 嘅依賴同成本。"
+    ],
+    "id": "2026-12-24-mistral-discovery-open-science",
+    "quickTake": "Mistral Discovery 係 Mistral 內部一個新研究團隊，已經運作咗幾個月，由大約十幾名科學家組成，未來一年會大幅擴張。團隊有兩個使命：同內外科學家做有野心嘅研究，以及用最難嘅科學問題去塑造下一代開放模型同工具。合作夥伴包括 CNRS、INRIA、CERN、ASML 同 Samsung；同 CERN 簽咗意向書，計劃用數十億次模擬大型強子對撞機碰撞嚟訓練專用物理模型。Mistral 話旗下 Mistral 5 Flash 喺 2026 年國際數學奧林匹克攞滿分 42 分，成本唔使 1 美元；而 Nano 就喺一部學生手提電腦上解開四條 Erdős 難題，成本唔使 3 美元。",
+    "rank": 3,
+    "readTime": "8 分鐘",
+    "references": [
+      {
+        "label": "Primal｜Mistral launches Discovery, an open AI-for-science research team",
+        "url": "https://tsunami-dev.primal.net/news/mistral-launches-discovery-an-open-ai-for-science-research-2976981"
+      },
+      {
+        "label": "AI Tools This Week｜Mistral Discovery: Mistral's new open AI science team explained",
+        "url": "https://aitoolsthisweek.com/mistral-discovery"
+      }
+    ],
+    "reportingContext": "Mistral 喺公告入面用咗自己模型嘅成績嚟證明呢個方向行得通。公司話，Mistral 5 Flash 同 Nano 喺前沿物理同數學基準上領先其他開放權重模型，喺 CritPt 同 RiemannBench 都跑贏 Claude Fable 5.1。最搶眼嘅兩個數字：Mistral 5 Flash 喺 2026 年國際數學奧林匹克攞到滿分 42 分，成本唔使 1 美元，而 Claude Fable 5 同樣滿分要 51 美元；Mistral 5 Nano 喺一部學生手提電腦上解開四條 Erdős 難題，成本唔使 3 美元。Mistral 強調呢啲測試喺沙盒環境進行，冇上網、冇用工具，由獨立前沿模型評分，並有措施排除訓練數據污染。團隊已經有實質產出：同巴黎綜合理工學院合作發表咗兩份關於量子模擬神經網絡架構嘅預印本（arXiv:2612.08449 及 arXiv:2612.15105）；同 ASML 合作建立一個預測壓力同速度場嘅 Transformer（arXiv:2610.14687）。Mistral 行政總裁 Arthur Mensch 喺公告幾小時後再喺 X 上話，公司正擴大 Discovery，令 AI 成為全球科學家獨立發現嘅共享平台，並直接批評現狀係「少數 AI 公司決定邊啲科學家可以用前沿 AI，以及可以問咩問題」。值得留意嘅係，呢個公告發出嘅同一個星期，Anthropic 嘅 Claude 限制咗預訓練研究、OpenAI 要求推理研究先過 Safety Case——三大實驗室喺同一日各自公布咗唔同方向嘅安全控制，Mistral 就揀咗相反方向：開放。",
+    "sourceLabel": "Mistral AI",
+    "sourceType": "官方公告",
+    "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+    "summary": "Mistral 成立 Discovery 開放科學團隊，夥拍 CERN、CNRS 等機構做基礎科研，承諾公開方法同數據；旗下輕量模型喺數學競賽以極低成本追平旗艦表現，挑戰「前沿科研一定要鎖喺大廠」嘅假設。",
+    "tags": [
+      "Mistral",
+      "Mistral Discovery",
+      "開放科學",
+      "CERN"
+    ],
+    "take": "AIson 分析：Mistral 賭嘅係「開放」本身可以成為競爭優勢——模型越細、越平、越開放，就有越多科學家用佢、幫佢改進。呢個賭注啱唔啱，要睇承諾嘅數據集會唔會真係出現。",
+    "title": "Mistral 成立 Discovery 開放科學團隊：夥拍 CERN 等機構，要前沿科研唔再鎖喺大廠手上",
+    "verified": true,
+    "whatHappened": "Mistral AI 喺 12 月 22 日宣布成立 Mistral Discovery，一個專注科學發現嘅新研究團隊。團隊由領域科學家、AI 研究員同工程師組成，已經運作咗幾個月，目前大約有十幾名科學家，Mistral 話未來一年會大幅擴張，並得到公司全部研究、工程同算力資源支持。Discovery 有兩個使命：第一，同 Mistral 內外嘅科學家進行有野心嘅研究；第二，利用最難嘅科學問題，去塑造下一代開放模型同科學家可以用嘅 AI 工具。合作夥伴名單好具體：法國國家科學研究中心 CNRS、法國國家資訊與自動化研究所 INRIA、大學、歐洲核子研究組織 CERN、ASML 同 Samsung。Mistral 話，團隊會建立新嘅物理世界模擬方法，由量子物質到宏觀分子同材料，應用喺清潔能源、化學工程同藥物發現。公司亦承諾，貫徹開放權重文化，公開研究背後嘅方法、數據集同思考過程，令全球科學家可以重現同延伸佢哋嘅方法，第一個例子就係 Mistral Large 4 嘅完整訓練報告。",
+    "whatToWatch": "留意 Mistral 幾時真正公開承諾嘅數據集同思考過程，呢個係判斷 Discovery 係咪認真嘅關鍵；留意同 CERN 合作嘅對撞模擬模型幾時有第一個成果；留意其他實驗室會否跟手推出類似開放科學計劃，或者反過來進一步收緊研究工具嘅取用。亦要留意 Mistral 招聘嘅領域專家職位——團隊擴張速度會反映公司對 Discovery 嘅投入有幾認真。亦要留意 Mistral 招聘嘅領域專家職位——團隊擴張速度會反映公司對 Discovery 嘅投入有幾認真；仲有，首批公開數據集嘅質素將直接決定學界對呢個計劃嘅信任。",
+    "whyImportant": "Mistral Discovery 將開放科學由口號變成一個有團隊、有夥伴、有時間表嘅計劃，直接挑戰前沿 AI 研究集中喺少數大廠嘅現狀。如果佢兌現公開方法同數據嘅承諾，學術界同中小型研究機構做前沿科學嘅門檻會大幅降低；就算兌現唔到，佢都已經迫使業界回答一個問題：前沿模型應該係少數人嘅特權，定係所有科學家嘅工具。對香港尤其切身：本地大學長期受算力所限，如果研究級推理真係可以喺普通硬件上運行，科研准入門檻會大幅降低，唔使再等排隊用貴價算力。同時，佢亦為其他實驗室提供咗一個對照：當對手選擇收緊研究工具取用，Mistral 選擇開放；邊條路更有利科學進步，未來一年會有答案。"
+  },
+  {
+    "actionReason": "交易未完成、審查未開始，對用戶短期冇影響；值得留意審查結果會否附加開放條件。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.2,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 5,
+      "sme": 3,
+      "worker": 2
+    },
+    "category": "監管與併購",
+    "date": "2026-12-24",
+    "deepDive": "NVIDIA 自己要求布魯塞爾審查，背後係一個務實計算：與其喺德國、愛爾蘭同意大利分別面對三場審查，不如一次過喺歐盟層面處理。呢個安排亦顯示，Hugging Face 作為模型分發平台嘅戰略價值，已經大到連低於申報門檻嘅交易都要經過完整競爭審查。",
+    "excerpt": "歐盟委員會 12 月 21 日宣布接手審查 NVIDIA 收購 Hugging Face，因為 NVIDIA 自己根據第 4(5) 條提出轉介要求，而德國、愛爾蘭同意大利喺 15 個工作天內冇反對；NVIDIA 正式通知前唔可以完成交易。",
+    "featured": false,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港開發者用 Hugging Face 下載模型同數據集，短期內唔會有變化；但要留意交易完成後平台政策會否改變，特別係模型託管同授權條款。",
+      "香港 AI 初創如果依賴 Hugging Face 做分發，應該留意歐盟審查結果，以及 NVIDIA 會否將開放承諾寫成正式條件。",
+      "本地投資者可以留意，呢單交易反映監管機構對 AI 併購嘅審查門檻正在降低，即使未達營業額門檻都可能被接手審查。"
+    ],
+    "id": "2026-12-24-eu-nvidia-hugging-face-review",
+    "quickTake": "歐盟委員會喺 12 月 21 日嘅每日新聞（MEX/26/2893）宣布，NVIDIA 收購 Hugging Face 被視為具有歐盟層面，將根據《歐盟併購規例》審查。交易本身未達到歐盟申報門檻，但 NVIDIA 喺 11 月 26 日根據第 4(5) 條主動要求布魯塞爾接手，德國、愛爾蘭同意大利都冇喺限期內反對。NVIDIA 而家要向委員會正式申報，取得批准前唔可以完成交易。交易總值大約 129.3 億美元，NVIDIA 喺 9 月 2 日簽咗最終協議，預計 2027 年上半年完成。",
+    "rank": 4,
+    "readTime": "4 分鐘",
+    "references": [
+      {
+        "label": "NMR Legal｜European Commission to review NVIDIA's proposed acquisition of Hugging Face",
+        "url": "https://nmr.legal/en/news/2026-12-22-eu-commission-nvidia-hugging-face-merger-review"
+      }
+    ],
+    "reportingContext": "NVIDIA 喺 9 月 2 日簽署最終協議收購 Hugging Face，股東作價大約 119 億美元，另加最高大約 10 億美元股權留任計劃，總值大約 129.3 億美元，預計 2027 年上半年完成。同日，四名美國民主黨參議員（Warren、Schumer、Cantwell、Schiff）去信美國司法部，要求審查呢單交易，必要時阻止，理由係會令主導晶片供應商控制關鍵 AI 軟件基建。歐盟今次接手只係決定由邊個審查，唔係批准；正式審查時鐘要等 NVIDIA 提交申報先開始，第一階段為期 25 個工作天。值得留意嘅背景係，歐盟普通法院喺 12 月 16 日啱啱推翻咗委員會對 NVIDIA 收購 Run:ai 嘅審查，裁定意大利嘅第 22 條轉介太遲。",
+    "sourceLabel": "Digital Watch Observatory",
+    "sourceType": "可靠媒體／官方公告",
+    "sourceUrl": "https://dig.watch/updates/eu-to-review-purchase-of-hugging-face-by-nvidia",
+    "summary": "歐盟接手審查 NVIDIA 收購 Hugging Face，係 NVIDIA 自己要求嘅安排；交易未達歐盟門檻，但三個成員國冇反對轉介，NVIDIA 正式申報前唔可以完成交易。",
+    "tags": [
+      "NVIDIA",
+      "Hugging Face",
+      "歐盟",
+      "併購審查"
+    ],
+    "take": "AIson 分析：NVIDIA 寧願主動要求一次過審查，都唔想分三國逐個應付——呢個選擇本身已經說明，Hugging Face 嘅分發地位有幾敏感。",
+    "title": "歐盟接手審查 NVIDIA 收購 Hugging Face：交易未達門檻，NVIDIA 自己要求布魯塞爾審",
+    "verified": true,
+    "whatHappened": "歐盟委員會喺 12 月 21 日宣布，將審查 NVIDIA 收購 Hugging Face 嘅建議交易。交易本身未達到《歐盟併購規例》嘅申報門檻，但 NVIDIA 喺 11 月 26 日根據第 4(5) 條提出轉介要求，委員會喺 11 月 27 日將要求傳閱畀全部成員國；德國、愛爾蘭同意大利係有權根據本國競爭法審查呢單交易嘅三個國家，佢哋喺 15 個工作天限期內冇表示反對，交易因此被視為具有歐盟層面。委員會而家等 NVIDIA 正式申報交易，取得批准前公司唔可以實施交易。",
+    "whatToWatch": "留意 NVIDIA 幾時向歐盟正式申報，申報後 25 個工作天嘅第一階段審查結果；留意美國司法部會否跟進四名參議員嘅要求，以及 NVIDIA 會否將開放承諾變成正式條件。",
+    "whyImportant": "Hugging Face 係全球開發者分享模型、數據集同應用嘅主要平台；NVIDIA 作為主導 AI 晶片供應商收購佢，引起咗「晶片加分發入口」集中嘅擔憂。歐盟同美國司法部同步審查，結果將決定 AI 開放生態嘅未來結構。"
+  },
+  {
+    "actionReason": "現有用戶短期唔受影響；值得留意數據分享條款同開源承諾會否改變，再決定係咪參與。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.8,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 5,
+      "sme": 3,
+      "worker": 2
+    },
+    "category": "企業交易",
+    "date": "2026-12-24",
+    "deepDive": "呢單交易嘅重點唔係平台本身，而係數據。micro1 嘅生意係向頂尖實驗室賣訓練數據，而家最值錢嘅數據唔再係專家訪談或者標註，而係 Agent 喺生產環境真實做嘢嘅完整軌跡：佢哋點樣拆解任務、行錯邊啲路、點樣修正。OpenHands 每日有大量開發者喺上面跑 Agent，呢啲軌跡正正就係 micro1 想要嘅原材料。",
+    "excerpt": "AI 數據公司 micro1 12 月 21 日宣布達成協議收購開源 Agent 平台 OpenHands，交易總值逾 1 億美元，包括留任安排；兩位聯合創辦人連同大約 25 名團隊成員將加入 micro1。",
+    "featured": false,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港開發者用開源 OpenHands 跑 Agent，短期內產品體驗不變，但要留意日後數據分享換額度嘅條款，分享前要睇清楚數據用途。",
+      "本地 AI 初創可以留意：Agent 運行軌跡正成為可交易資產，產品設計時要諗埋數據授權同私隱安排。",
+      "投資者可以留意 micro1 80 億美元估值背後嘅邏輯——數據基建公司嘅價值正由標註轉向真實 Agent 行為數據。"
+    ],
+    "id": "2026-12-24-micro1-openhands-acquisition",
+    "quickTake": "micro1 喺 12 月 21 日宣布達成協議收購 OpenHands，一個用嚟建立同運行 AI Agent 嘅開源平台，交易總值逾 1 億美元，包括留任安排，大部分以股票支付。OpenHands 聯合創辦人兼行政總裁 Robert Brennan 同聯合創辦人兼首席科學家 Graham Neubig（卡內基梅隆大學教授）將加入 micro1，連同大約 25 名團隊成員；Neubig 將出任研究副總裁，Brennan 負責將 OpenHands 同 micro1 嘅 Cortex 評估平台整合成一個平台。micro1 同時宣布未來 12 個月投入 10 億美元收購同授權企業營運數據。",
+    "rank": 5,
+    "readTime": "4 分鐘",
+    "references": [
+      {
+        "label": "Business Wire｜micro1 Acquires OpenHands",
+        "url": "https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands"
+      }
+    ],
+    "reportingContext": "OpenHands 喺 2024 年推出，至今累積超過 95,000 個 GitHub 星標同 6,000 萬次下載，係開發者實際用嚟跑 coding Agent 嘅主流開源平台之一。micro1 話，佢哋本身已經係 OpenHands 最大客戶之一，用生產環境嘅 Agent 運行紀錄嚟建立訓練環境同評估；收購之後可以將呢條數據管道擴大。值得留意嘅係，micro1 行政總裁 Ali Ansari 向 Business Insider 表示，交易大部分以股票支付，而 micro1 估值達到 80 億美元。micro1 同日亦宣布，未來 12 個月投入 10 億美元收購同授權企業營運數據。兩間公司都話，現有 OpenHands 用戶嘅產品體驗唔會有變化，並會向願意分享數據嘅開發者提供免費產品額度。",
+    "sourceLabel": "micro1",
+    "sourceType": "官方公告",
+    "sourceUrl": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+    "summary": "micro1 以逾 1 億美元收購開源 Agent 平台 OpenHands，目標係取得真實世界嘅 Agent 運行數據，用嚟訓練同評估下一代模型；創辦團隊連同約 25 人一併加入。",
+    "tags": [
+      "micro1",
+      "OpenHands",
+      "收購",
+      "Agent 數據"
+    ],
+    "take": "AIson 分析：micro1 買嘅唔係一個 coding 工具，而係一條由真實 Agent 運行產生數據嘅水喉。開源平台變成數據入口，係 2026 年尾最值得留意嘅商業模式轉變之一。",
+    "title": "micro1 以逾 1 億美元收購 OpenHands：要嘅係真實 Agent 運行數據，唔係淨係個平台",
+    "verified": true,
+    "whatHappened": "micro1 喺 12 月 21 日宣布，已經達成協議收購 OpenHands，一個建立同運行 AI Agent 嘅開源平台，交易總值逾 1 億美元，包括留任安排。OpenHands 聯合創辦人兼行政總裁 Robert Brennan 同聯合創辦人兼首席科學家、卡內基梅隆大學教授 Graham Neubig 將加入 micro1，連同大約 25 名團隊成員，當中包括幾位前沿 AI 研究員。Neubig 將出任 micro1 研究副總裁，Brennan 則負責將 OpenHands 同 micro1 嘅 Cortex 平台整合成一個單一平台，等企業可以部署、評估同改進 Agent。",
+    "whatToWatch": "留意交易幾時正式完成，以及 OpenHands 會否維持完全開源；留意 micro1 嘅 10 億美元數據承諾會帶來咩合作，以及開發者數據分享計劃嘅具體條款。",
+    "whyImportant": "收購顯示 AI 數據市場正在轉向：最有價值嘅訓練數據由靜態文本變成 Agent 嘅真實運行紀錄。開源 Agent 平台成為數據入口，意味住開源生態同商業數據生意之間嘅界線越嚟越模糊，開發者分享數據換額度嘅模式亦值得留意。"
+  },
+  {
+    "actionReason": "模型已經開源值得留意，但推理框架支援未齊，唔使急住上生產環境；可以先喺測試環境試下循環次數對準確度嘅影響。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.6,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 5,
+      "sme": 2,
+      "worker": 2
+    },
+    "category": "開放權重模型",
+    "date": "2026-12-24",
+    "deepDive": "Dory2.0 提出咗一個同主流推理模型唔同嘅取捨：唔係叫模型寫更長嘅思考過程，而係叫同一組層諗多次。呢個設計令一個 checkpoint 可以服務唔同算力預算——簡單問題用一次循環，難題用四次，唔使為每個預算訓練一個模型。",
+    "excerpt": "NVIDIA 12 月 22 日發布 Dory2.0 4B，一個 40 億參數嘅循環語言模型，可以將同一組 24 層重複運行一至四次嚟換取準確度；權重以 BF16、NVFP4 同 GGUF 格式開放，授權 OpenMDW 1.1。",
+    "featured": false,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港開發者可以在本地 GPU 或 Mac 上試跑 Dory2.0，留意要用特定分支先支援 vLLM 同 llama.cpp，正式版未到。",
+      "要喺邊緣設備或者成本敏感場景部署 Agent，可以評估「一次循環慳算力、四次循環拎準確度」呢種彈性係咪啱用。",
+      "引用基準成績時要講明係 NVIDIA 自測，唔好直接當成獨立驗證結果。"
+    ],
+    "id": "2026-12-24-nvidia-dory2-4b-looped-model",
+    "quickTake": "NVIDIA Nemotron Labs 喺 12 月 22 日發布 Dory2.0 4B，一個 40 億參數嘅循環語言模型。模型將一個 24 層嘅共享區塊重複運行一至四次，每次循環都會精煉隱藏狀態先預測下一個 token；循環次數可以按請求設定，唔使重新訓練。NVIDIA 話，由一次循環加到四次，AIME25 由 74.8 升到 94.6，SWE-bench Verified 由 47.1 升到 65.5，13 項基準平均分由 43.3 升到 58.6。模型支援最長 256K token 上下文，只支援英文，權重開放。",
+    "rank": 6,
+    "readTime": "4 分鐘",
+    "references": [
+      {
+        "label": "AI Frontier Post｜Nvidia's Dory2.0 is a 4B model that thinks harder by looping",
+        "url": "https://aifrontierpost.com/articles/nvidia-dory2-looped-model-4b-dec22/"
+      }
+    ],
+    "reportingContext": "根據 NVIDIA 自己嘅測試，由一次循環加到四次，AIME25 由 74.8 升到 91.4（兩次）再到 94.6（四次），SWE-bench Verified 由 47.1 升到 65.5，Terminal-Bench 2.1 由 14.5 升到 30.1；13 項基準平均分由 43.3 升到 58.6。模型用 7T token 預訓練，結合注意力層同 Gated DeltaProduct 層，支援最長 256K token 上下文。實際部署仍有門檻：vLLM 同 llama.cpp 嘅正式支援仍在審查中，用家暫時要用特定分支；四次循環預設會用 2.5 倍注意力 KV 記憶體，NVIDIA 提供只保留最後一次循環快取嘅方案嚟控制用量。",
+    "sourceLabel": "NVIDIA Research",
+    "sourceType": "官方研究發布",
+    "sourceUrl": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+    "summary": "NVIDIA 開源 Dory2.0 4B 循環模型：同一組層可以重複運行換取準確度，一個 checkpoint 照顧唔同算力預算；AIME25 四次循環升到 94.6，但數字全部來自 NVIDIA 自己嘅測試。",
+    "tags": [
+      "NVIDIA",
+      "Dory2.0",
+      "循環模型",
+      "開源權重"
+    ],
+    "take": "AIson 分析：Dory2.0 嘅賣點係彈性——一個模型、四種算力預算。但喺正式工具支援到位之前，佢仲係一個研究發布多過即用產品。",
+    "title": "NVIDIA 開源 Dory2.0 4B：同一組層循環一至四次，AIME25 由 74.8 升到 94.6",
+    "verified": true,
+    "whatHappened": "NVIDIA 喺 12 月 22 日發布 Nemotron-Labs Dory2.0 4B，一個 40 億參數嘅循環語言模型，權重以 BF16、NVFP4 同 GGUF 格式開放，授權為 OpenMDW 1.1，可作商業及非商業用途。模型由 52 層組成：14 層輸入、24 層共享循環區塊、14 層輸出；每個 token 嘅時候，共享區塊可以運行一至四次，每次都精煉隱藏狀態，唔係生成更長嘅推理文字。循環次數可以按請求設定，NVIDIA 建議預設用兩次。",
+    "whatToWatch": "留意 vLLM 同 llama.cpp 幾時正式支援 Dory2.0，以及第三方獨立評測會否重現 AIME25 嘅升幅；留意 NVIDIA 會否將循環設計推廣到更大參數嘅模型。",
+    "whyImportant": "循環模型提供咗另一種「用算力換準確度」嘅路徑，對於要在本地硬件部署嘅場景特別有吸引力：一個 4B 模型加四次循環，喺數學基準上可以追上大得多嘅模型。不過全部數字都係廠商自測，獨立驗證先可以確認升幅有幾真實。"
+  },
+  {
+    "actionReason": "方法值得參考，但結果只適用於 Zuora 自己嘅設定；有興趣搬模型嘅團隊可以先由影子部署開始試，唔好直接替換生產 Agent。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 5,
+      "sme": 4,
+      "worker": 3
+    },
+    "category": "Agent 工程",
+    "date": "2026-12-24",
+    "deepDive": "呢個案例嘅方法論比數字本身更值得學：唔用人手標籤，改用生產紀錄做老師，再用可重播環境令訓練可以反覆驗證。對想將 Agent 由旗艦模型搬去開源模型嘅團隊嚟講，呢個係一份實用路線圖。",
+    "excerpt": "AWS 12 月 22 日刊出 Zuora 案例：公司將值班事故分流 Agent 由 Claude Sonnet 4.5 搬去開源 Qwen3.6-27B，用生產紀錄重建可重播環境，再加提示優化同多輪強化學習，線上 P2 召回率由 45.3% 升到 93.3%，全程零人手標籤。",
+    "featured": false,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港企業如果想將 Agent 由貴價 API 模型搬去開源模型，可以參考 Zuora 嘅三步：重播環境、提示優化、多輪強化學習，唔使一開始就請人做大量標籤。",
+      "評估開源 Agent 時要問清楚：召回率嘅基準係咩？係同旗艦模型一致，定係同獨立真相一致？兩者差好遠。",
+      "處理客戶遙測或事故分流嘅本地團隊，可以留意影子部署呢種安全測試方法：新模型先喺旁邊跑，結論唔影響值班決定。"
+    ],
+    "id": "2026-12-24-zuora-qwen3-incident-agent-rl",
+    "quickTake": "Zuora 嘅客戶可靠性工程（CRE）Agent 每日處理 80 至 100 個警報，負責調查跨數千客戶租戶嘅遙測異常，原本用 Claude Sonnet 4.5。公司想搬去可以自訂嘅開源 Qwen3.6-27B，但直接替換時線上 P2 召回率只有 45.3%。Zuora 用 3,098 條生產紀錄建立可重播模擬環境，再用 Bedrock AgentCore 做提示優化，喺 SageMaker AI 做多輪強化學習；結合兩者之後，線上召回率升到 93.3%，離線升到 95.7%。整個過程冇用人手標籤，評估基準係 Sonnet 4.5 本身嘅判斷。",
+    "rank": 7,
+    "readTime": "3 分鐘",
+    "references": [
+      {
+        "label": "Logic Foundry｜How Zuora used production traces to improve incident recall in a Qwen shadow agent",
+        "url": "https://logicfoundry.app/2026/12/23/how-zuora-used-production-traces-to-improve-incident-recall-in-a-qwen-shadow-agent/"
+      }
+    ],
+    "reportingContext": "值得留意嘅細節係評估方法：P2 召回率量度嘅係，喺 Sonnet 判定為 P2 嘅事故入面，Qwen 有幾多唔係答「冇事故」；佢量度嘅係同 Sonnet 判斷嘅一致程度，唔係獨立確認嘅事故真相。離線測試用咗 1,000 個保留嘅舊對話，線上測試就用影子 Agent 同生產 Agent 一齊收請求，但影子 Agent 嘅結論唔會傳去值班工程師。模擬環境由大約 6,000 個生產對話重建，保留咗大約 85% 嘅 P2 事故模式；提示優化之後，查閱 30 日歷史嘅對話比例由 30% 升到 99%。Zuora 強調，結果只適用於佢哋自己嘅設定，其他 Agent、數據集同評估方法會有唔同結果。",
+    "sourceLabel": "ExplainX／AWS",
+    "sourceType": "可靠媒體／廠商案例",
+    "sourceUrl": "https://explainx.ai/blog/zuora-qwen3-6-27b-agentcore-sagemaker-rl-p2-recall-45-to-93-percent-production-traces-december-2026",
+    "summary": "Zuora 證明開源模型可以透過生產紀錄加強化學習，追上旗艦模型 Agent 嘅表現：Qwen3.6-27B 事故召回率由 45.3% 升到 93.3%，零人手標籤，但評估基準始終係 Sonnet 自己嘅判斷。",
+    "tags": [
+      "Zuora",
+      "Qwen",
+      "Agent",
+      "強化學習",
+      "AWS"
+    ],
+    "take": "AIson 分析：Zuora 嘅數字好靚，但最值得抄嘅係方法——用生產紀錄做老師，用影子部署做安全網。冇呢兩樣，開源替換只係一場賭博。",
+    "title": "Zuora 將事故 Agent 由 Sonnet 4.5 換成 Qwen3.6-27B：零人手標籤下 P2 召回率由 45.3% 升到 93.3%",
+    "verified": true,
+    "whatHappened": "AWS 喺 12 月 22 日刊出 Zuora 案例，講述公司點樣將值班事故分流 Agent 由 Claude Sonnet 4.5 搬去開源 Qwen3.6-27B。Zuora 嘅 CRE Agent 每日處理 80 至 100 個警報，調查遙測異常，找出相關儀表板同查詢模板，跑 SQL 再畀出 P2、P3、P4 或「冇事故」嘅結論。直接換模型時，Qwen 線上 P2 召回率只有 45.3%。Zuora 用三步解決：用生產紀錄建立可重播模擬環境；用 AgentCore 做提示優化；喺 SageMaker AI 做多輪強化學習。結合提示優化同 RL 之後，線上召回率升到 93.3%，離線升到 95.7%。",
+    "whatToWatch": "留意 AWS 會否公布更多同類案例，以及 Qwen3.6-27B 喺其他 Agent 任務上嘅表現；留意開源模型 Agent 嘅成本比較，計埋自託管 GPU 同訓練算力之後係咪真係平過 API。",
+    "whyImportant": "佢證明開源模型加適當訓練，可以喺特定任務上追近旗艦模型，而且成本低得多；同時提醒大家，呢類「追上」係以旗艦模型嘅判斷為準，唔係獨立真相，解讀數字時要小心。"
+  },
+  {
+    "actionReason": "法案只係提出階段，短期內唔會改變任何權利；值得留意立法進展，特別係對保險同醫療行業嘅長遠影響。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.5,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 2,
+      "sme": 3,
+      "worker": 3
+    },
+    "category": "政策與法規",
+    "date": "2026-12-24",
+    "deepDive": "法案嘅核心係劃一條線：AI 可以幫手，但唔可以做決定。呢條線對保險業嚟講影響好大，因為理賠審查正正係 AI 最容易規模化嘅環節之一。",
+    "excerpt": "參議員 Tim Kaine 同 John Curtis 12 月 18 日喺參議院提出《Doctors Not AI Act》，要求涉及臨床判斷嘅保險拒賠必須由持牌醫護專業人員獨立決定，保險公司要披露 AI 喺審查中嘅角色同負責人姓名；法案只係提出階段，未有投票。",
+    "featured": false,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港保險公司用 AI 輔助理賠審查時，可以參考呢個標準：涉及臨床判斷嘅決定要由持牌專業人員拍板，並保留 AI 紀錄，減低日後爭議。",
+      "香港病人同投保人可以留意，海外立法趨勢正走向「AI 決定要有人負責」，日後索償時可以要求保險公司披露 AI 角色。",
+      "本地監管機構同業界可以留意，美國眾議院版本早喺 9 月已經提出，兩院同步推進顯示呢個議題有跨黨派共識。"
+    ],
+    "id": "2026-12-24-doctors-not-ai-act-senate",
+    "quickTake": "美國參議員 Tim Kaine（民主黨，維珍尼亞州）同 John Curtis（共和黨，猶他州）喺 12 月 18 日提出《Doctors Not AI Act》，禁止保險公司用 AI 發出、指示或決定涉及臨床判斷嘅拒賠，包括上訴程序。法案要求呢類拒賠必須由具相關訓練同經驗嘅持牌醫護專業人員獨立評估病人情況，並按公認護理標準決定；保險公司要披露 AI 喺審查中嘅角色、解釋佢做過乜，並講出負責決定嘅醫護人員姓名，同時保留 AI 生成紀錄。法案唔禁止 AI 做輔助工具，只係唔可以取代獨立臨床判斷；眾議院版本 H.R. 10210 喺 9 月 1 日已經提出。",
+    "rank": 8,
+    "readTime": "3 分鐘",
+    "references": [
+      {
+        "label": "RevCycleAI｜Kaine and Curtis Introduced the Doctors Not AI Act",
+        "url": "https://revcycleai.com/blog/senate-doctors-not-ai-act-kaine-curtis-insurer-coverage-denials/"
+      }
+    ],
+    "reportingContext": "呢個參議院法案係眾議院法案 H.R. 10210 嘅對應版本，眾議院版本喺 9 月 1 日由 Barrett、Landsman、Carter 同 Schrier 提出，並獲美國醫師學會支持。法案目前只係提出階段：未有委員會指派、聽證時間表或投票紀錄，罰則、執法機制同生效日期等細節亦未確認；公開報道指，如果通過，規則將適用於生效後至少 12 個月開始嘅計劃年度。Kaine 話：「保險公司唔應該用 AI 嚟拒絕病人需要嘅護理。」",
+    "sourceLabel": "Becker's Payer Issues",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceUrl": "https://www.beckerspayer.com/policy-updates/bipartisan-senate-bill-would-bar-ai-from-making-insurance-denials/",
+    "summary": "美國參議院提出跨黨派法案，禁止保險公司用 AI 做涉及臨床判斷嘅拒賠決定，必須由持牌醫生拍板並披露 AI 角色；法案只係提出階段，未有投票，亦未有罰則同生效日期等細節。",
+    "tags": [
+      "美國參議院",
+      "保險",
+      "AI 監管",
+      "醫療"
+    ],
+    "take": "AIson 分析：法案唔係禁 AI，而係禁「冇人負責嘅 AI 決定」。呢個區分好重要——佢為所有用 AI 做高風險決定嘅行業，提供咗一個「人類拍板、AI 輔助」嘅範本。",
+    "title": "美國參議院提《Doctors Not AI Act》：保險拒賠要由持牌醫生決定，AI 唔可以做最後把關",
+    "verified": true,
+    "whatHappened": "美國參議員 Tim Kaine 同 John Curtis 喺 12 月 18 日喺參議院提出《Doctors Not AI Act》。法案規定，保險公司唔可以用 AI 發出、指示或決定涉及臨床判斷嘅不利保障決定，包括上訴程序；呢類拒賠必須由具相關訓練同經驗嘅持牌醫護專業人員獨立評估病人嘅醫療情況，並應用公認護理標準。保險公司要披露 AI 喺拒賠審查中嘅角色、解釋佢嘅作用、講出負責決定嘅醫護人員姓名，並保留 AI 生成嘅相關紀錄。法案亦將現有精神健康同藥物使用障礙平權要求應用於 AI 用例，防止保險公司用 AI 繞過行為健康保障。",
+    "whatToWatch": "留意法案會否獲委員會排期審議，以及罰則同生效日期等細節幾時公布；留意其他國家會否提出類似法案，特別係香港保險業監管機構嘅取態。",
+    "whyImportant": "呢個係美國首次有跨黨派參議院法案，直接針對 AI 喺醫療保險拒賠中嘅角色；佢為「人類要做最後決定」定下一個可參考嘅立法範本，其他司法管轄區好可能跟手。"
+  },
+  {
+    "actionReason": "指引主要影響英國勞資審裁處當事人；香港讀者可以將 20 點常設指示當成通用 AI 使用原則，值得收藏。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.4,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 2,
+      "sme": 3,
+      "worker": 4
+    },
+    "category": "法院與 AI 使用",
+    "date": "2026-12-24",
+    "deepDive": "呢份指引最值得留意嘅係佢嘅語氣：唔係禁 AI，而係教人點樣同 AI 相處。20 點常設指示入面有幾句，幾乎可以直接用喺任何嚴肅問題上。",
+    "excerpt": "英格蘭及威爾斯勞資審裁處主席 Barry Clarke 法官 12 月 21 日發布 AI 使用指引，附上 20 點常設指示同提示清單，教冇律師代表嘅當事人點樣用 AI 先唔會搞大件事：唔好編造法律同案例、要考慮對方論點、證人陳述要自己寫。",
+    "featured": false,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港市民如果喺英國有勞資糾紛，要留意呢份指引：用 AI 準備文件前，先複製 20 點常設指示，證人陳述要自己寫實質內容。",
+      "香港法律界同企業 HR 可以參考呢個做法：為員工提供 AI 使用提示清單，比起一味禁止更實際，特別係處理申索同紀律程序時。",
+      "本地法庭同審裁處日後都可能面對 AI 生成文件激增，英國呢份指引嘅字數限制同檢查清單係一個可參考嘅範本。"
+    ],
+    "id": "2026-12-24-uk-employment-tribunal-ai-prompts",
+    "quickTake": "英格蘭及威爾斯勞資審裁處主席 Barry Clarke 法官喺 12 月 21 日發布《喺勞資審裁處程序中使用人工智能》主席指引，連同 20 點常設指示，畀冇律師代表嘅當事人複製貼上 AI 對話開頭。指引指出 AI 工具三大問題：會將案件擴大、會犯錯、會好快產生長篇文件。常設指示要求 AI「唔好編造法律、案例、權威、引文、事實或事件」，「唔好話你想聽嘅嘢」，資料唔齊要講明，唔好估。證人陳述必須確認 AI 冇用嚟生成或影響陳述實質內容，亦唔可以用 AI 嚟排練作供。",
+    "rank": 9,
+    "readTime": "3 分鐘",
+    "references": [
+      {
+        "label": "Legal Futures｜Employment tribunal president details AI prompts for non-lawyers",
+        "url": "https://www.legalfutures.co.uk/latest-news/employment-tribunal-president-details-ai-prompts-for-non-lawyers"
+      }
+    ],
+    "reportingContext": "指引指出，審裁處而家經常收到用 AI 生成嘅申索同論點，帶來三個問題：AI 傾向將簡單申索擴大成長篇案件、會犯錯、會好快產生長篇文件。根據司法部數字，2026 年 7 至 9 月，審裁處收到 15,000 宗個人申索，按年升 33%，只係結案 7,100 宗。指引同時為所有案件設下附錄 B 嘅頁數同字數限制，並附上寄文件前嘅檢查清單。呢份指引係跟隨 12 月 14 日由首席法官等人發出、畀冇律師代表人士嘅法院 AI 使用指引之後推出。",
+    "sourceLabel": "Courts and Tribunals Judiciary",
+    "sourceType": "官方指引",
+    "sourceUrl": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+    "summary": "英國勞資審裁處發布官方 AI 指引同 20 點提示清單，教冇律師嘅當事人點樣用 AI：唔好編造案例、要睇埋對方論點、證人陳述要自己寫實質內容；背後係 AI 生成文件已經令法庭工作量大增。",
+    "tags": [
+      "英國",
+      "勞資審裁處",
+      "AI 指引",
+      "法院"
+    ],
+    "take": "AIson 分析：法院唔係叫人唔好用 AI，而係叫人唔好將判斷力外判畀 AI。「唔好編造案例、唔好只講我想聽嘅嘢」呢兩句，值得貼喺每一間公司嘅 AI 使用指引第一行。",
+    "title": "英國勞資審裁處出官方 AI 提示清單：唔好叫 AI 編造案例，證人陳述唔可以由 AI 代寫實質內容",
+    "verified": true,
+    "whatHappened": "英格蘭及威爾斯勞資審裁處主席 Barry Clarke 法官喺 12 月 21 日發布主席指引，講述喺勞資審裁處程序中點樣使用人工智能，並附上畀冇律師代表嘅當事人用嘅提示清單。指引包括一份 20 點常設指示，可以複製貼上任何 AI 對話開頭，要求 AI 唔好編造法律、案例、權威、引文、事實或事件；如果打唔開網頁要講明，唔好憑記憶描述內容；唔好話用家想聽嘅嘢；資料唔齊要講明，唔好估、唔好假設、唔好自己填補空白。指引亦列出唔應該用嘅提示，包括「我可以提出咩申索？」、「令我嘅申索盡量強硬」同「搵案例證明我啱」。證人陳述方面，用家要確認 AI 冇用嚟生成或影響陳述嘅實質內容，而且唔可以用 AI 嚟排練作供。",
+    "whatToWatch": "留意英國其他法院會否跟手推出類似指引，以及字數限制會否影響申索人權益；留意香港司法機構會否就 AI 生成法庭文件出指引。",
+    "whyImportant": "法院直接承認 AI 已經改變咗訴訟生態——申索量升、文件變長、錯誤案例出現——並且用官方指引回應。呢個係司法機構由「警告唔好用 AI」轉向「教人點樣正確用 AI」嘅標誌，對其他司法管轄區有示範作用。"
+  },
+  {
+    "actionReason": "Cloudflare 未被證實用客戶數據訓練模型，唔使恐慌；但值得覆核合約條款，特別係 2027 年 1 月新條款生效前。",
+    "actionVerdict": "watch",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.3,
+    "audienceImpact": {
+      "creator": 2,
+      "developer": 4,
+      "sme": 4,
+      "worker": 2
+    },
+    "category": "信任與數據政策",
+    "date": "2026-12-24",
+    "deepDive": "呢單新聞嘅重點唔係 Cloudflare 做錯咗乜，而係信任頁面嘅脆弱性。一句寫喺 Trust Hub 嘅承諾，可以喺一個星期內靜靜消失，而用戶要靠 Hacker News 先知。更值得留意嘅係，舊承諾之所以唔再成立，唔係因為公司改變咗對客戶數據嘅做法，而係因為公司自己開始訓練模型——Clef 推出嗰日，舊句子喺技術上已經唔啱。",
+    "excerpt": "Hacker News 用戶 12 月 23 日指出，Cloudflare 喺 12 月 8 日至 15 日之間，靜靜刪走咗 Responsible AI 頁面上「我哋唔會自己訓練大型語言模型」呢句承諾；原因好可能係公司 10 月推出嘅 Clef 模型本身就係微調 Qwen 出嚟，舊承諾已經唔再成立。",
+    "featured": false,
+    "freshness": "24h",
+    "hkImpact": [
+      "香港企業用 Cloudflare Workers AI 或 AI Gateway，應該覆核服務條款同數據處理協議，確認客戶內容唔會用嚟訓練，而唔係淨係信宣傳頁面。",
+      "留意 2027 年 1 月 15 日生效嘅新訂閱協議同私隱政策，睇下數據使用定義有冇擴大，特別係網絡數據同威脅情報數據嘅用途。",
+      "採購任何雲端 AI 服務時，將「唔用我哋數據訓練」寫入合約，而唔係依賴供應商網站上嘅承諾，並定期檢查供應商有冇靜靜改過相關頁面。"
+    ],
+    "id": "2026-12-24-cloudflare-responsible-ai-llm-training-line",
+    "quickTake": "Hacker News 用戶 brushfoot 喺 12 月 23 日發帖，對比互聯網檔案館快照，發現 Cloudflare Responsible AI 頁面喺 12 月 8 日仲有呢句：「我哋唔會自己訓練大型語言模型，所以客戶唔使擔心數據會用嚟訓練 LLM」；到 12 月 15 日快照，呢句已經消失，連同另外兩句關於唔訓練模型嘅保證一併被刪。現時頁面改為披露，Cloudflare 嘅 Clef、Clef-flash 同 Clairic 係微調第三方 Qwen 模型而成嘅開源決策模型。Cloudflare 至今未解釋點解刪走呢句。",
+    "rank": 10,
+    "readTime": "3 分鐘",
+    "references": [
+      {
+        "label": "Not For Training｜Does Cloudflare Train AI on Your Data? What Changed",
+        "url": "https://www.notfortraining.ai/blog/cloudflare-train-on-customer-data"
+      }
+    ],
+    "reportingContext": "值得小心區分嘅係，刪走宣傳頁面一句話，唔等於 Cloudflare 開始用客戶數據訓練模型。Workers AI 嘅數據使用文件（10 月 16 日更新）仍然承諾零數據保留、唔用客戶內容訓練；Clef 嘅推出文章亦保證唔會讀取、儲存或用請求訓練，除非客戶主動選用微調產品。不過，現時頁面亦寫明，Cloudflare 可能用經系統嘅數據樣本嚟訓練 WAF 背後嘅機器學習模型，而 12 月 14 日公布嘅新訂閱協議同私隱政策，將喺 2027 年 1 月 15 日起對標準條款客戶生效。事件喺 Hacker News 引起熱議，帖文有 635 分同 70 個留言。",
+    "sourceLabel": "ExplainX／Cloudflare",
+    "sourceType": "可靠媒體／廠商頁面",
+    "sourceUrl": "https://explainx.ai/blog/cloudflare-responsible-ai-page-removes-we-do-not-train-llms-sentence-clef-qwen-fine-tune-claimed-vs-verified-december-2026",
+    "summary": "Cloudflare 靜靜刪走「唔訓練 LLM」承諾，原因係自家 Clef 模型本身就係微調 Qwen 出嚟；公司未解釋刪改，客戶數據保障要睇合約條款而唔係宣傳頁面。",
+    "tags": [
+      "Cloudflare",
+      "Clef",
+      "數據私隱",
+      "信任頁面"
+    ],
+    "take": "AIson 分析：Cloudflare 嘅舊承諾唔係俾人踢爆講大話，而係俾自家產品發展追過咗。教訓係：信任承諾要寫入合約，宣傳頁面隨時可以靜靜改。",
+    "title": "Cloudflare 靜靜刪走「我哋唔訓練 LLM」承諾：因為自家 Clef 模型正正就係微調 Qwen 出嚟",
+    "verified": true,
+    "whatHappened": "Hacker News 用戶 brushfoot 喺 12 月 23 日發帖，指 Cloudflare 喺 12 月 8 日至 15 日之間，刪走咗 Responsible AI 頁面上嘅承諾：「我哋唔會自己訓練大型語言模型，所以客戶唔使擔心數據會用嚟訓練 LLM。」對比互聯網檔案館兩個快照，呢句連同另外兩句關於唔訓練模型嘅保證一併消失，取而代之係披露 Cloudflare 嘅 Clef、Clef-flash 同 Clairic 係微調第三方 Qwen 模型而成嘅開源決策模型。Cloudflare 喺 10 月 1 日推出 Clef 同 Clef-flash，話係喺凍結嘅 Qwen 骨幹上微調而成；至今公司未公開解釋點解刪走呢句承諾。",
+    "whatToWatch": "留意 Cloudflare 會否公開解釋刪改原因，以及 2027 年 1 月 15 日新條款生效後數據使用定義有冇實質改變；留意其他雲端供應商會否出現類似嘅信任頁面改動。",
+    "whyImportant": "事件提醒所有用雲端 AI 服務嘅公司：宣傳頁面嘅承諾唔等於合約保障。供應商推出自家模型之後，舊有嘅「唔訓練」保證可能靜靜失效；真正保障要睇服務條款同數據處理協議，而唔係 Trust Hub 嘅一句口號。"
+  }
+]
