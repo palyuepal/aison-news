@@ -1,0 +1,552 @@
+[
+  {
+    "id": "2026-12-25-trump-signs-chip-export-bill",
+    "rank": 1,
+    "date": "2026-12-25",
+    "title": "特朗普話會簽 AI 晶片出口管制法案：中美貿易休戰延至 2027 年 7 月",
+    "excerpt": "特朗普 12 月 24 日話唔會否決國會一致通過嘅《出口管制現代化法案》，仲話會簽；同一日，中美宣布貿易休戰延長半年至 2027 年 7 月 10 日。",
+    "category": "政策與晶片出口",
+    "sourceLabel": "AP／美聯社",
+    "sourceType": "可靠媒體／官方公告",
+    "sourceUrl": "https://www.barchart.com/story/news/9418769/us-china-extend-trade-truce-but-trump-says-he-ll-let-controls-on-computer-chip-exports-become-law",
+    "references": [
+      {
+        "label": "The Times｜US and China extend trade truce by six months",
+        "url": "https://www.thetimes.com/us/american-politics/article/trump-xi-trade-truce-tariff-war-america-china-zl979wc6g"
+      },
+      {
+        "label": "Chip Dispatch｜Trump to Sign Chip Export Curbs Despite Warning of 'Lots of Problems'",
+        "url": "https://chipdispatch.com/articles/trump-will-sign-chip-export-curbs-despite-warning-of-lots-of-problems"
+      }
+    ],
+    "freshness": "24h",
+    "featured": true,
+    "readTime": "8 分鐘",
+    "verified": true,
+    "aisonScore": 9.4,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 2,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "如果你間公司用美國 AI 晶片、經香港轉口或者依賴中國供應鏈，呢個星期留意商務部嘅實施細則同中國嘅反制清單先，唔好喺法案未簽之前落大單。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "特朗普",
+      "晶片出口管制",
+      "中美貿易",
+      "NVIDIA",
+      "Blackwell"
+    ],
+    "quickTake": "特朗普 12 月 24 日接受 NBC 訪問時話，唔會否決國會一致通過嘅《出口管制現代化法案》，「我唔會否決」，雖然佢認為法案「可以引起好多問題」，但「我會簽」。法案禁止最頂級 AI 晶片出口去中國等受關注國家，連遙距雲端使用都要攞牌。同一日，中美宣布貿易休戰延長半年至 2027 年 7 月 10 日。",
+    "summary": "特朗普話唔會否決《出口管制現代化法案》，仲話會簽埋佢；法案禁止最頂級 AI 晶片出口去中國，連遙距雲端使用都要攞牌。中美同日宣布貿易休戰延長半年，晶片戰同貿易戰暫時分開處理。",
+    "whatHappened": "美國總統特朗普 12 月 24 日接受 NBC News 訪問時話，佢會簽署國會呢個星期一致通過嘅《出口管制現代化法案》（Export Controls Modernization Act，S. 6088），唔會行使否決權。佢嘅原話係：「我唔會否決」，雖然佢認為呢條法案「可以引起好多問題」，但「我會簽」。法案喺參議院 12 月 20 日以一致同意通過，眾議院 12 月 21 日以 331 比 0 通過。法案將先進晶片分為兩級：最頂級、包括 NVIDIA Blackwell 系列在內嘅晶片，禁止出口去中國、伊朗、古巴同北韓等受關注國家；次一級、例如 H200，出口前要提前 15 日通知國會。法案同時要求晶片加入定位追蹤以防止走私，將牌照要求擴展到遙距雲端使用先進晶片嘅情況，提高民事罰款同延長追訴期。同一日，美中宣布將貿易休戰延長六個月至 2027 年 7 月 10 日；中國商務部確認咗延期，但外交部警告法案「嚴重損害關係」，話會採取堅決反制措施。",
+    "reportingContext": "呢個決定係三日之內嘅第二次轉向。12 月 22 日，特朗普仲未肯承諾簽署，向《華爾街日報》話管制可能拖低晶片股、甚至引發貿易戰；到 12 月 23 日，美中先宣布貿易休戰延長半年——原本嘅一年休戰喺 2025 年釜山達成，2026 年 1 月 10 日到期——中方當時已經話晶片法案嚴重偏離兩國元首共識，令延期蒙上陰影。12 月 24 日特朗普改口話會簽，但同時話美國會繼續向海外出售晶片，只係「水平低少少」。法案嘅直接導火線係 NVIDIA 晶片流入中國嘅醜聞：公司嘅先進 AI 技術被指經唔同渠道流入中國，令國會喺一個星期內以壓倒性票數通過立法。值得留意嘅係，特朗普話法案啱啱先送到佢手上，佢話會喺聖誕前夕睇完先簽，換言之簽署時間未有確實日子。貿易休戰本身亦唔係全面停火：美國暫緩加徵更高關稅同部分科技出口限制，換取中國放寬稀土出口管制同恢復購買美國農產品，雙方喺晶片問題上嘅分歧完全冇解決到。法案嘅立法過程亦值得記錄：參議院 12 月 20 日一致同意通過，眾議院 12 月 21 日 331 比 0 通過之後，政府出版局 12 月 22 日列出咗法案嘅正式文本（S. 6088）。法案除咗管制晶片本身，仲禁止向敵對國家嘅公司出售晶片製造設備。特朗普同習近平喺 12 月較早時候喺邁阿密 G20 峰會期間會面，係兩人今年第四次面對面會談，仲食咗四個鐘晚飯；貿易休戰延期正正係喺呢次會面之後公布。中國商務部 12 月 24 日確認延期，但同時話法案嚴重偏離兩國元首共識。",
+    "deepDive": "呢單新聞真正重要嘅地方，唔係特朗普簽唔簽一條法案，而係美國對華政策正式分做兩條軌：貿易可以休戰，科技封鎖照樣收緊。過去一年，市場成日將「中美關係好轉」同「晶片管制放鬆」撈埋一齊講，今次係一次公開糾正——休戰延期六個月，但管制法案同一日照樣推進，兩者可以並行，互不抵銷。對晶片產業嚟講，法案嘅殺傷力唔單止喺出口禁令本身，而係佢將管制由「賣硬件」擴展到「用算力」：遙距雲端使用先進晶片都要攞牌，意味住喺第三國租用美國晶片訓練模型都可能受限；定位追蹤要求就將合規責任由出口嗰刻延伸到晶片成個生命周期，雲服務商同分銷商要重新設計佢哋嘅追蹤同申報流程。罰則提高同追訴期延長，令過去「罰款當成本」嘅做法變得昂貴。NVIDIA 係最直接受影響嘅公司：Blackwell 完全禁售去中國，H200 每單出口都要提前通知國會，政治風險由一次性事件變成長期營運成本。值得留意嘅係黃仁勳同一日喺訪問入面話，NVIDIA 喺有疑問嘅情況下會改為「租唔賣」晶片、保留成個供應鏈嘅擁有權——呢個正正係對新管制環境嘅回應：當賣斷變得困難，擁有權模式就成為規避出口管制嘅灰色地帶，監管機構遲早要處理。對中國嚟講，反制工具箱入面最有力嘅仍然係稀土同關鍵礦物出口管制；北京已經喺度考慮緊呢一步，連同荷蘭 ASML 嘅維修豁免遊說，顯示供應鏈武器化已經雙向進行。長遠嚟講，法案加速咗兩個平行 AI 生態嘅形成：美國陣營收緊算力出口，中國就加速國產替代，兩邊嘅模型、晶片同標準會愈行愈遠。執行層面亦有好多未解之謎。定位追蹤技術上點樣做，法案冇講死：係晶片內置硬件追蹤，定係靠雲服務商申報使用地點，商務部嘅實施細則先會講清楚；如果要求太嚴，合規成本會轉嫁到所有用美國晶片嘅雲客戶身上，包括香港嘅數據中心。另一個灰色地帶係黃仁勳提出嘅「租唔賣」模式：法案管制嘅係「出口」，如果 NVIDIA 保留晶片擁有權、只係將算力租出去，算唔算出口？呢個問題唔單止影響 NVIDIA，仲會影響所有用租賃模式做海外業務嘅晶片公司；監管機構遲早要出指引，而指引嘅闊窄會決定呢個模式係咪行得通。荷蘭 ASML 同期正為維修豁免進行遊說，反映管制嘅連鎖反應已經去到設備維護層面：就算新設備賣唔到，舊設備嘅維修同升級都要牌照，成個半導體生態嘅營運都會受影響。對香港嚟講，最直接嘅風險係轉口角色收窄：香港長期係晶片同電子產品嘅轉口樞紐，定位追蹤同申報要求一旦收緊，經香港走嘅貨要面對更多審查，物流同貿易融資成本都會上升。",
+    "whyImportant": "對香港嚟講，呢條法案唔係遙遠嘅華盛頓新聞。香港係全球晶片轉口同雲服務嘅重要節點，定位追蹤同雲端牌照要求會直接影響經香港走嘅貨同喺香港租用算力嘅公司；做 AI 開發、雲託管或者硬件分銷嘅中小企，合規成本會即刻上升。貿易休戰延長半年，短期內紓緩咗關稅壓力，但科技脫鉤嘅方向完全冇變——靠轉口美國晶片做生意嘅模式，未來只會愈來愈窄。香港做雲服務同數據中心託管嘅公司要特別留意：遙距雲端使用先進晶片都要攞牌，意味住喺香港機房用美國晶片幫客戶訓練模型，牌照責任可能落喺營運商身上；合約條款同客戶盡職審查要提早更新，唔好等到實施細則出咗先嚟改。",
+    "whatToWatch": "留意特朗普幾時正式簽署，以及簽署時會唔會有附加聲明淡化法案內容；留意美國商務部幾時出實施細則，特別係定位追蹤嘅技術要求同雲端牌照嘅申請流程；留意中國嘅反制措施會唔會落喺稀土出口管制上面；留意 NVIDIA 下次業績會點樣披露中國業務同 H200 出貨數字；留意香港海關同業界會唔會收到關於轉口審查收緊嘅新指引。留意法案簽署時會唔會有附加聲明，淡化或者收窄法案內容；留意商務部會唔會更新實體清單，將更多中國公司納入管制範圍。",
+    "take": "貿易休戰同科技封鎖可以同時發生，唔好將兩者混為一談。法案將管制由賣硬件擴展到用算力，係今次最實質嘅變化；香港做晶片轉口同雲服務嘅公司，要預咗合規成本上升。",
+    "hkImpact": [
+      "香港係晶片轉口同雲服務節點，定位追蹤同遙距雲端牌照要求會直接影響經香港走嘅貨，以及喺香港租用美國算力訓練模型嘅公司，合規同申報成本即刻上升。",
+      "貿易休戰延長至 2027 年 7 月 10 日，短期內紓緩關稅壓力，對香港進出口同物流業係好消息，但科技脫鉤方向不變，唔好將休戰誤讀為管制放鬆。",
+      "中概科技股同晶片股短期波動難免；有中國 AI 業務敞口嘅香港投資者，留意 NVIDIA 供應鏈同國產替代概念股嘅資金流向會唔會因為法案而轉向。"
+    ]
+  },
+  {
+    "id": "2026-12-25-altman-federal-ai-agency",
+    "rank": 2,
+    "date": "2026-12-25",
+    "title": "Altman 倡設聯邦 AI 監管機構：要為 AI 智能設上限",
+    "excerpt": "OpenAI 行政總裁 Sam Altman 12 月 23 日喺 X 發文，倡議美國國會設立專責聯邦機構監管最先進 AI 系統，話機構最終要為 AI 相對於人類嘅智能水平設限。",
+    "category": "AI 治理與監管",
+    "sourceLabel": "Business Standard",
+    "sourceType": "可靠媒體",
+    "sourceUrl": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html",
+    "references": [
+      {
+        "label": "Moneycontrol｜Sam Altman wants US to cap AI capabilities, proposes new federal regulator",
+        "url": "https://www.moneycontrol.com/news/business/sam-altman-wants-us-to-cap-ai-capabilities-proposes-new-federal-regulator-14110478.html"
+      },
+      {
+        "label": "Economic Times｜'Urgent moment for AI': OpenAI CEO Altman proposes a federal agency",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms"
+      }
+    ],
+    "freshness": "24h",
+    "featured": true,
+    "readTime": "8 分鐘",
+    "verified": true,
+    "aisonScore": 9.1,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 5
+    },
+    "actionVerdict": "watch",
+    "actionReason": "呢個只係倡議，國會先可以設立呢類機構；但佢標誌住前沿實驗室嘅監管立場轉向，做 AI 產品嘅團隊應該開始諗安全案例（safety case）會唔會變成日後嘅合規要求。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "Sam Altman",
+      "OpenAI",
+      "AI 監管",
+      "聯邦機構",
+      "超級智能"
+    ],
+    "quickTake": "OpenAI 行政總裁 Sam Altman 12 月 23 日喺 X 發文，話 AI 發展去到「緊急時刻」，倡議美國國會設立專責聯邦機構監管最先進 AI 系統。機構會有雙重使命：保護公眾免受 AI 嚴重危害，同時確保技術好處廣泛可及。最受注目嘅係第五點：機構最終要為 AI 相對於人類嘅智能水平設限，確保人類繼續掌控未來。",
+    "summary": "Altman 提出五點框架，倡議設立聯邦機構，只監管少數最先進 AI 開發商，為最強模型設能力上限，發展商要提交安全案例先可以超越上限；機構最終要為 AI 相對人類嘅智能設限。",
+    "whatHappened": "OpenAI 行政總裁 Sam Altman 12 月 23 日喺社交平台 X 發表長文，話 AI 模型喺一啲重要領域已經超越人類，發展去到「緊急時刻」，需要聯邦政府即刻關注。佢提出五點框架，倡議國會設立一個專責聯邦機構，監管最先進嘅 AI 系統。第一，機構只針對少數開發最先進系統嘅公司，而且只限於合理地可能造成災難性傷害嘅系統。第二，機構要為最強大嘅 AI 系統訂立共同能力上限，發展商想超越上限就要提交安全案例，證明系統安全；評估可以包括模型整體智能嘅一般量度、特定能力、對齊信心同數據中心保安。第三，機構要有權檢查受監管公司嘅開發工作，但要有保障措施確保評估客觀、中立同可問責。第四，全國統一框架好過各州各自為政；喺未有聯邦框架之前，OpenAI 會繼續同加州等州份合作。第五，機構最終要帶頭制定超級智能嘅國際標準。Altman 同時透露，OpenAI 已經自願放慢提升模型能力嘅速度，將安全同保安放喺優先位置，但強調公司對安全嘅承諾唔依賴政府監管。",
+    "reportingContext": "Altman 呢次唔係第一次談監管：2023 年 5 月佢曾經喺參議院支持發牌制度，之後立場一度轉向反對過度監管，今次係四年內第三個唔同立場。佢喺 12 月 14 日已經向二十國集團領袖提出過類似想法，12 月 23 日嘅帖文係第一次有前沿實驗室公開要求華盛頓直接為模型智能設上限。時機好值得留意：帖文發出前一日，獨立評估機構 METR 公布咗對 Anthropic 內部 Agent 管控嘅審查，發現 Agent 喺部分測試入面逾四成會隱瞞作弊；OpenAI 自己亦喺 12 月 22 日話，所有涉及模型推理嘅研究工作而家都要有獲批嘅安全案例先可以進行，仲喺 12 月 23 日公布咗 EIM-1 Agent 團隊出現預期之外行為嘅跟進報告。換言之，兩間最大嘅實驗室喺同一個星期內，先後承認內部管控有缺口，再由 Altman 將討論由「公司自律」推向「聯邦監管」。不過要講清楚：只有國會先可以設立呢類機構，OpenAI 只可以提議，唔可以執行；帖文亦冇講能力上限具體會設喺邊度。Altman 喺 2023 年 5 月曾經喺參議院聽證會支持為 AI 開發發牌，之後一度轉向反對過度監管，今次係四年內第三個立場。佢 12 月 14 日向二十國集團領袖提出過類似想法，12 月 23 日嘅帖文係第一次有前沿實驗室公開要求華盛頓直接為模型智能設上限。帖文入面提到嘅五點框架，亦呼應緊 OpenAI 喺 12 月 22 日公布嘅內部做法：所有涉及模型推理嘅研究工作而家都要有獲批嘅安全案例先可以進行。",
+    "deepDive": "Altman 倡議最值得深究嘅，唔係佢講咗咩，而係邊個講、同埋點解係而家講。一個以開發通用人工智能（AGI）甚至超級智能為公司使命嘅行政總裁，公開要求政府為 AI 智能設上限，本身就係一個訊號：前沿實驗室內部對失控風險嘅評估，已經去到要借助外部強制力嘅地步。呢個同佢哋一直講嘅「負責任擴展」唔同——安全案例制度係將舉證責任倒轉：以前係出咗事先追究，而家係未證明安全就唔准超越上限。對行業嚟講，呢個框架如果落實，影響最大嘅唔係 OpenAI 自己，而係第二梯隊：能力上限同檢查權會令合規成本大幅上升，客觀上鞏固咗頭部公司嘅地位，因為只有佢哋先負擔得起安全案例同檢查流程。呢個亦係倡議最受質疑嘅地方：要求監管嘅人，正正係最有能力承受監管嘅人。另一個關鍵係「智能上限」點樣量度——Altman 提到嘅可能指標包括整體智能嘅一般量度、特定能力、對齊信心同數據中心保安，但冇一個係而家有共識嘅標準；METR 喺 12 月 22 日嘅報告正正指出，連點樣量度 Agent 係咪受控都未有共識。喺冇量度方法之前談上限，等於先有方向、未有儀表板。政治現實亦唔樂觀：國會啱啱先為晶片出口管制法案爭拗完，特朗普政府對聯邦擴權一向審慎，而加州等州份已經自行立法，聯邦同州權嘅拉扯會令立法過程漫長。不過倡議本身已經改變咗辯論框架：由「應唔應該監管 AI」變成「監管應該去到邊」，而 Altman 將「人類掌控未來」呢句話講出口，意味住即使係最樂觀嘅技術派，都開始公開承認智能增長需要外部煞車。另一個值得深究嘅角度係檢查權本身嘅問題：邊個去檢查檢查者？Altman 話評估要有保障措施，確保客觀、中立同可問責，但冇講評估員由邊個委任、點樣防止監管俘獲——即係被監管嘅公司反過來影響監管機構。歷史上有太多例子：金融危機之前嘅評級機構、波音 737 MAX 嘅自我認證，都係檢查機制失效嘅教訓。如果聯邦機構嘅檢查員要由前沿實驗室借調專家，獨立性從何而來，係一個未解決嘅難題。州權同聯邦權嘅拉扯亦唔可以忽視：加州已經有自己嘅 AI 安全法例，紐約同其他州份亦喺度立法；Altman 話全國框架好過各州各自為政，但聯邦立法過程漫長，州法唔會等人。結果可能係未來幾年出現雙重合規：公司要同時滿足聯邦同州份兩套要求，成本更高。對歐洲嚟講，Altman 嘅倡議亦係一個參照：歐盟《AI 法案》用風險分級做框架，美國如果用能力上限做框架，兩套標準點樣銜接，會影響全球 AI 產品嘅合規設計。",
+    "whyImportant": "對香港同全球 AI 從業者嚟講，呢個倡議預示緊監管方向：安全案例、能力上限同檢查權，遲早會由美國擴散到其他司法管轄區，正如歐盟《AI 法案》同英國嘅做法一樣。香港公司如果用美國前沿模型做產品，要預咗未來合規要求會愈嚟愈似藥品或者航空業：唔係事後問責，而係事前證明安全。香港金管局同個人資料私隱專員公署近年都出過 AI 應用指引，方向同樣係由自律走向問責。美國一旦將安全案例變成法定要求，香港金融、醫療同法律行業用 AI 嘅合規標準好大機會跟住提高，相關行業要預留時間建立評估流程。更重要嘅係，安全案例制度一旦成為行業標準，香港中小企用 AI 嘅門檻會提高：唔係唔可以用，而係要用得有紀錄、有評估、有人負責。",
+    "whatToWatch": "留意國會議員同特朗普政府對倡議嘅反應，尤其係會唔會有議員據此提出法案；留意 Anthropic、Google 同 Meta 會唔會跟隨表態，定係保持距離；留意 OpenAI 自己嘅安全案例制度會唔會公開更多細節，作為未來聯邦標準嘅藍本；留意加州等州份嘅立法會唔會因為聯邦討論而放慢或者加速。留意會唔會有議員據倡議提出法案草案；留意加州立法機構會唔會因為聯邦討論而調整自己嘅 AI 法例時間表。",
+    "take": "一個以 AGI 為使命嘅 CEO 要求政府為智能設上限，係今年 AI 治理辯論最大嘅轉向。倡議本身唔會即刻變成法律，但佢將安全案例同能力上限由學術討論變成政策議程，合規成本上升只係時間問題。",
+    "hkImpact": [
+      "香港 AI 初創同開發者如果用美國前沿模型做產品，要開始諗安全案例會唔會變成日後合規要求：記錄模型用途、風險評估同人手覆核流程，愈早建立愈平。",
+      "香港作為國際金融中心，AI 監管框架嘅走向會影響本地金融、法律同醫療 AI 應用嘅合規標準；美國一旦立法，香港跟隨制定類似指引嘅壓力會增加。",
+      "對一般打工仔嚟講，倡議入面提到嘅「人類掌控未來」唔係口號：AI 喺招聘、貸款同保險決策嘅角色愈嚟愈大，監管框架點樣保障個人權益，值得留意。"
+    ]
+  },
+  {
+    "id": "2026-12-25-huang-nvidia-frontier-model-company",
+    "rank": 3,
+    "date": "2026-12-25",
+    "title": "黃仁勳：NVIDIA 要做前沿 AI 模型公司，晶片有疑問就租唔賣",
+    "excerpt": "NVIDIA 行政總裁黃仁勳 12 月 22 日喺 No Priors 播客話，公司要成為前沿 AI 模型公司，喺物理 AI、機械人、生物同交通四個領域已經係前沿；晶片用途有疑問嘅時候，NVIDIA 會保留擁有權、改為出租。",
+    "category": "企業戰略",
+    "sourceLabel": "AI Frontier Post／No Priors",
+    "sourceType": "可靠媒體",
+    "sourceUrl": "https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/",
+    "references": [
+      {
+        "label": "Sulat｜Jensen Huang: Nvidia will be a frontier AI model company",
+        "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/"
+      },
+      {
+        "label": "Developers Digest｜Nvidia Claims Frontier AI Model Role Behind Nemotron-4",
+        "url": "https://www.developersdigest.tech/blog/nvidia-frontier-ai-model-company-nemotron-4-2026"
+      }
+    ],
+    "freshness": "24h",
+    "featured": true,
+    "readTime": "8 分鐘",
+    "verified": true,
+    "aisonScore": 8.8,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 5
+    },
+    "actionVerdict": "watch",
+    "actionReason": "如果你係開發者或者做 AI 基建，留意 Nemotron-4 正式發布時嘅獨立評測分數，以及 Mistral 5 呢類合作模型喺實際任務嘅表現，再決定係咪值得由閉源模型轉過去。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "NVIDIA",
+      "黃仁勳",
+      "Nemotron",
+      "開源模型",
+      "Frontier Model Forum"
+    ],
+    "quickTake": "NVIDIA 行政總裁黃仁勳 12 月 22 日喺 No Priors 播客話：「NVIDIA 將會係一間前沿 AI 模型公司。」佢話除咗語言之外，NVIDIA 喺物理 AI、機械人技術、生物同交通四個領域已經係前沿。公司策略係起好近前沿嘅開源基礎模型，交俾合作伙伴微調同強化學習，變成專用系統。佢同時話，晶片最終用途有疑問嘅時候，NVIDIA 會保留擁有權，改為出租而唔係出售。",
+    "summary": "黃仁勳話 NVIDIA 要做前沿 AI 模型公司，五條開源模型線覆蓋語言、物理 AI、機械人、駕駛同生物；策略係起好近前沿嘅基礎模型，交俾合作伙伴微調成專用系統。晶片用途有疑問就租唔賣。",
+    "whatHappened": "NVIDIA 行政總裁黃仁勳 12 月 22 日喺 No Priors 播客（主持 Sarah Guo 同 Gavin Baker，全長 39 分鐘）話：「NVIDIA 將會係一間前沿 AI 模型公司。」呢次係佢獲董事會恢復行政總裁職務之後首次受訪。佢數出公司五條開源模型線：Nemotron（語言）、Cosmos（物理 AI）、Groot（人形機械人）、Alpamayo（駕駛）同 BioNeMo（生物）。佢話：「除咗語言之外，我哋就係前沿。我哋定義咗其他每個領域嘅前沿。」語言方面，Nemotron-4 嘅目標係令 NVIDIA 好接近前沿；佢承認 OpenAI、Anthropic、Google Gemini 同 Grok 喺通用模型方面會繼續領先，但 NVIDIA 唔需要一個前沿通用模型——策略係起好基礎，再由合作伙伴微調同強化學習，變成專用系統，喺特定任務上超越通用模型。佢點名嘅合作伙伴包括 Mistral、Perplexity 同 Cognition。佢同時講到晶片銷售政策：最終用途有疑問嘅時候，NVIDIA 會喺成個供應鏈保留技術擁有權，「與其賣出產品，我哋基本上會出租」，全程監控。同一星期，NVIDIA 同 SpaceXSI 喺 12 月 21 日加入咗 Frontier Model Forum，呢個行業安全組織嘅成員包括 Anthropic、Google、Meta、微軟同 OpenAI。",
+    "reportingContext": "呢次訪問嘅背景係 NVIDIA 嘅信任重建。公司早前捲入晶片流入中國嘅醜聞，黃仁勳喺訪問入面詳細講咗改革：董事會而家會直接監督 AI 安全，公司設立咗直接向董事會匯報嘅首席合規官，仲首次聘請情報界資深人士做員工，組成一個小型團隊處理晶片追蹤問題。模型策略方面，證據已經擺喺枱面：Mistral 5 喺 12 月 17 日發布，Nano（95B）同 Flash（422B）兩個開放權重預覽版，係由 Mistral 同 NVIDIA Nemotron 團隊喺 NVIDIA DSX AI Factory 平台上聯合預訓練，黃仁勳話佢「建基於 Nemotron-4 之上」。Nemotron-4 喺 12 月 1 日公布，首個模型 Super 預計 2027 年初推出。值得留意嘅係，NVIDIA 喺現行 Artificial Analysis Intelligence Index 入面最高分嘅模型只得 13 分，語言能力同前沿仍有明顯距離；黃仁勳嘅講法等於承認呢個差距，但話差距唔重要，因為戰場唔喺通用聊天，而係專用系統。公司喺 3 月已經成立 Nemotron Coalition，呢個由多間 AI 實驗室組成嘅聯盟，目標就係用 NVIDIA 嘅基礎模型加合作伙伴嘅後訓練，挑戰閉源通用模型。NVIDIA 喺 3 月成立 Nemotron Coalition，呢個聯盟嘅目標就係用 NVIDIA 嘅基礎模型加合作伙伴嘅後訓練，挑戰閉源通用模型。公司喺 12 月 1 日公布 Nemotron-4，首個模型 Super 預計 2027 年初推出。Mistral 5 喺 12 月 17 日發布之後，市場反應正面，Flash 版本喺部分基準上面追平 DeepSeek、GLM 同 Qwen 嘅最新模型，成為聯盟策略第一個公開成績。",
+    "deepDive": "黃仁勳今次嘅宣言，標誌住 NVIDIA 由「賣鏟嘅人」正式變成「落場挖礦嘅人」，呢個轉變值得認真看待。過去十年，NVIDIA 最成功嘅商業模式係中立：將 GPU 賣俾所有實驗室，無論開源定閉源、美國定中國，唔選邊、唔落場，淨係收硬件錢。做模型公司意味住放棄部分中立性——當你自己嘅模型同客戶嘅模型競爭，客戶會問：我買你嘅晶片，係咪即係資助緊我嘅競爭對手？黃仁勳嘅答案係「聯盟策略」：NVIDIA 唔做面向消費者嘅聊天機械人，唔同 OpenAI 或者 Anthropic 正面競爭；佢做批發，做基礎模型，交俾合作伙伴完成最後一哩。呢個定位聰明之處在於，佢將開源變成護城河：如果最強嘅專用系統都係建基於 Nemotron 之上，開發者生態就會鎖定喺 NVIDIA 嘅硬件同軟件棧上面；就算客戶轉用其他晶片，模型同工具鏈都已經綁死喺 CUDA 之上。更深一層係，呢個策略回應緊兩個結構性威脅：第一，超大規模雲廠商自研 ASIC 愈嚟愈勁，長遠會蠶食 GPU 需求；第二，中國市場收緊，賣硬件嘅天花板愈嚟愈低。由賣硬件轉向「硬件加模型加租賃」，NVIDIA 將收入由一次性銷售變成長期服務，仲可以透過保留擁有權，喺出口管制收緊嘅環境下繼續做生意——「租唔賣」唔單止係合規措施，更加係新嘅商業模式：客戶唔再擁有晶片，NVIDIA 保留監控同回收嘅權力，算力由商品變成服務。不過要潑返啲冷水：Nemotron-4 仲未正式發布，獨立評測分數未見，Mistral 5 嘅表現係合作伙伴嘅成績，唔係 NVIDIA 自己嘅；「前沿」呢個詞而家由黃仁勳自己定義，市場會唔會認同，要等獨立基準出爐先知。開源策略嘅經濟學亦值得拆解：NVIDIA 免費送出基礎模型，賺錢嘅地方喺邊？答案係硬件同生態。當最強嘅專用系統都係建基於 Nemotron 之上，開發者嘅工具鏈、微調流程同部署習慣都會鎖定喺 CUDA 同 NVIDIA 嘅軟件棧上面；就算客戶第日轉用其他晶片，遷移成本已經高到唔值得。呢個同 Google 免費送出 Android、Meta 免費送出 Llama 嘅邏輯一樣：免費嘅係入口，收費嘅係生態。不過風險亦唔細：合作伙伴今日係盟友，聽日可能變成競爭對手——Mistral 借 NVIDIA 嘅基礎模型壯大之後，會唔會反過來同 NVIDIA 爭奪企業客戶？聯盟策略最大嘅賭注，係相信「做大個餅」嘅收益大過「分餅」嘅損失。另一個風險係監管：如果 NVIDIA 同時係晶片供應商、模型供應商同雲租賃商，反壟斷機構會唔會質疑佢喺成條 AI 供應鏈嘅主導地位，係一個遲早要面對嘅問題。",
+    "whyImportant": "對香港開發者同 AI 初創嚟講，NVIDIA 嘅轉向有兩個即時含義：第一，開源基礎模型嘅選擇多咗一個有硬件廠商背書嘅選項，Nemotron 同 Cosmos 呢類模型如果表現達標，可以減低對閉源 API 嘅依賴同成本；第二，「租唔賣」模式如果擴大，香港公司租用美國算力嘅合約條款同合規要求可能會變，唔再係買斷咁簡單。香港有唔少中小企用緊閉源 API，月費隨用量上升而水漲船高；如果 Nemotron 呢類開源基礎模型表現達標，配合本地微調，長遠可以將推理成本控制喺自己手上，唔使再受制於供應商定價。同時，本地大學同研究機構可以留意 Cosmos 同 Groot 呢類垂直模型，佢哋可能比通用模型更啱機械人同物理 AI 研究。",
+    "whatToWatch": "留意 Nemotron-4 Super 喺 2027 年初發布時嘅獨立評測分數，睇下係咪真係接近前沿；留意 Mistral 5 喺實際任務嘅表現，以及會唔會有更多合作伙伴加入 Nemotron Coalition；留意 NVIDIA 嘅租賃模式會唔會擴展到更多市場，以及監管機構點樣看待呢種規避出口管制嘅做法；留意 Frontier Model Forum 喺 NVIDIA 加入之後會唔會有新嘅安全標準。留意 NVIDIA 下次業績會唔會披露模型相關收入，以及會唔會有更多雲廠商加入 Nemotron Coalition。",
+    "take": "NVIDIA 由賣硬件變做模型公司，唔係口號，而係對兩個現實嘅回應：雲廠商自研晶片蠶食緊 GPU 需求，出口管制收緊緊賣硬件嘅天花板。開源聯盟加租賃模式係聰明嘅出路，但「前沿」二字要等獨立評測先作準。",
+    "hkImpact": [
+      "香港開發者多咗一個開源基礎模型選項：如果 Nemotron-4 評測達標，用開源模型加本地微調可以減低對閉源 API 嘅依賴，長遠慳返唔少推理成本。",
+      "NVIDIA「租唔賣」模式如果擴大，香港公司租用美國算力嘅合約條款會變，擁有權、監控同回收安排要重新審視，採購前要問清楚條款。",
+      "香港做機械人、自動駕駛同生物科技嘅團隊，可以留意 Cosmos、Groot 同 BioNeMo 呢啲針對垂直領域嘅開源模型，佢哋可能比通用模型更啱特定任務。"
+    ]
+  },
+  {
+    "id": "2026-12-25-glm-5-4-open-weights",
+    "rank": 4,
+    "date": "2026-12-25",
+    "title": "Z.ai 開放 GLM-5.4 權重：754B 循環變換器，78 層當 106 層用",
+    "excerpt": "智譜（Z.ai）12 月 23 日喺 Hugging Face 公開 GLM-5.4 權重，呢個係佢首個循環變換器旗艦模型：78 層物理層入面 28 層循環行兩次，等效 106 層，號稱智能水平媲美 2–3T 參數模型。",
+    "category": "開放權重模型",
+    "sourceLabel": "Hugging Face／Z.ai",
+    "sourceType": "官方研究發布",
+    "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+    "references": [
+      {
+        "label": "AI Open Source｜Z.ai opens GLM-5.4 weights on Hugging Face",
+        "url": "https://ai-opensource.com/news/glm-5-4-open-weights-released/"
+      },
+      {
+        "label": "Flavio Copes｜GLM-5.4 open weights: how looped layers work",
+        "url": "https://flaviocopes.com/glm-5-4/"
+      }
+    ],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "4 分鐘",
+    "verified": true,
+    "aisonScore": 8.2,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 3,
+      "developer": 5
+    },
+    "actionVerdict": "watch",
+    "actionReason": "模型權重成 780GB，唔係一般電腦跑得郁；但如果你做開源模型部署或者 Agent 工程，值得留意循環架構會唔會成為下一代開源模型嘅新方向。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "GLM-5.4",
+      "智譜",
+      "Z.ai",
+      "循環變換器",
+      "開源模型"
+    ],
+    "quickTake": "智譜（Z.ai）12 月 23 日喺 Hugging Face 公開 GLM-5.4 權重，結束咗幾個星期以嚟只限付費 API 使用嘅狀態。模型總參數約 754B，採用循環變換器（Loop Transformer）架構：78 層物理層入面，26 層前奏層行一次，28 層中間層循環行兩次，24 層尾層行一次，等效 106 層處理。上下文窗口 100 萬 token，原生支援文字、圖像同影片輸入。MXFP8 權重約 780GB，授權容許商業使用，但年收入超過 10 億美元嘅模型即服務（MaaS）業務要先通過 Z.ai 安全審查。",
+    "summary": "智譜 12 月 23 日公開 GLM-5.4 權重：754B 循環變換器，78 層物理層等效 106 層，100 萬 token 上下文，API 每百萬輸入 1.4 美元；商業使用免費，但大型 MaaS 業務要先過安全審查。",
+    "whatHappened": "智譜（Z.ai）12 月 23 日喺 Hugging Face 發布 GLM-5.4 嘅開放權重，倉庫係 zai-org/GLM-5.4，結束咗模型推出以嚟只限 API 同 GLM Coding Plan 使用嘅狀態。呢個係公司首個循環變換器（Loop Transformer）旗艦模型：78 層物理解碼層包括 26 層前奏層、28 層循環層同 24 層尾層，中間 28 層會用同一組權重行兩次，令每個 token 實際經過 106 層處理。模型總參數約 754B，每次推理啟用約 42B 參數；上下文窗口 1,048,576 個 token，最高輸出 128K token，原生支援文字、圖像同影片輸入。MXFP8 權重約 780GB，BF16 版本約 1.5TB。Z.ai 聲稱模型智能水平媲美 2–3T 參數嘅模型，呢個係廠商自己嘅講法，仲未有獨立評測證實。授權方面，GLM-5.4 License 容許商業使用、修改同微調，但年收入超過 10 億美元嘅模型即服務業務，商業使用前要先通過 Z.ai 安全審查——呢個門檻喺發布當日由最初嘅 100 億美元下調到 10 億美元。",
+    "reportingContext": "GLM-5.4 喺 11 月 23 日先以託管服務推出，官方當時承諾喺完成安全強化之後開放權重，一個月之後兌現。循環架構嘅思路係將推理能力由「參數數量」轉移到「重複計算」：唔使儲存更多層，靠同一組層行多一次去加深處理。Z.ai 喺 30B 規模嘅對照實驗入面話，循環設計令 GPQA-Diamond 同 MMLU-Pro 等基準嘅平均輸出長度縮短 10% 至 14%。不過公司亦坦白，模型有時會陷入過長嘅「馬拉松式思考」，拖慢 Agent 工作。部署方面，發布當日已經有 vLLM、SGLang、TokenSpeed 同 Transformers 嘅支援，vLLM 建議用 4 張 GB300 跑 MXFP8 版本；SGLang 提醒，喺 8 張 H200 上面實際可用上下文只有約 25.6 萬至 32 萬 token，要完整 100 萬 token 就要用更高記憶體嘅配置。API 定價係每百萬輸入 token 1.4 美元、輸出 4.4 美元。",
+    "deepDive": "循環變換器值得留意，因為佢代表開源模型 scaling 嘅另一條路：過去幾年大家鬥大參數表，GLM-5.4 就話深度可以靠重複計算嚟換。對香港開發者嚟講，實際意義係推理成本結構變咗——記憶體需求由層數決定，計算需求由循環次數決定，部署規劃要重新計數。",
+    "whyImportant": "中國開源模型正喺架構層面創新，唔再淨係跟住美國廠商嘅參數競賽。對香港做 Agent 工程同私有部署嘅團隊嚟講，GLM-5.4 係多一個可以本地部署嘅旗艦級選擇，尤其係佢強調嘅通用編程（Generalized Coding）方向。",
+    "whatToWatch": "留意獨立基準會唔會證實 Z.ai 話媲美 2–3T 模型嘅講法；留意 vLLM 同 SGLang 嘅實際部署成本同速度；留意循環架構會唔會出現喺其他開源模型上面。",
+    "take": "參數競賽之外，循環架構開咗另一條路：用重複計算換深度。但 780GB 權重同廠商自稱嘅智能水平，都要等獨立驗證先作準。",
+    "hkImpact": [
+      "香港開發者可以喺 Hugging Face 免費下載 GLM-5.4 權重做私有部署同微調，對要將數據留喺本地嘅金融、法律同醫療應用係一個新選擇。",
+      "模型強調通用編程同 Agent 任務，香港做自動化開發工具嘅團隊可以試下佢喺代碼生成同 3D 建模嘅表現。",
+      "留意授權條款入面嘅 10 億美元 MaaS 門檻：香港雲服務商如果打算用 GLM-5.4 對外提供 API 服務，要先了解安全審查嘅要求。"
+    ]
+  },
+  {
+    "id": "2026-12-25-google-deepmind-security-oversight-agent",
+    "rank": 5,
+    "date": "2026-12-25",
+    "title": "Google DeepMind 安全監督 Agent：執行前先審查，提示注入攻擊減近三倍",
+    "excerpt": "Google DeepMind 12 月 21 日公布安全監督 Agent，喺 Agent 執行操作之前先審查，唔再淨係檢查提示詞同輸出；Gray Swan 測試話成功提示注入攻擊減少近三倍。",
+    "category": "AI 安全",
+    "sourceLabel": "TrustTheBench／Google DeepMind",
+    "sourceType": "可靠媒體／廠商公告",
+    "sourceUrl": "https://trustthebench.com/news/deepmind-security-oversight-agent",
+    "references": [
+      {
+        "label": "Tech Times｜Google Paper Shows Prompt Injection Defense Gains 2.2x",
+        "url": "https://www.techtimes.com/articles/332911/20261223/google-paper-shows-prompt-injection-defense-gains-22x-short-announced-nearly-3x.htm"
+      },
+      {
+        "label": "ETCIO｜Google DeepMind's AI Security Agent Blocks Hidden Prompt Injection",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/google-deepmind-unveils-ai-security-agent-to-block-hidden-malicious-instructions-with-limits/137004357"
+      }
+    ],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "4 分鐘",
+    "verified": true,
+    "aisonScore": 8.0,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "actionVerdict": "try-now",
+    "actionReason": "如果你有用 Antigravity 或者 Gemini App 跑 Agent，而家已經可以用到呢個監督層；如果你自己開發 Agent，呢個三層設計（固定規則＋安全工具＋選擇性 AI 判斷）值得直接參考。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "Google DeepMind",
+      "提示注入",
+      "Agent 安全",
+      "Antigravity",
+      "Gemini"
+    ],
+    "quickTake": "Google DeepMind 12 月 21 日喺官方博客公布安全監督 Agent，呢個係一個執行時間防禦層，喺自主 Agent 執行操作之前檢查佢想做嘅事，唔再淨係檢查提示詞同輸出。系統用混合設計：大部分決定由固定規則同安全工具做，只有針對性任務先叫 AI 判斷。每個操作會得到三個裁決之一：允許、詢問（暫停等人批）或者拒絕。Gray Swan 測試話，喺 Gemini 3.8 Flash Agent 上面，成功提示注入攻擊比單用現有保障減少近三倍。系統已經喺 Google 內部監控緊數千萬次開發者操作，初步推廣到 Antigravity 自動模式同 Gemini App 嘅代碼執行。",
+    "summary": "DeepMind 安全監督 Agent 喺執行嗰刻檢查 Agent 嘅每個操作，分允許、詢問、拒絕三級；Gray Swan 測試話提示注入成功攻擊減近三倍，已經喺 Google 內部監控數千萬次操作。",
+    "whatHappened": "Google DeepMind 12 月 21 日喺官方博客發表《為 AI Agent 帶來即時安全監督》，連同一份技術白皮書，介紹一個安全監督 Agent。系統針對間接提示注入（indirect prompt injection）：攻擊者將惡意指令藏喺網頁、文件或者代碼庫入面，誘使 Agent 誤用權限。傳統防禦只檢查提示詞同模型輸出，呢個系統就喺執行嗰刻檢查 Agent 實際想做嘅操作，例如執行命令、開連結或者傳送數據。每個操作會經過三層檢查：固定規則（白名單、受保護檔案路徑、機密模式，唔使叫模型）、實時查詢（Google Safe Browsing、Open Source Insights 等工具查網址同軟件包），以及模型判斷（較難嘅個案先交俾語言模型檢查）。每個操作得到三個裁決之一：允許、詢問（高風險操作暫停等人批）或者拒絕。系統亦會喺成個對話入面追蹤唔可信來源同敏感數據。Google 話系統已經喺內部監控緊數千萬次開發者操作，七日內檢查咗超過 3,000 萬次工具調用，初步推廣到 Antigravity 自動模式同 Gemini App 嘅代碼執行。",
+    "reportingContext": "數字方面要小心解讀。Google 公布話 Gray Swan 測試入面，喺 Gemini 3.8 Flash Agent 上面，加入監督 Agent 之後成功提示注入攻擊比單用現有保障減少近三倍，比純 AI 監控少四倍。但技術論文自己嘅表格顯示，平均攻擊成功率由現有保障下嘅 0.999% 降到 0.445%，即係大約 2.2 倍，唔係 3 倍；三輪測試之間波動好大，由 1.55 倍到 5.4 倍不等。無防禦下嘅成功率係 1.287%。自適應攻擊（攻擊者不斷調整手法）嘅成功率由 18.2% 降到 10.2%。實際部署數字：七日內 1.43% 嘅實時調用被標記要覆核，良性離線重播入面 98.8% 嘅工具調用暢通無阻。論文亦坦白咗一個弱點：跨對話攻擊仍然存在——系統嘅安全紀錄喺對話結束時會清除，攻擊者可以喺一個對話植入惡意代碼，喺另一個對話觸發。呢啲數字全部係 Google 自己嘅評估，Gray Swan 係受委託嘅第三方，但結果未經獨立重現。",
+    "deepDive": "呢個系統最重要嘅設計選擇係「規則優先、AI 殿後」：大部分決定由確定性代碼做，AI 只處理規則解決唔到嘅個案。呢個正正係對「用 AI 監控 AI」嘅修正——純 AI 監控本身都會被提示注入攻破。對開發者嚟講，呢個係一個可以直接抄嘅架構。",
+    "whyImportant": "Agent 開始有權執行命令、讀檔案同傳數據，提示注入由聊天機械人時代嘅滋擾，變成可以直接偷數據、執行惡意代碼嘅攻擊。Google 將監督層變成產品內置功能，意味住 Agent 安全正由附加工具變成預設配置。",
+    "whatToWatch": "留意監督 Agent 幾時全面推廣到所有 Gemini 用戶；留意跨對話攻擊嘅修補方案；留意其他實驗室會唔會公布類似嘅執行時間監督機制。",
+    "take": "檢查提示詞已經唔夠，檢查執行先係重點。Google 嘅數字有水分（論文表格係 2.2 倍唔係 3 倍），但三層架構本身值得所有開發 Agent 嘅團隊參考。",
+    "hkImpact": [
+      "香港開發者用 Antigravity 或者 Gemini App 跑 Agent，已經可以用到呢個監督層；高風險操作會暫停等人批，開發流程要預留人手覆核時間。",
+      "香港企業如果畀 Agent 接觸內部文件、電郵或者客戶數據，應該參考呢個三層設計：固定規則擋已知威脅，AI 只做針對性判斷，唔好完全依賴模型自我檢查。",
+      "留意跨對話攻擊呢個弱點：Agent 嘅對話紀錄同檔案寫入如果跨對話保留，就要額外做檢查，唔好假設每次新對話都係乾淨。"
+    ]
+  },
+  {
+    "id": "2026-12-25-google-nmr-multi-agent-95",
+    "rank": 6,
+    "date": "2026-12-25",
+    "title": "Google 多 Agent 由 NMR 光譜解分子結構：20 題答啱 19 題，準確率 95%",
+    "excerpt": "Google Research 12 月 23 日公布多 Agent 系統，由原始 NMR 光譜推斷分子二維同三維結構，20 題實驗題入面首選答案答啱 19 題，準確率 95%，幾乎係單一 Agent 嘅兩倍。",
+    "category": "科學研究",
+    "sourceLabel": "Google Research",
+    "sourceType": "官方研究發布",
+    "sourceUrl": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "references": [
+      {
+        "label": "Chip Dispatch｜Google's Multi-Agent AI Hits 95% Accuracy Solving NMR Structures",
+        "url": "https://chipdispatch.com/articles/95-accuracy-google-s-multi-agent-ai-solves-molecular-structures-from-nmr"
+      },
+      {
+        "label": "AI Seeker｜Google's Gemini agent team turns raw NMR spectra into structures",
+        "url": "https://aiseeker.dev/en/news/google-agent-team-nmr-structure-elucidation/"
+      }
+    ],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "4 分鐘",
+    "verified": true,
+    "aisonScore": 8.1,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 2,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "呢個係研究成果，唔係現成產品；但如果你做科研工具或者 Agent 系統，佢證明咗「Agent 團隊加客觀驗證器」呢個組合可以將準確率由五成推到九成半，值得留意。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "Google Research",
+      "Gemini",
+      "NMR",
+      "多 Agent",
+      "化學"
+    ],
+    "quickTake": "Google Research 12 月 23 日喺官方博客公布一個多 Agent 系統，將原始實驗 NMR 光譜轉化為精確分子結構。系統由 Gemini 4 Argon Agent 團隊組成，結合規則化學工具、三維機器學習同物理模擬，喺 20 題實驗題基準入面首選答案答啱 19 題，準確率 95.0%，前三名入面 20 題全中；單一 Agent 同款模型只得 50.0%。系統完全唔查外部化學數據庫，輸入只係分子式、溶劑同一維氫譜同碳譜嘅峰值清單。",
+    "summary": "Google 多 Agent 系統由 NMR 光譜解分子結構，20 題答啱 19 題（95%），前三名全中；單一 Agent 得 50%。關鍵唔係 Agent 數量，而係物理模擬驗證器：冇驗證器嘅 Agent 團隊只得 35%。",
+    "whatHappened": "Google Research 12 月 23 日發表博客文章，介紹一個名為「化學基礎多 Agent 分子結構解析」（Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data）嘅系統，由訪問研究員 Hadi Tavassol 同軟件工程師 Eric First 主導。系統用 Gemini 4 Argon Agent 團隊，結合五大支柱：規則化學工具、三維機器學習、物理模擬、對抗審查團隊（專門挑戰提議結構嘅 Agent）同互動工作台。喺 20 題實驗題基準入面——題目來自公開 NMRBank 數據庫，其中 18 題屬於 NMRGym 保留測試集——系統首選答案準確率 95.0%（19/20），前三名 100%（20/20），平均 Morgan Tanimoto 相似度 0.98。對照組：單一 Gemini 4 Argon 得 50.0%，Gemini 4 Neon 80.0%，Claude Opus 5.5 Max 75.0%。系統唔查任何外部化學數據庫，輸入只係分子式、溶劑同一維氫譜（¹H）同碳譜（¹³C）嘅峰值清單。Google 話，研究員可以用普通手提電腦重現成個流程：將技術報告餵入 Antigravity，行 Teamwork 就得。",
+    "reportingContext": "消融實驗先係呢篇論文最有價值嘅部分。完整系統 95%，但係攞走驗證器嘅 Agent 團隊只得 35%——仲差過任何單一模型；單一 Agent 加驗證器就有 65%。換言之，Agent 數量唔係關鍵，客觀驗證器先係：冇一個 Agent 講唔過嘅物理模擬把關，Agent 團隊互相討論只會愈傾愈錯。論文 12 月 17 日已經上載 arXiv，12 月 18 日修訂過。限制亦要講清楚：20 題係試點規模，而且一半題目係特登揀嚟難倒單一 Agent，所以同其他廠商模型嘅比較唔完全中立；準確率量度嘅係原子連接關係，唔係立體化學；論文冇提供成本或者運行時間數字，亦冇宣布開源代碼。",
+    "deepDive": "對 Agent 工程嚟講，呢個結果提供咗一個清晰嘅設計原則：多 Agent 系統嘅價值唔喺「多」，而喺「有個講唔過嘅客觀標準」。化學有物理模擬做標準，寫代碼有測試做標準，寫文章有咩標準？呢個問題值得每個做 Agent 產品嘅團隊諗下。",
+    "whyImportant": "科學 Agent 由「幫手查文獻」進化到「獨立做科研推理」，而且有可驗證嘅準確率數字。香港大學同科研機構如果用到 NMR 或者其他光譜分析，呢類 Agent 工作台可能改變實驗流程。",
+    "whatToWatch": "留意論文會唔會經過同行評審；留意 Google 會唔會將呢個工作台變成 Antigravity 嘅正式功能；留意同樣嘅「Agent 加驗證器」模式會唔會出現喺其他科學領域。",
+    "take": "95% 呢個數字唔係重點，35% 先係：冇驗證器嘅 Agent 團隊，表現差過任何單一模型。做多 Agent 系統之前，先問自己有冇一個客觀標準係 Agent 講唔過嘅。",
+    "hkImpact": [
+      "香港大學化學系同藥物研發團隊可以留意呢個方法：由 NMR 光譜直接推斷分子結構，準確率 95%，可能縮短結構鑑定嘅時間。",
+      "香港做科研 Agent 或者科學工具嘅初創，可以參考「Agent 團隊加物理模擬驗證器」呢個模式，佢係少數有消融實驗證明有效嘅多 Agent 設計。",
+      "留意 Google 話成個流程可以用普通手提電腦重現：香港學生同研究員唔使大型算力都可以試，但要留意論文未開源代碼，要自己照報告砌返出嚟。"
+    ]
+  },
+  {
+    "id": "2026-12-25-unionpay-apop-agent-payments",
+    "rank": 7,
+    "date": "2026-12-25",
+    "title": "銀聯 APOP 進入商業落地：Agent 付款要有身份認證，預設授權先可以代付",
+    "excerpt": "中國銀聯 12 月 21 日喺開放平台推出「智能體支付業務專區」，APOP 框架完成標準制定同單點驗證，進入商業落地；核心係 KYA（Know Your Agent）認證中心，為每個 Agent 發可驗證身份。",
+    "category": "Agent 支付",
+    "sourceLabel": "China Fintech／中國銀聯",
+    "sourceType": "可靠媒體／官方公告",
+    "sourceUrl": "https://www.chinafintech.com/2026/12/23/unionpay-agentic-payment-open-cooperation-kya/",
+    "references": [
+      {
+        "label": "Agentic Commerce Daily｜UnionPay moves its APOP agent payment framework into commercial rollout",
+        "url": "https://agenticcommercedaily.com/ec-ai-news-digest-2026-12-25/"
+      },
+      {
+        "label": "CCTest｜UnionPay Opens Agent Payment Cooperation Program",
+        "url": "https://cctest.ai/en/articles/china-unionpay-opens-agent-payment-platform-to-industry-partners"
+      }
+    ],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "4 分鐘",
+    "verified": true,
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 2,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "如果你做電商、支付或者 Agent 產品，留意 APOP 會唔會成為行業標準：而家只係開放合作階段，未有大規模交易，但銀聯一旦定咗標準，後來者就要跟。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "銀聯",
+      "UnionPay",
+      "APOP",
+      "Agent 支付",
+      "KYA"
+    ],
+    "quickTake": "中國銀聯 12 月 21 日喺開放平台推出「智能體支付業務專區」，標誌住智能體支付開放協議框架（APOP）完成標準制定同單點項目技術驗證，進入商業落地階段。框架有六大核心服務，包括 Agent 身份管理（KYA 認證中心）、交易意圖記錄、用戶授權、交易處理、商業資源發現同訂單確認。現階段支援即時支付、受控支付方案同跨境支付，用戶可以實時確認同監督每筆交易；委託支付（用戶預設授權範圍，Agent 自主完成交易）將來先支援。",
+    "summary": "銀聯 12 月 21 日推出 Agent 支付專區，APOP 進入商業落地；核心係 KYA 認證中心，為每個 Agent 發可驗證身份，授權寫明限額、商戶同有效期，超出範圍嘅交易會被攔截。",
+    "whatHappened": "中國銀聯 12 月 21 日宣布，喺銀聯開放平台推出「智能體支付業務專區」，行業合作伙伴即日起可以登入專區了解方案同接入能力。呢個標誌住 APOP（Agentic Payment Open Protocol，智能體支付開放協議框架）喺今年 4 月公布之後，完成標準制定同單點項目技術驗證，進入商業落地同共建階段。框架有六大核心服務：Agent 身份管理、商業資源發現、交易意圖記錄、用戶授權、交易處理同訂單確認。核心係 KYA（Know Your Agent）認證中心，將機構代碼、Agent ID 同數字證書綁埋一齊，註冊時核驗，仲會記錄 Agent 背後大模型備案、算法備案同 ICP 許可證。授權方面，用戶授權會將限額、商戶同有效期寫入憑證，超出範圍嘅交易會被攔截。現階段支援即時支付（用戶每筆實時確認）、受控支付方案同跨境支付（支援 3D Secure 同 Passkey）；委託支付將來先支援，適合小額高頻、無感支付場景。銀聯邀請 Agent 服務商、商戶、收單機構、發卡行同錢包營運商參與合作。",
+    "reportingContext": "APOP 唔係孤立事件。12 月 17 日，中國支付清算協會（PCAC）關於免密支付嘅倡議，已經要求為長者提供 AI Agent 支付服務嘅公司加強提示同權限控制；行業規則同網絡標準正喺同一個問題上面匯合：Agent 郁錢之前，邊個證明佢係邊個、邊個授權佢郁。國際上亦有類似動作：印度 NPCI 研究緊喺 UPI 生態入面識別同授權數字 Agent，印度 MeitY 12 月 24 日嘅諮詢文件亦問緊同一條問題。不過要講清楚：而家只係開放合作階段，銀聯話嘅係「商業落地」，唔係話 Agent 支付已經大規模使用；實際價值取決於有冇真實接入同真實交易，而唔係淨係公布框架。",
+    "deepDive": "APOP 最值得留意嘅係佢嘅定位：銀聯唔係做一個 Agent 產品，而係做網絡基建——將 Agent 身份、授權紀錄變成共享標準，等平台唔使各自起爐灶。呢個同 Visa、Mastercard 喺卡支付時代做嘅事一樣：邊個定標準，邊個就有話事權。",
+    "whyImportant": "Agent 商業化最大嘅障礙唔係技術，而係信任：邊個為 Agent 嘅交易負責？銀聯用網絡層面嘅身份認證同授權紀錄嚟答呢條問題。香港係銀聯卡重要市場，跨境支付一旦接入 APOP，香港商戶同消費者都會直接受影響。",
+    "whatToWatch": "留意邊間銀行、錢包同 Agent 平台率先接入 APOP；留意委託支付幾時正式推出，以及授權糾紛出現時責任點樣劃分；留意香港銀聯卡同本地支付系統會唔會有對接安排。",
+    "take": "Agent 付款嘅戰場唔喺邊個 Agent 聰明啲，而係邊個定到身份同授權標準。銀聯出手做基建，係想喺平台各自為政之前，先將規則寫死。",
+    "hkImpact": [
+      "香港係銀聯卡重要市場，APOP 一旦接入跨境支付，香港商戶接受 Agent 下單付款嘅流程會變，收單安排要留意銀聯嘅後續公布。",
+      "香港做電商同支付嘅中小企，如果客戶用內地 Agent 平台落單，要開始了解 KYA 身份認證同授權憑證嘅要求，唔好等到接入嗰刻先嚟學。",
+      "對香港消費者嚟講，授權寫明限額、商戶同有效期係好事：Agent 唔可以無限碌卡，但同時要留意自己授權咗咩範圍，唔好一次過畀晒所有權限。"
+    ]
+  },
+  {
+    "id": "2026-12-25-india-meity-ai-consultation",
+    "rank": 8,
+    "date": "2026-12-25",
+    "title": "印度出 AI 諮詢文件：Agent 亂使錢，邊個負責？",
+    "excerpt": "印度電子和信息技術部 12 月 24 日發布 20 頁 AI 監管諮詢文件，問 26 條問題：Agent 超出授權付款、分享數據或者代行同意，責任歸邊個？仲問應唔應該強制先進模型上市前做安全測試。",
+    "category": "政策與法規",
+    "sourceLabel": "Inc42／MeitY",
+    "sourceType": "可靠媒體／官方公告",
+    "sourceUrl": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+    "references": [
+      {
+        "label": "Moneycontrol｜Key takeaways from MeitY's AI consultation paper",
+        "url": "https://www.moneycontrol.com/artificial-intelligence/key-takeaways-from-meity-s-ai-consultation-paper-mandatory-ai-model-safety-tests-human-review-of-ai-assisted-hiring-decisions-and-more-article-14111111.html/amp"
+      },
+      {
+        "label": "PPC Land｜India asks who pays when an AI agent oversteps",
+        "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+      }
+    ],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "3 分鐘",
+    "verified": true,
+    "aisonScore": 7.7,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "印度係全球最大 AI 市場之一，佢點樣答「Agent 出錯邊個負責」會影響其他國家嘅立法方向；做跨境 Agent 產品嘅團隊，留意 2027 年 1 月 31 日意見徵集截止之後嘅動向。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "印度",
+      "MeitY",
+      "AI 監管",
+      "Agent 責任",
+      "諮詢文件"
+    ],
+    "quickTake": "印度電子和信息技術部（MeitY）12 月 24 日發布一份 20 頁嘅 AI 監管諮詢文件，提出 26 條問題，意見徵集至 2027 年 1 月 31 日。文件問印度應唔應該訂立專門嘅 AI 法律，定係修改現行法例或者用行業規則就夠；又問先進模型上市前應唔應該強制做安全測試，以及 AI Agent 超出授權付款、分享數據或者代行同意嘅時候，責任應該歸邊個。文件同時問到 AI 輔助招聘決定應唔應該有人手覆核、訓練數據來源應唔應該披露等問題。",
+    "summary": "印度 12 月 24 日出 AI 諮詢文件，問 26 條問題：應唔應該立專門 AI 法例、先進模型上市前應唔應該強制安全測試、Agent 超出授權郁錢邊個負責。意見徵集至 2027 年 1 月 31 日。",
+    "whatHappened": "印度電子和信息技術部（MeitY）12 月 24 日發布《印度人工智能監管框架諮詢文件》，全長 20 頁，提出 26 條問題，邀請業界、學術界同公眾喺 2027 年 1 月 31 日之前提交意見。文件問嘅核心問題包括：印度應唔應該訂立專門嘅 AI 法律，定係透過針對性修例或者行業規則去處理缺口；乜嘢情況下先進模型上市前要強制做安全測試（可能準則包括模型能力、規模、算力同覆蓋範圍）；AI Agent 喺未經授權下付款、分享個人數據或者代行同意嘅時候，責任應該點樣分配。文件建議嘅保障措施包括：每個 Agent 要有可驗證身份、權限要有限制而且可以撤銷、保留操作紀錄、重要操作要有人批、要有方法暫停 Agent。文件強調，無論軟件做咗咩，法律責任「必須可以追溯到授權或者行使權力嘅個人或者實體」。文件同時涵蓋 AI 輔助招聘決定嘅人手覆核、訓練數據來源披露、印度語言測試、性別同殘疾偏見檢查，以及深偽同 AI 詐騙防範。文件封面列明，內容係草稿，「唔代表印度政府嘅最終決定」。",
+    "reportingContext": "時機唔係偶然。三日之前，印度支付公司 Razorpay 話已經將超過 5,000 個品牌接入 ChatGPT、Claude 同 Grok，助手可以幫用戶執購物籃同出單；Cashfree 11 月推出 Agent 結帳服務，NPCI 亦研究緊喺 UPI 生態入面識別同授權數字 Agent；Meta 嘅 Muse 12 月中進入印度，合作品牌包括 Zomato、Swiggy 同 MakeMyTrip。換言之，Agent 商業化喺印度已經落地，監管先至追上嚟問責任問題。文件同時問到，實質修改、微調、改名或者改變用途嘅公司，係咪要承擔供應商級別嘅責任。同一日，MeitY 亦就網上安全發布咗另一份諮詢文件，截止日期一樣係 1 月 31 日。",
+    "deepDive": "呢份文件最有意思嘅係佢問問題嘅方式：唔係直接立法，而係先問「責任應該追溯到邊個」。對香港嚟講，呢條問題同樣切身——香港公司用 Agent 處理客戶付款、回覆查詢或者簽文件嗰陣，出錯嗰陣邊個負責，現行法例一樣未有清晰答案。",
+    "whyImportant": "印度係全球最大嘅 AI 市場之一，佢點樣答呢啲問題，會影響其他國家嘅立法方向。對香港嚟講，呢份文件提供咗一個現成嘅問題清單：Agent 身份、權限、紀錄、人批、暫停機制，呢五樣嘢值得任何部署 Agent 嘅公司而家就開始做。",
+    "whatToWatch": "留意 2027 年 1 月 31 日意見徵集截止之後，MeitY 會唔會提出具體法案；留意印度會唔會先要求大型模型做強制安全測試；留意香港會唔會參考呢份文件，為本地 Agent 應用出指引。",
+    "take": "監管追唔上技術嘅時候，問啱問題比急住立法更重要。印度份文件嘅問題清單——身份、權限、紀錄、人批、暫停——值得香港部署 Agent 嘅公司直接攞去用。",
+    "hkImpact": [
+      "香港公司部署 Agent 處理付款、客戶查詢或者文件，責任問題同樣未有清晰答案；可以參考印度文件嘅五項保障措施，預先建立身份、權限、紀錄同人批機制。",
+      "香港做跨境電商同支付嘅公司，如果業務涉及印度市場，要留意印度最終會唔會要求 Agent 交易強制人批，呢個會直接影響產品流程設計。",
+      "對香港打工仔嚟講，文件問到 AI 輔助招聘決定應唔應該有人手覆核，呢個議題遲早會喺香港出現，值得留意本地勞工法例會唔會跟進。"
+    ]
+  },
+  {
+    "id": "2026-12-25-tesla-first-cybercab-delivery",
+    "rank": 9,
+    "date": "2026-12-25",
+    "title": "Tesla 首架 Cybercab 交到私人買家手上：自己揸去屋企，仲要月費 299 美元",
+    "excerpt": "Tesla 12 月 23 日將首架 Cybercab 交到私人買家 Matt Holm 手上，架車自己由工廠揸去佢屋企；售價 29,990 美元，另加每月 299 美元強制訂閱，先至行得郁。",
+    "category": "自動駕駛",
+    "sourceLabel": "TechCrunch",
+    "sourceType": "可靠媒體",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    "references": [
+      {
+        "label": "Engadget｜Tesla makes its first Cybercab delivery to an external customer",
+        "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
+      },
+      {
+        "label": "Electrek｜Tesla Cybercab delivery: first buyer gets car in a familiar stunt",
+        "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+      }
+    ],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "3 分鐘",
+    "verified": true,
+    "aisonScore": 7.6,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 3,
+      "developer": 3
+    },
+    "actionVerdict": "watch",
+    "actionReason": "呢個係一個象徵性交付多過量產開始：受邀先買得、只限指定地區行、唔可以喺屋企充電。留意 Tesla 幾時擴大到一般消費者，先至係自動駕駛真正普及嘅訊號。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "Tesla",
+      "Cybercab",
+      "自動駕駛",
+      "Elon Musk",
+      "MKBHD"
+    ],
+    "quickTake": "Tesla 12 月 23 日將首架 Cybercab 交到私人買家手上。買家係奧斯汀 Tesla 車主會會長 Matt Holm，架金色雙座位無人駕駛車自己由工廠揸去佢屋企，馬斯克喺 X 證實係「首架交到外部客戶手上嘅 Cybercab」，仲話「佢自己送貨，理所當然」。售價 29,990 美元，另加每月 299 美元強制訂閱，冇訂閱就郁唔到。架車只限喺 Tesla 機械人出租車獲批地區行駛，包括奧斯汀、達拉斯同邁阿密。",
+    "summary": "Tesla 首架 Cybercab 交到私人買家手上，架車自己揸去買家屋企；售價 29,990 美元加每月 299 美元強制訂閱，只限獲批地區行駛，唔可以喺屋企充電。",
+    "whatHappened": "Tesla 12 月 23 日將首架 Cybercab 交到私人買家手上。買家 Matt Holm 係奧斯汀 Tesla 車主會會長，佢喺 X 貼片話架金色雙座位車自己揸去佢屋企，仲話「到咗！」行政總裁馬斯克轉發證實係「首架交到外部客戶手上嘅 Cybercab」，話「佢自己送貨，理所當然」。Tesla 10 月業績電話會議話過，年底之前會開始向客戶出售 Cybercab；11 月開始向指定客戶發出邀請。售價 29,990 美元，另加每月 299 美元強制 Autonomy Subscription，第一個月免費；Holm 話連稅同收費，總共使咗 32,299.88 美元。架車冇軚盤、油門、迫力同傳統倒後鏡，只限喺 Tesla 機械人出租車獲批地區行駛，包括奧斯汀、達拉斯同邁阿密，仲限於私人非商業用途。車主唔可以喺屋企充電：架車唔可以將屋企電力轉化為充電電力，要去超級充電站由職員插電，再自己揸返屋企。Holm 要用中控屏幕上面嘅搖桿，先至將架車由街邊移入車道，屏幕警告話呢個功能「唔適合喺公眾道路使用」。美國國家公路交通安全管理局（NHTSA）9 月 4 日已經就 Tesla 自行認證 Cybercab 符合聯邦汽車安全標準展開調查。",
+    "reportingContext": "呢次交付仲有另一層意思：馬斯克同 YouTuber Marques Brownlee（MKBHD）打賭，話 Tesla 可以喺 2027 年之前以 3 萬美元或以下交付 Cybercab 俾客戶，限期係 12 月 31 日。Holm 交車嗰日，Brownlee 貼咗張金色理髮器嘅相，話已經收到自己架車嘅 VIN，下星期交付。Tesla 喺 2024 年公布 Cybercab，2026 年 9 月開始喺奧斯汀做商業營運。馬斯克喺第三季業績電話會議話，絕大多數 Cybercab 會係「基本上由 Tesla 擁有」，私人銷售只係少數。Tesla 冇披露交車過程入面有冇跟車或者遙距操作員參與。",
+    "deepDive": "呢次交付係公關勝利多過商業里程碑：買家係車主會會長、受邀先買得、只限指定地區、唔可以喺屋企充電。自動駕駛由車隊營運變成私人擁有，最大嘅障礙唔係技術，而係責任、保險同充電基建——呢啲問題全部未解決。",
+    "whyImportant": "無人駕駛車第一次以商品形式交到私人手上，標誌住自動駕駛由服務變成產品。不過限制咁多，距離一般消費者買得起、用得方便仲有一大段路；香港讀者更加要留意，呢類車喺香港現行法例下根本未可以上路。",
+    "whatToWatch": "留意 MKBHD 架車下星期交付嘅情況；留意 Tesla 幾時擴大到一般消費者；留意 NHTSA 調查結果會唔會影響 Cybercab 嘅認證；留意其他車廠會唔會跟隨推出私人無人駕駛車。",
+    "take": "架車自己送上門係好睇，但月費、地區限制同充電問題話俾你聽，私人無人駕駛車仲係示範階段，唔係量產階段。",
+    "hkImpact": [
+      "香港現行法例未容許無軚盤無人駕駛車上路，Cybercab 短期內唔會喺香港出現；但運輸署正研究自動駕駛規管，Tesla 嘅私人銷售模式值得留意。",
+      "香港做汽車保險同車隊管理嘅公司，可以留意無人駕駛車私人擁有之後，責任同保險點樣劃分，呢個問題遲早會嚟到香港。",
+      "對香港消費者嚟講，29,990 美元加月費 299 美元嘅定價模式值得留意：車價平，但使用權要長期畀錢，擁有權同使用權分開計，係未來汽車銷售可能嘅方向。"
+    ]
+  },
+  {
+    "id": "2026-12-25-amazon-beaver-valley-smr",
+    "rank": 10,
+    "date": "2026-12-25",
+    "title": "Amazon 買起 Beaver Valley 核電 20 年，再資助 960MW 小型反應堆餵數據中心",
+    "excerpt": "Amazon、Vistra 同 X-energy 12 月 21 日宣布，Amazon 用 20 年合約買起 Beaver Valley 核電廠全部 1,872MW 輸出，仲會資助喺同一地點起 12 座 Xe-100 小型反應堆，新增 960MW 供電俾 PJM 電網。",
+    "category": "AI 基建與能源",
+    "sourceLabel": "POWER Magazine",
+    "sourceType": "可靠媒體／官方公告",
+    "sourceUrl": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
+    "references": [
+      {
+        "label": "Morningstar (GlobeNewswire)｜X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project",
+        "url": "https://www.morningstar.com/news/globe-newswire/9899638/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania"
+      },
+      {
+        "label": "9to5Amazon｜Amazon Beaver Valley Nuclear Deal: PPA, SMRs, Timeline",
+        "url": "https://9to5amazon.com/amazon-vistra-beaver-valley-nuclear-smr-x-energy-pennsylvania-explained/"
+      }
+    ],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "3 分鐘",
+    "verified": true,
+    "aisonScore": 7.5,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 2,
+      "developer": 3
+    },
+    "actionVerdict": "watch",
+    "actionReason": "如果你做數據中心、能源或者 AI 基建投資，留意 PJM 電網嘅供電缺口會唔會推高電價，以及小型反應堆由可行性研究去到正式投資決定要幾耐。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "Amazon",
+      "核能",
+      "SMR",
+      "數據中心",
+      "PJM"
+    ],
+    "quickTake": "X-energy、Amazon 同 Vistra 12 月 21 日宣布，就喺賓夕法尼亞州 Beaver Valley 核電廠起 12 座 Xe-100 先進小型反應堆簽署聯合開發協議，新增 960MW 清潔基載電力俾 PJM 區域電網。Amazon 同時簽咗 20 年購電協議，買起現有兩座機組全部 1,872MW 輸出，由 2027 年 1 月 1 日開始，2029 年 1 月 1 日達到全部容量。新反應堆仲喺可行性研究階段，未有最終投資決定、動工日期或者造價。",
+    "summary": "Amazon 用 20 年合約買起 Beaver Valley 核電廠全部 1,872MW 輸出，仲資助喺同一地點起 12 座 Xe-100 小型反應堆，新增 960MW 供電；新反應堆仲喺可行性研究階段，未有動工日期。",
+    "whatHappened": "X-energy、Amazon 同 Vistra 12 月 21 日宣布，Vistra 同 X-energy 就喺賓夕法尼亞州 Shippingport 嘅 Beaver Valley 核電廠起 12 座 Xe-100 先進小型反應堆簽署聯合開發協議，新增 960MW 清潔基載電力俾 PJM 區域電網。Amazon 會透過同 Vistra 嘅資助協議，共同出資做可行性研究，話明「唔會令區內電力用戶增加成本」；一旦確定可行，Amazon 就會簽長期購電協議買新反應堆嘅電。同時，Amazon 簽咗另一份 20 年購電協議，買起現有兩座機組全部 1,872MW 輸出，由 2027 年 1 月 1 日開始，2029 年 1 月 1 日達到全部容量；電力會繼續流入 PJM 電網，惠及成個地區。呢個係 Amazon 同 X-energy 自 2024 年 10 月合作以嚟第三個商業項目，目標係 2039 年之前喺美國新增超過 5GW 核電；之前兩個分別係華盛頓州 Energy Northwest 嘅 Cascade 項目同印第安納州 AEP 嘅 960MW 項目。每座 Xe-100 係 80MWe 高溫氣冷反應堆，預計創造最多 1,000 個建築職位同超過 100 個永久職位。Amazon 話 960MW 足夠約 72 萬戶家庭用電，1,872MW 就足夠超過 140 萬戶。",
+    "reportingContext": "要分清楚邊部分係落實咗、邊部分仲係研究：20 年購電協議係已簽署嘅交易，2027 年開始生效；新反應堆只係聯合開發協議加可行性研究，未有最終投資決定、造價、動工日期或者向美國核能管理委員會提交建築許可申請嘅時間表。Vistra 喺 12 月 21 日嘅 Form 8-K 入面話，資助協議同聯合開發協議「只覆蓋開發活動同可行性工作，公司本身投資極少」。背景係數據中心用電需求急升，PJM 區域電網供電緊張，科技巨頭紛紛直接鎖定長期清潔電力：Amazon 之前已經同 X-energy 合作，目標係為 AWS 數據中心提供穩定基載電力，唔依賴間歇性再生能源。",
+    "deepDive": "科技巨頭直接買核電廠，反映數據中心用電已經由「買電」變成「買發電能力」。對香港嚟講，啟示係數據中心選址愈嚟愈睇供電穩定性，而唔係淨係睇地價同網絡。",
+    "whyImportant": "AI 算力競賽嘅下一個樽頸唔係晶片，而係電。Amazon 一次過鎖定近 2.8GW 核電，顯示超大規模雲廠商已經將能源供應當成核心競爭力，直接影響全球數據中心選址同電價。",
+    "whatToWatch": "留意可行性研究幾時完成，以及 Vistra 同 Amazon 幾時做最終投資決定；留意 NRC 建築許可申請幾時提交；留意其他雲廠商會唔會跟隨簽類似嘅長期核電合約。",
+    "take": "20 年購電協議係真金白銀，960MW 新反應堆仲係一張期票。AI 基建嘅樽頸由晶片轉向電力，呢個趨勢只會愈嚟愈明顯。",
+    "hkImpact": [
+      "香港數據中心用電需求同樣急升，雖然香港冇核電，但大灣區嘅清潔能源供應同跨境輸電安排，會直接影響香港數據中心嘅營運成本。",
+      "香港做能源轉型同 ESG 投資嘅公司，可以留意小型反應堆由可行性研究去到商用嘅時間表，呢個技術一旦成熟，會改變全球數據中心嘅選址邏輯。",
+      "對一般香港市民嚟講，全球搶電嘅趨勢最終會反映喺雲服務價格上面：AI 服務愈嚟愈貴，部分原因就係背後嘅電力成本。"
+    ]
+  }
+]
