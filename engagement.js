@@ -2,13 +2,21 @@
   const $=(s,r=document)=>r.querySelector(s);
   const esc=(s='')=>String(s).replace(/[&<>'"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[m]));
   const short=(s='',limit=52)=>{const clean=String(s).replace(/\s+/g,' ').trim();return clean.length>limit?clean.slice(0,limit).replace(/[，。；、\s]+$/,'')+'…':clean};
-  const fmtDate=value=>{try{return new Intl.DateTimeFormat('zh-HK',{year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value+'T00:00:00'))}catch{return value||''}};
-  const NEWS=()=>Array.isArray(window.AISON_NEWS)?window.AISON_NEWS.slice().sort((a,b)=>(a.rank||99)-(b.rank||99)):[];
+  const fmtDate=value=>{
+    if(!value)return '';
+    const raw=String(value).trim();
+    const d=/^\d{4}-\d{2}-\d{2}$/.test(raw)?new Date(raw+'T00:00:00+08:00'):new Date(raw);
+    if(Number.isNaN(d.getTime()))return raw;
+    try{return new Intl.DateTimeFormat('zh-HK',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}catch{return raw}
+  };
+  const safeUrl=url=>{try{const u=new URL(String(url||''),document.baseURI);return u.protocol==='http:'||u.protocol==='https:'?u.href:''}catch{return ''}};
+  const NEWS=()=>Array.isArray(window.AISON_NEWS)?window.AISON_NEWS.slice().sort((a,b)=>(Number(a.rank)||99999)-(Number(b.rank)||99999)):[];
   const STATUS=()=>window.AISON_STATUS||{};
   const SITE=()=>window.AISON_SITE||{};
   const EDITORIAL=()=>window.AISON_EDITORIAL||{};
   const LAST_SEEN_KEY='aison-last-seen-edition-v1';
-  const DAILY_URL='https://aison.hk/daily.html';
+  const DAILY_URL='https://aison.hk/#today';
+  let toastTimer=null;
 
   function loadScript(src,id){
     if(document.getElementById(id))return Promise.resolve();
@@ -77,14 +85,17 @@
   }
 
   async function copyText(text){
-    if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);return true}
-    const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.appendChild(area);area.select();const ok=document.execCommand('copy');area.remove();return ok;
+    if(navigator.clipboard?.writeText){
+      try{await navigator.clipboard.writeText(text);return true}catch{}
+    }
+    const area=document.createElement('textarea');area.value=text;area.setAttribute('readonly','');area.style.position='fixed';area.style.opacity='0';document.body.appendChild(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok)throw new Error('copy_failed');return ok;
   }
 
   function showToast(message){
     const toast=$('#toast');
     if(!toast) return;
-    toast.textContent=message;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800);
+    clearTimeout(toastTimer);
+    toast.textContent=message;toast.classList.add('show');toastTimer=setTimeout(()=>toast.classList.remove('show'),1800);
   }
 
   function renderReturnStatus(date){
@@ -103,7 +114,7 @@
   function setupNewsletter(){
     const link=$('#returnNewsletter');
     if(!link) return;
-    link.href=SITE().newsletter?.subscribeUrl||'https://aison-news.beehiiv.com/';
+    link.href=safeUrl(SITE().newsletter?.subscribeUrl)||'https://aison-news.beehiiv.com/';
   }
 
   function renderSnapshot(){

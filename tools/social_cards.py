@@ -168,10 +168,6 @@ def _social_headline(story):
     title = str(story.get('title') or '').strip()
     tags = [str(t).strip() for t in (story.get('tags') or []) if str(t).strip()]
     lead = next((t for t in tags if title.startswith(t) and len(t) <= 24), '')
-    if '收購' in title and lead:
-        target = next((t for t in tags[1:] if t not in {'收購','產業','開源 AI','AI 基建'} and len(t) <= 24), '')
-        if target:
-            return f'{lead} 正式收購 {target}', lead
     short = title.split('，', 1)[0].split('；', 1)[0].split('。', 1)[0].strip()
     return short or title, lead if short.startswith(lead) else ''
 

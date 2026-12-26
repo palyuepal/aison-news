@@ -42,6 +42,7 @@ CORE_PAGE_META={
     'weekly.html':('本週 AI 深度整理｜香港 AI 新聞｜AIson','AIson Weekly 從最近 7 日報道整理 AI 世界的結構性改變、香港影響與延續中的故事線。','不只重排新聞，而是睇清本週 AI 世界真正改變了甚麼。'),
     'topics.html':('AI 主題追蹤與故事線｜AIson','追蹤 OpenAI、Google Gemini、Claude、NVIDIA、AI Agent、AI Video、AI Coding 等 AI 主題，沿時間線閱讀完整脈絡。','由第一次事件到最新進展，沿時間線追蹤 AI 主題和故事線。'),
     'archive.html':('AI 新聞庫｜香港 AI 新聞搜尋｜AIson','搜尋 AIson 已核實的 AI 新聞、來源、香港影響與過往報道，隨時回看 AI 事件脈絡。','搜尋和回看 AIson 已核實的 AI 新聞與來源。'),
+    'reviews.html':('AI 工具實測｜廣東話 AI 評測｜AIson','AIson 香港團隊 AI 工具評測與測試計劃，重點覆蓋廣東話語音、寫作與工作流工具。','香港團隊 AI 工具評測與測試計劃。'),
     'guides.html':('香港 AI 實用指南｜AIson','給香港打工仔、學生及中小企的 AI 實用指南：由揀工具、試行工作流程，到保護資料。','由一件重複工作開始，安全地把 AI 用進日常。'),
     'about.html':('關於 AIson｜香港人的每日 AI 新聞站','AIson 是為香港讀者而設的每日 AI 新聞站，幫你篩選、核實與解讀全球 AI 大事。','了解 AIson 如何為香港讀者整理每日 AI 新聞。'),
     'methodology.html':('編採方法與更正政策｜AIson','了解 AIson 的選題、來源核實、香港脈絡、更新與公開更正原則。','AIson 如何分開事實、脈絡與編輯分析。'),
@@ -464,7 +465,7 @@ def _seo_block(site, path, title, description, social_description):
             {'@context':'https://schema.org','@type':'WebSite','name':site.get('name','AIson'),'url':site['baseUrl'],'inLanguage':'zh-Hant-HK'},
             organization
         ]
-    jsonld=''.join(f'<script type="application/ld+json">{json.dumps(item,ensure_ascii=False,separators=(",",":"))}</script>' for item in structured)
+    jsonld=''.join(f'<script type="application/ld+json">{json.dumps(item,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")}</script>' for item in structured)
     return (f'{SEO_START}\n'
         f'<meta name="description" content="{html.escape(description,quote=True)}">\n'
         f'<meta name="robots" content="index,follow,max-image-preview:large">\n'
@@ -665,7 +666,7 @@ def build_article_pages(data,site,social_card_ids=None,registry=None):
         page=page.replace('<meta name="robots" content="noindex,follow"><!-- ARTICLE SEO -->',og,1)
         structured={
             '@context':'https://schema.org','@type':'NewsArticle','headline':n['title'],'description':n['excerpt'],
-            'datePublished':n['date'],'dateModified':n.get('updatedAt',n['date']),'mainEntityOfPage':url,'image':[image],
+            'datePublished':n['date'],'dateModified':(n.get('updatedAt') or n['date']),'mainEntityOfPage':url,'image':[image],
             'articleSection':n['category'],'inLanguage':'zh-Hant-HK',
             'keywords':[*(n.get('tags') or []),*([n['topicId']] if n.get('topicId') else []),*([n['storylineId']] if n.get('storylineId') else [])],
             'publisher':{'@type':'Organization','name':'AIson','logo':{'@type':'ImageObject','url':publisher_logo}},
@@ -699,7 +700,7 @@ def build_rss(data,site):
 
 
 def build_sitemap(data,site,registry):
-    base=site['baseUrl']; pages=['','daily.html','live.html','weekly.html','guides.html','topics.html','archive.html','reviews.html','about.html','methodology.html','corrections.html','privacy.html']
+    base=site['baseUrl']; pages=['','live.html','weekly.html','guides.html','topics.html','archive.html','reviews.html','about.html','methodology.html','corrections.html','privacy.html']
     urls=[f'<url><loc>{html.escape(urljoin(base,p))}</loc></url>' for p in pages]
     for hub in registry.get('hubs',[]):
         hub_path=f"topics/{hub['id']}.html"
@@ -760,11 +761,11 @@ def main():
     social_card_ids=build_social_cards(data,site,ROOT)
     write_js(ROOT/'data/news.js','AISON_NEWS',data)
     write_js(ROOT/'data/site.js','AISON_SITE',site)
+    overview=build_daily_overview(data,site,ROOT)
     build_core_page_seo(site)
     hubs=build_topic_hub_pages(data,site,registry)
     build_search(data); build_article_pages(data,site,social_card_ids,registry); build_rss(data,site); build_sitemap(data,site,registry); build_status(data,status)
     apply_reader_ui()
-    overview=build_daily_overview(data,site,ROOT)
     overview_count=overview.get('count',0) if overview else 0
     linked=sum(1 for n in data if n.get('storylineId'))
     print(f'Built AIson: {len(data)} articles / {sum(1 for n in data if n.get("verified"))} verified / {len(social_card_ids)} social cards / {linked} storyline-linked / {hubs} topic hubs / daily overview {overview_count} stories / editorial {editorial.get("source","?")}')

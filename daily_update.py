@@ -20,7 +20,7 @@ import re
 
 from openai import OpenAI
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 NEWS_PATH = ROOT / "content/news.json"
 HK = ZoneInfo("Asia/Hong_Kong")
 MODEL = os.getenv("AISON_MODEL", "gpt-5.6-terra")

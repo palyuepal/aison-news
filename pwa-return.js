@@ -4,17 +4,18 @@
   const DISMISSED_KEY='aison-pwa-dismissed-v1';
   const MIN_VISIT_DAYS=3;
   let deferredPrompt=null;
+  let toastTimer=null;
 
   const $=(s,r=document)=>r.querySelector(s);
   const isStandalone=()=>window.matchMedia?.('(display-mode: standalone)').matches===true || navigator.standalone===true;
-  const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent||'');
+  const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent||'') || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
 
   function hktDateKey(){
     try{
       const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
       const map=Object.fromEntries(parts.map(p=>[p.type,p.value]));
       return `${map.year}-${map.month}-${map.day}`;
-    }catch{return new Date().toISOString().slice(0,10)}
+    }catch{return new Date(Date.now()+8*3600*1000).toISOString().slice(0,10)}
   }
 
   function readJSON(key,fallback){
@@ -40,9 +41,10 @@
   function showToast(message){
     const toast=$('#toast');
     if(!toast)return;
+    clearTimeout(toastTimer);
     toast.textContent=message;
     toast.classList.add('show');
-    setTimeout(()=>toast.classList.remove('show'),2400);
+    toastTimer=setTimeout(()=>toast.classList.remove('show'),2400);
   }
 
   function hideInstallButton(){
@@ -50,15 +52,23 @@
     $('#pwaInstallHelp')?.remove();
   }
 
+  function getInstallHost(){
+    return $('.return-cta-actions') || $('.footer-social') || $('.newsletter');
+  }
+
+  function getHelpRoot(){
+    return $('#returnCta') || $('.newsletter') || $('footer');
+  }
+
   function renderIOSHelp(){
-    const root=$('#returnCta');
+    const root=getHelpRoot();
     if(!root)return;
     let help=$('#pwaInstallHelp');
     if(!help){
       help=document.createElement('div');
       help.id='pwaInstallHelp';
       help.className='pwa-install-help';
-      help.innerHTML='<b>iPhone 加入主畫面</b><span>用 Safari 開啟 AIson → 撳「分享」→「加入主畫面」。之後可當 App 咁直接開。</span><button type="button" aria-label="關閉提示">×</button>';
+      help.innerHTML='<b>iPhone / iPad 加入主畫面</b><span>用 Safari 開啟 AIson → 撳「分享」→「加入主畫面」。之後可當 App 咁直接開。</span><button type="button" aria-label="關閉提示">×</button>';
       root.appendChild(help);
       help.querySelector('button')?.addEventListener('click',()=>{
         help.remove();
@@ -69,7 +79,7 @@
   }
 
   function createInstallButton(mode){
-    const actions=$('.return-cta-actions');
+    const actions=getInstallHost();
     if(!actions || $('#installAisonBtn'))return;
     const button=document.createElement('button');
     button.id='installAisonBtn';
@@ -82,18 +92,29 @@
         analytics('pwa_install_help_open','ios');
         return;
       }
-      if(!deferredPrompt){showToast('瀏覽器暫時未提供安裝選項');return}
-      analytics('pwa_install_prompt','browser');
-      deferredPrompt.prompt();
-      const choice=await deferredPrompt.userChoice.catch(()=>null);
-      if(choice?.outcome==='accepted'){
-        setValue(INSTALLED_KEY,'1');
-        analytics('pwa_install_accept','browser');
+      if(!deferredPrompt){
         hideInstallButton();
-      }else{
-        analytics('pwa_install_decline','browser');
+        showToast('瀏覽器暫時未提供安裝選項');
+        return;
       }
+      analytics('pwa_install_prompt','browser');
+      const promptEvent=deferredPrompt;
       deferredPrompt=null;
+      try{
+        await promptEvent.prompt();
+        const choice=await promptEvent.userChoice.catch(()=>null);
+        if(choice?.outcome==='accepted'){
+          setValue(INSTALLED_KEY,'1');
+          analytics('pwa_install_accept','browser');
+        }else{
+          setValue(DISMISSED_KEY,hktDateKey());
+          analytics('pwa_install_decline','browser');
+        }
+      }catch{
+        showToast('瀏覽器暫時未提供安裝選項');
+      }finally{
+        hideInstallButton();
+      }
     });
     actions.appendChild(button);
     analytics('pwa_install_cta_shown',mode);
@@ -116,6 +137,7 @@
       return;
     }
     window.addEventListener('beforeinstallprompt',event=>{
+      if(!getInstallHost())return;
       event.preventDefault();
       deferredPrompt=event;
       maybeShowInstall(visits);
