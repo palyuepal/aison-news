@@ -256,12 +256,12 @@ def patch_static_fallbacks(data):
         '<div class="news-grid" id="newsGrid">' + _home_news_fallback(data) + '</div>',
         1,
     )
-    empty_marker = '<div class="empty" id="empty">暫時未有呢個分類嘅新聞。</div>'
+    empty_marker = '<div class="empty" id="empty"><span>暫時未有呢個分類嘅新聞。</span><button type="button" class="empty-reset" id="emptyReset">顯示全部新聞</button></div>'
     if home.count(empty_marker) != 1:
         raise SystemExit('homepage empty-state placeholder changed; update build_light_payloads.py')
     home = home.replace(
         empty_marker,
-        '<div class="empty" id="empty" style="display:none">暫時未有呢個分類嘅新聞。</div>',
+        '<div class="empty" id="empty" style="display:none"><span>暫時未有呢個分類嘅新聞。</span><button type="button" class="empty-reset" id="emptyReset">顯示全部新聞</button></div>',
         1,
     )
     home_path.write_text(home, encoding='utf-8')
