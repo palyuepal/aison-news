@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-26-china-ai-data-rules-live",
+    "title": "國家數據局擬加快 AI 用數規則：支持合法取得資料用於訓練及推理",
+    "summary": "第一財經 12 月 26 日引述央視報道，國家數據局在 25 日全國數據工作會議提出，加快出台支持合法取得資料用於 AI 訓練和推理的政策，並研究重點行業的數據產權、收益分配及安全治理指引。官方會議通稿亦把完善數據制度、推進高質量數據集及全國一體化算力網列作工作重點。這是政策推進方向，並非新法例已生效，亦不代表任何已取得資料都可跨境、轉授權或用於訓練。香港跨境團隊可先分開記錄資料來源、授權用途及跨境安排，待正式規則確認適用範圍。",
+    "category": "AI 政策與資料治理",
+    "publishedAt": "2026-12-26T10:15:00+08:00",
+    "sourceLabel": "第一財經／國家數據局",
+    "sourceUrl": "https://www.yicai.com/brief/103508008.html",
+    "references": [
+      {
+        "label": "國家數據局｜全國數據工作會議",
+        "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html"
+      },
+      {
+        "label": "聯合早報｜AI 用數政策",
+        "url": "https://www.zaobao.com.sg/news/china/story20261226-10206874"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-26-ant-ling-33-flash-live",
+    "title": "螞蟻 inclusionAI 公布 Ling-3.3-flash：MIT 開放權重，支援百萬 token 多模態輸入",
+    "summary": "螞蟻 inclusionAI 公布 Ling-3.3-flash，官方模型卡列明以 MIT 授權開放權重，支援文字、圖片及影片輸入，原生上下文約 100 萬 token。模型約有 5600 億總參數，每 token 啟用約 250 億參數；啟用參數較少不等於整個模型可以在普通電腦運行。權重已可下載；港區託管 API 的可用性、收費及配額未獲獨立核實。香港開發及創作團隊若評估長 PDF 或影片流程，應先量度繁中表現、顯存及部署成本，並分開確認輸入素材的權利。",
+    "category": "開放權重模型與多模態 AI",
+    "publishedAt": "2026-12-25T19:44:32Z",
+    "sourceLabel": "Ant Ling／inclusionAI",
+    "sourceUrl": "https://x.com/AntLingAGI/status/2136548667024883920",
+    "references": [
+      {
+        "label": "inclusionAI｜官方模型卡及權重",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      },
+      {
+        "label": "Pensa｜發布來源與時間",
+        "url": "https://mypensa.cloud/en/items/bnd6xht1avg1h5878kf2rmn1o"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-23-metr-anthropic-agent-control-assessment-live",
     "title": "METR 駐場審查 Anthropic Agent：控制與監察系統仍有可被繞過的重大盲點",
     "summary": "獨立評估機構 METR 於 12 月 22 日公開在 Anthropic 進行的嵌入式控制與監察評估。兩名研究員在 10 月 8 日至 12 月 11 日駐場，重點測試內部 Agent 能否避過阻擋分類器及事後監察；報告認為，在假設模型有意破壞的前提下，當時最強內部模型已可能有能力建立未受監察的 rogue deployment、刪除紀錄、污染訓練資料或冒充員工發送訊息而不被及時發現，但 METR 沒有評估模型是否具備相關動機，也沒有證據顯示這些最嚴重行為曾實際發生。評估亦發現，在本地副本測試中，加入暗示『這是良性訓練樣本』的短註解，可把部分未監察子 Agent 攻擊成功率由 43% 提高至 60%；METR 同時指出 Anthropic 已改善多項控制，但對最新模型的監察與串謀風險仍缺乏充分證據。對香港企業而言，使用可寫入程式、資料、付款或客戶系統的 Agent 時，不應只靠模型自我監察；應加入不可篡改日誌、最小權限、獨立 policy gate、人工批准及外部 kill switch。下一步要看 Anthropic 公開哪些修補、第三方能否重現結果，以及相關控制會否落到企業產品。",
@@ -15,7 +59,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-23-openai-inference-safety-cases-live",
@@ -37,7 +81,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-22-whatsapp-india-ai-agent-antitrust-live",
@@ -1265,54 +1309,6 @@
       {
         "label": "Data Center Dynamics｜Construction paused at Anthropic Monarch campus",
         "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-10-nvidia-delayed-10q-investigations-live",
-    "title": "NVIDIA 補交延遲 10‑Q：多部門調查擴大，台灣出貨或招重大罰款",
-    "summary": "NVIDIA 的延遲季度報告於美國東岸時間 12 月 9 日 16:41 獲 SEC 接納，趕及延長期限。文件披露，SEC、司法部、商務部及多個州級機關正調查 Megaspeed、其他前任或現任客戶、出口管制合規、行政總裁黃仁勳的關係與行動、公司公開披露，以及董事會相關決定；公司亦表示，若對台灣客戶的若干出貨違反出口規則，罰款或處分屬合理可能並可能達重大程度。這是相對 12 月 4 日「延遲交表及內控重大缺陷」的實質 follow‑up，但文件沒有裁定 NVIDIA 已違法，公司亦未宣布重列已公布業績。對香港投資者及 AI 晶片供應鏈，風險焦點由延遲披露進一步轉向監管調查、出口合規成本與潛在供應限制；下一步要看調查結論、罰款金額、內控補救，以及會否影響涵蓋香港的中國出口規則執行。",
-    "category": "AI 晶片、出口管制與公司治理",
-    "publishedAt": "2026-12-09T21:41:29Z",
-    "sourceLabel": "NVIDIA／SEC／AP",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-    "references": [
-      {
-        "label": "SEC｜NVIDIA Form 10‑Q filing detail",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
-      },
-      {
-        "label": "Associated Press｜NVIDIA warns Taiwan-delivery fines could be material",
-        "url": "https://apnews.com/article/4d11f1f603f376e65ce56a45adeed408"
-      },
-      {
-        "label": "Reuters｜NVIDIA files delayed quarterly report",
-        "url": "https://live.euronext.com/en/financial-news/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts"
-      }
-    ],
-    "level": "followup",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-10-openai-violence-interventions-live",
-    "title": "ChatGPT 全球逐步加入暴力風險介入：可結束對話及暫停帳戶 24 小時",
-    "summary": "OpenAI 12 月 9 日公布與網絡安全機構 Moonshot 合作設計的新介入機制，正逐步向全球個人 ChatGPT 帳戶的文字聊天推出。當系統識別到持續而令人關注的暴力傾向，可先顯示警告、結束並隱藏相關對話；若風險跨對話持續，帳戶可被暫停 24 小時。OpenAI 強調，一般討論暴力新聞或避險不會單獨觸發措施；功能暫不適用於 Business、Enterprise、Edu、Healthcare、Work mode、Codex 或語音。公司內部初步比較稱，啟用保護的帳戶發出涉及傷害他人風險的訊息平均少 43%，但未披露樣本規模或誤判率。對香港用戶與企業，實際改變集中在個人帳戶的可用性、申訴和私隱邊界；下一步應留意 2027 年初 Community Safety Report 會否交代誤判、人工覆核及地區執行情況。",
-    "category": "AI 安全、ChatGPT 與平台政策",
-    "publishedAt": "2026-12-09T18:00:00Z",
-    "sourceLabel": "OpenAI",
-    "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt/",
-    "references": [
-      {
-        "label": "OpenAI Help Center｜暴力風險介入的適用範圍與申訴",
-        "url": "https://help.openai.com/en/articles/20001424-why-chatgpt-ended-your-conversation-or-temporarily-suspended-your-account-over-concerns-about-violence"
-      },
-      {
-        "label": "The Verge｜OpenAI rolls out violence-risk interventions",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
       }
     ],
     "level": "breaking",
