@@ -12,13 +12,13 @@
 .site-theme-toggle span[aria-hidden]{font-size:16px;line-height:1}
 .topbar .site-theme-toggle{background:transparent}
 body:not(:has(.topbar)) .site-theme-toggle{position:fixed;top:14px;right:16px;z-index:1000;box-shadow:0 4px 16px rgba(7,26,51,.12)}
-#themeToggle.site-theme-toggle .theme-toggle-label{display:inline!important}
+#themeToggle.site-theme-toggle .theme-toggle-label{display:inline}
 html[data-theme="dark"]{
   color-scheme:dark;
   --navy:#071A33;--navy-deep:#041326;--navy2:#102B4B;--navy3:#183D67;
   --royal-blue:#8FB2FF;--yellow:#FFD45E;--yellow2:#FFE79A;--gold:#FFD45E;
   --gold-soft:#3B321E;--gold-ink:#F6D47A;--paper:#0B1729;--ice:#0B1729;
-  --surface:#14243A;--surface-alt:#192C45;--white:#F1F5FA;--ink:#EAF1FB;
+  --surface:#14243A;--surface-alt:#192C45;--white:#14243A;--ink:#EAF1FB;
   --muted:#A8B7CA;--muted-light:#879BB4;--line:#344861;--line-strong:#465C77;
   --link:#A9C4FF;--green:#74D5A4;--live:#FF8792
 }
@@ -26,6 +26,11 @@ html[data-theme="dark"] body{
   --paper:#0B1729;--paper-bright:#14243A;--ink:#EAF1FB;--muted-ink:#A8B7CA;
   --rule:#344861;--accent:#8FB2FF;--gold:#FFD45E;
   background:#0B1729!important;color:#EAF1FB!important
+}
+html[data-theme="dark"] body[data-page="article"],
+html[data-theme="dark"] body[data-page="daily"]{
+  --b2-navy:#071A33;--b2-ink:#EAF1FB;--b2-body:#D0DCEB;--b2-muted:#A8B7CA;
+  --b2-gold:#FFD45E;--b2-gold-deep:#FFD45E;--b2-paper:#0B1729;--b2-card:#14243A;--b2-line:#344861
 }
 html[data-theme="dark"] body[data-page="home"]{
   --paper:#0B1729;--paper-bright:#14243A;--ink:#EAF1FB;--muted-ink:#A8B7CA;
@@ -37,13 +42,19 @@ html[data-theme="dark"] body :is(.topbar,#today,.section,.soft,.alt,.editorial-f
   background-color:#14243A!important;color:#EAF1FB!important;border-color:#344861!important
 }
 html[data-theme="dark"] body :is(h1,h2,h3,h4,h5){color:var(--ink)!important}
-html[data-theme="dark"] body :is(.article-meta,.section-title p,.section-head p,.muted,.muted-light,.card-footer,.news-card p,.daily-item p,.article-body p,.prose p,.archive-row time){color:var(--muted)!important}
+html[data-theme="dark"] body :is(.article-meta,.section-title p,.section-head p,.muted,.muted-light,.card-footer,.news-card p,.daily-item p,.article-body p,.prose p,.archive-row time,.correction-entry p,.corrections-empty p,.daily-morning-brief small){color:var(--muted)!important}
+html[data-theme="dark"] body :is(.article-trust-record strong,.methodology-contact b,.corrections-empty b,.article-followup b,.article-correction b,.admin-item b,.verify-toggle,.admin-field span){color:#EAF1FB!important}
+html[data-theme="dark"] body .admin-item>span{background:#1D3350!important;color:#EAF1FB!important}
+html[data-theme="dark"] body .admin-item.active>span{background:#FFD45E!important;color:#071A33!important}
+html[data-theme="dark"] body code{background:#192C45!important;color:#FFD45E!important}
+html[data-theme="dark"] body .danger-btn{background:#3A1B22!important;border-color:#8A3B48!important;color:#FFC4CD!important}
+html[data-theme="dark"] body .card-overline>span{color:#9CC4FF!important}
 html[data-theme="dark"] body :is(.article-body,.prose) a{color:var(--link)!important;text-decoration:underline;text-underline-offset:3px}
 html[data-theme="dark"] body .topbar,
 html[data-theme="dark"] body .topbar .nav,
 html[data-theme="dark"] body .topbar .brand strong,
 html[data-theme="dark"] body .topbar .brand small,
-html[data-theme="dark"] body .topbar .navlinks a,
+html[data-theme="dark"] body .topbar .navlinks a:not(.nav-subscribe),
 html[data-theme="dark"] body .topbar .search-trigger,
 html[data-theme="dark"] body .topbar .menuBtn,
 html[data-theme="dark"] body .topbar .site-theme-toggle{color:#EAF1FB!important}
@@ -78,7 +89,7 @@ html[data-theme="dark"] body[data-page="home"] .v6-editorial-bridge{background:#
 html[data-theme="dark"] body.notfound .notfound{background:#14243A!important;color:#EAF1FB!important}
 @media(max-width:760px){
   .site-theme-toggle{min-height:36px;padding:6px 9px}
-  body[data-page="home"] #themeToggle.site-theme-toggle .theme-toggle-label{display:none!important}
+  #themeToggle.site-theme-toggle .theme-toggle-label{display:none!important}
 }
 @media(prefers-reduced-motion:reduce){.site-theme-toggle{transition:none}}
 
@@ -145,34 +156,17 @@ html[data-theme="dark"] body[data-page="home"].b2-ready .b2-story-meta b{
   color:#FFD45E!important;
 }
 
-/* === 2026-12-08 theme repair ===
-   Fixed-light "paper" surfaces (white/cream cards and panels) do not flip
-   with the theme, so in dark mode their headings and text must stay dark.
-   Conversely, fixed-dark heroes keep light titles in both themes. */
-html[data-theme="dark"] body #articleBody .article-quick-item{background:#fff!important;border-color:#d9e7f7!important}
-html[data-theme="dark"] body #articleBody .article-quick-item b{color:#123b78!important}
-html[data-theme="dark"] body #articleBody .article-quick-item p{color:#324b6c!important}
+/* === Theme repair: keep quick-read, guide cards, topic hubs, and footer readable in both modes === */
+html[data-theme="dark"] body #articleBody .article-quick-item{background:#192C45!important;border-color:#344861!important}
+html[data-theme="dark"] body #articleBody .article-quick-item b{color:#EAF1FB!important}
+html[data-theme="dark"] body #articleBody .article-quick-item p{color:#C8D5E8!important}
 html:not([data-theme="dark"]) body #articleBody .article-quick-item p{color:#324b6c!important}
 html:not([data-theme="dark"]) body #articleBody .article-quick-item b{color:#123b78!important}
-html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .guide-card :is(h2,h3){color:#14213a!important}
-html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .guide-card .rv-cta{color:#174c92!important}
-html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .guide-card :is(p,li,small,.card-footer){color:#3c4a63!important}
-html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-nav h2{color:#1c1814!important}
-html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-nav-head p{color:#57503f!important}
-html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-link b{color:#1c1814!important}
-html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topic-hub-link span{color:#57503f!important}
 html[data-theme="dark"] body .weekly-take{background:linear-gradient(135deg,#2A2416,#14243A)!important;border-color:#8a6d1f!important}
-.guides-hero h1,.weekly-hero h1{color:#F5F8FF!important}
 html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs{color:#5d5646!important}
 html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs a{color:#3d362c!important}
 html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs{color:#b3a888!important}
 html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .breadcrumbs a{color:#e8dfc8!important}
-/* Theme repair round 2 (2026-12-08): light-mode leftovers.
-   The footer and LIVE hero are fixed-dark surfaces whose backgrounds get
-   repainted paper in light mode while their text stays light; and .panel.dark
-   blocks are flattened onto paper in light mode, stranding their light link /
-   small print / ghost buttons. Pin the missing pieces for light mode only. */
-html[data-theme="light"] body .footer{background:#0B2345!important}
 html[data-theme="light"] body .live-stat{background:rgba(11,35,69,.055)!important}
 html[data-theme="light"] body .live-stat b{color:#14213A!important}
 html[data-theme="light"] body .live-stat span{color:#5A6B84!important}
@@ -180,7 +174,6 @@ html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):n
 html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .panel.dark small{color:#5A6B84!important}
 html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .panel.dark li{color:#3C4A63!important}
 html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .panel.dark .daily-toolbar .ghost-btn{color:#174C92!important;border-color:#B9C9DE!important;background:rgba(23,76,146,.06)!important}
-html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .footer{background:#0B2345!important}
 
 /* === 2026-12-08 phase 1: homepage answer page + slim nav ===
    Answer band is a fixed-dark navy surface in both themes. */
@@ -203,10 +196,10 @@ html[data-theme="light"] body:not([data-page="home"]):not([data-page="admin"]):n
 .topic-entry-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 .topic-entry-card{display:block;border-top:2px solid var(--d-ink,#1c1814);padding:10px 2px;text-decoration:none}
 .topic-entry-card b{display:block;font-size:16px;margin-bottom:4px}
-.topic-entry-card span{font-size:13px;opacity:.75;line-height:1.5;display:block}
+.topic-entry-card span{font-size:13px;opacity:.85;line-height:1.5;display:block}
 .weekly-band{border-top:1px solid var(--line,#ddd);border-bottom:1px solid var(--line,#ddd)}
 .weekly-band-inner{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0}
 .weekly-band p{margin:0}
-.navlinks .nav-subscribe{background:#C9A227!important;color:#14213A!important;border-radius:999px;padding:6px 12px;font-weight:800}
-.d-nav .d-nav-subscribe{background:#C9A227;color:#14213A!important;border-radius:999px;padding:4px 12px;font-weight:800}
+.navlinks .nav-subscribe,html[data-theme="dark"] body .topbar .navlinks a.nav-subscribe{background:#C9A227!important;color:#14213A!important;border-radius:999px;padding:6px 12px;font-weight:800}
+.d-nav .d-nav-subscribe{background:#C9A227!important;color:#14213A!important;border-radius:999px;padding:4px 12px;font-weight:800}
 @media(max-width:560px){.d-nav{gap:13px;flex-wrap:nowrap;overflow-x:auto}.d-nav a{white-space:nowrap}}

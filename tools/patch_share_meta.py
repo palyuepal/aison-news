@@ -79,14 +79,23 @@ def patch(path: Path, edition: str, items, base_url: str = "https://aison.hk"):
 
 
 def _deployment_base_url():
-    deployment = os.getenv("VERCEL_URL", "").strip()
+    deployment = os.getenv("VERCEL_PROJECT_PRODUCTION_URL", "").strip()
+    if not deployment:
+        site_path = ROOT / "content" / "site.json"
+        if site_path.is_file():
+            try:
+                site_url = str(json.loads(site_path.read_text(encoding="utf-8")).get("baseUrl") or "").strip()
+                if site_url:
+                    deployment = site_url
+            except Exception:
+                pass
     if not deployment:
         return "https://aison.hk"
     if "://" not in deployment:
         deployment = "https://" + deployment
     parsed = urlsplit(deployment)
     if parsed.scheme not in {"https", "http"} or not parsed.netloc or parsed.path not in {"", "/"}:
-        raise SystemExit("VERCEL_URL must be a host name or an absolute origin")
+        raise SystemExit("deployment base URL must be a host name or an absolute origin")
     return f"{parsed.scheme}://{parsed.netloc}"
 
 

@@ -65,7 +65,12 @@ function page(title, body) {
   );
 }
 
+const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
 async function handleUnsubscribe(request, env) {
+  if (request.method !== "GET" && request.method !== "POST") {
+    return new Response("Method Not Allowed", { status: 405, headers: { Allow: "GET, POST" } });
+  }
   const url = new URL(request.url);
   let email = url.searchParams.get("e") || "";
   let token = url.searchParams.get("t") || "";
@@ -82,12 +87,12 @@ async function handleUnsubscribe(request, env) {
   if (request.method === "GET") {
     return page(
       "確認退訂",
-      `<h1 style="color:#0b2345;font-size:21px">退訂 Morning Brief？</h1><p style="color:#42506a;line-height:1.7">${email} 將唔會再收到每日電郵。</p><form method="POST" action="/u"><input type="hidden" name="e" value="${email}"><input type="hidden" name="t" value="${token}"><button type="submit" style="background:#f2a900;color:#081426;font-weight:900;border:0;padding:12px 26px;border-radius:999px;font-size:15px;cursor:pointer">確認退訂</button></form>`
+      `<h1 style="color:#0b2345;font-size:21px">退訂 Morning Brief？</h1><p style="color:#42506a;line-height:1.7">${esc(email)} 將唔會再收到每日電郵。</p><form method="POST" action="/u"><input type="hidden" name="e" value="${esc(email)}"><input type="hidden" name="t" value="${esc(token)}"><button type="submit" style="background:#f2a900;color:#081426;font-weight:900;border:0;padding:12px 26px;border-radius:999px;font-size:15px;cursor:pointer">確認退訂</button></form>`
     );
   }
   const ok = await beehiivUnsubscribe(env, email);
   return ok
-    ? page("已退訂", `<h1 style="color:#0b2345;font-size:21px">已退訂 ✓</h1><p style="color:#42506a;line-height:1.7">${email} 已由 Morning Brief 名單移除。隨時可以喺 <a href="https://aison.hk">aison.hk</a> 重新訂閱。</p>`)
+    ? page("已退訂", `<h1 style="color:#0b2345;font-size:21px">已退訂 ✓</h1><p style="color:#42506a;line-height:1.7">${esc(email)} 已由 Morning Brief 名單移除。隨時可以喺 <a href="https://aison.hk">aison.hk</a> 重新訂閱。</p>`)
     : page("出咗問題", `<h1 style="color:#0b2345;font-size:21px">暫時處理唔到</h1><p style="color:#42506a;line-height:1.7">請遲啲再試，或者直接回覆任何一封 Morning Brief 話我哋知。</p>`);
 }
 
@@ -96,7 +101,13 @@ async function verifySvix(request, secret, bodyText) {
   const ts = request.headers.get("svix-timestamp");
   const sigHeader = request.headers.get("svix-signature");
   if (!id || !ts || !sigHeader) return false;
-  const secretBytes = Uint8Array.from(atob(secret.replace(/^whsec_/, "")), (c) => c.charCodeAt(0));
+  if (Math.abs(Date.now() / 1000 - Number(ts)) > 300) return false;
+  let secretBytes;
+  try {
+    secretBytes = Uint8Array.from(atob(secret.replace(/^whsec_/, "")), (c) => c.charCodeAt(0));
+  } catch {
+    return false;
+  }
   const key = await crypto.subtle.importKey("raw", secretBytes, { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   const signed = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${id}.${ts}.${bodyText}`));
   const expected = btoa(String.fromCharCode(...new Uint8Array(signed)));
@@ -105,10 +116,9 @@ async function verifySvix(request, secret, bodyText) {
 
 async function handleResendWebhook(request, env) {
   const bodyText = await request.text();
-  if (env.RESEND_WEBHOOK_SECRET) {
-    if (!(await verifySvix(request, env.RESEND_WEBHOOK_SECRET, bodyText))) {
-      return new Response("bad signature", { status: 401 });
-    }
+  if (!env.RESEND_WEBHOOK_SECRET) return new Response("webhook not configured", { status: 503 });
+  if (!(await verifySvix(request, env.RESEND_WEBHOOK_SECRET, bodyText))) {
+    return new Response("bad signature", { status: 401 });
   }
   let event;
   try {
@@ -118,9 +128,9 @@ async function handleResendWebhook(request, env) {
   }
   const type = event?.type || "";
   const to = event?.data?.to;
-  const email = Array.isArray(to) ? to[0] : to;
-  if ((type === "email.bounced" || type === "email.complained") && email) {
-    await beehiivUnsubscribe(env, email);
+  const emails = (Array.isArray(to) ? to : [to]).filter(Boolean);
+  if (type === "email.bounced" || type === "email.complained") {
+    for (const email of emails) await beehiivUnsubscribe(env, email);
   }
   return new Response("ok");
 }

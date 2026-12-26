@@ -366,8 +366,8 @@ body[data-page="home"] .newsroom-newsletter{
 body[data-page="home"] .newsroom-newsletter .morning-brief-kicker{color:#0c579f}
 body[data-page="home"] .newsroom-newsletter .morning-brief-title{margin:5px 0 7px;color:#071a33;font-family:Georgia,"Times New Roman",serif;font-size:25px}
 body[data-page="home"] .newsroom-newsletter .morning-brief-note{margin:0;color:#5f6d80}
-body[data-page="home"] .newsroom-newsletter .beehiiv-embed{min-width:0;max-height:180px;overflow:hidden}
-body[data-page="home"] .newsroom-newsletter iframe{max-height:180px}
+body[data-page="home"] .newsroom-newsletter .beehiiv-embed{min-width:0;max-height:none;overflow:visible}
+body[data-page="home"] .newsroom-newsletter iframe{min-height:240px;max-height:none}
 
 @media(max-width:900px){
   body[data-page="home"] .newsroom-header{grid-template-columns:1fr;gap:0}

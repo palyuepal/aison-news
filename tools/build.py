@@ -447,7 +447,7 @@ def _social_image(site, page=''):
 
 
 def _seo_block(site, path, title, description, social_description):
-    url=urljoin(site['baseUrl'],'' if path=='index.html' else path)
+    url=urljoin(site['baseUrl'],'' if path in ('index.html','daily.html') else path)
     image=_social_image(site,path)
     image_type='image/jpeg' if image.endswith('.jpg') else 'image/png'
     image_dimensions=('1200','1500') if image.endswith('.jpg') else ('512','512')
@@ -464,7 +464,7 @@ def _seo_block(site, path, title, description, social_description):
             {'@context':'https://schema.org','@type':'WebSite','name':site.get('name','AIson'),'url':site['baseUrl'],'inLanguage':'zh-Hant-HK'},
             organization
         ]
-    jsonld=''.join(f'<script type="application/ld+json">{json.dumps(item,ensure_ascii=False,separators=(",",":"))}</script>' for item in structured)
+    jsonld=''.join(f'<script type="application/ld+json">{json.dumps(item,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")}</script>' for item in structured)
     return (f'{SEO_START}\n'
         f'<meta name="description" content="{html.escape(description,quote=True)}">\n'
         f'<meta name="robots" content="index,follow,max-image-preview:large">\n'
@@ -665,7 +665,7 @@ def build_article_pages(data,site,social_card_ids=None,registry=None):
         page=page.replace('<meta name="robots" content="noindex,follow"><!-- ARTICLE SEO -->',og,1)
         structured={
             '@context':'https://schema.org','@type':'NewsArticle','headline':n['title'],'description':n['excerpt'],
-            'datePublished':n['date'],'dateModified':n.get('updatedAt',n['date']),'mainEntityOfPage':url,'image':[image],
+            'datePublished':n['date'],'dateModified':(n.get('updatedAt') or n['date']),'mainEntityOfPage':url,'image':[image],
             'articleSection':n['category'],'inLanguage':'zh-Hant-HK',
             'keywords':[*(n.get('tags') or []),*([n['topicId']] if n.get('topicId') else []),*([n['storylineId']] if n.get('storylineId') else [])],
             'publisher':{'@type':'Organization','name':'AIson','logo':{'@type':'ImageObject','url':publisher_logo}},
@@ -699,7 +699,7 @@ def build_rss(data,site):
 
 
 def build_sitemap(data,site,registry):
-    base=site['baseUrl']; pages=['','daily.html','live.html','weekly.html','guides.html','topics.html','archive.html','reviews.html','about.html','methodology.html','corrections.html','privacy.html']
+    base=site['baseUrl']; pages=['','live.html','weekly.html','guides.html','topics.html','archive.html','reviews.html','about.html','methodology.html','corrections.html','privacy.html']
     urls=[f'<url><loc>{html.escape(urljoin(base,p))}</loc></url>' for p in pages]
     for hub in registry.get('hubs',[]):
         hub_path=f"topics/{hub['id']}.html"
@@ -761,10 +761,10 @@ def main():
     write_js(ROOT/'data/news.js','AISON_NEWS',data)
     write_js(ROOT/'data/site.js','AISON_SITE',site)
     build_core_page_seo(site)
+    overview=build_daily_overview(data,site,ROOT)
     hubs=build_topic_hub_pages(data,site,registry)
     build_search(data); build_article_pages(data,site,social_card_ids,registry); build_rss(data,site); build_sitemap(data,site,registry); build_status(data,status)
     apply_reader_ui()
-    overview=build_daily_overview(data,site,ROOT)
     overview_count=overview.get('count',0) if overview else 0
     linked=sum(1 for n in data if n.get('storylineId'))
     print(f'Built AIson: {len(data)} articles / {sum(1 for n in data if n.get("verified"))} verified / {len(social_card_ids)} social cards / {linked} storyline-linked / {hubs} topic hubs / daily overview {overview_count} stories / editorial {editorial.get("source","?")}')

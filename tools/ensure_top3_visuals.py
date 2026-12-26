@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import math
 import re
 import tempfile
@@ -65,8 +66,9 @@ def _find_font(candidates: Iterable[str]) -> str | None:
 
 
 def _font_factory(ImageFont):
-    regular = _find_font(FONT_REGULAR_CANDIDATES)
-    bold = _find_font(FONT_BOLD_CANDIDATES)
+    env_font = os.getenv("AISON_SOCIAL_FONT", "").strip()
+    regular = (env_font if env_font and Path(env_font).is_file() else None) or _find_font(FONT_REGULAR_CANDIDATES)
+    bold = (env_font if env_font and Path(env_font).is_file() else None) or _find_font(FONT_BOLD_CANDIDATES)
 
     def font(size: int, strong: bool = False):
         path = bold if strong else regular
@@ -83,7 +85,7 @@ def _slug(value: str) -> str:
 
 
 def _latest_daily_file(daily_dir: Path) -> Path:
-    files = sorted(daily_dir.glob("*.json"), key=lambda p: p.stem, reverse=True)
+    files = sorted((p for p in daily_dir.glob("*.json") if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.stem)), key=lambda p: p.stem, reverse=True)
     if not files:
         raise SystemExit(f"No daily JSON files found in {daily_dir}")
     return files[0]

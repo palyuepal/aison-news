@@ -191,8 +191,9 @@
     items.forEach(item=>observer.observe(item));
   }
 
+  const hasBroadsheet=()=>Boolean(document.querySelector('script[src*="broadsheet.js"]'));
   function start(){
-    if(document.body?.dataset.page!=='home'||NEWS.length<3)return;
+    if(document.body?.dataset.page!=='home'||NEWS.length<3||hasBroadsheet())return;
     try{
       if(!renderHero())return;
       renderThemes();
@@ -216,17 +217,18 @@
 (() => {
   'use strict';
   const esc=(value='')=>String(value).replace(/[&<>'"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));
-  const fmt=value=>{try{return new Intl.DateTimeFormat('zh-HK',{year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(new Date(String(value).slice(0,10)+'T00:00:00'))}catch{return String(value||'')}};
+  const safeUrl=raw=>{try{const u=new URL(String(raw||''),document.baseURI);return u.protocol==='https:'||u.protocol==='http:'?u.href:''}catch{return ''}};
+  const fmt=value=>{try{const raw=String(value||'').trim();if(!raw)return '';const d=/^\d{4}-\d{2}-\d{2}$/.test(raw)?new Date(raw+'T00:00:00+08:00'):new Date(raw);if(Number.isNaN(d.getTime()))return raw;return new Intl.DateTimeFormat('zh-HK',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(d)}catch{return String(value||'')}};
   const brief=(value='',limit=155)=>{const s=String(value||'').replace(/\s+/g,' ').trim();return s.length>limit?s.slice(0,limit).replace(/[，。；、\s]+$/,'')+'…':s};
   const url=n=>'news/'+encodeURIComponent(n.id)+'.html';
-  const visual=n=>n&&n.visual&&typeof n.visual==='object'&&n.visual.src?n.visual:null;
+  const visual=n=>n&&n.visual&&typeof n.visual==='object'&&safeUrl(n.visual.src)?n.visual:null;
   const mediaFallback=n=>{const tags=(n.tags||[]).filter(Boolean).slice(0,2).join(' · ');return '<span class="story-media-fallback"><i aria-hidden="true"></i><small>AIson NEWS · EMERGENCY VISUAL</small><b>'+esc(n.category||'AI NEWS')+'</b><em>'+esc(tags||'TOP STORY')+'</em></span>'};
   function cardMedia(n,className='b2-card-media',eager=false){
     const v=visual(n);
     if(!v)return '<div class="'+className+' is-editorial-fallback">'+mediaFallback(n)+'</div>';
     const rawAlt=String(v.alt||'').trim(),title=String(n.title||'').trim();
     const alt=rawAlt&&rawAlt.length<=80&&(!title||!rawAlt.includes(title))?rawAlt:'AIson '+(n.category||'新聞')+'編輯配圖';
-    return '<div class="'+className+'" data-image-kind="'+esc(v.kind||'story')+'"><img src="'+esc(v.src)+'" alt="'+esc(alt)+'" loading="'+(eager?'eager':'lazy')+'" decoding="async">'+mediaFallback(n)+'</div>';
+    return '<div class="'+className+'" data-image-kind="'+esc(v.kind||'story')+'"><img src="'+esc(safeUrl(v.src))+'" alt="'+esc(alt)+'" loading="'+(eager?'eager':'lazy')+'" decoding="async">'+mediaFallback(n)+'</div>';
   }
 
   function pulseMarkup(news){
@@ -234,7 +236,7 @@
       time:item.querySelector('.live-time')?.textContent?.trim()||'LIVE',
       title:item.querySelector('h4')?.textContent?.trim()||'AIson LIVE 更新'
     })).filter(x=>x.title);
-    const rows=live.length?live:news.slice(1,4).map((n,index)=>({time:'0'+(index+1),title:n.title}));
+    const rows=live.length?live:news.slice(1,4).map((n,index)=>({time:String(n.rank||index+2).padStart(2,'0'),title:n.title}));
     return rows.map(row=>'<div class="b2-pulse-row"><time>'+esc(row.time)+'</time><p>'+esc(row.title)+'</p></div>').join('');
   }
 
@@ -246,8 +248,8 @@
   }
 
   function init(){
-    if(document.body?.dataset.page!=='home')return;
-    const news=(window.AISON_NEWS||[]).slice().sort((a,b)=>(Number(a.rank)||999)-(Number(b.rank)||999));
+    if(document.body?.dataset.page!=='home'||document.querySelector('script[src*="broadsheet.js"]'))return;
+    const news=(window.AISON_NEWS||[]).slice().sort((a,b)=>(Number(a.rank)||99999)-(Number(b.rank)||99999));
     if(news.length<3)return;
     const lead=news[0], score=Number(lead.aisonScore)||0;
     const major=Boolean(lead.verified&&score>=9.2);
@@ -300,7 +302,7 @@
       if(p)p.textContent='唔只逐條睇新聞：將今日事件串成三條值得追落去嘅脈絡。';
     }
     const liveTitle=document.querySelector('#aison-live .live-title');
-    if(liveTitle)liveTitle.lastChild.textContent='完整即時脈搏';
+    if(liveTitle&&liveTitle.lastChild)liveTitle.lastChild.textContent='完整即時脈搏';
   }
 
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(init,0),{once:true});

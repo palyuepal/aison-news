@@ -35,12 +35,14 @@
     }
     paint();
     document.addEventListener('aison-theme-change',paint);
-    window.addEventListener("storage",event=>{if(event.key===key){root.dataset.theme=read() || (system.matches?'dark':'light');paint()}});
+    window.addEventListener("storage",event=>{if(event.key===key||event.key===null){root.dataset.theme=read() || (system.matches?'dark':'light');paint()}});
   };
   const saved=read();
-  const system=window.matchMedia('(prefers-color-scheme: dark)');
+  const system=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):{matches:false};
   root.dataset.theme=saved || (system.matches?'dark':'light');
-  system.addEventListener('change',event=>{if(!read()){root.dataset.theme=event.matches?'dark':'light';document.dispatchEvent(new Event('aison-theme-change'))}});
+  const onSystemChange=event=>{if(!read()){root.dataset.theme=event.matches?'dark':'light';document.dispatchEvent(new Event('aison-theme-change'))}};
+  if(typeof system.addEventListener==='function')system.addEventListener('change',onSystemChange);
+  else if(typeof system.addListener==='function')system.addListener(onSystemChange);
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",mount,{once:true});
   else mount();
 })();

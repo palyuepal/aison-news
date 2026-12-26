@@ -81,7 +81,7 @@ export async function processTick(env,now=new Date(),fetcher=fetch,notify=async(
   const previous=await env.MONITOR_STATE.get('status',{type:'json'});
   const current=await inspect(now,fetcher);
   current.failures=current.state==='failed'?(previous?.failures||0)+1:0;
-  current.alertState=env.ALERT_TO?'configured':'not-configured';
+  current.alertState=(env.ALERT_TO&&env.ALERT_FROM&&env.ALERT_EMAIL)?'configured':'not-configured';
   current.lastNotification=previous?.lastNotification||null;
   const incident=current.state==='failed'&&current.failures>=2;
   const recovering=current.state==='healthy'&&(previous?.incidentOpen||previous?.recoveryPending);

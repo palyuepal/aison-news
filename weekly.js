@@ -2,7 +2,7 @@
   const PAGE_SIZE=20;
   const $=(s,r=document)=>r.querySelector(s);
   const esc=(s='')=>String(s).replace(/[&<>'"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[m]));
-  const fmt=s=>{try{return new Intl.DateTimeFormat('zh-HK',{year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(s+'T00:00:00'))}catch{return s}};
+  const fmt=s=>{try{const raw=String(s||'').trim();if(!raw)return '';const d=/^\d{4}-\d{2}-\d{2}$/.test(raw)?new Date(raw+'T00:00:00+08:00'):new Date(raw);if(Number.isNaN(d.getTime()))return raw;return new Intl.DateTimeFormat('zh-HK',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}catch{return String(s||'')}};
   const short=(s='',n=120)=>{const t=String(s).replace(/\s+/g,' ').trim();return t.length>n?t.slice(0,n).replace(/[，。；、\s]+$/,'')+'…':t};
   const THEMES=[
     {id:'models',label:'模型與產品化',title:'競爭焦點由「模型夠唔夠勁」轉向「能否穩定落地」',keywords:['openai','chatgpt','gpt','google','gemini','anthropic','claude','meta','llama','apple intelligence','模型','agent','產品','rollout','工具','assistant'],why:'單次 benchmark 已經不足以定勝負，真正差異開始落在可靠性、部署速度、成本與工作流整合。',hk:'香港企業同創作者揀 AI 工具時，應由「邊個模型最勁」轉向評估穩定性、價格、資料治理同實際工作流。',watch:'留意主要平台下一輪定價、企業功能、Agent 能力，以及發布後的穩定性。'},
@@ -20,20 +20,28 @@
 
   function loadIndex(){
     if(window.AISON_SEARCH_INDEX_PROMISE)return window.AISON_SEARCH_INDEX_PROMISE;
-    window.AISON_SEARCH_INDEX_PROMISE=fetch('data/search-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(`search index ${r.status}`);return r.json()}).then(rows=>Array.isArray(rows)?rows:[]);
-    return window.AISON_SEARCH_INDEX_PROMISE;
+    const p=fetch('data/search-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(`search index ${r.status}`);return r.json()}).then(rows=>Array.isArray(rows)?rows:[]);
+    window.AISON_SEARCH_INDEX_PROMISE=p;
+    p.catch(()=>{if(window.AISON_SEARCH_INDEX_PROMISE===p)window.AISON_SEARCH_INDEX_PROMISE=null});
+    return p;
   }
   function hay(row){return [row.title,row.excerpt,row.category,...(row.tags||[])].join(' ').toLowerCase()}
+  function matchKeyword(text,keyword){
+    if(/^[a-z0-9 ]+$/i.test(keyword)&&keyword.length<=4){
+      return new RegExp(`(?:^|[^a-z0-9])${keyword.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}(?:$|[^a-z0-9])`,'i').test(text);
+    }
+    return text.includes(keyword);
+  }
   function dateValue(s){const d=new Date(s+'T00:00:00Z');return Number.isNaN(d.getTime())?0:d.getTime()}
   function weekRows(rows){
     const dates=rows.map(r=>r.date).filter(Boolean).sort();
     const end=dates.at(-1); if(!end)return {items:[],start:'',end:''};
     const endDate=new Date(end+'T00:00:00Z'); const startDate=new Date(endDate); startDate.setUTCDate(startDate.getUTCDate()-6);
     const start=startDate.toISOString().slice(0,10);
-    const items=rows.filter(r=>r.date>=start&&r.date<=end).sort((a,b)=>dateValue(b.date)-dateValue(a.date)||(a.rank||999999)-(b.rank||999999));
+    const items=rows.filter(r=>r.date>=start&&r.date<=end).sort((a,b)=>dateValue(b.date)-dateValue(a.date)||(Number(a.rank)||999999)-(Number(b.rank)||999999));
     return {items,start,end};
   }
-  function themeHits(rows,theme){return rows.filter(row=>{const text=hay(row);return theme.keywords.some(k=>text.includes(k))})}
+  function themeHits(rows,theme){return rows.filter(row=>{const text=hay(row);return theme.keywords.some(k=>matchKeyword(text,k))})}
   function themeScore(rows,theme){
     const hits=themeHits(rows,theme);
     const categories=new Set(hits.map(r=>r.category));
@@ -41,41 +49,57 @@
     return {theme,hits,score:hits.length*100+categories.size*10+recent};
   }
   function structuralShifts(rows){return THEMES.map(t=>themeScore(rows,t)).filter(x=>x.hits.length).sort((a,b)=>b.score-a.score).slice(0,3)}
-  function topicHits(rows,def){return rows.filter(r=>{const text=hay(r);return r.category===def.name||(r.tags||[]).includes(def.name)||def.aliases.some(a=>text.includes(a))})}
+  function topicHits(rows,def){return rows.filter(r=>{const text=hay(r);return r.category===def.name||(r.tags||[]).includes(def.name)||def.aliases.some(a=>matchKeyword(text,a))})}
   function storylineCards(allRows,week){
     return STORYLINES.map(def=>{const weekly=topicHits(week,def),all=topicHits(allRows,def);return {def,weekly,all}}).filter(x=>x.weekly.length&&x.all.length>=2).sort((a,b)=>b.weekly.length-a.weekly.length||b.all.length-a.all.length).slice(0,4);
   }
-  function shiftCard(entry,index){
-    const {theme,hits}=entry; const lead=hits[0],second=hits[1];
+  function shiftCard(entry,index,usedLeadIds){
+    const {theme,hits}=entry;
+    const lead=hits.find(h=>!usedLeadIds.has(h.id))||hits[0];
+    usedLeadIds.add(lead.id);
+    const second=hits.find(h=>h.id!==lead.id);
     const context=second?`本週 ${hits.length} 則相關報道，由〈${lead.title}〉延伸到〈${second.title}〉。`:`本週焦點由〈${lead.title}〉帶動。`;
-    return `<article class="weekly-shift"><div class="weekly-shift-num">0${index+1}</div><div class="weekly-shift-body"><div class="weekly-shift-label">${esc(theme.label)} · ${hits.length} 則訊號</div><h3>${esc(theme.title)}</h3><p>${esc(short(context,180))}</p><div class="weekly-analysis"><div><b>為何重要</b><span>${esc(theme.why)}</span></div><div><b>香港角度</b><span>${esc(theme.hk)}</span></div><div><b>下週睇咩</b><span>${esc(theme.watch)}</span></div></div><div class="weekly-shift-links"><a href="news/${encodeURIComponent(lead.id)}.html">閱讀代表報道 →</a><a href="topics.html?topic=${encodeURIComponent(lead.category)}">追蹤相關主題 →</a></div></div></article>`;
+    const topicHref=lead.category?`topics.html?topic=${encodeURIComponent(lead.category)}`:'topics.html';
+    return `<article class="weekly-shift"><div class="weekly-shift-num">0${index+1}</div><div class="weekly-shift-body"><div class="weekly-shift-label">${esc(theme.label)} · ${hits.length} 則訊號</div><h3>${esc(theme.title)}</h3><p>${esc(short(context,180))}</p><div class="weekly-analysis"><div><b>為何重要</b><span>${esc(theme.why)}</span></div><div><b>香港角度</b><span>${esc(theme.hk)}</span></div><div><b>下週睇咩</b><span>${esc(theme.watch)}</span></div></div><div class="weekly-shift-links"><a href="news/${encodeURIComponent(lead.id)}.html">閱讀代表報道 →</a><a href="${topicHref}">追蹤相關主題 →</a></div></div></article>`;
   }
   function storylineCard(item){
     const latest=item.weekly[0],earliest=item.all.slice().sort((a,b)=>dateValue(a.date)-dateValue(b.date))[0];
-    return `<a class="weekly-storyline" href="topics.html?topic=${encodeURIComponent(item.def.name)}"><div class="weekly-storyline-top"><span>STORYLINE</span><b>本週 ${item.weekly.length} 則</b></div><h3>${esc(item.def.name)}</h3><p>${esc(short(latest?.title||'',100))}</p><div class="weekly-storyline-meta"><span>累計 ${item.all.length} 篇</span><span>${fmt(earliest?.date||'')} → ${fmt(latest?.date||'')}</span></div><strong>查看完整故事線 →</strong></a>`;
+    return `<a class="weekly-storyline" href="topics.html?topic=${encodeURIComponent(item.def.name)}"><div class="weekly-storyline-top"><span>STORYLINE</span><b>本週 ${item.weekly.length} 則</b></div><h3>${esc(item.def.name)}</h3><p>${esc(short(latest?.title||'',100))}</p><div class="weekly-storyline-meta"><span>累計 ${item.all.length} 篇</span><span>${esc(fmt(earliest?.date||''))} → ${esc(fmt(latest?.date||''))}</span></div><strong>查看完整故事線 →</strong></a>`;
   }
-  function listItem(row){return `<a class="weekly-news-item" href="news/${encodeURIComponent(row.id)}.html"><div><span>${fmt(row.date)} · ${esc(row.category)}</span><h3>${esc(row.title)}</h3><p>${esc(short(row.excerpt,120))}</p></div><b>→</b></a>`}
+  function listItem(row){return `<a class="weekly-news-item" href="news/${encodeURIComponent(row.id)}.html"><div><span>${esc(fmt(row.date))} · ${esc(row.category||'AI 新聞')}</span><h3>${esc(row.title)}</h3><p>${esc(short(row.excerpt,120))}</p></div><b>→</b></a>`}
   function renderTake(shifts,week){
-    const root=$('#weeklyTake'); if(!root||!shifts.length)return;
+    const root=$('#weeklyTake'); if(!root)return;
+    if(!shifts.length){root.hidden=true;return}
+    root.hidden=false;
     const labels=shifts.map(x=>x.theme.label).join('、');
     const top=shifts[0].theme;
     root.innerHTML=`<div class="mini-label">AIson TAKE</div><h2>本週最值得記住嘅一句</h2><p>今個星期唔係單一模型或產品贏輸，而係 <strong>${esc(labels)}</strong> 同時開始改變 AI 競爭方式。當中最強訊號係：${esc(top.title)}。</p><small>AIson 以最近 7 個有發布資料的自然日、共 ${week.length} 篇報道歸納；這是編輯式趨勢整理，不是投資建議。</small>`;
   }
-  function bindMobile(){const button=$('#menuBtn'),menu=$('#mobileNav');if(!button||!menu||button.dataset.weeklyBound)return;button.dataset.weeklyBound='1';button.addEventListener('click',()=>{menu.style.display=menu.style.display==='block'?'none':'block'})}
+  function bindMobile(){
+    const button=$('#menuBtn'),menu=$('#mobileNav');
+    if(!button||!menu||button.dataset.mobileBound==='1'||button.dataset.navBound==='1'||button.dataset.weeklyBound==='1')return;
+    button.dataset.weeklyBound='1';
+    const setOpen=open=>{menu.style.display=open?'block':'none';button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'關閉選單':'開啟選單');button.textContent=open?'×':'☰'};
+    setOpen(false);
+    button.addEventListener('click',()=>setOpen(menu.style.display!=='block'));
+    menu.addEventListener('click',event=>{if(event.target.closest('a'))setOpen(false)});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape')setOpen(false)});
+  }
   async function init(){
     if(document.body?.dataset.page!=='weekly')return;
     bindMobile();
-    const edition=$('#weeklyEdition'),stats=$('#weeklyStats'),shiftsRoot=$('#weeklyShifts'),storyRoot=$('#weeklyStorylines'),list=$('#weeklyList'),more=$('#weeklyLoadMore');
+    const edition=$('#weeklyEdition'),stats=$('#weeklyStats'),shiftsRoot=$('#weeklyShifts'),storyRoot=$('#weeklyStorylines'),list=$('#weeklyList'),more=$('#weeklyLoadMore'),take=$('#weeklyTake');
     if(!edition||!stats||!shiftsRoot||!storyRoot||!list||!more)return;
-    let rows=[]; try{rows=await loadIndex()}catch(error){console.error(error);edition.textContent='本週索引暫時載入失敗，請稍後再試。';return}
-    rows=rows.slice().sort((a,b)=>(a.rank||999999)-(b.rank||999999));
+    let rows=[]; try{rows=await loadIndex()}catch(error){console.error(error);edition.textContent='本週索引暫時載入失敗，請稍後再試。';if(take)take.hidden=true;shiftsRoot.innerHTML='<div class="weekly-empty">暫時未能載入本週資料。</div>';more.hidden=true;return}
+    rows=rows.slice().sort((a,b)=>(Number(a.rank)||999999)-(Number(b.rank)||999999));
     const windowed=weekRows(rows),week=windowed.items;
-    const cats=new Set(week.map(r=>r.category));
+    const cats=new Set(week.map(r=>r.category).filter(Boolean));
     edition.textContent=week.length?`${fmt(windowed.start)} – ${fmt(windowed.end)} · 用 7 日資料睇結構性改變，而唔係只排新聞 Top 3。`:'暫未有足夠本週資料。';
-    stats.innerHTML=`<span><b>${week.length}</b> 篇本週報道</span><span><b>${cats.size}</b> 個分類</span><span><b>${windowed.end?fmt(windowed.end):'—'}</b> 最新版本</span>`;
-    if(!week.length){shiftsRoot.innerHTML='<div class="weekly-empty">暫未有足夠資料整理本週結構性變化。</div>';storyRoot.innerHTML='';list.innerHTML='';more.hidden=true;return}
+    stats.innerHTML=`<span><b>${week.length}</b> 篇本週報道</span><span><b>${cats.size}</b> 個分類</span><span><b>${windowed.end?esc(fmt(windowed.end)):'—'}</b> 最新版本</span>`;
+    if(!week.length){if(take)take.hidden=true;shiftsRoot.innerHTML='<div class="weekly-empty">暫未有足夠資料整理本週結構性變化。</div>';storyRoot.innerHTML='';list.innerHTML='';more.hidden=true;return}
     const shifts=structuralShifts(week);
-    shiftsRoot.innerHTML=shifts.map(shiftCard).join('');
+    const usedLeads=new Set();
+    shiftsRoot.innerHTML=shifts.length?shifts.map((entry,idx)=>shiftCard(entry,idx,usedLeads)).join(''):'<div class="weekly-empty">暫未有足夠資料歸納本週結構性變化。</div>';
     renderTake(shifts,week);
     const storylines=storylineCards(rows,week);
     storyRoot.innerHTML=storylines.length?storylines.map(storylineCard).join(''):'<div class="weekly-empty">今週未有足夠連續事件形成主題故事線。</div>';

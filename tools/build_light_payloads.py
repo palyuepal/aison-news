@@ -99,9 +99,9 @@ def _escape_html(value):
 
 
 def _home_fallback(data):
+    if not data:
+        raise SystemExit('homepage fallback requires at least one story')
     lead, *secondary = data[:3]
-    if len(secondary) != 2:
-        raise SystemExit('homepage fallback requires at least three stories')
 
     def meta(story, rank):
         verified = '<b>✓ 已核實</b>' if story.get('verified') else ''

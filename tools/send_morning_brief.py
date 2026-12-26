@@ -30,6 +30,7 @@ import json
 import os
 import sys
 import time
+import urllib.parse
 import urllib.request
 import urllib.error
 from datetime import datetime, timedelta, timezone
@@ -55,21 +56,23 @@ def http_json(method: str, url: str, token: str, payload: dict | None = None) ->
 def fetch_subscribers(api_key: str, publication_id: str) -> list[str]:
     emails: list[str] = []
     cursor = ""
+    seen_cursors: set[str] = set()
     while True:
         url = (
             f"https://api.beehiiv.com/v2/publications/{publication_id}"
             f"/subscriptions?status=active&limit=100"
         )
         if cursor:
-            url += f"&cursor={cursor}"
+            url += "&cursor=" + urllib.parse.quote(cursor, safe="")
         page = http_json("GET", url, api_key)
         for sub in page.get("data", []):
             email = str(sub.get("email") or "").strip()
             if email:
                 emails.append(email)
         cursor = str(page.get("next_cursor") or page.get("cursor") or "")
-        if not page.get("has_more") or not cursor:
+        if not page.get("has_more") or not cursor or cursor in seen_cursors:
             break
+        seen_cursors.add(cursor)
     return emails
 
 
@@ -108,7 +111,7 @@ def compose(date: str, stories: list[dict], email: str, secret: str) -> tuple[st
         rows.append(
             f"""<tr><td style="padding:14px 0;border-bottom:1px solid #e7ecf3">
 <span style="display:inline-block;background:#081426;color:#f2a900;font-weight:900;border-radius:999px;padding:2px 10px;font-size:12px">#{s.get('rank')} · 評分 {s.get('aisonScore', '')}</span>
-<div style="margin-top:7px;font-size:17px;line-height:1.45;font-weight:800;color:#0b2345"><a href="{article_url(s)}" style="color:#0b2345;text-decoration:none">{html.escape(str(s.get('title', '')))}</a></div>
+<div style="margin-top:7px;font-size:17px;line-height:1.45;font-weight:800;color:#0b2345"><a href="{html.escape(article_url(s), quote=True)}" style="color:#0b2345;text-decoration:none">{html.escape(str(s.get('title', '')))}</a></div>
 <div style="margin-top:4px;font-size:14px;line-height:1.6;color:#42506a">{html.escape(str(s.get('excerpt', '')))}</div>
 <div style="margin-top:5px;font-size:12px;color:#8494ad">{html.escape(str(s.get('category', '')))} · {html.escape(str(s.get('sourceLabel', '')))}</div>
 </td></tr>"""
@@ -205,10 +208,10 @@ def main() -> int:
         try:
             send_one(resend_key, email, subject, html_body, text_body, unsub_url(email, secret))
             sent += 1
-        except urllib.error.URLError as exc:
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
             failed += 1
             print(f"[brief] send failed for {email}: {exc}")
-        time.sleep(0.15)
+        time.sleep(0.55)
     print(f"[brief] done: {sent} sent, {failed} failed")
     if failed == 0 and sent > 0:
         # The workflow caches this marker per edition so a re-deploy of
