@@ -1,0 +1,7 @@
+AIson Muse write permission smoke test
+Date: 2026-12-26
+Repo: palyuepal/aison-news
+Branch: muse-write-test/20261226
+Base: main f231688effd6eaaf023d994ed953bfb888e0176c
+Purpose: one-time permission smoke test authorised by the repo owner on 2026-12-26.
+This file is not part of the site content. Do not merge. No PR was opened.
