@@ -86,7 +86,7 @@
   const timelineCard=item=>{
     const level=levelOf(item),meta=LEVELS[level],isDeveloping=item.active!==false;
     const verified=item.verified!==false?'<span class="timeline-verified">✓ 已核實</span>':'';
-    const paragraphs=summaryParagraphs(item.summary).map(part=>`<p>${esc(part)}</p>`).join('');
+    const paragraphs=summaryParagraphs(item.summary).map(part=>`<p${/^[《「『“‘（【]/.test(part.trim())?' class="p-hang"':''}>${esc(part)}</p>`).join('');
     const story=item.threadId?'<span class="timeline-thread">同一事件持續更新</span>':'';
     const full=articleLink(item);
     const publishedLabel=dateOnly(item.publishedAt)?`${esc(hktTime(item.publishedAt))}（發布日）`:`${esc(hktTime(item.publishedAt))} HKT`;

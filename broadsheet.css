@@ -711,3 +711,7 @@ body .footer .copyright{
 }
 body .footer .copyright a{margin:0!important;line-height:1.4!important}
 
+/* Optical hanging punctuation for CJK opening brackets/quotes in LIVE summaries */
+body[data-page="live"] .timeline-summary p.p-hang{text-indent:-0.43em}
+
+
