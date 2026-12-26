@@ -1,0 +1,452 @@
+[
+  {
+    "id": "2026-12-26-hk-ai-law-review",
+    "rank": 1,
+    "date": "2026-12-26",
+    "title": "香港初步檢視逾600條主體法例，推進AI治理",
+    "excerpt": "律政司司長12月23日召開跨部門工作小組會議。",
+    "category": "香港AI政策",
+    "sourceLabel": "香港政府",
+    "sourceType": "官方公告",
+    "sourceUrl": "https://www.info.gov.hk/gia/general/202612/23/P2026122300227.htm",
+    "references": [
+      {
+        "label": "香港政府｜AI治理會議",
+        "url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html"
+      }
+    ],
+    "freshness": "72h",
+    "featured": true,
+    "readTime": "3 分鐘",
+    "verified": true,
+    "aisonScore": 9.4,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 5,
+      "creator": 3,
+      "developer": 5
+    },
+    "actionVerdict": "watch",
+    "actionReason": "留意政府有冇公布修法優先次序同諮詢安排。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "香港AI政策",
+      "香港政府"
+    ],
+    "quickTake": "律政司司長12月23日召開跨部門工作小組會議。政府指各部門已完成首輪檢視，涵蓋逾600條主體法例及相關守則；同日亦召開另一場會議，處理未成年人使用社交媒體。",
+    "summary": "政府盤點現有法律及守則，未有宣布新AI法例。",
+    "whatHappened": "律政司司長12月23日召開跨部門工作小組會議。政府指各部門已完成首輪檢視，涵蓋逾600條主體法例及相關守則；同日亦召開另一場會議，處理未成年人使用社交媒體。 政府目前交代嘅係工作進度，而唔係一張新增禁令清單。",
+    "reportingContext": "政府目前交代嘅係工作進度，而唔係一張新增禁令清單。",
+    "deepDive": "要分清法例、行業守則同企業內部程序：三者約束力唔同，跨部門初查亦唔表示每條法例都要修改。",
+    "whyImportant": "現有法例是否足夠、哪些領域需要補充，可以逐項處理；初步檢視並非宣布新法。",
+    "whatToWatch": "留意政府有冇公布修法優先次序同諮詢安排。",
+    "take": "跨部門檢視係梳理責任嘅起點，唔係現行義務改變。",
+    "hkImpact": [
+      "使用AI客服嘅商戶，先記錄由邊個覆核對客回覆。",
+      "處理個人資料嘅團隊，整理輸入資料、供應商及保存期。",
+      "教育與青少年平台要分開追蹤AI治理及社交媒體保護兩條工作線。"
+    ]
+  },
+  {
+    "id": "2026-12-26-deepseek-image-search",
+    "rank": 2,
+    "date": "2026-12-26",
+    "title": "DeepSeek 搜尋 API 開放以圖搜圖",
+    "excerpt": "DeepSeek 12月25日公布，Search API 加入以文字搜圖片同以圖片搵相似圖。",
+    "category": "AI工具與搜尋",
+    "sourceLabel": "DeepSeek API Docs",
+    "sourceType": "官方公告",
+    "sourceUrl": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+    "references": [],
+    "freshness": "24h",
+    "featured": true,
+    "readTime": "3 分鐘",
+    "verified": true,
+    "aisonScore": 9.2,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 5,
+      "creator": 5,
+      "developer": 5
+    },
+    "actionVerdict": "try-now",
+    "actionReason": "先用有權使用嘅圖片測試結果同成本。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "AI工具與搜尋",
+      "DeepSeek API Docs"
+    ],
+    "quickTake": "DeepSeek 12月25日公布，Search API 加入以文字搜圖片同以圖片搵相似圖。以圖搜尋亦可以附加文字描述或指定圖片區域，收費按文字搜尋同一費率。",
+    "summary": "圖片可以係搜尋輸入，唔需要先轉成文字描述。",
+    "whatHappened": "DeepSeek 12月25日公布，Search API 加入以文字搜圖片同以圖片搵相似圖。以圖搜尋亦可以附加文字描述或指定圖片區域，收費按文字搜尋同一費率。 DeepSeek 將功能加喺 Search API，無宣布新聊天模型或香港專屬版本。",
+    "reportingContext": "DeepSeek 將功能加喺 Search API，無宣布新聊天模型或香港專屬版本。",
+    "deepDive": "指定區域適合相片同時包含背景同主體嘅情況；要驗收結果，應分開計錯配率、找不到比例同總查詢成本。",
+    "whyImportant": "以前要另接圖片搜尋服務嘅流程，多咗一個整合選擇；呢項功能唔係生成圖片，結果亦唔附使用授權。",
+    "whatToWatch": "留意本地商品、廣東話查詢同授權資訊嘅覆蓋。",
+    "take": "先用自家產品圖做小型測試，唔好把相似圖直接當可用素材。",
+    "hkImpact": [
+      "電商可用已獲准使用嘅產品圖測試款式比對。",
+      "設計師可用文字同裁選區域縮窄參考搜尋，但商用前仍要自己查權利。",
+      "開發團隊先測試港式用字命中率、延遲及每次查詢成本。"
+    ]
+  },
+  {
+    "id": "2026-12-26-meta-glasses-dutch-order",
+    "rank": 3,
+    "date": "2026-12-26",
+    "title": "荷蘭法院下臨時令，Meta 智能眼鏡停賣",
+    "excerpt": "阿姆斯特丹法院12月24日落臨時命令，禁止 Meta 智能眼鏡喺荷蘭銷售，並限制處理及用當地居民影像訓練 AI。",
+    "category": "穿戴裝置與私隱",
+    "sourceLabel": "荷蘭司法機關",
+    "sourceType": "司法文件",
+    "sourceUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "references": [
+      {
+        "label": "Reuters｜荷蘭法院禁售報道",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+      }
+    ],
+    "freshness": "72h",
+    "featured": true,
+    "readTime": "3 分鐘",
+    "verified": true,
+    "aisonScore": 9,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 5,
+      "developer": 3
+    },
+    "actionVerdict": "watch",
+    "actionReason": "留意後續訴訟，以及 Meta 會否改錄影提示或資料處理設計。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "穿戴裝置與私隱",
+      "荷蘭司法機關"
+    ],
+    "quickTake": "阿姆斯特丹法院12月24日落臨時命令，禁止 Meta 智能眼鏡喺荷蘭銷售，並限制處理及用當地居民影像訓練 AI。法院認為錄影提示燈無法有效防止被拍者唔知情；不遵令嘅按日罰款由2027年1月18日起計。",
+    "summary": "臨時裁決針對荷蘭銷售及當地居民影像處理。",
+    "whatHappened": "阿姆斯特丹法院12月24日落臨時命令，禁止 Meta 智能眼鏡喺荷蘭銷售，並限制處理及用當地居民影像訓練 AI。法院認為錄影提示燈無法有效防止被拍者唔知情；不遵令嘅按日罰款由2027年1月18日起計。 今次係緊急民事程序嘅臨時裁決，雙方仍可進入實體審理。",
+    "reportingContext": "今次係緊急民事程序嘅臨時裁決，雙方仍可進入實體審理。",
+    "deepDive": "法院公告分開處理兩個問題：裝置令不知情錄影更容易，以及 Meta 對錄影片段作後續處理嘅依據。罰款每日10萬歐元，上限1,000萬歐元。",
+    "whyImportant": "法院審視穿戴裝置本身有冇給旁人足夠保障，而唔只追究佩戴者；命令目前唔係全球停售。",
+    "whatToWatch": "留意後續訴訟，以及 Meta 會否改錄影提示或資料處理設計。",
+    "take": "關鍵係被拍者有冇實際機會知道，唔係規格表有冇一粒燈。",
+    "hkImpact": [
+      "活動攝影團隊可明示可錄影區域同用途。",
+      "採購眼鏡做前線服務嘅企業，分開檢查本地錄影同雲端上傳設定。",
+      "香港零售商唔應把荷蘭命令解讀成香港停售或本地裁決。"
+    ]
+  },
+  {
+    "id": "2026-12-26-korea-customs-data-breach",
+    "rank": 4,
+    "date": "2026-12-26",
+    "title": "南韓海關申報系統外洩，估計86萬旅客受影響",
+    "excerpt": "南韓海關12月25日表示，旅客網上申報系統遭入侵，估計約86萬人嘅資料可能外洩。",
+    "category": "旅遊資料與網絡安全",
+    "sourceLabel": "Reuters",
+    "sourceType": "可靠媒體",
+    "sourceUrl": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+    "references": [],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "2 分鐘",
+    "verified": true,
+    "aisonScore": 8.8,
+    "audienceImpact": {
+      "worker": 5,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "睇正式通知、受影響日期範圍同最終事故報告。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "旅遊資料與網絡安全",
+      "Reuters"
+    ],
+    "quickTake": "南韓海關12月25日表示，旅客網上申報系統遭入侵，估計約86萬人嘅資料可能外洩。可能涉及姓名、出生日期、護照號碼首三個字元同申報細節；當局懷疑涉及AI，但未交代依據。",
+    "summary": "入侵規模係初步估計，AI角色仍未交代。",
+    "whatHappened": "南韓海關12月25日表示，旅客網上申報系統遭入侵，估計約86萬人嘅資料可能外洩。可能涉及姓名、出生日期、護照號碼首三個字元同申報細節；當局懷疑涉及AI，但未交代依據。 當局指周二發現異常存取後已採取緊急措施。",
+    "reportingContext": "當局指周二發現異常存取後已採取緊急措施。",
+    "deepDive": "外洩欄位嘅範圍同受影響人數要等調查；報道話只可能涉及護照號碼首三個字元，唔係已證實外洩完整號碼。",
+    "whyImportant": "局部證件資料配合行程或申報細節亦可令冒充訊息更似真；受影響規模仍在調查。",
+    "whatToWatch": "睇正式通知、受影響日期範圍同最終事故報告。",
+    "take": "先按已知資料風險應對，唔好因為『疑似AI』就當攻擊方式已證實。",
+    "hkImpact": [
+      "曾用相關系統嘅港人，經官方網站核對通知。",
+      "旅行社提醒團客，唔好以短訊連結提交完整護照或付款資料。",
+      "有自助申報服務嘅團隊，覆核資料保存同事故通知流程。"
+    ]
+  },
+  {
+    "id": "2026-12-26-new-york-data-center-law",
+    "rank": 5,
+    "date": "2026-12-26",
+    "title": "紐約州簽署數據中心新法，延長暫緩措施",
+    "excerpt": "紐約州參議員12月24日確認，州長已簽署《負責任數據中心發展法》。",
+    "category": "AI算力與能源",
+    "sourceLabel": "紐約州參議院",
+    "sourceType": "官方公告",
+    "sourceUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing",
+    "references": [
+      {
+        "label": "紐約州｜法案文本",
+        "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
+      }
+    ],
+    "freshness": "72h",
+    "featured": false,
+    "readTime": "2 分鐘",
+    "verified": true,
+    "aisonScore": 8.6,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "睇州政府執行細則同受影響項目名單。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "AI算力與能源",
+      "紐約州參議院"
+    ],
+    "quickTake": "紐約州參議員12月24日確認，州長已簽署《負責任數據中心發展法》。按其說明，暫緩措施延長至2027年底，並對指定大型設施加入公開聽證、社區利益協議及電力客戶分類要求。",
+    "summary": "新法把社區參與及用電責任帶入大型項目審批。",
+    "whatHappened": "紐約州參議員12月24日確認，州長已簽署《負責任數據中心發展法》。按其說明，暫緩措施延長至2027年底，並對指定大型設施加入公開聽證、社區利益協議及電力客戶分類要求。 參議院聲明日期係24日，提到法案前一晚簽署。",
+    "reportingContext": "參議院聲明日期係24日，提到法案前一晚簽署。",
+    "deepDive": "政策同時處理項目審批與成本分配，兩者對供應商嘅影響唔同：前者改交付時間，後者影響營運成本。",
+    "whyImportant": "算力項目嘅時間表唔只取決於GPU，同時取決於電網、許可同社區協議。",
+    "whatToWatch": "睇州政府執行細則同受影響項目名單。",
+    "take": "算力合約應該買交付承諾，而唔只係買機房簡報上嘅容量。",
+    "hkImpact": [
+      "買美國算力嘅港企，要分開已投產容量同擬建容量。",
+      "租用多年嘅企業可問供應商點處理延遲交付。",
+      "本地基建團隊可比較電費由誰承擔，唔好直接套用紐約州規則。"
+    ]
+  },
+  {
+    "id": "2026-12-26-meta-publisher-filing",
+    "rank": 6,
+    "date": "2026-12-26",
+    "title": "Meta 版權案公開文件，披露員工曾憂AI分走網站流量",
+    "excerpt": "《Entrepreneur》與 Meta 版權案有未刪節文件公開，當中引用 Meta 員工對AI回答可能分走出版商流量嘅憂慮。",
+    "category": "AI版權與內容分發",
+    "sourceLabel": "The Verge",
+    "sourceType": "可靠媒體",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "references": [
+      {
+        "label": "Business Insider｜同一訴訟文件補充",
+        "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+      }
+    ],
+    "freshness": "72h",
+    "featured": false,
+    "readTime": "2 分鐘",
+    "verified": true,
+    "aisonScore": 8.3,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 5,
+      "developer": 3
+    },
+    "actionVerdict": "watch",
+    "actionReason": "留意法院下一步，以及文件引用嘅內部測試有冇完整方法。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "AI版權與內容分發",
+      "The Verge"
+    ],
+    "quickTake": "《Entrepreneur》與 Meta 版權案有未刪節文件公開，當中引用 Meta 員工對AI回答可能分走出版商流量嘅憂慮。起訴方對訓練素材及產品設計提出主張，並無因此變成法院已認定嘅事實。",
+    "summary": "公開文件顯示導流憂慮，但案件主張仍待裁斷。",
+    "whatHappened": "《Entrepreneur》與 Meta 版權案有未刪節文件公開，當中引用 Meta 員工對AI回答可能分走出版商流量嘅憂慮。起訴方對訓練素材及產品設計提出主張，並無因此變成法院已認定嘅事實。 新增證據係公開嘅訴訟文件，唔係 Meta 宣布改推薦或授權規則。",
+    "reportingContext": "新增證據係公開嘅訴訟文件，唔係 Meta 宣布改推薦或授權規則。",
+    "deepDive": "內部測試嘅引用比例不能等同全平台、全時段嘅平均表現；相關文件亦需留意出處係訴訟一方。",
+    "whyImportant": "訓練授權同引用導流係不同價值，內容方要分開談判，以免有授權費但冇分發回報。",
+    "whatToWatch": "留意法院下一步，以及文件引用嘅內部測試有冇完整方法。",
+    "take": "內容合作值唔值，要睇有冇授權收入同可量度導流兩樣。",
+    "hkImpact": [
+      "香港媒體可以把即時引用、存檔訓練同導流報表分開議價。",
+      "創作者保存原稿、發布日期及現行授權條款。",
+      "靠自然搜尋接單嘅商戶，可量度實際查詢及訂單，唔只睇曝光。"
+    ]
+  },
+  {
+    "id": "2026-12-26-fmf-audit-progress",
+    "rank": 7,
+    "date": "2026-12-26",
+    "title": "八家AI公司推進自願安全承諾，外評安排年底到期",
+    "excerpt": "Frontier Model Forum 12月23日公布執行進度，參與企業確認年底前安排內部檢查同外部評估，並於2027年1月底前設最低內部標準。",
+    "category": "AI治理與審計",
+    "sourceLabel": "Frontier Model Forum",
+    "sourceType": "官方公告",
+    "sourceUrl": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
+    "references": [],
+    "freshness": "72h",
+    "featured": false,
+    "readTime": "2 分鐘",
+    "verified": true,
+    "aisonScore": 8.1,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "睇1月指引有冇講清楚評估範圍、獨立性同公開程度。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "AI治理與審計",
+      "Frontier Model Forum"
+    ],
+    "quickTake": "Frontier Model Forum 12月23日公布執行進度，參與企業確認年底前安排內部檢查同外部評估，並於2027年1月底前設最低內部標準。屬自願承諾，唔等於政府發出牌照或認證。",
+    "summary": "安排外部評估唔等於評估結果已公開。",
+    "whatHappened": "Frontier Model Forum 12月23日公布執行進度，參與企業確認年底前安排內部檢查同外部評估，並於2027年1月底前設最低內部標準。屬自願承諾，唔等於政府發出牌照或認證。 技術委員會12月4日已設立；新進展係後續執行安排。",
+    "reportingContext": "技術委員會12月4日已設立；新進展係後續執行安排。",
+    "deepDive": "進度更新把內部控制、外部評估及董事會監督分開列出，審閱時唔應將其中一項當成其餘工作已完成。",
+    "whyImportant": "外評安排令企業採購多咗可問嘅證據，但未等於已公開每間公司嘅評估結果。",
+    "whatToWatch": "睇1月指引有冇講清楚評估範圍、獨立性同公開程度。",
+    "take": "搵到評估方只係起步，值錢嘅係可核實嘅結果同改善措施。",
+    "hkImpact": [
+      "大型買家可向供應商查問評估覆蓋邊個產品版本。",
+      "本地開發商可為高權限工具保留事故紀錄同負責人。",
+      "合規團隊要分清行業承諾同本身嘅法定通報義務。"
+    ]
+  },
+  {
+    "id": "2026-12-26-openai-eci-update",
+    "rank": 8,
+    "date": "2026-12-26",
+    "title": "OpenAI 加入七個內部模型更新 ECI 能力指標",
+    "excerpt": "OpenAI 12月23日更新 ECI 綜合能力指標，納入近期公開版本及七個之前未公開嘅內部模型。",
+    "category": "模型評估",
+    "sourceLabel": "OpenAI",
+    "sourceType": "官方公司文件",
+    "sourceUrl": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "references": [],
+    "freshness": "72h",
+    "featured": false,
+    "readTime": "2 分鐘",
+    "verified": true,
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "睇獨立評估會否得出相近趨勢。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "模型評估",
+      "OpenAI"
+    ],
+    "quickTake": "OpenAI 12月23日更新 ECI 綜合能力指標，納入近期公開版本及七個之前未公開嘅內部模型。按該公司口徑，最高分2025年升約9點，2026年再升約22點。",
+    "summary": "新增數據令指標顯示更快進步，唔代表新模型上架。",
+    "whatHappened": "OpenAI 12月23日更新 ECI 綜合能力指標，納入近期公開版本及七個之前未公開嘅內部模型。按該公司口徑，最高分2025年升約9點，2026年再升約22點。 呢次係更新原研究嘅數據範圍，唔係七款產品發布。",
+    "reportingContext": "呢次係更新原研究嘅數據範圍，唔係七款產品發布。",
+    "deepDive": "整合分數能顯示整體方向，但新加入樣本同任務構成會影響點樣解讀年度差距。",
+    "whyImportant": "加快係呢套指標嘅結果，唔等於所有任務進步同一幅度，更唔等於內部模型已開放。",
+    "whatToWatch": "睇獨立評估會否得出相近趨勢。",
+    "take": "用指標判斷方向，用真實工作決定係咪值得換模型。",
+    "hkImpact": [
+      "採購者用廣東話客服或本地表格做自己嘅驗收。",
+      "創作團隊比較實際改稿次數，唔只比較榜單。",
+      "開發者分開量度品質、成本同延遲。"
+    ]
+  },
+  {
+    "id": "2026-12-26-china-humanoid-market",
+    "rank": 9,
+    "date": "2026-12-26",
+    "title": "《金融時報》追蹤中國人形機械人出貨與倒閉潮",
+    "excerpt": "《金融時報》12月25日報道，中國人形機械人業今年估計出貨超過5萬部，同時過去兩年近30間企業結業。",
+    "category": "機械人與供應鏈",
+    "sourceLabel": "Financial Times",
+    "sourceType": "可靠媒體",
+    "sourceUrl": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+    "references": [],
+    "freshness": "24h",
+    "featured": false,
+    "readTime": "2 分鐘",
+    "verified": true,
+    "aisonScore": 7.7,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 3
+    },
+    "actionVerdict": "watch",
+    "actionReason": "睇邊啲試點有重複訂單，同實際上班時數高唔高。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "機械人與供應鏈",
+      "Financial Times"
+    ],
+    "quickTake": "《金融時報》12月25日報道，中國人形機械人業今年估計出貨超過5萬部，同時過去兩年近30間企業結業。出貨係報道估計，唔係已審計嘅全行業實績。",
+    "summary": "市場熱度一邊推高估計出貨，另一邊仍有企業離場。",
+    "whatHappened": "《金融時報》12月25日報道，中國人形機械人業今年估計出貨超過5萬部，同時過去兩年近30間企業結業。出貨係報道估計，唔係已審計嘅全行業實績。 今次新增係近期產業調查，未有單一全行業實績可用。",
+    "reportingContext": "今次新增係近期產業調查，未有單一全行業實績可用。",
+    "deepDive": "以出貨估計評估市場時，要區分已交貨、已投入日常營運及已具盈利三種口徑。",
+    "whyImportant": "展示、試點、量產同長期營運係四件事，熱度唔代表每間供應商都有持續維修能力。",
+    "whatToWatch": "睇邊啲試點有重複訂單，同實際上班時數高唔高。",
+    "take": "買機械人唔好買表演效果，先買得到售後同穩定工時。",
+    "hkImpact": [
+      "香港活動公司租用機械人，可要求現場後備方案。",
+      "物流或物管團隊驗收重複作業穩定性。",
+      "零件商留意客戶付款、維修同備件供應。"
+    ]
+  },
+  {
+    "id": "2026-12-26-pangram-42",
+    "rank": 10,
+    "date": "2026-12-26",
+    "title": "Pangram 4.2 更新AI文字檢測",
+    "excerpt": "Pangram 公開4.2模型卡，表示加入由較新前沿模型產生嘅訓練樣本，並修正若干問題。",
+    "category": "創作與AI識別",
+    "sourceLabel": "Pangram Labs",
+    "sourceType": "官方模型卡",
+    "sourceUrl": "https://www.pangram.com/research/model-card/pangram-4-2",
+    "references": [],
+    "freshness": "72h",
+    "featured": false,
+    "readTime": "2 分鐘",
+    "verified": true,
+    "aisonScore": 7.4,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 2,
+      "creator": 4,
+      "developer": 3
+    },
+    "actionVerdict": "watch",
+    "actionReason": "睇有冇獨立繁中、廣東話和中英夾雜文本測試。",
+    "actionVerdictSource": "editorial",
+    "tags": [
+      "創作與AI識別",
+      "Pangram Labs"
+    ],
+    "quickTake": "Pangram 公開4.2模型卡，表示加入由較新前沿模型產生嘅訓練樣本，並修正若干問題。新版本改善屬供應商自評，唔代表可證明特定作者有冇用AI。",
+    "summary": "更新主要應對較新生成模型嘅寫作風格。",
+    "whatHappened": "Pangram 公開4.2模型卡，表示加入由較新前沿模型產生嘅訓練樣本，並修正若干問題。新版本改善屬供應商自評，唔代表可證明特定作者有冇用AI。 模型卡描述係版本更新，而唔係一套證明作者身份嘅驗證機制。",
+    "reportingContext": "模型卡描述係版本更新，而唔係一套證明作者身份嘅驗證機制。",
+    "deepDive": "評估時應分開量度漏判同誤判，尤其係短文、翻譯稿同經人工編修嘅文字。",
+    "whyImportant": "生成模型寫作風格會轉，偵測器要更新；假陽性仍可帶來不公平處分。",
+    "whatToWatch": "睇有冇獨立繁中、廣東話和中英夾雜文本測試。",
+    "take": "文字偵測最多係覆核訊號，唔應當裁決引擎。",
+    "hkImpact": [
+      "學校唔好單憑分數判作弊，應核對草稿和修訂紀錄。",
+      "內容代理可喺自家雙語稿抽樣測誤判率。",
+      "創作者可保留版本記錄，方便出現爭議時對照。"
+    ]
+  }
+]
