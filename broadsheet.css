@@ -565,12 +565,19 @@ html[data-theme="dark"] body .primary-btn:hover{
   background:#efd382!important;border-color:#efd382!important;color:#171310!important;
 }
 
-/* Top nav subscribe CTA: dark text on gold in both light and dark modes */
+/* Top nav subscribe CTA: unified Concept D broadsheet styling */
 html[data-theme="dark"] body:not([data-page="home"]):not([data-page="admin"]):not(.admin-body):not(.notfound) .topbar .navlinks a.nav-subscribe,
 html[data-theme="dark"] body .topbar .navlinks a.nav-subscribe,
-html body .topbar .navlinks a.nav-subscribe,
-html body .d-nav a.d-nav-subscribe{
-  background:#C9A227!important;color:#14213A!important;border-radius:999px!important;font-weight:800!important;
+html[data-theme="dark"] body .d-nav a.d-nav-subscribe{
+  background:var(--d-gold,#e2bf5f)!important;color:#171310!important;border-radius:0!important;font-weight:700!important;border:1px solid var(--d-gold,#e2bf5f)!important;
+}
+html:not([data-theme="dark"]) body .topbar .navlinks a.nav-subscribe,
+html:not([data-theme="dark"]) body .d-nav a.d-nav-subscribe{
+  background:var(--d-red,#8c2b1f)!important;color:#fff!important;border-radius:0!important;font-weight:700!important;border:1px solid var(--d-red,#8c2b1f)!important;
+}
+html:not([data-theme="dark"]) body .topbar .navlinks a.nav-subscribe:hover,
+html:not([data-theme="dark"]) body .d-nav a.d-nav-subscribe:hover{
+  background:var(--d-ink,#1c1814)!important;border-color:var(--d-ink,#1c1814)!important;color:#faf7f0!important;
 }
 
 /* Footer: ensure readable contrast in light mode even without data-theme attr */
@@ -600,3 +607,107 @@ html:not([data-theme="dark"]) body[data-page="guides"] .guide-card-icon{color:#1
 /* Article dark mode: fact badge & source link button */
 html[data-theme="dark"] body .article-section-label.fact{background:rgba(141,224,178,.16)!important;color:#8DE0B2!important}
 html[data-theme="dark"] body .source-card a{background:#1E40AF!important;color:#F8FAFC!important;border-color:#60A5FA!important}
+
+/* ===== Impeccable Broadsheet Polish (2026-12-26) ===== */
+
+/* Newsletter card: generous inner padding so text and iframe never clip */
+body[data-page="home"] .subscribe-band .newsletter.newsroom-newsletter{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,380px)!important;
+  align-items:center!important;
+  gap:28px!important;
+  padding:28px 32px!important;
+  box-sizing:border-box!important;
+  max-width:860px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body[data-page="home"] .subscribe-band .newsletter.newsroom-newsletter > *{min-width:0!important}
+body[data-page="home"] .subscribe-band .newsletter-embed iframe{
+  width:100%!important;
+  max-width:100%!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:760px){
+  body[data-page="home"] .subscribe-band .newsletter.newsroom-newsletter{
+    grid-template-columns:1fr!important;
+    padding:22px 20px!important;
+    gap:20px!important;
+  }
+}
+
+/* Broadsheet lead HK impact block */
+.d-impact{
+  margin:14px 0 18px;
+  padding:12px 16px;
+  border-top:1px solid var(--d-line-soft,#ddd3c1);
+  border-bottom:1px solid var(--d-line-soft,#ddd3c1);
+  background:var(--d-paper-2,#f3ecdd);
+}
+.d-impact strong{
+  display:block;
+  margin-bottom:6px;
+  font-size:13px;
+  color:var(--d-red,#8c2b1f);
+  letter-spacing:.04em;
+}
+.d-impact ul{margin:0;padding-left:18px;font-size:14px;line-height:1.65;color:var(--d-ink,#1c1814)}
+.d-impact li + li{margin-top:4px}
+
+/* Masthead dateline symmetry & H1 tag reset */
+.d-dateline{
+  display:grid!important;
+  grid-template-columns:1fr auto 1fr!important;
+  align-items:center!important;
+  gap:12px!important;
+}
+.d-dateline > :first-child{justify-self:start}
+.d-dateline > .d-dateline-mid{justify-self:center;text-align:center}
+.d-dateline > :last-child{justify-self:end;text-align:right}
+h1.d-brand{margin:0;padding:0;font-weight:700}
+
+/* Readability floor & contrast fixes */
+html:not([data-theme="dark"]) body .brand small{font-size:11px!important;color:#4f463c!important}
+html:not([data-theme="dark"]) body .mini-label,
+html:not([data-theme="dark"]) body .section-head p#editionDate{
+  font-size:12px!important;
+  color:#4f463c!important;
+}
+html:not([data-theme="dark"]) body .category-pill b{
+  color:#3f372f!important;
+  background:rgba(28,24,20,.08)!important;
+}
+html:not([data-theme="dark"]) body .category-pill.active b{
+  color:#faf7f0!important;
+  background:rgba(255,255,255,.22)!important;
+}
+html:not([data-theme="dark"]) body .navlinks a:hover{color:#8c2b1f!important}
+
+/* Filter empty state recovery button */
+.empty .empty-reset{
+  display:inline-flex;
+  align-items:center;
+  margin-left:10px;
+  padding:6px 14px;
+  background:var(--d-ink,#1c1814);
+  color:var(--d-paper,#faf7f0);
+  border:1px solid var(--d-ink,#1c1814);
+  font-size:13px;
+  font-weight:600;
+  cursor:pointer;
+}
+.empty .empty-reset:hover{background:var(--d-red,#8c2b1f);border-color:var(--d-red,#8c2b1f)}
+
+/* Footer vertical rhythm & bottom baseline alignment */
+body .footer-group{gap:6px!important}
+body .footer-group a{line-height:1.45!important;padding:3px 0!important;min-height:auto!important;display:inline-block!important}
+body .footer .copyright{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  flex-wrap:wrap!important;
+  gap:12px!important;
+  padding-top:16px!important;
+}
+body .footer .copyright a{margin:0!important;line-height:1.4!important}
+

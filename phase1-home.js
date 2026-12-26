@@ -9,6 +9,14 @@
     const lead = (leadId && news.find(n => n.id === leadId)) || news[0];
     if (!lead) return;
     const esc = (v = '') => String(v).replace(/[&<>'"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[ch]));
+    const isBroadsheet = document.body?.classList.contains('d-ready') || !!document.getElementById('v6SignalHero');
+    if (isBroadsheet) {
+      const band = document.getElementById('answerBand');
+      if (band) band.hidden = true;
+      const deep = document.getElementById('leadDeepread');
+      if (deep) deep.hidden = true;
+      return;
+    }
     const band = document.getElementById('answerBand');
     if (band) {
       const lineEl = document.getElementById('answerLine');
