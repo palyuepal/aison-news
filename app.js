@@ -111,9 +111,24 @@ function renderArticle(){
  const primarySourceHtml=primarySourceHref?`<a href="${esc(primarySourceHref)}" target="_blank" rel="noopener noreferrer">${esc(n.sourceLabel||'官方來源')} ↗</a>`:`<span>${esc(n.sourceLabel||'官方來源')}</span>`;
  const body=$('#articleBody');if(!body)return;
  const whatText=String(n.whatHappened||n.summary||n.excerpt||'').trim();
+ const leadText=String(n.summary||n.excerpt||'').trim();
  const ctxText=n.reportingContext?String(storyContext(n)).trim():'';
- const showCtx=Boolean(ctxText)&&!whatText.includes(ctxText);
- body.innerHTML=`<section class="info-block take-first"><div class="take"><img src="assets/mascot.webp" alt="AIson"><div><h2>🐶 AIson 判斷</h2>${articleParagraph(n.take||'')}</div></div></section><section class="report-opening"><div class="report-kicker">AIson DETAILED REPORT</div><h2>30 秒睇明</h2>${articleParagraph(n.summary||n.excerpt)}</section><section class="info-block"><h2>📰 事件與背景</h2>${articleParagraph(whatText)}${showCtx?articleParagraph(ctxText):''}</section><section class="info-block deep-dive"><h2>🧭 深入解讀</h2>${articleParagraph(storyDeepDive(n))}${articleParagraph(n.whyImportant||'')}<div class="hkbox"><h2>🇭🇰 對香港嘅影響</h2><ul>${(n.hkImpact||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section><section class="info-block"><h2>👀 下一步睇甚麼？</h2>${articleParagraph(storyWatch(n))}</section><section class="article-subscribe-cta"><div><small>AIson MORNING BRIEF</small><h2>聽朝唔使自己追新聞。</h2><p>每日 3–5 分鐘，收到今日最重要 AI 新聞、香港影響同埋行動判斷。</p></div><a class="primary-btn" data-newsletter-link data-newsletter-source="article-end" data-analytics-slot="article-end" href="${esc(newsletterUrl('article-end'))}">免費每日寄到 Email →</a></section><div class="source"><span>核實來源</span>${primarySourceHtml}<span>· ${esc(n.sourceType||'來源')} · 文章日期 ${esc(fmt(n.date))}</span><span class="source-updated">資料庫更新：${esc(fmtBuildTime(STATUS.generatedAt||STATUS.lastBuild))}</span><a class="source-policy-link" href="methodology.html">編採方法與更正政策 →</a>${referenceLinks}</div>`;
+ const deepText=String(storyDeepDive(n)||'').trim();
+ const whyText=String(n.whyImportant||'').trim();
+ const watchText=String(storyWatch(n)||'').trim();
+ const seen=new Set();
+ const uniqPush=(arr,txt)=>{const t=String(txt||'').trim();if(!t||t.length<4)return;const key=t.slice(0,36);if(seen.has(key))return;seen.add(key);arr.push(t)};
+ const bodyParas=[];
+ uniqPush(bodyParas,leadText);
+ if(whatText&&!leadText.includes(whatText.slice(0,28)))uniqPush(bodyParas,whatText);
+ if(ctxText&&!whatText.includes(ctxText.slice(0,28)))uniqPush(bodyParas,ctxText);
+ uniqPush(bodyParas,whyText);
+ uniqPush(bodyParas,deepText);
+ const hkList=Array.isArray(n.hkImpact)?n.hkImpact.filter(Boolean):[];
+ const hkHtml=hkList.length?`<section class="info-block article-hk-block"><h2>對香港嘅影響</h2><ul>${hkList.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`:'';
+ const takeHtml=n.take?`<blockquote class="article-take-note"><strong>AIson 看法</strong>${articleParagraph(n.take)}</blockquote>`:'';
+ const watchHtml=watchText&&!seen.has(watchText.slice(0,36))?`<section class="info-block article-watch-block"><h2>後續留意</h2>${articleParagraph(watchText)}</section>`:'';
+ body.innerHTML=`<div class="article-prose-flow">${bodyParas.map(p=>articleParagraph(p)).join('')}</div>${hkHtml}${takeHtml}${watchHtml}<section class="article-subscribe-cta"><div><small>Morning Brief</small><h2>聽朝唔使自己追新聞。</h2><p>每日 3 分鐘，電郵直送今日 AI 重點同香港影響。</p></div><a class="primary-btn" data-newsletter-link data-newsletter-source="article-end" data-analytics-slot="article-end" href="${esc(newsletterUrl('article-end'))}">免費訂閱 Morning Brief →</a></section><div class="source"><span>核實來源</span>${primarySourceHtml}<span>· ${esc(n.sourceType||'來源')} · ${esc(fmt(n.date))}</span><span class="source-updated">更新時間：${esc(fmtBuildTime(STATUS.generatedAt||STATUS.lastBuild))}</span><a class="source-policy-link" href="methodology.html">編採方法與更正政策 →</a>${referenceLinks}</div>`;
  renderArticleNavigation();updateBookmarkButton();
  if(!window.AISON_ARTICLE_ID){const d=$('meta[name="description"]');if(d)d.content=n.excerpt;const ld={"@context":"https://schema.org","@type":"NewsArticle","headline":n.title,"datePublished":n.date,"dateModified":n.updatedAt||n.date,"description":n.excerpt,"mainEntityOfPage":location.href,"publisher":{"@type":"Organization","name":"AIson","logo":{"@type":"ImageObject","url":new URL('assets/icon-512.png',document.baseURI).href}},"author":{"@type":"Organization","name":"AIson"}};if($('#jsonld'))$('#jsonld').textContent=JSON.stringify(ld)}
 }

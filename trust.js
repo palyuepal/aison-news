@@ -39,36 +39,15 @@
     `;document.head.appendChild(style);
   }
   function labelSections(){
-    const sections=[...document.querySelectorAll('#articleBody .info-block')];
-    sections.forEach(section=>{
-      if(section.querySelector('.article-section-label'))return;
-      const heading=section.querySelector('h2');if(!heading)return;
-      const title=heading.textContent||'';
-      let cls='',label='';
-      if(title.includes('目前已知')||title.includes('事件與背景')){cls='fact';label='✅ 已確認事實'}
-      else if(title.includes('事件背景')||title.includes('深入解讀')){cls='context';label='🟡 背景、機制與仍待驗證部分'}
-      else if(title.includes('AIson Take')||title.includes('AIson 判斷')){cls='analysis';label='🧠 AIson 分析'}
-      if(!label)return;
-      const node=document.createElement('small');node.className='article-section-label '+cls;node.textContent=label;heading.insertAdjacentElement('afterend',node);
-    });
+    /* Disabled in single-flow editorial redesign: headings stay clean without emoji badges */
   }
   function renderQuickRead(n){
-    const body=document.querySelector('#articleBody');
-    if(!body||document.querySelector('.article-quick-read'))return;
-    addDeepReadStyles();
+    /* Disabled in single-flow editorial redesign: keep Deep Read badge only, remove 3-box Quick Read overlay */
     const deep=deepReadReady(n);
     if(deep&&!document.querySelector('.article-depth-pill')){
       const meta=document.querySelector('#articleMeta');
-      if(meta){const badge=document.createElement('span');badge.className='article-depth-pill';badge.textContent='DEEP READ';meta.appendChild(badge)}
+      if(meta){const badge=document.createElement('span');badge.className='article-depth-pill';badge.textContent='深度報道';meta.appendChild(badge)}
     }
-    const box=document.createElement('section');box.className='article-quick-read';box.setAttribute('aria-label','30 秒睇懂');
-    const confirmed=compact(n.summary||n.whatHappened||n.excerpt,230);
-    const important=compact(n.whyImportant||n.reportingContext||n.excerpt,210);
-    const hk=compact((n.hkImpact||[])[0]||'完整文章會整理這則消息對香港讀者、公司及創作者的實際影響。',210);
-    box.innerHTML=`<div class="article-quick-head"><div><small>AIson QUICK READ</small><h2>30 秒睇懂</h2></div><span class="article-quick-mode">${deep?'DEEP READ':'FULL REPORT'}</span></div><div class="article-quick-grid"><div class="article-quick-item"><b>✅ 已確認</b><p>${esc(confirmed)}</p></div><div class="article-quick-item"><b>🎯 點解重要</b><p>${esc(important)}</p></div><div class="article-quick-item"><b>🇭🇰 香港角度</b><p>${esc(hk)}</p></div></div><div class="article-truth-key"><span>✅ 已確認 = 有來源支持</span><span>🟡 背景 = 有限制或仍待細節</span><span>🧠 AIson 分析 = 判斷，不當作事實</span></div>`;
-    const guide=body.querySelector(':scope > .reader-guide');
-    if(guide)guide.insertAdjacentElement('afterend',box);else body.prepend(box);
-    labelSections();
   }
   function hydrateFollowUpTitle(followUpId,link){
     if(!followUpId||!link)return;
