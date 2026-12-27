@@ -32,6 +32,43 @@ async function boundedText(url, fetcher) {
   return new TextDecoder().decode(bytes);
 }
 async function sha(text) {return [...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))].map(x=>x.toString(16).padStart(2,'0')).join('');}
+function cfemailDecode(hex) {
+  const bytes=hex.match(/../g).map(pair=>parseInt(pair,16));
+  const key=bytes[0];
+  return new TextDecoder().decode(new Uint8Array(bytes.slice(1).map(byte=>byte^key)));
+}
+export function stripCloudflareRewrites(text) {
+  // Undo Cloudflare's in-transit rewrites of a served HTML page. Mirrors
+  // tools/check_freshness.py (the deploy-time verifier), which implements
+  // the same logic in Python. Since aison.hk sits behind the Cloudflare
+  // proxy, two features rewrite every HTML response, so the bytes served
+  // never match the bytes deployed -- even though the deployed content is
+  // correct:
+  // 1. Email Address Obfuscation rewrites each mailto: link into a
+  //    /cdn-cgi/l/email-protection#... href plus a __cf_email__ span, and
+  //    injects the email-decode.min.js script. The encoding uses a random
+  //    XOR key per response, so served bytes differ on every fetch.
+  //    Decoding restores the exact deployed bytes. (A link whose visible
+  //    text is not an email address keeps its text; only its href is
+  //    rewritten, and the decode restores that too.)
+  // 2. Search for Agents injects four agent:* meta tags into every HTML
+  //    page. The deployed files contain no such tags, so removing them
+  //    restores the exact deployed bytes.
+  // Only these two known rewrites are undone. Anything else that changes
+  // the served bytes still makes the receipt hash comparison fail, so the
+  // check stays fail-closed: an unknown modification is reported, never
+  // silently accepted. If Cloudflare changes either rewrite's format, the
+  // patterns below stop matching, the leftover markup breaks the hash, and
+  // the check fails loudly -- which is the correct outcome.
+  text=text.replace(/<script data-cfasync="false" src="\/cdn-cgi\/scripts\/[^"]*?\/email-decode\.min\.js"><\/script>/g,'');
+  text=text.replace(/href="\/cdn-cgi\/l\/email-protection#([0-9a-fA-F]+)"/g,(_,hex)=>{
+    const decoded=cfemailDecode(hex);
+    return 'href="'+(decoded.startsWith('mailto:')?decoded:'mailto:'+decoded)+'"';
+  });
+  text=text.replace(/<span class="__cf_email__" data-cfemail="([0-9a-fA-F]+)">\[email&#160;protected\]<\/span>/g,(_,hex)=>cfemailDecode(hex));
+  text=text.replace(/<meta name="agent:(?:instructions|endpoint|method|documentation)" content="[^"]*">/g,'');
+  return text;
+}
 export async function inspect(now=new Date(),fetcher=fetch) {
   const clock=editionClock(now); const stamp=now.getTime();
   const read = url=>boundedText(url+(url.includes('?')?'&':'?')+'watch='+stamp,fetcher);
@@ -48,7 +85,13 @@ export async function inspect(now=new Date(),fetcher=fetch) {
     const texts={};
     // Keep simultaneous outgoing connections below platform limits.
     for (const group of [ARTIFACTS.slice(0,2),ARTIFACTS.slice(2)]) {
-      await Promise.all(group.map(async path=>{texts[path]=await read(SITE+path);if(await sha(texts[path])!==receipt.artifacts[path])throw new Error('Public hash mismatch: '+path);}));
+      await Promise.all(group.map(async path=>{
+        texts[path]=await read(SITE+path);
+        // Cloudflare rewrites served HTML in transit (see stripCloudflareRewrites);
+        // undo the known rewrites before comparing with the deploy receipt.
+        const comparable=path.endsWith('.html')?stripCloudflareRewrites(texts[path]):texts[path];
+        if(await sha(comparable)!==receipt.artifacts[path])throw new Error('Public hash mismatch: '+path);
+      }));
     }
     result.checks.push('public-artifacts');
     const rows=payload(texts['data/latest.js'],'AISON_NEWS');
