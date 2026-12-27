@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "dailyOneLiner": "今日 AI 由通用模型走向辦公、音訊同銷售專用工具，算力投資與安全審查亦繼續推進。",
+  "top3Ids": [
+    "2026-12-27-tencent-hy41",
+    "2026-12-27-japan-growth-investment",
+    "2026-12-27-openai-eim1-retrospective"
+  ],
+  "threeThemes": [
+    {
+      "title": "開放與專用模型",
+      "summary": "混元、Uni-Merge 同 ACT-1 走三條路。",
+      "watch": "同一批繁中任務比較實測。"
+    },
+    {
+      "title": "算力同晶片投入",
+      "summary": "日本、成都、SK hynix 同科創板各有推進。",
+      "watch": "看申請、撥款與交付。"
+    },
+    {
+      "title": "創作與管控",
+      "summary": "兩套音訊工具擴大選擇，EIM-1 復盤提醒團隊保留人工紀錄。",
+      "watch": "追蹤審批、授權同可用區域。"
+    }
+  ],
+  "biggestChange": "託管 API 與開放權重令開發團隊可以按資料、成本與運維要求選擇部署方式。",
+  "watchTomorrow": "留意混元港區可用性、音訊工具方案限制及日本計劃的個別項目安排。"
+}

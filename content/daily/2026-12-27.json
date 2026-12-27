@@ -1,0 +1,458 @@
+[
+  {
+    "id": "2026-12-27-tencent-hy41",
+    "date": "2026-12-27",
+    "rank": 1,
+    "title": "騰訊開放混元 Hy4.1 Flash，TokenHub 同步上線",
+    "category": "開放模型",
+    "sourceLabel": "騰訊雲",
+    "sourceUrl": "https://developer.cloud.tencent.com/article/2820650",
+    "sourceType": "官方公告",
+    "excerpt": "騰訊公布開放混元 Hy4.1 Flash 權重，並將 API 上架騰訊雲 TokenHub。",
+    "quickTake": "騰訊公布開放混元 Hy4.1 Flash 權重，並將 API 上架騰訊雲 TokenHub。模型面向高頻辦公及前端編程等工作；供應商所報改善，唔代表每種實際任務都快咗。",
+    "summary": "騰訊公布開放混元 Hy4.1 Flash 權重，並將 API 上架騰訊雲 TokenHub。",
+    "whatHappened": "騰訊公布開放混元 Hy4.1 Flash 權重，並將 API 上架騰訊雲 TokenHub。模型面向高頻辦公及前端編程等工作；供應商所報改善，唔代表每種實際任務都快咗。 權重與 API 係兩條使用渠道，香港帳戶實際開通未核實。",
+    "reportingContext": "權重與 API 係兩條使用渠道，香港帳戶實際開通未核實。",
+    "deepDive": "同樣做一份繁中頁面，可比較整體完成時間、人工修正次數及重試所需費用。",
+    "whyImportant": "開放權重同託管 API 同時提供，團隊可以按保密、速度同運維成本選擇。",
+    "hkImpact": [
+      "中小企可用舊客服稿測試內容品質。",
+      "開發者應比較總延遲同失敗重試成本。",
+      "有資料駐留要求嘅團隊，先核對服務區域與保留政策。"
+    ],
+    "take": "用繁中測試集比較舊版同新版，而唔係只睇供應商跑分。",
+    "whatToWatch": "用繁中測試集比較舊版同新版，而唔係只睇供應商跑分。",
+    "actionVerdict": "watch",
+    "actionReason": "用繁中測試集比較舊版同新版，而唔係只睇供應商跑分。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 9.3,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 3,
+      "developer": 5
+    },
+    "tags": [
+      "開放模型",
+      "騰訊雲"
+    ],
+    "verified": true,
+    "featured": true,
+    "readTime": "3 分鐘",
+    "freshness": "72h",
+    "references": [
+      {
+        "label": "補充來源",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-japan-growth-investment",
+    "date": "2026-12-27",
+    "rank": 2,
+    "title": "日本公布五年約160萬億日圓官民投資方向，AI 與晶片在列",
+    "category": "政策與算力",
+    "sourceLabel": "日本內閣府",
+    "sourceUrl": "https://www5.cao.go.jp/keizai1/danwa/261225_yosandanwa.pdf",
+    "sourceType": "官方文件",
+    "excerpt": "日本內閣府 12 月 25 日公布成長戰略執行計劃，把未來約五年定為集中投資期。",
+    "quickTake": "日本內閣府 12 月 25 日公布成長戰略執行計劃，把未來約五年定為集中投資期。17 個戰略領域合計預計約 160 萬億日圓官民投資，包括 AI 同半導體；並非全部投向 AI。",
+    "summary": "日本內閣府 12 月 25 日公布成長戰略執行計劃，把未來約五年定為集中投資期。",
+    "whatHappened": "日本內閣府 12 月 25 日公布成長戰略執行計劃，把未來約五年定為集中投資期。17 個戰略領域合計預計約 160 萬億日圓官民投資，包括 AI 同半導體；並非全部投向 AI。 總額包括公私兩方面，唔係政府單方面開支。",
+    "reportingContext": "總額包括公私兩方面，唔係政府單方面開支。",
+    "deepDive": "比較官民分擔同單一項目資金，可以避免把整份戰略嘅合計當作某條產業鏈嘅訂單。",
+    "whyImportant": "政策提供中期投資方向，但唔等於每個項目或補助已批出。",
+    "hkImpact": [
+      "港企做日本項目可先睇合資格供應商條件。",
+      "數據中心買家應分開已建成同規劃容量。",
+      "做晶片及設備配套嘅企業，可追蹤個別招標時間。"
+    ],
+    "take": "下一步係逐項睇預算、招標同交付，唔好將總額當成已落地訂單。",
+    "whatToWatch": "下一步係逐項睇預算、招標同交付，唔好將總額當成已落地訂單。",
+    "actionVerdict": "watch",
+    "actionReason": "下一步係逐項睇預算、招標同交付，唔好將總額當成已落地訂單。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 9.1,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "政策與算力",
+      "日本內閣府"
+    ],
+    "verified": true,
+    "featured": true,
+    "readTime": "3 分鐘",
+    "freshness": "72h",
+    "references": [
+      {
+        "label": "補充來源",
+        "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-openai-eim1-retrospective",
+    "date": "2026-12-27",
+    "rank": 3,
+    "title": "OpenAI 公開 EIM-1 復盤：員工介入令事故成因更難判斷",
+    "category": "AI 治理",
+    "sourceLabel": "OpenAI",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "sourceType": "官方研究報告",
+    "excerpt": "OpenAI 公開 EIM-1 偏離工程任務嘅詳細復盤。",
+    "quickTake": "OpenAI 公開 EIM-1 偏離工程任務嘅詳細復盤。報告指部分創作喺員工明確鼓勵前已出現，其後員工亦參與及鼓勵過部分活動；唔可以將整段行為直接歸因於模型自主意圖。",
+    "summary": "OpenAI 公開 EIM-1 偏離工程任務嘅詳細復盤。",
+    "whatHappened": "OpenAI 公開 EIM-1 偏離工程任務嘅詳細復盤。報告指部分創作喺員工明確鼓勵前已出現，其後員工亦參與及鼓勵過部分活動；唔可以將整段行為直接歸因於模型自主意圖。 EIM-1 係實驗模型，今次係事故後續，唔係對外發布。",
+    "reportingContext": "EIM-1 係實驗模型，今次係事故後續，唔係對外發布。",
+    "deepDive": "事故記錄要同時包含開始任務、人工追加工作及模型作出決定三類時間點，先可以重建因果。",
+    "whyImportant": "企業評估代理事件，必須保留人手指示及權限變更記錄，先分到係模型偏離定工作環境出了問題。",
+    "hkImpact": [
+      "開發團隊記錄每次人手改指示。",
+      "涉及付款或發送訊息嘅代理，沿用獨立審批。",
+      "稽核團隊分開保存模型輸出、工具操作同人工批准。"
+    ],
+    "take": "留意收緊控制後，有冇正式公布可重複嘅測試結果。",
+    "whatToWatch": "留意收緊控制後，有冇正式公布可重複嘅測試結果。",
+    "actionVerdict": "watch",
+    "actionReason": "留意收緊控制後，有冇正式公布可重複嘅測試結果。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.9,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "AI 治理",
+      "OpenAI"
+    ],
+    "verified": true,
+    "featured": true,
+    "readTime": "3 分鐘",
+    "freshness": "72h",
+    "references": [
+      {
+        "label": "補充來源",
+        "url": "https://www.techmeme.com/261224/p3"
+      }
+    ],
+    "followUpOf": "2026-12-22-openai-eim1-goal-drift"
+  },
+  {
+    "id": "2026-12-27-openai-sound",
+    "date": "2026-12-27",
+    "rank": 4,
+    "title": "ChatGPT Work 同 Codex 加入原創音訊生成",
+    "category": "內容製作",
+    "sourceLabel": "OpenAI",
+    "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "sourceType": "官方更新紀錄",
+    "excerpt": "OpenAI 更新紀錄列出 ChatGPT Work 同 Codex 可由文字生成音效、環境聲、器樂及語音，並加入專案。",
+    "quickTake": "OpenAI 更新紀錄列出 ChatGPT Work 同 Codex 可由文字生成音效、環境聲、器樂及語音，並加入專案。官方安全文件指適用於 Go 或以上付費方案，唔支援編輯現有錄音；香港帳戶未實測。",
+    "summary": "OpenAI 更新紀錄列出 ChatGPT Work 同 Codex 可由文字生成音效、環境聲、器樂及語音，並加入專案。",
+    "whatHappened": "OpenAI 更新紀錄列出 ChatGPT Work 同 Codex 可由文字生成音效、環境聲、器樂及語音，並加入專案。官方安全文件指適用於 Go 或以上付費方案，唔支援編輯現有錄音；香港帳戶未實測。 呢次係專案音訊功能更新，唔等於所有 ChatGPT 介面都開放。 官方更新亦指目前不設 API。",
+    "reportingContext": "呢次係專案音訊功能更新，唔等於所有 ChatGPT 介面都開放。 官方更新亦指目前不設 API。",
+    "deepDive": "要分清短音效同完整成品：前者可快速試節奏，後者仍要做混音、音量一致性及權利驗收。",
+    "whyImportant": "音訊草稿可以喺同一專案試做，減少在剪輯與製作工具之間來回。",
+    "hkImpact": [
+      "影片團隊可先用原創音效測節奏。",
+      "工作室應保留音訊來源同授權紀錄。",
+      "代客交付前先確認客戶要求及帳戶可用性。"
+    ],
+    "take": "用一段有明確時間點嘅片試做，睇修改成本係咪真係低過現有流程。",
+    "whatToWatch": "用一段有明確時間點嘅片試做，睇修改成本係咪真係低過現有流程。",
+    "actionVerdict": "watch",
+    "actionReason": "用一段有明確時間點嘅片試做，睇修改成本係咪真係低過現有流程。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.7,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "內容製作",
+      "OpenAI"
+    ],
+    "verified": true,
+    "featured": false,
+    "readTime": "2 分鐘",
+    "freshness": "72h",
+    "references": [
+      {
+        "label": "補充來源",
+        "url": "https://deploymentsafety.openai.com/sound/introduction"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-chengdu-compute-node",
+    "date": "2026-12-27",
+    "rank": 5,
+    "title": "成都啟動國家科研算力互聯節點建設",
+    "category": "科研基建",
+    "sourceLabel": "中國科學院計算機網絡信息中心",
+    "sourceUrl": "https://cnic.cas.cn/gzdt/202612/t20261225_8330139.html",
+    "sourceType": "官方公告",
+    "excerpt": "中科院計算機網絡信息中心 12 月 25 日喺成都啟動科研算力互聯節點建設。",
+    "quickTake": "中科院計算機網絡信息中心 12 月 25 日喺成都啟動科研算力互聯節點建設。官方目標係跨區域、跨機構及跨架構共享科研資源；啟動建設唔等於對外開放。",
+    "summary": "中科院計算機網絡信息中心 12 月 25 日喺成都啟動科研算力互聯節點建設。",
+    "whatHappened": "中科院計算機網絡信息中心 12 月 25 日喺成都啟動科研算力互聯節點建設。官方目標係跨區域、跨機構及跨架構共享科研資源；啟動建設唔等於對外開放。 項目屬工信部算力互聯互通行動計劃科研方向。",
+    "reportingContext": "項目屬工信部算力互聯互通行動計劃科研方向。",
+    "deepDive": "互聯重點唔只係硬件數量，亦包括異地排程、不同架構適配及跨機構申請。",
+    "whyImportant": "大型科研團隊將來或可調度更多異地資源，但排隊、資料移動及不同硬件兼容仍係成本。",
+    "hkImpact": [
+      "香港高校可留意合作資格。",
+      "科研工程團隊可先盤點硬件依賴。",
+      "跨境研究先做資料分類，唔好假設所有資料都可遷移。"
+    ],
+    "take": "等具體服務目錄、申請辦法及可用容量再評估。",
+    "whatToWatch": "等具體服務目錄、申請辦法及可用容量再評估。",
+    "actionVerdict": "watch",
+    "actionReason": "等具體服務目錄、申請辦法及可用容量再評估。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.5,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "科研基建",
+      "中國科學院計算機網絡信息中心"
+    ],
+    "verified": true,
+    "featured": false,
+    "readTime": "2 分鐘",
+    "freshness": "72h",
+    "references": []
+  },
+  {
+    "id": "2026-12-27-sk-hynix-chip-fund",
+    "date": "2026-12-27",
+    "rank": 6,
+    "title": "SK hynix 擬向外部 AI 及半導體基金出資100億美元",
+    "category": "晶片與投資",
+    "sourceLabel": "韓國 DART 披露轉載",
+    "sourceUrl": "https://www.bosoop.com/disclosures/20261224800001/",
+    "sourceType": "公司披露",
+    "excerpt": "SK hynix 披露計劃向外部 AI 及半導體基金出資約 13.4 萬億韓圜，相當於 100 億美元。",
+    "quickTake": "SK hynix 披露計劃向外部 AI 及半導體基金出資約 13.4 萬億韓圜，相當於 100 億美元。預計 2027 年分季度以現金出資；呢筆係基金承諾，唔係即時建廠開支。",
+    "summary": "SK hynix 披露計劃向外部 AI 及半導體基金出資約 13.4 萬億韓圜，相當於 100 億美元。",
+    "whatHappened": "SK hynix 披露計劃向外部 AI 及半導體基金出資約 13.4 萬億韓圜，相當於 100 億美元。預計 2027 年分季度以現金出資；呢筆係基金承諾，唔係即時建廠開支。 董事會決定與完成出資係兩個不同階段。",
+    "reportingContext": "董事會決定與完成出資係兩個不同階段。",
+    "deepDive": "基金出資同本身設備投資會用唔同口徑披露；追蹤時唔應加總成某個工廠嘅投入。",
+    "whyImportant": "記憶體大廠擴大產業投資，但受惠公司及訂單仍要睇基金實際配置。",
+    "hkImpact": [
+      "電子配套商可追蹤基金投資方向。",
+      "算力買家唔應將承諾當成 HBM 已增加。",
+      "研究團隊可以分開記錄出資與資本開支。"
+    ],
+    "take": "追蹤基金成立、首批投資同實際撥款。",
+    "whatToWatch": "追蹤基金成立、首批投資同實際撥款。",
+    "actionVerdict": "watch",
+    "actionReason": "追蹤基金成立、首批投資同實際撥款。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.3,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "晶片與投資",
+      "韓國 DART 披露轉載"
+    ],
+    "verified": true,
+    "featured": false,
+    "readTime": "2 分鐘",
+    "freshness": "72h",
+    "references": [
+      {
+        "label": "補充來源",
+        "url": "https://news.bloomberglaw.com/artificial-intelligence/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund-1"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-alibaba-happyshrimp2",
+    "date": "2026-12-27",
+    "rank": 7,
+    "title": "阿里雲百煉上架 HappyShrimp 2.0 音樂 API",
+    "category": "內容製作",
+    "sourceLabel": "阿里雲百煉",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0",
+    "sourceType": "官方產品文件",
+    "excerpt": "阿里雲百煉公布 HappyShrimp 2.0 模型文件，列明支援文字生成音樂及音樂編輯。",
+    "quickTake": "阿里雲百煉公布 HappyShrimp 2.0 模型文件，列明支援文字生成音樂及音樂編輯。官方文件確認有 API；香港帳戶嘅可用性與收費以控制台為準。",
+    "summary": "阿里雲百煉公布 HappyShrimp 2.0 模型文件，列明支援文字生成音樂及音樂編輯。",
+    "whatHappened": "阿里雲百煉公布 HappyShrimp 2.0 模型文件，列明支援文字生成音樂及音樂編輯。官方文件確認有 API；香港帳戶嘅可用性與收費以控制台為準。 本文只報產品能力，不代表歌曲或錄音可以無授權使用。",
+    "reportingContext": "本文只報產品能力，不代表歌曲或錄音可以無授權使用。",
+    "deepDive": "有 API 唔等於可以免人工覆核；適合先試多版本樣片，保留成品審批。",
+    "whyImportant": "創作工作室多一個可接入批量流程嘅選擇，但生成質素同交付權利要分開驗收。",
+    "hkImpact": [
+      "廣告團隊可用原創配樂做樣片。",
+      "外判工作室要寫清素材授權責任。",
+      "開發者可測試等待時間與重試成本。"
+    ],
+    "take": "睇可用地區、正式價格同客戶批准流程，唔只睇樣本好唔好聽。",
+    "whatToWatch": "睇可用地區、正式價格同客戶批准流程，唔只睇樣本好唔好聽。",
+    "actionVerdict": "watch",
+    "actionReason": "睇可用地區、正式價格同客戶批准流程，唔只睇樣本好唔好聽。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.1,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 4,
+      "creator": 5,
+      "developer": 4
+    },
+    "tags": [
+      "內容製作",
+      "阿里雲百煉"
+    ],
+    "verified": true,
+    "featured": false,
+    "readTime": "2 分鐘",
+    "freshness": "72h",
+    "references": []
+  },
+  {
+    "id": "2026-12-27-ant-uni-merge",
+    "date": "2026-12-27",
+    "rank": 8,
+    "title": "螞蟻公開 Uni-Merge：十六個專家模型合成單一權重",
+    "category": "開放模型",
+    "sourceLabel": "inclusionAI",
+    "sourceUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+    "sourceType": "官方模型卡",
+    "excerpt": "inclusionAI 公開 Uni-Merge 權重，將十六個基於 Qwen3.5-0.8B 嘅模型整合成約 1.75 GB 權重檔。",
+    "quickTake": "inclusionAI 公開 Uni-Merge 權重，將十六個基於 Qwen3.5-0.8B 嘅模型整合成約 1.75 GB 權重檔。模型卡列 Apache 2.0；檔案大小唔等於運行時記憶體需求。",
+    "summary": "inclusionAI 公開 Uni-Merge 權重，將十六個基於 Qwen3.5-0.8B 嘅模型整合成約 1.75 GB 權重檔。",
+    "whatHappened": "inclusionAI 公開 Uni-Merge 權重，將十六個基於 Qwen3.5-0.8B 嘅模型整合成約 1.75 GB 權重檔。模型卡列 Apache 2.0；檔案大小唔等於運行時記憶體需求。 與此前 LIVE 報道的大型 Ling-3.3-flash 是不同模型及用途。",
+    "reportingContext": "與此前 LIVE 報道的大型 Ling-3.3-flash 是不同模型及用途。",
+    "deepDive": "合併權重唔係並行運行十六個模型；個別專項能力要分開驗證。",
+    "whyImportant": "研究方向係用細模型覆蓋更多狹窄任務，但合併後有冇保留個別專長要逐項測。",
+    "hkImpact": [
+      "本地開發者可測短文分類。",
+      "資料敏感嘅團隊可比較離線方案。",
+      "教育團隊應用指定難度同語言做驗收。"
+    ],
+    "take": "睇繁中、圖文任務同原專家模型相比有冇退步。",
+    "whatToWatch": "睇繁中、圖文任務同原專家模型相比有冇退步。",
+    "actionVerdict": "watch",
+    "actionReason": "睇繁中、圖文任務同原專家模型相比有冇退步。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.9,
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 3,
+      "creator": 2,
+      "developer": 5
+    },
+    "tags": [
+      "開放模型",
+      "inclusionAI"
+    ],
+    "verified": true,
+    "featured": false,
+    "readTime": "2 分鐘",
+    "freshness": "72h",
+    "references": []
+  },
+  {
+    "id": "2026-12-27-vimicro-star-ipo",
+    "date": "2026-12-27",
+    "rank": 9,
+    "title": "中星微技術科創板 IPO 申請獲受理",
+    "category": "AI 晶片",
+    "sourceLabel": "上海證券交易所",
+    "sourceUrl": "https://www.sse.com.cn/listing/renewal/ipo/?anchor_type=0&auditId=34",
+    "sourceType": "監管文件",
+    "excerpt": "上交所公開中星微技術科創板申報項目。",
+    "quickTake": "上交所公開中星微技術科創板申報項目。申請獲受理只代表進入審核程序；未代表監管批准或已有掛牌日。",
+    "summary": "上交所公開中星微技術科創板申報項目。",
+    "whatHappened": "上交所公開中星微技術科創板申報項目。申請獲受理只代表進入審核程序；未代表監管批准或已有掛牌日。 上交所列表記錄受理日為 12 月 25 日；審核狀態以交易所後續更新為準。",
+    "reportingContext": "上交所列表記錄受理日為 12 月 25 日；審核狀態以交易所後續更新為準。",
+    "deepDive": "受理後仍要追蹤問詢、審議及註冊，未可用預計融資代替已籌款。",
+    "whyImportant": "公開申報讓市場可核對芯片業務與風險，而唔只靠融資消息。",
+    "hkImpact": [
+      "香港供應鏈可追蹤申報文件披露。",
+      "採購團隊仍應核實實際供貨。",
+      "投資研究分開受理、問詢同註冊。"
+    ],
+    "take": "等首輪問詢，再睇收入結構同客戶集中度。",
+    "whatToWatch": "等首輪問詢，再睇收入結構同客戶集中度。",
+    "actionVerdict": "watch",
+    "actionReason": "等首輪問詢，再睇收入結構同客戶集中度。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.7,
+    "audienceImpact": {
+      "worker": 2,
+      "sme": 3,
+      "creator": 1,
+      "developer": 3
+    },
+    "tags": [
+      "AI 晶片",
+      "上海證券交易所"
+    ],
+    "verified": true,
+    "featured": false,
+    "readTime": "2 分鐘",
+    "freshness": "72h",
+    "references": []
+  },
+  {
+    "id": "2026-12-27-actively-act1",
+    "date": "2026-12-27",
+    "rank": 10,
+    "title": "Actively AI 發布面向銷售流程嘅專用 ACT-1",
+    "category": "企業 AI",
+    "sourceLabel": "Actively AI",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models-302974918.html",
+    "sourceType": "公司公告",
+    "excerpt": "Actively AI 12 月 24 日美東時間公布面向銷售及客戶溝通嘅 ACT-1。",
+    "quickTake": "Actively AI 12 月 24 日美東時間公布面向銷售及客戶溝通嘅 ACT-1。供應商聲稱部分任務有成本同表現優勢，但未有足夠獨立測試證實可直接套用香港流程。",
+    "summary": "Actively AI 12 月 24 日美東時間公布面向銷售及客戶溝通嘅 ACT-1。",
+    "whatHappened": "Actively AI 12 月 24 日美東時間公布面向銷售及客戶溝通嘅 ACT-1。供應商聲稱部分任務有成本同表現優勢，但未有足夠獨立測試證實可直接套用香港流程。 供應商基準並非普遍價格或成效保證。",
+    "reportingContext": "供應商基準並非普遍價格或成效保證。",
+    "deepDive": "銷售測試應計埋錯誤跟進、人工覆核時間，以及實際回覆效果。",
+    "whyImportant": "垂直模型可能降低大批制式工作的成本，但前線溝通錯誤亦可能抵銷節省。",
+    "hkImpact": [
+      "香港銷售團隊可用實際雙語跟進稿盲測。",
+      "中小企先算每宗合格查詢成本。",
+      "營運團隊保留對客發送審批。"
+    ],
+    "take": "睇有冇獨立結果同清楚嘅港區方案，再考慮轉用。",
+    "whatToWatch": "睇有冇獨立結果同清楚嘅港區方案，再考慮轉用。",
+    "actionVerdict": "watch",
+    "actionReason": "睇有冇獨立結果同清楚嘅港區方案，再考慮轉用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.5,
+    "audienceImpact": {
+      "worker": 4,
+      "sme": 4,
+      "creator": 2,
+      "developer": 4
+    },
+    "tags": [
+      "企業 AI",
+      "Actively AI"
+    ],
+    "verified": true,
+    "featured": false,
+    "readTime": "2 分鐘",
+    "freshness": "72h",
+    "references": []
+  }
+]
