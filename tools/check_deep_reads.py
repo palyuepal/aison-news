@@ -148,6 +148,22 @@ def main() -> int:
             f"hk={values['hkImpact']}"
         )
 
+    daily_warnings: list[str] = []
+    for story in stories:
+        vals = metrics(story)
+        sid = story.get("id")
+        if vals["total"] < 600:
+            daily_warnings.append(f"{sid}: total={vals['total']} chars (< 600 Daily 10 depth target)")
+        w_txt = "".join(str(story.get("whatToWatch") or "").split())
+        t_txt = "".join(str(story.get("take") or "").split())
+        if w_txt and t_txt and w_txt == t_txt:
+            daily_warnings.append(f"{sid}: whatToWatch duplicates take verbatim")
+
+    if daily_warnings:
+        print("  Daily 10 depth/duplication warnings (advisory):")
+        for warn in daily_warnings:
+            print(f"    - WARN: {warn}")
+
     print(f"  Deep Reads ready: {ready_count}/{min(3,len(stories))} (editorial target is 2–3 when evidence supports it; not a hard quota)")
     if errors:
         print("Deep Read quality gate failed:", file=sys.stderr)

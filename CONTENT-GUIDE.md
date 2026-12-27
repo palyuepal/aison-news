@@ -26,7 +26,17 @@
 
 舊文章會保留原文與永久連結；build 會為未有 `quickTake`／`actionVerdict` 的歷史文章提供保守的閱讀提示，但不會虛構 AIson Score 或 audienceImpact。
 
-一般 Daily 10 以約 800–1,500 個實質中文字為目標。這是內容深度目標，不是字數 KPI；如果可靠資料不足，寧可較短，不可用重複、常識背景或推測灌水。
+一般 Daily 10 以約 800–1,500 個實質中文字為目標（最低建議不少於 600 字，以免淪為簡短快訊）。這是內容深度目標，不是字數 KPI；如果可靠資料不足，寧可較短，不可用重複、常識背景或推測灌水。
+
+### 單一閱讀流與反重複原則（2026-12 更新）
+- 前端文章頁已簡化為**一氣呵成嘅單一新聞閱讀流**（移除 `30 秒睇懂` / Emoji 分拆框）：
+  1. 自然串連嘅新聞正文（`whatHappened` / `reportingContext` / `whyImportant` / `deepDive`）
+  2. `對香港嘅影響`（至少 3 點，無 Emoji）
+  3. `AIson 看法`（簡短朱紅直線引述）
+  4. `後續留意`（僅在與正文及 `AIson 看法` 唔重複時顯示）
+- **嚴禁欄位互相抄寫**：
+  - `whatHappened` 必須比 `summary` 提供更多具體事實細節，唔好只重複第一句。
+  - `whatToWatch`（可核實嘅未來觀察點）同 `take`（編輯判斷）必須各自獨立撰寫，**禁止逐字相同**。
 
 ## Featured 3
 每日 `content/editorial/YYYY-MM-DD.json` 的 `top3Ids` 是首頁 Featured 3 的唯一編輯排序來源：
