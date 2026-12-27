@@ -110,24 +110,37 @@ function renderArticle(){
  const primarySourceHref=safeUrl(n.sourceUrl);
  const primarySourceHtml=primarySourceHref?`<a href="${esc(primarySourceHref)}" target="_blank" rel="noopener noreferrer">${esc(n.sourceLabel||'官方來源')} ↗</a>`:`<span>${esc(n.sourceLabel||'官方來源')}</span>`;
  const body=$('#articleBody');if(!body)return;
- const whatText=String(n.whatHappened||n.summary||n.excerpt||'').trim();
+ const whatText=String(n.whatHappened||'').trim();
  const leadText=String(n.summary||n.excerpt||'').trim();
  const ctxText=n.reportingContext?String(storyContext(n)).trim():'';
  const deepText=String(storyDeepDive(n)||'').trim();
  const whyText=String(n.whyImportant||'').trim();
  const watchText=String(storyWatch(n)||'').trim();
- const seen=new Set();
- const uniqPush=(arr,txt)=>{const t=String(txt||'').trim();if(!t||t.length<4)return;const key=t.slice(0,36);if(seen.has(key))return;seen.add(key);arr.push(t)};
+ const takeText=String(n.take||'').trim();
+ const norm=s=>String(s||'').replace(/\s+/g,'').trim();
  const bodyParas=[];
- uniqPush(bodyParas,leadText);
- if(whatText&&!leadText.includes(whatText.slice(0,28)))uniqPush(bodyParas,whatText);
- if(ctxText&&!whatText.includes(ctxText.slice(0,28)))uniqPush(bodyParas,ctxText);
- uniqPush(bodyParas,whyText);
- uniqPush(bodyParas,deepText);
+ const addUnique=txt=>{
+  const t=String(txt||'').trim();
+  if(!t||t.length<4)return;
+  const nt=norm(t);
+  // Skip only if completely contained in an already-added paragraph
+  if(bodyParas.some(existing=>norm(existing).includes(nt)))return;
+  // If this paragraph expands on an earlier shorter paragraph, replace the shorter one
+  const shorterIdx=bodyParas.findIndex(existing=>nt.includes(norm(existing)));
+  if(shorterIdx!==-1){bodyParas[shorterIdx]=t;return;}
+  bodyParas.push(t);
+ };
+ addUnique(whatText.length>=leadText.length?whatText:leadText);
+ addUnique(whatText.length>=leadText.length?leadText:whatText);
+ addUnique(ctxText);
+ addUnique(whyText);
+ addUnique(deepText);
  const hkList=Array.isArray(n.hkImpact)?n.hkImpact.filter(Boolean):[];
  const hkHtml=hkList.length?`<section class="info-block article-hk-block"><h2>對香港嘅影響</h2><ul>${hkList.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`:'';
- const takeHtml=n.take?`<blockquote class="article-take-note"><strong>AIson 看法</strong>${articleParagraph(n.take)}</blockquote>`:'';
- const watchHtml=watchText&&!seen.has(watchText.slice(0,36))?`<section class="info-block article-watch-block"><h2>後續留意</h2>${articleParagraph(watchText)}</section>`:'';
+ const takeHtml=takeText?`<blockquote class="article-take-note"><strong>AIson 看法</strong>${articleParagraph(takeText)}</blockquote>`:'';
+ const watchNorm=norm(watchText);
+ const isDupWatch=!watchText||bodyParas.some(p=>norm(p).includes(watchNorm))||(takeText&&norm(takeText)===watchNorm);
+ const watchHtml=!isDupWatch?`<section class="info-block article-watch-block"><h2>後續留意</h2>${articleParagraph(watchText)}</section>`:'';
  body.innerHTML=`<div class="article-prose-flow">${bodyParas.map(p=>articleParagraph(p)).join('')}</div>${hkHtml}${takeHtml}${watchHtml}<section class="article-subscribe-cta"><div><small>Morning Brief</small><h2>聽朝唔使自己追新聞。</h2><p>每日 3 分鐘，電郵直送今日 AI 重點同香港影響。</p></div><a class="primary-btn" data-newsletter-link data-newsletter-source="article-end" data-analytics-slot="article-end" href="${esc(newsletterUrl('article-end'))}">免費訂閱 Morning Brief →</a></section><div class="source"><span>核實來源</span>${primarySourceHtml}<span>· ${esc(n.sourceType||'來源')} · ${esc(fmt(n.date))}</span><span class="source-updated">更新時間：${esc(fmtBuildTime(STATUS.generatedAt||STATUS.lastBuild))}</span><a class="source-policy-link" href="methodology.html">編採方法與更正政策 →</a>${referenceLinks}</div>`;
  renderArticleNavigation();updateBookmarkButton();
  if(!window.AISON_ARTICLE_ID){const d=$('meta[name="description"]');if(d)d.content=n.excerpt;const ld={"@context":"https://schema.org","@type":"NewsArticle","headline":n.title,"datePublished":n.date,"dateModified":n.updatedAt||n.date,"description":n.excerpt,"mainEntityOfPage":location.href,"publisher":{"@type":"Organization","name":"AIson","logo":{"@type":"ImageObject","url":new URL('assets/icon-512.png',document.baseURI).href}},"author":{"@type":"Organization","name":"AIson"}};if($('#jsonld'))$('#jsonld').textContent=JSON.stringify(ld)}
