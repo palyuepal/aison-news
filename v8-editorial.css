@@ -289,11 +289,11 @@ body .hub-empty {
   font-size: 14px !important;
 }
 
-/* ===== Article Page (article.html) — Calm Editorial Reading Room ===== */
+/* ===== Article Page (article.html) — Calm Single-Flow Reading Room ===== */
 body[data-page="article"] .article-body,
 body[data-page="article"] .prose {
   font-size: 16.5px;
-  line-height: 1.82;
+  line-height: 1.85;
   max-width: 68ch;
   color: var(--v8-ink);
 }
@@ -303,8 +303,98 @@ body[data-page="article"] h1 {
   letter-spacing: -0.015em !important;
   line-height: 1.24 !important;
 }
+body[data-page="article"] .article-prose-flow {
+  margin: 0 0 28px;
+}
+body[data-page="article"] .article-prose-flow p {
+  margin: 0 0 1.2em;
+  font-size: 17px;
+  line-height: 1.86;
+  color: var(--v8-ink);
+}
+body[data-page="article"] .article-prose-flow p:first-child {
+  font-size: 18px;
+  line-height: 1.78;
+}
+body[data-page="article"] .article-hk-block,
+body[data-page="article"] .article-watch-block {
+  background: transparent !important;
+  border: 0 !important;
+  border-top: 2px solid var(--v8-rule-strong) !important;
+  border-bottom: 1px solid var(--v8-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 20px 0 !important;
+  margin: 28px 0 !important;
+}
+body[data-page="article"] .article-hk-block {
+  background: var(--v8-paper-tint) !important;
+  padding: 20px 24px !important;
+}
+body[data-page="article"] .article-hk-block h2,
+body[data-page="article"] .article-watch-block h2 {
+  font-family: var(--v8-serif) !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  margin: 0 0 12px !important;
+  color: var(--v8-red) !important;
+}
+body[data-page="article"] .article-hk-block ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 15.5px;
+  line-height: 1.76;
+  color: var(--v8-ink);
+}
+body[data-page="article"] .article-hk-block li + li {
+  margin-top: 8px;
+}
+body[data-page="article"] .article-take-note {
+  margin: 28px 0 !important;
+  padding: 4px 0 4px 18px !important;
+  border-left: 3px solid var(--v8-red) !important;
+  background: transparent !important;
+  color: var(--v8-deck) !important;
+}
+body[data-page="article"] .article-take-note strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--v8-red);
+}
+body[data-page="article"] .article-take-note p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.78;
+  color: var(--v8-deck);
+}
+body[data-page="article"] .article-quick-read,
+body[data-page="article"] .article-section-label,
 body[data-page="article"] .article-visual {
   display: none !important;
+}
+body[data-page="article"] .article-subscribe-cta {
+  background: var(--v8-paper-tint) !important;
+  border: 0 !important;
+  border-top: 3px solid var(--v8-red) !important;
+  border-bottom: 1px solid var(--v8-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 24px !important;
+  margin: 34px 0 24px !important;
+}
+body[data-page="article"] .article-subscribe-cta small {
+  color: var(--v8-red) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+body[data-page="article"] .article-subscribe-cta h2 {
+  font-family: var(--v8-serif) !important;
+  font-size: 22px !important;
+  margin: 4px 0 8px !important;
+  color: var(--v8-ink) !important;
 }
 body[data-page="article"] .source-card,
 body[data-page="article"] .fact-status {
