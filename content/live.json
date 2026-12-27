@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-27-china-payment-settlement-cyber-report-live",
+    "title": "財新：內地銀企直連結算帳戶據報遭入侵，涉及逾50家第三方支付機構",
+    "summary": "路透 12 月 27 日引述財新報道，內地多個與逾 50 家第三方支付機構相關的結算帳戶據報遭入侵，至少一間企業據報損失數百萬元人民幣。受影響範圍與 AI 工具所扮演的角色仍以媒體引述業界消息為據，不等於有官方完整名單，亦未確認香港商戶受影響。使用跨境支付或自動出款的香港企業可先核對預警聯絡人、異常款項覆核及雙人批准流程。",
+    "category": "支付與網絡安全",
+    "publishedAt": "2026-12-27T05:33:37Z",
+    "sourceLabel": "Reuters／財新",
+    "sourceUrl": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+    "references": [
+      {
+        "label": "財新報道（東方財富轉載）",
+        "url": "https://finance.eastmoney.com/a/202612263965140078.html"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-27-sk-hynix-hbm4e-mass-production-live",
+    "title": "SK hynix 提早量產八層 32GB HBM4E，客戶驗證仍在進行",
+    "summary": "SK hynix 12 月 27 日公布，已開始量產八層 32GB HBM4E。公司稱每個接腳速率逾 16Gbps，電力效率較 HBM4 提升逾 20%；數字屬供應商規格，不等於整台伺服器節省同等電力。量產可供應實際生產樣品予客戶驗證，不等於特定 GPU 已出貨或港區雲端價格已變。香港算力採購與配套商可追蹤客戶認證、加速卡上架及供應商交期。",
+    "category": "AI 晶片與記憶體",
+    "publishedAt": "2026-12-27T09:08:00+09:00",
+    "sourceLabel": "韓聯社／SK hynix",
+    "sourceUrl": "https://www.yna.co.kr/amp/view/AKR20261227012800003",
+    "references": [
+      {
+        "label": "SK hynix｜量產公告",
+        "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      },
+      {
+        "label": "Reuters｜量產報道",
+        "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-26-china-ai-data-rules-live",
     "title": "國家數據局擬加快 AI 用數規則：支持合法取得資料用於訓練及推理",
     "summary": "第一財經 12 月 26 日引述央視報道，國家數據局在 25 日全國數據工作會議提出，加快出台支持合法取得資料用於 AI 訓練和推理的政策，並研究重點行業的數據產權、收益分配及安全治理指引。官方會議通稿亦把完善數據制度、推進高質量數據集及全國一體化算力網列作工作重點。這是政策推進方向，並非新法例已生效，亦不代表任何已取得資料都可跨境、轉授權或用於訓練。香港跨境團隊可先分開記錄資料來源、授權用途及跨境安排，待正式規則確認適用範圍。",
@@ -19,7 +59,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-26-ant-ling-33-flash-live",
@@ -41,7 +81,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-23-metr-anthropic-agent-control-assessment-live",
@@ -1257,58 +1297,6 @@
       {
         "label": "The Verge｜Google launches two Gemini transcription models",
         "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-11-meta-muse-hong-kong-launch-live",
-    "title": "Meta Muse 正式登陸香港：免 VPN 使用，接入 OpenRice、Keeta 等 8 個平台",
-    "summary": "Meta 旗下個人 AI Agent Muse 已正式在香港推出，官方 Muse 帳戶於 12 月 10 日確認香港上線；香港用戶可經 iOS、Android 及 muse.ai 使用，毋須再以 VPN 繞過地區限制。首批公布的本地及常用合作夥伴包括 OpenRice、THE GULU、Keeta、HKMovie、Klook、KKday、Agoda 及 Trip.com，涵蓋餐廳搜尋與訂座、遙距取票排隊、外賣篩選、戲院場次及旅遊規劃；個別連接功能會分階段開放，不代表上線首日全部帳戶已同時可用。Muse 不只回答問題，亦可在獲授權後跨服務整理資料及執行任務，敏感操作仍須用戶確認。對香港商戶與創作者，今次是具直接市場影響的平台變動：本地服務可被 Agent 搜尋及調用，內容、商品資料、預訂流程與私隱權限將直接影響曝光及轉換；下一步要核實廣東話表現、各連接器實際開放率、香港收費與資料政策是否完全同步更新。",
-    "category": "AI Agent、香港平台與本地商業",
-    "publishedAt": "2026-12-10T02:08:00Z",
-    "sourceLabel": "Meta Muse／SCMP",
-    "sourceUrl": "https://x.com/Muse",
-    "references": [
-      {
-        "label": "Meta for Business｜Meta AI now available in Hong Kong",
-        "url": "https://en-gb.facebook.com/business/news/meta-ai-now-available-in-hongkong"
-      },
-      {
-        "label": "South China Morning Post｜Muse launches in Hong Kong",
-        "url": "https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price"
-      },
-      {
-        "label": "am730｜Muse 香港實試及 8 個合作平台",
-        "url": "https://www.am730.com.hk/article/1068325"
-      },
-      {
-        "label": "unwire.hk｜Meta Muse 香港發布",
-        "url": "https://unwire.hk/2026/12/10/muse-hong-kong-launch/ai/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-11-nscale-anthropic-monarch-pause-live",
-    "title": "Nscale 暫停 Anthropic 西維珍尼亞算力園區：融資延至 2027 年首季",
-    "summary": "NVIDIA 支持的算力供應商 Nscale 宣布，正分階段收縮西維珍尼亞 Monarch Compute Campus 的施工，並會在處理項目融資期間暫停工程。公司表示完整融資仍未落實，預計在 2027 年第一季完成後恢復並加速建設；今次並非即時全場停工，關鍵團隊仍留守維持安全及合規。該園區原定為 Anthropic 提供大規模 AI 算力，事件顯示即使模型公司需求龐大，資料中心項目仍受融資、電力與交付條件制約。對香港企業而言，採購海外 GPU 或 neocloud 容量時，應把實際上線日期、融資狀況、服務等級承諾及替代供應方案一併納入評估。",
-    "category": "AI 基建、算力與融資",
-    "publishedAt": "2026-12-10T01:23:21Z",
-    "sourceLabel": "Reuters／Nscale",
-    "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
-    "references": [
-      {
-        "label": "WV News｜Nscale announces temporary pause at Monarch Compute Campus",
-        "url": "https://www.wvnews.com/news/wvnews/nscale-announces-temporary-pause-in-construction-at-monarch-compute-campus-amid-financing-efforts/article_5c0af76b-e735-4913-8d56-86827727d00d.html"
-      },
-      {
-        "label": "Data Center Dynamics｜Construction paused at Anthropic Monarch campus",
-        "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
       }
     ],
     "level": "breaking",
