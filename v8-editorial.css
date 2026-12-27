@@ -351,3 +351,146 @@ body[data-page="live"] .timeline-source {
   color: var(--v8-red) !important;
   font-weight: 600 !important;
 }
+
+/* ===== V8.1 Contrast, Typography Floor & Padding Polish (2026-12-27) ===== */
+
+/* 1. Fix global top-nav subscribe CTA contrast (beat legacy #0b2345/#0f3d73 rules) */
+html:not([data-theme="dark"]) body .topbar .navlinks a.nav-subscribe,
+html:not([data-theme="dark"]) body .navlinks a.nav-subscribe,
+html:not([data-theme="dark"]) body .d-nav a.d-nav-subscribe {
+  background: var(--v8-red) !important;
+  border: 1px solid var(--v8-red) !important;
+  color: #FFFDF8 !important;
+  border-radius: 0 !important;
+}
+html:not([data-theme="dark"]) body .topbar .navlinks a.nav-subscribe:hover,
+html:not([data-theme="dark"]) body .navlinks a.nav-subscribe:hover,
+html:not([data-theme="dark"]) body .d-nav a.d-nav-subscribe:hover {
+  background: var(--v8-ink) !important;
+  border-color: var(--v8-ink) !important;
+  color: #FAF6EE !important;
+}
+html[data-theme="dark"] body .topbar .navlinks a.nav-subscribe,
+html[data-theme="dark"] body .navlinks a.nav-subscribe,
+html[data-theme="dark"] body .d-nav a.d-nav-subscribe {
+  background: #E06B58 !important;
+  border: 1px solid #E06B58 !important;
+  color: #141210 !important;
+  border-radius: 0 !important;
+}
+
+/* 2. Fix muted text contrast site-wide (replace 4.2-4.4:1 greys with >=6.5:1 ink-muted) */
+html:not([data-theme="dark"]) body .topbar .brand small,
+html:not([data-theme="dark"]) body .brand small,
+html:not([data-theme="dark"]) body .page-hero p,
+html:not([data-theme="dark"]) body .mini-label,
+html:not([data-theme="dark"]) body .section-head p,
+html:not([data-theme="dark"]) body .panel p,
+html:not([data-theme="dark"]) body .muted,
+html:not([data-theme="dark"]) body .meta {
+  color: #5A5147 !important;
+}
+html:not([data-theme="dark"]) body .navlinks a {
+  color: #3F3830 !important;
+}
+html:not([data-theme="dark"]) body .navlinks a:hover,
+html:not([data-theme="dark"]) body .navlinks a.active {
+  color: var(--v8-red) !important;
+}
+
+/* 3. LIVE page: fix invisible #c8d5e7-on-#f6f8fb text, 10px/11px floor, wide tracking */
+html:not([data-theme="dark"]) body[data-page="live"] .live-stream-hero .eyebrow,
+html:not([data-theme="dark"]) body[data-page="live"] .live-kicker,
+html:not([data-theme="dark"]) body[data-page="live"] .eyebrow {
+  letter-spacing: 0.06em !important;
+  color: var(--v8-red) !important;
+}
+body[data-page="live"] .live-stat span,
+body[data-page="live"] .live-stat-label,
+body[data-page="live"] .live-hero-stats span,
+body[data-page="live"] .live-rule-list,
+body[data-page="live"] .live-rule-list div,
+body[data-page="live"] .live-rule-list b,
+body[data-page="live"] .live-filters button,
+body[data-page="live"] .timeline-meta,
+body[data-page="live"] .live-page-note {
+  font-size: 12.5px !important;
+  line-height: 1.6 !important;
+}
+html:not([data-theme="dark"]) body[data-page="live"] .sidebar .panel.dark,
+html:not([data-theme="dark"]) body[data-page="live"] .sidebar .panel {
+  background: var(--v8-paper-tint) !important;
+  color: var(--v8-ink) !important;
+  border: 0 !important;
+  border-top: 3px solid var(--v8-red) !important;
+  border-bottom: 1px solid var(--v8-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+html:not([data-theme="dark"]) body[data-page="live"] .sidebar .panel.dark .panel-kicker,
+html:not([data-theme="dark"]) body[data-page="live"] .sidebar .panel .panel-kicker {
+  color: var(--v8-red) !important;
+  font-size: 12px !important;
+}
+html:not([data-theme="dark"]) body[data-page="live"] .sidebar .panel.dark h3,
+html:not([data-theme="dark"]) body[data-page="live"] .sidebar .panel h3,
+html:not([data-theme="dark"]) body[data-page="live"] .live-rule-list b {
+  color: var(--v8-ink) !important;
+}
+html:not([data-theme="dark"]) body[data-page="live"] .live-rule-list div,
+html:not([data-theme="dark"]) body[data-page="live"] .live-page-note,
+html:not([data-theme="dark"]) body[data-page="live"] .live-refresh,
+html:not([data-theme="dark"]) body[data-page="live"] .live-now-status {
+  color: #3F3830 !important;
+}
+
+/* 4. Guides page: fix dark-on-dark .guide-card-icon (1.2:1 -> 12:1+) & 10px tags */
+html:not([data-theme="dark"]) body[data-page="guides"] .guide-card-icon {
+  background: var(--v8-paper-tint) !important;
+  color: var(--v8-red) !important;
+  border: 1px solid var(--v8-rule) !important;
+  border-radius: 0 !important;
+}
+html[data-theme="dark"] body[data-page="guides"] .guide-card-icon {
+  background: var(--v8-paper-tint) !important;
+  color: var(--v8-red) !important;
+  border: 1px solid var(--v8-rule) !important;
+  border-radius: 0 !important;
+}
+body[data-page="guides"] .guide-card {
+  background: transparent !important;
+  border: 0 !important;
+  border-top: 2px solid var(--v8-rule-strong) !important;
+  border-bottom: 1px solid var(--v8-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body[data-page="guides"] .guide-card small,
+body[data-page="guides"] .guide-card-tag,
+body[data-page="guides"] .guide-tag,
+body[data-page="guides"] .guide-audience,
+body[data-page="guides"] .guide-meta span,
+body[data-page="guides"] .guide-pill {
+  font-size: 12px !important;
+  border-radius: 0 !important;
+}
+html:not([data-theme="dark"]) body[data-page="guides"] .guide-card-kicker,
+html:not([data-theme="dark"]) body[data-page="guides"] .guide-tag,
+html:not([data-theme="dark"]) body[data-page="guides"] .guide-meta span,
+html:not([data-theme="dark"]) body[data-page="guides"] .guide-meta {
+  color: #5A5147 !important;
+}
+
+/* 5. Hub sidebar & about page padding so text never touches border edge */
+body .hub-note {
+  padding: 18px 20px !important;
+  border-top: 3px solid var(--v8-red) !important;
+  border-bottom: 1px solid var(--v8-rule) !important;
+}
+body[data-page="about"] .container,
+body[data-page="about"] main section .container {
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+  box-sizing: border-box !important;
+}
+
