@@ -127,13 +127,13 @@
     "references": [
       {
         "label": "補充來源",
-        "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+        "url": "https://aifrontierpost.com/articles/deepmind-gemini-cryptanalysis-safeguards-carbon-neon-dec27/"
       }
     ],
     "reportingContext": "Carbon 同 Neon 都係 Gemini 4 系列的模型：Carbon 定位做最困難、需要長期深入驗證的工作，例如形式化證明同安全審計；Neon 係由 Carbon 衍生的較快模型，在 2026 年 11 月推出，面向複雜軟件工程同科學工作流程。兩個模型目前都需要付費方案先可以用到，Carbon 在 AI Ultra 計劃提供，Neon 則在 AI Pro 同 AI Ultra 提供。DeepMind 列出咗仍然獲准的用途：將程式碼遷移至後量子密碼學、用密碼學函式庫保護軟件、審計系統、重新設計組件以加強保安，以及進行防禦性操作；學術方面，教科書式研習密碼學同密碼分析演算法，以及生成同檢查數學證明仍然獲准，文中特別提到 AlphaProof。DeepMind 亦承認，以 AI 作為護欄去處理密碼分析呢類雙重用途操作，間中會出現不必要的拒絕，公司話會持續改善以減少誤判。公告冇交代政策文本更新的確實日期，冇說明護欄點樣判斷一個請求應唔應該攔截，亦冇講舊型號會否同樣受覆蓋。值得留意的是，Carbon 同 Neon 係目前 Gemini 旗下定位最高的兩個模型，Carbon 專門處理需要長期深入驗證的工作，Neon 則面向複雜軟件工程同科學流程，兩個模型都係在付費方案先可以用到。換句話說，護欄首先落喺最有能力的模型上面，而唔係免費版本，呢個部署次序本身就反映咗 Google 對風險的判斷：能力愈高，潛在濫用風險愈大。",
-    "sourceLabel": "Google DeepMind",
-    "sourceType": "官方網誌",
-    "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards",
+    "sourceLabel": "9to5Google",
+    "sourceType": "新聞報道",
+    "sourceUrl": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
     "summary": "Google DeepMind 12 月 27 日宣布在 Gemini 最新模型 Carbon 同 Neon 上推出專門針對密碼分析的護欄，並會更新生成式 AI 禁用政策，明確禁止利用模型削弱廣泛使用的加密方案；防禦性工作包括遷移至後量子密碼學仍然獲准。改動跟隨美國政府 12 月 2 日呼籲加快轉用後量子加密的建議。DeepMind 承認護欄間中會出現不必要的拒絕，會持續改善以減少誤判。",
     "tags": [
       "AI 安全",
@@ -467,9 +467,9 @@
       }
     ],
     "reportingContext": "SB Energy 的上市時間表之前已經一再推遲：9 月提交申請之後，原定 9 月掛牌的計劃先後押後，11 月 19 日修訂的招股文件仍然未列出招股價範圍，並且表明公司目前冇任何數據中心投入營運。文件顯示，公司上半年收入 1.387 億美元，淨虧損 32.1 億美元，而且高度依賴單一客戶 OpenAI。SB Energy 一名高層向彭博表示，公司仍然打算在市況合適時上市；公司代表亦話，會分階段融資同興建，首階段仍然以 2028 年投運為目標。園區的環境評估同濕地許可決定，已經因為設計改動押後 37 日，至 2027 年 1 月 29 日。另外有報道指，日本方面正安排 330 億美元融資，用於園區的電力基建。",
-    "sourceLabel": "TheStreet",
+    "sourceLabel": "The Economic Times",
     "sourceType": "新聞報道",
-    "sourceUrl": "https://www.thestreet.com/latest-news/softbank-paused-ipo-ohio-funding-gap",
+    "sourceUrl": "https://energy.economictimes.indiatimes.com/news/power/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/137053835",
     "summary": "彭博在 12 月 25 日報道，軟銀暫停 SB Energy 上市計劃；呢間公司正開發 Ohio 州價值 5,000 億美元的 AI 數據中心園區，OpenAI 係客戶，NVIDIA 提供信貸支持。SB Energy 話首階段仍以 2028 年投運為目標。",
     "tags": [
       "算力基建",
