@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-27-google-gemini-cryptanalysis-safeguards-live",
+    "title": "Google DeepMind 為 Gemini 加入密碼分析護欄：限制用 AI 削弱主流加密",
+    "summary": "Google DeepMind 於 12 月 27 日公布，正更新生成式 AI 禁止用途政策，並向最新 Gemini 模型 Carbon、Neon 推出專門護欄，限制用模型破解廣泛使用的密碼系統或削弱其安全假設。Google 表示會盡量減少對防守性保安、教育及科學研究的影響，並承認仍可能出現誤拒。公告未列明所有地區及帳戶的 rollout 細節。",
+    "category": "AI 安全與網絡保安",
+    "publishedAt": "2026-12-27",
+    "sourceLabel": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-28-china-draft-ai-law-first-review-live",
+    "title": "中國人工智能法草案提請全國人大常委會初審：六章八十一條，分級分類治理",
+    "summary": "中國《人工智能法（草案）》於 12 月 28 日提請十四屆全國人大常委會第二十六次會議初次審議。官方公布草案共六章八十一條，涵蓋 AI 發展、全生命週期安全風險防治、分級分類治理、國際合作及法律責任；目前仍屬初審草案，並非已生效法律。香港企業若涉及內地 AI 服務、資料或供應鏈，應留意後續條文及適用範圍，不能把草案當成現行合規要求。",
+    "category": "AI 政策與資料治理",
+    "publishedAt": "2026-12-28T10:15:00+08:00",
+    "sourceLabel": "中國人大網／新華社",
+    "sourceUrl": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm",
+    "references": [
+      {
+        "label": "Reuters｜草案提交初審",
+        "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-27-china-payment-settlement-cyber-report-live",
     "title": "財新：內地銀企直連結算帳戶據報遭入侵，涉及逾50家第三方支付機構",
     "summary": "路透 12 月 27 日引述財新報道，內地多個與逾 50 家第三方支付機構相關的結算帳戶據報遭入侵，至少一間企業據報損失數百萬元人民幣。受影響範圍與 AI 工具所扮演的角色仍以媒體引述業界消息為據，不等於有官方完整名單，亦未確認香港商戶受影響。使用跨境支付或自動出款的香港企業可先核對預警聯絡人、異常款項覆核及雙人批准流程。",
@@ -15,7 +45,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-27-sk-hynix-hbm4e-mass-production-live",
@@ -37,7 +67,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-26-china-ai-data-rules-live",
