@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026-12-28-mistral-vibe-sandbox-security-incident-live",
+    "title": "Mistral 確認 Vibe 沙盒遭未授權存取：受影響用戶須輪換憑證",
+    "summary": "Mistral 向受影響客戶通知，第三方曾未經授權存取 2026 年 11 月 3 日及 4 日建立、當時仍啟用的部分 Vibe 暫存沙盒；公司表示無法確認每個沙盒內哪些資料曾被複製，可能涉及程式碼、上載檔案、工作階段內容及其中的憑證。Mistral 表示事件已在數小時內受控、撤銷相關憑證並停用受影響環境，並建議用戶檢查帳戶及輪換可能存於沙盒的 secrets。公司未公布受影響客戶數量。",
+    "category": "AI 工具安全與資料私隱",
+    "publishedAt": "2026-12-28",
+    "sourceLabel": "BleepingComputer／Mistral 聲明",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "references": [
+      {
+        "label": "Mistral 對媒體的事件回應（見報道引述）",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-28-aws-bedrock-managed-agents-openai-live",
+    "title": "AWS Bedrock 預覽 OpenAI Managed Agents：Codex agent loop 交由 AWS 管理",
+    "summary": "AWS 於 12 月 28 日公布 Amazon Bedrock Managed Agents for OpenAI（BMA）預覽版，讓團隊在 Bedrock 上運行 OpenAI Codex agent harness，由 AWS 管理 agent loop、session state、context compaction 及 subagent orchestration；工具執行仍留在客戶控制的環境，並可沿用 IAM 權限及 CloudTrail 審計。預覽本身不另收 BMA 費用，但模型推理及 AWS 資源照常收費，並只在指定 AWS Region 提供。香港團隊須先核實可用 Region、模型支援與資料落區，再評估是否比自行維護 agent orchestration 更合算。",
+    "category": "AI Agent、OpenAI 與雲端平台",
+    "publishedAt": "2026-12-28",
+    "sourceLabel": "AWS",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "references": [
+      {
+        "label": "AWS｜BMA 產品頁",
+        "url": "https://aws.amazon.com/bedrock/managed-agents-openai/"
+      }
+    ],
+    "level": "breaking",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-27-google-gemini-cryptanalysis-safeguards-live",
     "title": "Google DeepMind 為 Gemini 加入密碼分析護欄：限制用 AI 削弱主流加密",
     "summary": "Google DeepMind 於 12 月 27 日公布，正更新生成式 AI 禁止用途政策，並向最新 Gemini 模型 Carbon、Neon 推出專門護欄，限制用模型破解廣泛使用的密碼系統或削弱其安全假設。Google 表示會盡量減少對防守性保安、教育及科學研究的影響，並承認仍可能出現誤拒。公告未列明所有地區及帳戶的 rollout 細節。",
@@ -1235,98 +1271,6 @@
       {
         "label": "Reuters｜OpenAI unveils GPT-6.3 Astra",
         "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-12-cloudflare-clef-2-workers-ai-live",
-    "title": "Cloudflare 推出 Clef 2：開放權重決策模型最高快 2.7 倍，一次可判讀 32 張圖",
-    "summary": "Cloudflare 正式在 Workers AI 推出第二代開放權重決策模型 Clef 2，採用 Qwen4 混合專家骨幹，可同時讀取文字、JSON 與最多 32 張圖片，並以固定選項、分數或機率輸出分類、路由與風險判斷。官方測試指長輸入速度較上一代最高快 2.7 倍，典型請求約 100 毫秒；Workers AI 價格維持每百萬 input token US$0.24、output 不收費，Apache 2.0 權重亦已公開。對香港商戶與開發者，實際用途包括商品相片核對、客服分流、詐騙／釣魚偵測及 Agent guardrail；但基準由 Cloudflare 公布，正式採用前仍要以廣東話、繁體中文及自家錯判成本重測，並為高風險決策保留人工覆核。",
-    "category": "AI 模型、開放權重與開發者平台",
-    "publishedAt": "2026-12-11T18:25:18Z",
-    "sourceLabel": "Cloudflare",
-    "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-    "references": [
-      {
-        "label": "Cloudflare Docs｜Clef 2 model and decision models",
-        "url": "https://developers.cloudflare.com/workers-ai/concepts/decision-models/"
-      },
-      {
-        "label": "Cloudflare Docs GitHub｜Add Clef 2 model and changelog",
-        "url": "https://github.com/cloudflare/cloudflare-docs/commit/fbbebfc545631c9873da2e26a8e5f3edc904ee9b"
-      },
-      {
-        "label": "Hugging Face｜Cloudflare Clef 2 open weights",
-        "url": "https://huggingface.co/cloudflare/clef-2"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-12-openai-shanghai-supply-chain-subsidiary-live",
-    "title": "OpenAI 首設中國內地子公司：上海單位只做硬件供應鏈，ChatGPT 未在香港開放",
-    "summary": "Reuters 報道，OpenAI 已在上海自由貿易區成立首間中國內地子公司 Aolian (Shanghai) Supply Chain Management Co Ltd；OpenAI 發言人確認，單位用途是支援供應鏈營運。公司於 10 月 12 日登記，業務範圍包括軟件開發、工業設計、電子產品及機械銷售，配合 OpenAI 擴展消費硬件；這不代表 ChatGPT 或 OpenAI API 在中國內地或香港開放，Reuters 指兩地目前仍不在官方支援地區。對香港硬件、設計、採購與供應鏈企業，實質訊號是 OpenAI 的裝置業務開始建立中國製造與供應鏈實體；但本地用戶服務、銷售、付款與資料政策沒有改變。下一步要看官方硬件產品、供應商名單、出口合規，以及香港會否另有正式可用安排。",
-    "category": "AI 硬件、供應鏈與地區可用性",
-    "publishedAt": "2026-12-11T09:26:57Z",
-    "sourceLabel": "OpenAI／Reuters",
-    "sourceUrl": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
-    "references": [
-      {
-        "label": "South China Morning Post",
-        "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains"
-      },
-      {
-        "label": "The Straits Times",
-        "url": "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-11-anthropic-ai-rd-risk-update-live",
-    "title": "Anthropic 上調自動化 AI 研發風險：內部模型已可獨立產出可用改進",
-    "summary": "Anthropic 更新 8 月風險報告，把以 AI 自動推進下一代 AI 研發的災難風險評級由「低」改為「不確定」：公司表示已不能有信心斷言風險仍低，但稱評為中或高亦屬過度。官方確認尚未全面自動化 AI 研發，不過已見到模型由頭到尾自行提出、完成並產出足以直接投入 production 的改進；最新內部模型「Model 7」能力亦明顯高於 8 月評估時的模型。Anthropic 同時強調，今次並非源於內部事故或具體失控行為，而是能力提升、模型權重保安及評估不確定性令風險判斷收緊；公司已把下一代前沿模型預訓練延至最早 2027 年 1 月，並試行新前沿模型 14 日能力研發等候期。對香港企業與開發者，現有 Claude 產品、價格及可用性未有即時改動，但採購前沿模型及建立 Agent 時，應要求供應商交代模型權重保安、能力評估、事故通報與暫停機制，並保留多模型及人工覆核方案。",
-    "category": "AI 安全、模型治理與自動化研發",
-    "publishedAt": "2026-12-11T01:10:04Z",
-    "sourceLabel": "Anthropic／Reuters",
-    "sourceUrl": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
-    "references": [
-      {
-        "label": "Anthropic｜Updating the alignment and AI R&D risk assessments",
-        "url": "https://www.anthropic.com/news/risk-report-updates"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-11-google-gemini-transcribe-1-live",
-    "title": "Google 推出 Gemini Transcribe 1：即時電話與 8 小時錄音轉錄，支援逾 85 種語言",
-    "summary": "Google 正式推出 Gemini Transcribe Live 1 與 Gemini Transcribe 1，兩款語音轉文字模型分別針對即時串流／電話通話，以及最長 8 小時的預錄音訊。Live 版支援 88 種語言；批次版支援 93 種語言、字詞級時間戳，並可在 15 分鐘內錄音辨識最多 8 位講者；兩者亦可加入最多 1,000 個自訂詞彙，改善專業名詞及嘈雜環境辨識。開發者及企業現可經 Google AI Studio、Gemini API 與 Gemini for business 使用，並會整合至 Gemini app、YouTube、Chrome 及 Antigravity。對香港開發者、客服與內容團隊，今次可直接降低電話機械人、會議紀錄、字幕及長錄音整理成本，但 Google Cloud 文件目前只列美國與歐洲多區域處理，廣東話準確度、延遲、價格及資料落區仍要先以真實香港語料測試。",
-    "category": "AI 模型、語音轉錄與開發者工具",
-    "publishedAt": "2026-12-10T17:08:00Z",
-    "sourceLabel": "Google／Google DeepMind",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "references": [
-      {
-        "label": "Google DeepMind｜Gemini Transcribe 1 & Live 1 model card",
-        "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
-      },
-      {
-        "label": "Google Cloud｜Gemini Transcribe 1 documentation",
-        "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
-      },
-      {
-        "label": "The Verge｜Google launches two Gemini transcription models",
-        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
       }
     ],
     "level": "breaking",
