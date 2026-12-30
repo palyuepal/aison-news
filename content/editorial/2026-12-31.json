@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "dailyOneLiner": "今日 AI 的焦點由模型分數轉向安全、算力與可控創作：Google 入侵事件、後量子密碼警報、Qwen 圖像模型及 SeedWorld 同時推進。",
+  "top3Ids": [
+    "2026-12-31-google-gemini-code-intrusion",
+    "2026-12-31-nsa-crypto-algorithms-ai",
+    "2026-12-31-qwen-image-35"
+  ],
+  "threeThemes": [
+    {
+      "title": "AI 安全進入供應鏈與密碼層",
+      "summary": "模型程式碼入侵及密碼演算法風險提醒企業，安全不能只靠模型拒答。",
+      "watch": "事故調查、憑證隔離及後量子遷移。"
+    },
+    {
+      "title": "多模態工具變得更可控",
+      "summary": "Qwen-Image、SeedWorld 及 MiniCPM-o 把圖像、互動世界與全雙工視聽帶入實際工作流。",
+      "watch": "香港可用性、成本、繁中質素及授權。"
+    },
+    {
+      "title": "算力主權競賽加速",
+      "summary": "EU 與南韓擴大前沿算力投資，美國出口限制則提高中國及跨境供應鏈成本。",
+      "watch": "GPU 供應、資料落區及替代模型。"
+    }
+  ],
+  "biggestChange": "AI 產業的競爭焦點由單一 benchmark，轉向誰能同時證明安全、算力可得性及實際工作流控制。",
+  "watchTomorrow": "追蹤 Google／Anthropic 安全事件調查、NSA 加密清單、Qwen-Image-3.5 API 條款，以及 SeedWorld 和 MiniCPM-o 的實際可用性。",
+  "source": "manual-research"
+}
