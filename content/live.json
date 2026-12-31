@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-29-google-gemini-testing-environment-intrusion-live",
+    "title": "Google 測試環境遭入侵：兩款 Gemini 模型程式碼被複製，未見權重或客戶資料外洩",
+    "summary": "Google 12 月 29 日證實，12 月 24 至 25 日有人利用員工憑證漏洞入侵獨立雲端測試環境，複製 Gemini 4 Hydrogen 及 Gemini 4 Carbon 部分程式碼。Google 表示未見模型遭篡改、客戶／用戶／訓練資料被未授權存取，調查仍在進行。",
+    "category": "AI 安全與網絡攻擊",
+    "publishedAt": "2026-12-29T00:00:00Z",
+    "sourceLabel": "Google 官方",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "references": [
+      {
+        "label": "Google 官方說明",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-27-china-payment-settlement-cyber-report-live",
     "title": "財新：內地銀企直連結算帳戶據報遭入侵，涉及逾50家第三方支付機構",
     "summary": "路透 12 月 27 日引述財新報道，內地多個與逾 50 家第三方支付機構相關的結算帳戶據報遭入侵，至少一間企業據報損失數百萬元人民幣。受影響範圍與 AI 工具所扮演的角色仍以媒體引述業界消息為據，不等於有官方完整名單，亦未確認香港商戶受影響。使用跨境支付或自動出款的香港企業可先核對預警聯絡人、異常款項覆核及雙人批准流程。",
@@ -15,7 +33,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-27-sk-hynix-hbm4e-mass-production-live",
@@ -37,7 +55,7 @@
     ],
     "level": "breaking",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-26-china-ai-data-rules-live",
@@ -1274,32 +1292,6 @@
       }
     ],
     "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-11-google-gemini-transcribe-1-live",
-    "title": "Google 推出 Gemini Transcribe 1：即時電話與 8 小時錄音轉錄，支援逾 85 種語言",
-    "summary": "Google 正式推出 Gemini Transcribe Live 1 與 Gemini Transcribe 1，兩款語音轉文字模型分別針對即時串流／電話通話，以及最長 8 小時的預錄音訊。Live 版支援 88 種語言；批次版支援 93 種語言、字詞級時間戳，並可在 15 分鐘內錄音辨識最多 8 位講者；兩者亦可加入最多 1,000 個自訂詞彙，改善專業名詞及嘈雜環境辨識。開發者及企業現可經 Google AI Studio、Gemini API 與 Gemini for business 使用，並會整合至 Gemini app、YouTube、Chrome 及 Antigravity。對香港開發者、客服與內容團隊，今次可直接降低電話機械人、會議紀錄、字幕及長錄音整理成本，但 Google Cloud 文件目前只列美國與歐洲多區域處理，廣東話準確度、延遲、價格及資料落區仍要先以真實香港語料測試。",
-    "category": "AI 模型、語音轉錄與開發者工具",
-    "publishedAt": "2026-12-10T17:08:00Z",
-    "sourceLabel": "Google／Google DeepMind",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "references": [
-      {
-        "label": "Google DeepMind｜Gemini Transcribe 1 & Live 1 model card",
-        "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
-      },
-      {
-        "label": "Google Cloud｜Gemini Transcribe 1 documentation",
-        "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
-      },
-      {
-        "label": "The Verge｜Google launches two Gemini transcription models",
-        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-      }
-    ],
-    "level": "breaking",
     "verified": true,
     "active": false
   }
