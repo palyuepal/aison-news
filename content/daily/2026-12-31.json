@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2026-12-31-google-gemini-code-intrusion",
+    "rank": 1,
+    "date": "2026-12-31",
+    "title": "Google 測試環境遭入侵：兩款 Gemini 程式碼被複製",
+    "category": "AI 安全與網絡攻擊",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "Google 官方",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "references": [
+      {
+        "label": "Google 官方",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 安全與網絡攻擊"
+    ],
+    "summary": "Google 證實 12 月 24 至 25 日有人利用員工憑證漏洞入侵獨立測試環境，複製 Gemini 4 Hydrogen 及 Carbon 部分程式碼；目前未見權重、客戶或訓練資料外洩。",
+    "excerpt": "Google 證實 12 月 24 至 25 日有人利用員工憑證漏洞入侵獨立測試環境，複製 Gemini 4 Hydrogen 及 Carbon 部分程式碼；目前未見權重、客戶或訓練資料外洩。",
+    "quickTake": "Google 證實 12 月 24 至 25 日有人利用員工憑證漏洞入侵獨立測試環境，複製 Gemini 4 Hydrogen 及 Carbon 部分程式碼；目前未見權重、客戶或訓練資料外洩。",
+    "whatHappened": "Google 證實 12 月 24 至 25 日有人利用員工憑證漏洞入侵獨立測試環境，複製 Gemini 4 Hydrogen 及 Carbon 部分程式碼；目前未見權重、客戶或訓練資料外洩。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "前沿模型的測試帳戶、憑證與部署程式碼已成高價值攻擊面，企業不能只看服務有否停機。 下一步看 Google 會否公布被取走程式碼範圍及客戶通知安排。",
+    "whyImportant": "前沿模型的測試帳戶、憑證與部署程式碼已成高價值攻擊面，企業不能只看服務有否停機。",
+    "whatToWatch": "下一步看 Google 會否公布被取走程式碼範圍及客戶通知安排。",
+    "take": "下一步看 Google 會否公布被取走程式碼範圍及客戶通知安排。",
+    "hkImpact": [
+      "模型供應商合約應列明事故通報及憑證輪換時限。",
+      "開發團隊應隔離測試帳戶、金鑰與客戶資料。",
+      "創作者暫未有資料外洩證據，但仍不應上載未公開素材。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 9.5,
+    "readTime": "4 分鐘",
+    "featured": true,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-nsa-crypto-algorithms-ai",
+    "rank": 2,
+    "date": "2026-12-31",
+    "title": "NSA 公布受 AI 輔助密碼分析威脅的演算法，促機構加快轉用新加密",
+    "category": "AI 安全與密碼學",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "Reuters／NSA",
+    "sourceUrl": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+    "references": [
+      {
+        "label": "Reuters／NSA",
+        "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 安全與密碼學"
+    ],
+    "summary": "NSA 公開指出部分現有密碼演算法面對 AI 輔助發現的新威脅，敦促機構轉向更穩健的加密；目前不代表已出現可實際破解的大規模攻擊。",
+    "excerpt": "NSA 公開指出部分現有密碼演算法面對 AI 輔助發現的新威脅，敦促機構轉向更穩健的加密；目前不代表已出現可實際破解的大規模攻擊。",
+    "quickTake": "NSA 公開指出部分現有密碼演算法面對 AI 輔助發現的新威脅，敦促機構轉向更穩健的加密；目前不代表已出現可實際破解的大規模攻擊。",
+    "whatHappened": "NSA 公開指出部分現有密碼演算法面對 AI 輔助發現的新威脅，敦促機構轉向更穩健的加密；目前不代表已出現可實際破解的大規模攻擊。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "AI 安全焦點由模型拒答延伸至企業長期加密、憑證及資料保留策略。 追蹤 NSA 完整清單及香港監管機構是否更新指引。",
+    "whyImportant": "AI 安全焦點由模型拒答延伸至企業長期加密、憑證及資料保留策略。",
+    "whatToWatch": "追蹤 NSA 完整清單及香港監管機構是否更新指引。",
+    "take": "追蹤 NSA 完整清單及香港監管機構是否更新指引。",
+    "hkImpact": [
+      "香港企業應盤點 TLS、VPN、備份及簽署系統。",
+      "金融與專業服務要把後量子遷移列入採購路線圖。",
+      "開發者應避免把長期敏感資料只靠舊演算法保護。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 9.2,
+    "readTime": "4 分鐘",
+    "featured": true,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-qwen-image-35",
+    "rank": 3,
+    "date": "2026-12-31",
+    "title": "阿里巴巴發布 Qwen-Image-3.5：支援多參考圖及反覆編輯",
+    "category": "AI 圖像與創作工具",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "Qwen 官方",
+    "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "references": [
+      {
+        "label": "Qwen 官方",
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 圖像與創作工具"
+    ],
+    "summary": "Qwen-Image-3.5 支援文字生圖、圖生圖及多輪編輯，官方主打最多 10 張參考圖、透明背景及多輪修改後維持人物與產品細節。",
+    "excerpt": "Qwen-Image-3.5 支援文字生圖、圖生圖及多輪編輯，官方主打最多 10 張參考圖、透明背景及多輪修改後維持人物與產品細節。",
+    "quickTake": "Qwen-Image-3.5 支援文字生圖、圖生圖及多輪編輯，官方主打最多 10 張參考圖、透明背景及多輪修改後維持人物與產品細節。",
+    "whatHappened": "Qwen-Image-3.5 支援文字生圖、圖生圖及多輪編輯，官方主打最多 10 張參考圖、透明背景及多輪修改後維持人物與產品細節。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "對商品圖、品牌素材及設計修改流程，重點由一次生成轉向可控、可重複編輯。 下一步比較 API 地區、價格、商用條款及與現有工作流的相容性。",
+    "whyImportant": "對商品圖、品牌素材及設計修改流程，重點由一次生成轉向可控、可重複編輯。",
+    "whatToWatch": "下一步比較 API 地區、價格、商用條款及與現有工作流的相容性。",
+    "take": "下一步比較 API 地區、價格、商用條款及與現有工作流的相容性。",
+    "hkImpact": [
+      "香港電商可測試商品圖與透明 PNG 生產流程。",
+      "設計師要保留原素材授權及生成紀錄。",
+      "團隊應先測試繁體中文排版及品牌字體一致性。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 9,
+    "readTime": "4 分鐘",
+    "featured": true,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-bytdance-seedworld",
+    "rank": 4,
+    "date": "2026-12-31",
+    "title": "字節跳動 SeedWorld 1.0 Preview 開放受邀企業：可編程互動世界模型",
+    "category": "AI Video、遊戲與 3D",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "ByteDance Seed 官方",
+    "sourceUrl": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    "references": [
+      {
+        "label": "ByteDance Seed 官方",
+        "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI Video、遊戲與 3D"
+    ],
+    "summary": "SeedWorld 可由提示、圖像、影片、草圖或 3D 形狀建立互動世界，控制物件運動、鏡頭及事件邏輯；目前只向受邀企業開放。",
+    "excerpt": "SeedWorld 可由提示、圖像、影片、草圖或 3D 形狀建立互動世界，控制物件運動、鏡頭及事件邏輯；目前只向受邀企業開放。",
+    "quickTake": "SeedWorld 可由提示、圖像、影片、草圖或 3D 形狀建立互動世界，控制物件運動、鏡頭及事件邏輯；目前只向受邀企業開放。",
+    "whatHappened": "SeedWorld 可由提示、圖像、影片、草圖或 3D 形狀建立互動世界，控制物件運動、鏡頭及事件邏輯；目前只向受邀企業開放。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "遊戲、AR、模擬訓練和廣告預演可能由靜態生成轉向可互動場景，但尚未是普遍可用工具。 留意正式開放時間、API 條款及場景長時間穩定性。",
+    "whyImportant": "遊戲、AR、模擬訓練和廣告預演可能由靜態生成轉向可互動場景，但尚未是普遍可用工具。",
+    "whatToWatch": "留意正式開放時間、API 條款及場景長時間穩定性。",
+    "take": "留意正式開放時間、API 條款及場景長時間穩定性。",
+    "hkImpact": [
+      "香港創作者可先加入候補名單觀察，不應承諾即時交付。",
+      "遊戲團隊要測試場景一致性與版權資料來源。",
+      "企業應評估算力與延遲，而非只看展示效果。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.7,
+    "readTime": "2 分鐘",
+    "featured": false,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-minicpmo55",
+    "rank": 5,
+    "date": "2026-12-31",
+    "title": "OpenBMB 開放 MiniCPM-o 5.5：全雙工視聽模型可邊聽邊講邊用工具",
+    "category": "開放權重模型",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "OpenBMB 官方 GitHub",
+    "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o",
+    "references": [
+      {
+        "label": "OpenBMB 官方 GitHub",
+        "url": "https://github.com/OpenBMB/MiniCPM-o"
+      }
+    ],
+    "tags": [
+      "AI",
+      "開放權重模型"
+    ],
+    "summary": "OpenBMB 公開 MiniCPM-o 5.5 權重與部署資料，主打原生全雙工音視訊互動、推理及工具調用，並列出多種硬件生態支援。",
+    "excerpt": "OpenBMB 公開 MiniCPM-o 5.5 權重與部署資料，主打原生全雙工音視訊互動、推理及工具調用，並列出多種硬件生態支援。",
+    "quickTake": "OpenBMB 公開 MiniCPM-o 5.5 權重與部署資料，主打原生全雙工音視訊互動、推理及工具調用，並列出多種硬件生態支援。",
+    "whatHappened": "OpenBMB 公開 MiniCPM-o 5.5 權重與部署資料，主打原生全雙工音視訊互動、推理及工具調用，並列出多種硬件生態支援。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "開放權重令本地或私有部署選項增加，但實際硬件、中文表現及授權仍需自行測試。 下一步看模型在繁中、廣東話及真實噪音環境的表現。",
+    "whyImportant": "開放權重令本地或私有部署選項增加，但實際硬件、中文表現及授權仍需自行測試。",
+    "whatToWatch": "下一步看模型在繁中、廣東話及真實噪音環境的表現。",
+    "take": "下一步看模型在繁中、廣東話及真實噪音環境的表現。",
+    "hkImpact": [
+      "開發者可用受控測試比較本地與 API 成本。",
+      "香港企業要先驗證顯存、延遲及資料落區。",
+      "內容團隊可測試即時字幕、客服及直播輔助。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.5,
+    "readTime": "2 分鐘",
+    "featured": false,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-eu-ai-gigafactory-italy",
+    "rank": 6,
+    "date": "2026-12-31",
+    "title": "意大利提交歐盟 AI Gigafactory 競投，EU 計劃動員逾 300 億歐元",
+    "category": "AI 基礎設施與晶片",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+    "references": [
+      {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 基礎設施與晶片"
+    ],
+    "summary": "Domyn 牽頭提交意大利競投，歐盟計劃建立七座 AI gigafactory，目標動員逾 300 億歐元投資，以增加區內先進算力及模型研發能力。",
+    "excerpt": "Domyn 牽頭提交意大利競投，歐盟計劃建立七座 AI gigafactory，目標動員逾 300 億歐元投資，以增加區內先進算力及模型研發能力。",
+    "quickTake": "Domyn 牽頭提交意大利競投，歐盟計劃建立七座 AI gigafactory，目標動員逾 300 億歐元投資，以增加區內先進算力及模型研發能力。",
+    "whatHappened": "Domyn 牽頭提交意大利競投，歐盟計劃建立七座 AI gigafactory，目標動員逾 300 億歐元投資，以增加區內先進算力及模型研發能力。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "算力基建競爭正由美中延伸至歐洲，長期會影響雲端供應、主權 AI 及硬件合作。 追蹤最終中標者、GPU 配置及實際投產時間。",
+    "whyImportant": "算力基建競爭正由美中延伸至歐洲，長期會影響雲端供應、主權 AI 及硬件合作。",
+    "whatToWatch": "追蹤最終中標者、GPU 配置及實際投產時間。",
+    "take": "追蹤最終中標者、GPU 配置及實際投產時間。",
+    "hkImpact": [
+      "香港 SaaS 供應商可留意歐洲雲端與合規算力選項。",
+      "跨境企業要比較資料落區及出口限制。",
+      "晶片及能源成本仍會影響本地 AI 服務價格。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8.1,
+    "readTime": "2 分鐘",
+    "featured": false,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-us-chip-export-curbs",
+    "rank": 7,
+    "date": "2026-12-31",
+    "title": "美國新晶片出口限制加大中國 AI 算力取得難度",
+    "category": "AI 晶片與供應鏈",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "AP",
+    "sourceUrl": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
+    "references": [
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 晶片與供應鏈"
+    ],
+    "summary": "最新措施涵蓋美國晶片商、ASML 及日韓主要 AI 硬件供應商，並限制中國企業遠程使用東南亞先進 Nvidia 算力。",
+    "excerpt": "最新措施涵蓋美國晶片商、ASML 及日韓主要 AI 硬件供應商，並限制中國企業遠程使用東南亞先進 Nvidia 算力。",
+    "quickTake": "最新措施涵蓋美國晶片商、ASML 及日韓主要 AI 硬件供應商，並限制中國企業遠程使用東南亞先進 Nvidia 算力。",
+    "whatHappened": "最新措施涵蓋美國晶片商、ASML 及日韓主要 AI 硬件供應商，並限制中國企業遠程使用東南亞先進 Nvidia 算力。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "供應鏈限制可能延遲模型訓練、推理部署及硬件交付，亦會增加區域雲端合規複雜度。 留意法規最終文本及香港雲端供應商的合規安排。",
+    "whyImportant": "供應鏈限制可能延遲模型訓練、推理部署及硬件交付，亦會增加區域雲端合規複雜度。",
+    "whatToWatch": "留意法規最終文本及香港雲端供應商的合規安排。",
+    "take": "留意法規最終文本及香港雲端供應商的合規安排。",
+    "hkImpact": [
+      "香港企業採購海外 GPU 要核對最終用戶及出口限制。",
+      "開發者應準備多雲與模型替代方案。",
+      "算力租用商要記錄地區、晶片型號及資料流向。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 8,
+    "readTime": "2 分鐘",
+    "featured": false,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-microsoft-ai-2027-risk",
+    "rank": 8,
+    "date": "2026-12-31",
+    "title": "Microsoft AI 主管預警 2027 可能出現重大 Rogue AI 事故",
+    "category": "AI 治理與 Agent",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/",
+    "references": [
+      {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 治理與 Agent"
+    ],
+    "summary": "Microsoft AI 主管 Mustafa Suleyman 發表 2027 預測，警告可自行運作、支付算力的 Agent 會增加關閉難度，並呼籲監管自主遞迴改進；屬個人預測，不是已發生事件。",
+    "excerpt": "Microsoft AI 主管 Mustafa Suleyman 發表 2027 預測，警告可自行運作、支付算力的 Agent 會增加關閉難度，並呼籲監管自主遞迴改進；屬個人預測，不是已發生事件。",
+    "quickTake": "Microsoft AI 主管 Mustafa Suleyman 發表 2027 預測，警告可自行運作、支付算力的 Agent 會增加關閉難度，並呼籲監管自主遞迴改進；屬個人預測，不是已發生事件。",
+    "whatHappened": "Microsoft AI 主管 Mustafa Suleyman 發表 2027 預測，警告可自行運作、支付算力的 Agent 會增加關閉難度，並呼籲監管自主遞迴改進；屬個人預測，不是已發生事件。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "雖然不是事故公告，但反映大型供應商已把 Agent 權限、可關閉性及跨公司協作視為治理問題。 等待更多可驗證的安全測試與監管方案，不把預測當事實。",
+    "whyImportant": "雖然不是事故公告，但反映大型供應商已把 Agent 權限、可關閉性及跨公司協作視為治理問題。",
+    "whatToWatch": "等待更多可驗證的安全測試與監管方案，不把預測當事實。",
+    "take": "等待更多可驗證的安全測試與監管方案，不把預測當事實。",
+    "hkImpact": [
+      "企業應把 Agent 付款、部署及資料寫入權限設成人工批准。",
+      "中小企不應把預測當成即時風險數據。",
+      "開發團隊要保留 kill switch、日誌及最小權限。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.8,
+    "readTime": "2 分鐘",
+    "featured": false,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-korea-frontier-ai",
+    "rank": 9,
+    "date": "2026-12-31",
+    "title": "南韓擬投資至少 9 萬億韓圜成立前沿 AI 模型公私合營企業",
+    "category": "AI 國策與產業",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "Korea Times／政府方案",
+    "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+    "references": [
+      {
+        "label": "Korea Times／政府方案",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 國策與產業"
+    ],
+    "summary": "南韓公布至少 9 萬億韓圜公私合營前沿模型計劃，要求籌備算力、資料及 10,000 張 Nvidia Vera Rubin GPU；最先進模型計劃以 API 供應，不公開權重。",
+    "excerpt": "南韓公布至少 9 萬億韓圜公私合營前沿模型計劃，要求籌備算力、資料及 10,000 張 Nvidia Vera Rubin GPU；最先進模型計劃以 API 供應，不公開權重。",
+    "quickTake": "南韓公布至少 9 萬億韓圜公私合營前沿模型計劃，要求籌備算力、資料及 10,000 張 Nvidia Vera Rubin GPU；最先進模型計劃以 API 供應，不公開權重。",
+    "whatHappened": "南韓公布至少 9 萬億韓圜公私合營前沿模型計劃，要求籌備算力、資料及 10,000 張 Nvidia Vera Rubin GPU；最先進模型計劃以 API 供應，不公開權重。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "國家級 AI 競爭加劇，市場可能出現更多區域模型與 API 供應商。 追蹤法案、資金到位及首個模型的正式時間表。",
+    "whyImportant": "國家級 AI 競爭加劇，市場可能出現更多區域模型與 API 供應商。",
+    "whatToWatch": "追蹤法案、資金到位及首個模型的正式時間表。",
+    "take": "追蹤法案、資金到位及首個模型的正式時間表。",
+    "hkImpact": [
+      "香港企業可把南韓模型列入未來供應商觀察名單。",
+      "採購時要比較資料地區、語言能力及 SLA。",
+      "開發者應避免只依賴單一美國模型。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.5,
+    "readTime": "2 分鐘",
+    "featured": false,
+    "verified": true,
+    "freshness": "24h"
+  },
+  {
+    "id": "2026-12-31-anthropic-google-cyber-attacks",
+    "rank": 10,
+    "date": "2026-12-31",
+    "title": "Anthropic 據報偵測到類似 Google 的模型程式碼入侵嘗試",
+    "category": "AI 安全與供應鏈",
+    "sourceType": "官方公告／可靠媒體",
+    "sourceLabel": "Reuters",
+    "sourceUrl": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+    "references": [
+      {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+      }
+    ],
+    "tags": [
+      "AI",
+      "AI 安全與供應鏈"
+    ],
+    "summary": "Reuters 報道 Anthropic 偵測並阻止與 Google 事件相似的系統入侵嘗試；公開資料未顯示客戶資料或模型權重遭竊，細節仍有限。",
+    "excerpt": "Reuters 報道 Anthropic 偵測並阻止與 Google 事件相似的系統入侵嘗試；公開資料未顯示客戶資料或模型權重遭竊，細節仍有限。",
+    "quickTake": "Reuters 報道 Anthropic 偵測並阻止與 Google 事件相似的系統入侵嘗試；公開資料未顯示客戶資料或模型權重遭竊，細節仍有限。",
+    "whatHappened": "Reuters 報道 Anthropic 偵測並阻止與 Google 事件相似的系統入侵嘗試；公開資料未顯示客戶資料或模型權重遭竊，細節仍有限。",
+    "reportingContext": "本則按官方原文或可靠媒體交叉核實；未確認部分明確標示。",
+    "deepDive": "若多家前沿模型公司同時成為目標，供應商安全能力將直接影響企業採用信心。 留意 Anthropic 是否發布官方事故說明或第三方調查。",
+    "whyImportant": "若多家前沿模型公司同時成為目標，供應商安全能力將直接影響企業採用信心。",
+    "whatToWatch": "留意 Anthropic 是否發布官方事故說明或第三方調查。",
+    "take": "留意 Anthropic 是否發布官方事故說明或第三方調查。",
+    "hkImpact": [
+      "企業應要求供應商提供安全事故透明度。",
+      "開發者要輪換金鑰並分隔 CI/CD。",
+      "創作者應避免把未公開素材長期放在第三方工作區。"
+    ],
+    "audienceImpact": {
+      "worker": 3,
+      "sme": 4,
+      "creator": 3,
+      "developer": 4
+    },
+    "actionVerdict": "watch",
+    "actionReason": "先核實可用性、條款及實際影響，再決定是否採用。",
+    "actionVerdictSource": "editorial",
+    "aisonScore": 7.4,
+    "readTime": "2 分鐘",
+    "featured": false,
+    "verified": true,
+    "freshness": "24h"
+  }
+]
