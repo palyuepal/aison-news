@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "dailyOneLiner": "新年第一輪 AI 焦點集中在安全治理、語音 Agent、資料保留及算力主權：企業要先管好權限、資料與供應商條款，才談模型能力。",
+  "top3Ids": [
+    "2027-01-01-anthropic-frontier-safety-roadmap",
+    "2027-01-01-qwen-audio-4",
+    "2027-01-01-bedrock-managed-agents-openai"
+  ],
+  "threeThemes": [
+    {
+      "title": "安全由模型延伸至內部環境",
+      "summary": "Anthropic 路線圖、入侵防禦及 NSA 密碼警報，令企業安全治理成為採用 AI 的基本功。",
+      "watch": "事故透明度、內部監察及後量子遷移。"
+    },
+    {
+      "title": "語音與 Agent 進入可部署階段",
+      "summary": "Qwen-Audio-4 及 AWS Managed Agents 把即時語音、工具調用和長流程狀態管理帶入產品化。",
+      "watch": "香港區域、價格、廣東話及權限控制。"
+    },
+    {
+      "title": "算力與模型供應商多極化",
+      "summary": "EU、南韓及開放模型供應商增加選擇，但出口限制、資料政策與授權仍是成本。",
+      "watch": "API 條款、資料落區及多供應商策略。"
+    }
+  ],
+  "biggestChange": "AI 企業採用的關鍵，正由單一模型分數轉向安全證據、資料保留、權限邊界及可持續算力。",
+  "watchTomorrow": "追蹤 Qwen-Audio-4 香港可用性、Anthropic 事件與 ZDR 條款、AWS Agent 預覽限制，以及模型蒸餾爭議的正式回應。",
+  "source": "manual-research"
+}
