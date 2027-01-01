@@ -1278,21 +1278,21 @@
     "active": true
   },
   {
-    "id": "2026-12-30-qwen-audio-4-live",
-    "title": "Qwen-Audio-4 登場：即時 ASR、說話人分離及全雙工語音 Agent",
-    "summary": "阿里雲 Model Studio 於 12 月 30 日列出 Qwen-Audio-4 ASR、TTS 及 Live 服務，支援串流轉錄、說話人分離、多語言／中文方言與全雙工語音互動；官方文件列明國際語音服務部署於新加坡，香港可用性仍要另行確認。",
-    "category": "AI 語音與 Agent",
-    "publishedAt": "2026-12-30T00:00:00Z",
-    "sourceLabel": "Alibaba Cloud 官方",
-    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "id": "2026-12-29-google-gemini-sec-filing-live",
+    "title": "Alphabet 向 SEC 申報 Gemini 測試環境程式碼失竊：事件升級為重大網絡安全事故",
+    "summary": "Alphabet 於 12 月 29 日 09:24:27 UTC 接受 Form 8-K，將 12 月 24 至 25 日 Google Gemini 測試環境入侵列為 Item 1.05 重大網絡安全事故；披露指程式碼被複製，未見客戶、用戶或訓練資料遭未授權存取，模型權重是否受影響仍未說明。",
+    "category": "AI 安全與網絡攻擊",
+    "publishedAt": "2026-12-29T09:24:27Z",
+    "sourceLabel": "美國 SEC／Alphabet",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
     "references": [
       {
-        "label": "Alibaba Cloud Model Studio 官方",
-        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        "label": "SEC Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
       },
       {
-        "label": "Model Studio 價格／區域資料",
-        "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+        "label": "Google 官方說明",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
       }
     ],
     "level": "update",
