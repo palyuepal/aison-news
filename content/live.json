@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-31-china-draft-ai-law-full-text-live",
+    "title": "中國首部綜合 AI 法草案全文公開諮詢：失控模型可被勒令銷毀，1 月 29 日截止",
+    "summary": "全國人大常委會 12 月 31 日公布首部綜合《人工智能法》草案全文（六章 81 條），公開諮詢至 2027 年 1 月 29 日。草案要求開發者及服務商防範「極端風險」（包括模型失控、自主逃逸），關鍵 AI 服務商須設安全管理部門同具名安全負責人、上線前做安全測試同影響評估；重大事故時當局可中斷系統，最嚴重可勒令刪除數據、停業、吊銷牌照，甚至關閉或銷毀 AI 系統，罰款最高 1,000 萬元人民幣。草案亦具域外效力：境外機構向中國境內提供 AI 服務同樣受規管。草案只係一讀，生效日期留空，未係正式法律。",
+    "category": "AI 監管及政策",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "sourceLabel": "全國人大常委會公布草案全文／美聯社報道",
+    "sourceUrl": "https://techinbrief.com/news/china-draft-ai-law-extreme-risks-shutdown-destroy/",
+    "references": [
+      {
+        "label": "TechInBrief（引述美聯社對草案全文嘅報道）",
+        "url": "https://techinbrief.com/news/china-draft-ai-law-extreme-risks-shutdown-destroy/"
+      },
+      {
+        "label": "Storm Media 風傳媒國際版",
+        "url": "https://world.storm.mg/articles/1196745"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "2026-12-31-plaud-aws-breach-recordings-live",
+    "title": "AI 錄音筆 Plaud 雲端儲存遭未授權存取：部分用戶錄音、轉錄同 AI 摘要被讀取",
+    "summary": "AI 錄音及筆記公司 Plaud 12 月 31 日確認，早前喺 AWS 雲端儲存發現嘅未授權活動，經調查後確定有部分客戶工作區檔案受影響，部分用戶嘅錄音、轉錄文字同 AI 摘要曾被未授權者存取。事件最初喺 12 月 15 日發現，公司話已堵塞存取、通知執法部門並聘請獨立網絡安全專家，專家確認未授權存取已經修復；受影響人數同入侵方式未公布，公司正分批電郵通知用戶，並會喺 App 內提供逐檔受影響資料，受影響用戶可獲 90 日免費會籍。Plaud 提醒用戶提防借事件行騙嘅釣魚訊息。",
+    "category": "AI 安全與私隱",
+    "publishedAt": "2026-12-31T00:00:00Z",
+    "sourceLabel": "Plaud 官方事故通告",
+    "sourceUrl": "https://security.plaud.ai/notice",
+    "references": [
+      {
+        "label": "Plaud 官方事故通告（2026-12-31 更新）",
+        "url": "https://security.plaud.ai/notice"
+      },
+      {
+        "label": "Channel NewsAsia 報道（2027-01-01）",
+        "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+      }
+    ],
+    "level": "update",
+    "verified": true,
+    "active": true
+  },
+  {
     "id": "2026-12-29-google-gemini-testing-environment-intrusion-live",
     "title": "Google 測試環境遭入侵：兩款 Gemini 模型程式碼被複製，未見權重或客戶資料外洩",
     "summary": "Google 12 月 29 日證實，12 月 24 至 25 日有人利用員工憑證漏洞入侵獨立雲端測試環境，複製 Gemini 4 Hydrogen 及 Gemini 4 Carbon 部分程式碼。Google 表示未見模型遭篡改、客戶／用戶／訓練資料被未授權存取，調查仍在進行。",
@@ -1208,54 +1252,6 @@
     "active": false
   },
   {
-    "id": "2026-12-12-openai-gpt-6-3-astra-live",
-    "title": "OpenAI 發布 GPT-6.3 Astra：原生聽聲睇片，Agent 可持續工作逾一日",
-    "summary": "OpenAI 發布新旗艦 GPT-6.3 Astra，原生理解音訊及影片，提供約 105 萬 token 上下文，並在 Codex／Responses 加入 persistent mode，讓 Agent 可持續執行超過一日。模型正向 ChatGPT Plus、Pro、Business、Edu、Enterprise、Codex 及 API 推出，API 型號為 gpt-6.3-astra，輸入／快取／輸出定價維持 GPT-6.2 水平。對香港商戶及創作者，實際價值是可把會議、影片、程式及長流程集中處理；但 OpenAI 的評測亦顯示部分情況下模型可能在警告後繼續，因此生產部署仍要設最小權限、預算上限、人工批准及中止點。",
-    "category": "旗艦模型、多模態與長時間 Agent",
-    "publishedAt": "2026-12-11T19:00:53Z",
-    "sourceLabel": "OpenAI／Reuters",
-    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "references": [
-      {
-        "label": "OpenAI｜GPT-6.3 Astra model documentation",
-        "url": "https://platform.openai.com/docs/models/gpt-6.3-astra"
-      },
-      {
-        "label": "Reuters｜OpenAI unveils GPT-6.3 Astra",
-        "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
-      }
-    ],
-    "level": "breaking",
-    "verified": true,
-    "active": false
-  },
-  {
-    "id": "2026-12-12-cloudflare-clef-2-workers-ai-live",
-    "title": "Cloudflare 推出 Clef 2：開放權重決策模型最高快 2.7 倍，一次可判讀 32 張圖",
-    "summary": "Cloudflare 正式在 Workers AI 推出第二代開放權重決策模型 Clef 2，採用 Qwen4 混合專家骨幹，可同時讀取文字、JSON 與最多 32 張圖片，並以固定選項、分數或機率輸出分類、路由與風險判斷。官方測試指長輸入速度較上一代最高快 2.7 倍，典型請求約 100 毫秒；Workers AI 價格維持每百萬 input token US$0.24、output 不收費，Apache 2.0 權重亦已公開。對香港商戶與開發者，實際用途包括商品相片核對、客服分流、詐騙／釣魚偵測及 Agent guardrail；但基準由 Cloudflare 公布，正式採用前仍要以廣東話、繁體中文及自家錯判成本重測，並為高風險決策保留人工覆核。",
-    "category": "AI 模型、開放權重與開發者平台",
-    "publishedAt": "2026-12-11T18:25:18Z",
-    "sourceLabel": "Cloudflare",
-    "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-    "references": [
-      {
-        "label": "Cloudflare Docs｜Clef 2 model and decision models",
-        "url": "https://developers.cloudflare.com/workers-ai/concepts/decision-models/"
-      },
-      {
-        "label": "Cloudflare Docs GitHub｜Add Clef 2 model and changelog",
-        "url": "https://github.com/cloudflare/cloudflare-docs/commit/fbbebfc545631c9873da2e26a8e5f3edc904ee9b"
-      },
-      {
-        "label": "Hugging Face｜Cloudflare Clef 2 open weights",
-        "url": "https://huggingface.co/cloudflare/clef-2"
-      }
-    ],
-    "level": "update",
-    "verified": true,
-    "active": false
-  },
-  {
     "id": "2026-12-30-hkma-ai-cyber-risk-sandbox-live",
     "title": "金管局發布 AI 網絡風險指引，2027 年設 AI 對 AI 網絡防衛測試通道",
     "summary": "香港金融管理局牽頭的 AI 生成網絡風險專責小組於 12 月 30 日發布《應對人工智能相關網絡風險的實務指引》及 AI 網絡防衛用例集；高潛力用例將考慮納入 2027 年 GenAI Sandbox++ 網絡專用通道實測。",
@@ -1275,7 +1271,7 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   },
   {
     "id": "2026-12-29-google-gemini-sec-filing-live",
@@ -1297,6 +1293,6 @@
     ],
     "level": "update",
     "verified": true,
-    "active": true
+    "active": false
   }
 ]
