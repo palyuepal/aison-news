@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "dailyOneLiner": "新年第二日，AI 焦點由追模型轉向可落地的規則、成本、安全與區域供應：Apodex、Grok 5 及 Gemini 價格帶來產品變化，紐約、香港及中國政策同步收緊安全治理。",
+  "top3Ids": [
+    "2027-01-02-apodex-flash-scientific",
+    "2027-01-02-grok-5-beta",
+    "2027-01-02-new-york-raise-ai-law"
+  ],
+  "threeThemes": [
+    {
+      "title": "專門模型進入工作流",
+      "summary": "Apodex、Grok 5 Beta 及 Qwen-Audio-4 將科學、coding、語音 Agent 推向可測試階段，但地區和資料條款仍是門檻。",
+      "watch": "香港帳戶、價格、延遲及實際 benchmark。"
+    },
+    {
+      "title": "安全由承諾變成制度",
+      "summary": "紐約州新法、金管局指引及 Alphabet SEC 申報，令事故通報、測試環境和 Agent 控制成為企業採購事項。",
+      "watch": "執行細則、事故報告及供應商合約。"
+    },
+    {
+      "title": "算力供應逐步多極化",
+      "summary": "歐盟和南韓的算力投資增加長期選項，但尚未轉化為香港即時可用服務。",
+      "watch": "正式 API、資料落區、SLA 及成本。"
+    }
+  ],
+  "biggestChange": "AI 採用的關鍵由模型排行榜轉向可驗證的成本、安全責任、地區可用性及供應商多元化。",
+  "watchTomorrow": "追蹤 Apodex 技術報告、Grok 5 beta 擴區、Gemini 實際帳單、紐約法執行細節、HKMA cyber track 及 Qwen-Audio-4 香港可用性。",
+  "source": "manual-research"
+}
